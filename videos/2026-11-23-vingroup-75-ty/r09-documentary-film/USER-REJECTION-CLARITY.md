@@ -1,0 +1,3 @@
+# r09 rejected by user
+
+Latest explicit feedback: too much text; unrelated real-world images while discussing Vin; overly complex/crowded simulations. All previous agent critique and technical checks were bounded and did not establish aesthetic acceptance. Preserve this export and every source/take, but do not reuse its visual system unchanged. r10 is a visual rewrite: narration/mix remain exact; generic foreign worksite/handover footage removed entirely, not merely recropped. Record actual object/action/after-state and essential nouns. Fewer words must not produce anonymous abstract shapes or remove source evidence. Never infer geography from skin tone/faces.

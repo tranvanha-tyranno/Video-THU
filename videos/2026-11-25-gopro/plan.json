@@ -1,0 +1,690 @@
+[
+  {
+    "id": "s01",
+    "kind": "open",
+    "title": "Sự thật ẩn giấu",
+    "start": 0.0,
+    "end": 5.833333333333333,
+    "text": "Sự thật ẩn giấu. Mình là Cú Đèn. Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+    "n": 175,
+    "shots": [],
+    "pages": [],
+    "switch": 1.0478125
+  },
+  {
+    "id": "s02",
+    "kind": "market",
+    "title": "10 tỷ đô nằm ở đâu?",
+    "start": 5.833333333333333,
+    "end": 21.0,
+    "text": "Một chiếc máy quay nhỏ bằng lòng bàn tay từng đưa GoPro lên mức định giá khoảng 10 tỷ đô. Mười hai năm sau, hãng ký một thỏa thuận để bên mua nắm quyền kiểm soát. Nghe như thể ai đó đã tiêu hết một két tiền khổng lồ. Nhưng ngay từ đầu, trong két đâu có 10 tỷ đô. Vậy thứ gì đã biến mất?",
+    "n": 455,
+    "shots": [],
+    "pages": [],
+    "switch": 8.3189375,
+    "photo": {
+      "at": 0,
+      "n": 93,
+      "file": "media/film-hero-display.jpg"
+    }
+  },
+  {
+    "id": "s03",
+    "kind": "pov",
+    "title": "Hai tay còn trên tay lái",
+    "start": 21.0,
+    "end": 37.666666666666664,
+    "text": "Bạn thử hình dung đang đạp xe xuống một con dốc. Khúc cua đến rất nhanh. Hai tay phải giữ ghi đông, mắt phải nhìn đường. Bạn định lấy tay nào ra để quay? Khi máy đã gắn chắc lên người hoặc lên xe, bạn chỉ việc đi tiếp. Con đường đổi hướng, góc nhìn đổi theo. Người ở nhà nhìn thấy khúc cua gần như đúng lúc người lái nhìn thấy nó.",
+    "n": 500,
+    "shots": [
+      {
+        "at": 0,
+        "n": 113,
+        "sourceAt": 18.0,
+        "file": "media/enduro.webm",
+        "id": "bike-line",
+        "action": "Camera rolls down the winding singletrack, trees then open hillside.",
+        "corner": "upper-left",
+        "effect": "turn",
+        "url": "https://commons.wikimedia.org/wiki/File:Enduro_Madeira_Island%2C_GoPro.webm"
+      },
+      {
+        "at": 113,
+        "n": 326,
+        "sourceAt": 63.0,
+        "file": "media/enduro.webm",
+        "id": "bike-hands",
+        "action": "Front wheel and hands on handlebar as the rider steers round uneven rocks.",
+        "corner": "upper-left",
+        "effect": "hands",
+        "url": "https://commons.wikimedia.org/wiki/File:Enduro_Madeira_Island%2C_GoPro.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 6.063729166666668
+  },
+  {
+    "id": "s04",
+    "kind": "pov",
+    "title": "Phía dưới mặt nước",
+    "start": 37.666666666666664,
+    "end": 54.5,
+    "text": "Xuống dưới mặt nước, câu chuyện còn rõ hơn. Bạn di chuyển tới đâu, chiếc máy mang theo ghi lại khung cảnh tới đó. Chẳng cần một người quay khác bơi lùi trước mặt mình. Trước đây người đứng trên bờ có thể quay được bạn từ xa. Giờ người xem thấy thứ ở ngay trước mắt bạn. Hai cảnh cùng xảy ra một lúc, nhưng kể hai câu chuyện hẳn khác nhau.",
+    "n": 505,
+    "shots": [
+      {
+        "at": 0,
+        "n": 499,
+        "sourceAt": 3.0,
+        "file": "media/underwater.webm",
+        "id": "reef-approach",
+        "action": "Camera glides between reef outcrops below the surface.",
+        "corner": "upper-right",
+        "effect": "water",
+        "url": "https://commons.wikimedia.org/wiki/File:Underwater_Videos_8.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 8.223645833333336
+  },
+  {
+    "id": "s05",
+    "kind": "pov",
+    "title": "Ai bán chiếc máy tiếp theo?",
+    "start": 54.5,
+    "end": 80.0,
+    "text": "Nhìn người lướt ván diều từ phía trên. Tấm ván đổi hướng, vệt nước trắng vẽ lại đường vừa đi. Cảnh ấy cho bạn thấy chuyển động mà một người đứng tận trên bờ rất khó theo kịp. Một người mê thể thao quay xong chuyến đi, cắt lấy khúc hay nhất rồi gửi cho bạn bè. Người xem có thể chẳng nhớ tên con đường, nhưng lại hỏi: cậu gắn máy ở đâu mà quay được vậy? Lúc ấy khách hàng vừa làm một việc mà tờ quảng cáo khó làm được. Họ cho người khác thấy chiếc máy có ích ra sao, trong một tình huống thật của chính mình.",
+    "n": 765,
+    "shots": [
+      {
+        "at": 0,
+        "n": 258,
+        "sourceAt": 16.0,
+        "file": "media/kite.webm",
+        "id": "board-spray",
+        "action": "Line-mounted GoPro swings around kitesurfer riding board across water.",
+        "corner": "upper-left",
+        "effect": "kite",
+        "url": "https://commons.wikimedia.org/wiki/File:GoPro_HD_Kite_Season12.webm"
+      },
+      {
+        "at": 258,
+        "n": 237,
+        "sourceAt": 32.0,
+        "file": "media/kite.webm",
+        "id": "board-turn",
+        "action": "Kiteboarder turns, leaving a visible wake behind the board.",
+        "corner": "upper-left",
+        "effect": "share",
+        "url": "https://commons.wikimedia.org/wiki/File:GoPro_HD_Kite_Season12.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 8.71425
+  },
+  {
+    "id": "s06",
+    "kind": "market",
+    "title": "Giá của kỳ vọng",
+    "start": 80.0,
+    "end": 99.5,
+    "text": "Năm 2014, cổ phiếu GoPro bắt đầu giao dịch ở Mỹ. Đến ngày 22 tháng 10, dữ liệu lịch sử của FinanceCharts ghi nhận vốn hóa của hãng xấp xỉ 10 tỷ đô. Mình lấy một ngày có giá quan sát được, không gọi đó là đỉnh tuyệt đối. Vốn hóa là giá thị trường của các cổ phần cộng lại. Nó có thể đổi ngay chiều nay, dù trong quầy không bán thêm chiếc máy nào.",
+    "n": 585,
+    "shots": [],
+    "pages": [],
+    "switch": 9.600770833333328
+  },
+  {
+    "id": "s07",
+    "kind": "retail",
+    "title": "Từ một chiếc đến chiếc thứ hai",
+    "start": 99.5,
+    "end": 116.16666666666667,
+    "text": "Người chưa có máy thấy một đoạn quay dưới nước thì muốn mua chiếc đầu tiên. Nhưng sang mùa hè sau, cũng người đó, cũng chuyến đi ấy, chiếc máy cũ bỏ vào ba lô vẫn quay được. Muốn bán chiếc thứ hai, hãng phải đưa ra thứ đáng tiền hơn việc tiếp tục dùng chiếc thứ nhất. Với người chỉ đi du lịch vài lần mỗi năm, ngưỡng đó có thể khá cao.",
+    "n": 500,
+    "shots": [
+      {
+        "at": 0,
+        "n": 201,
+        "sourceAt": 33.0,
+        "file": "media/underwater.webm",
+        "id": "reef-close",
+        "action": "Camera moves past brain coral then opens into clear water.",
+        "corner": "upper-right",
+        "effect": "water",
+        "url": "https://commons.wikimedia.org/wiki/File:Underwater_Videos_8.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 8.51025
+  },
+  {
+    "id": "s08",
+    "kind": "retail",
+    "title": "Cửa hàng và chiếc hộp",
+    "start": 116.16666666666667,
+    "end": 133.66666666666666,
+    "text": "Giờ mình theo một chiếc máy vào cửa hàng. Khi nhà bán lẻ nhận hàng, hãng có thể đã ghi nhận doanh thu theo hợp đồng. Nhưng chiếc máy vẫn nằm trong hộp, chưa tới tay người quay. Nếu các hộp trên kệ chưa vơi, lần tới cửa hàng sẽ đặt ít đi. Từ góc nhìn của nhà sản xuất, tín hiệu xấu có thể đến sau cái ngày khách bắt đầu đi ngang quầy mà không mua.",
+    "n": 525,
+    "shots": [],
+    "pages": [],
+    "switch": 5.554291666666657
+  },
+  {
+    "id": "s09",
+    "kind": "retail",
+    "title": "Đổi giá, ai chịu?",
+    "start": 133.66666666666666,
+    "end": 154.66666666666666,
+    "text": "Năm 2015, GoPro gặp đúng một tình huống khó xử với HERO4 Session. Hãng hạ giá. Khách mới có lý do nhìn lại chiếc máy nhỏ này. Còn cửa hàng đã nhập hàng theo giá cũ thì sao? Kết quả quý tư do GoPro công bố ghi khoản điều chỉnh bảo vệ giá liên quan tới lần hạ giá tháng 12 làm doanh thu giảm 21 triệu đô. Đây không phải 21 triệu chiếc máy bán thiếu.",
+    "n": 630,
+    "shots": [],
+    "pages": [
+      {
+        "at": 333,
+        "n": 216,
+        "args": [
+          "fy15",
+          1,
+          "$21 million",
+          "Bảo vệ giá",
+          "HERO4 Session · quý IV/2015",
+          "GoPro · KQKD 2015 · tr. 1",
+          "21 triệu USD",
+          "Khoản giảm doanh thu"
+        ]
+      }
+    ],
+    "switch": 8.611041666666665
+  },
+  {
+    "id": "s10",
+    "kind": "market",
+    "title": "Cả năm và quý cuối",
+    "start": 154.66666666666666,
+    "end": 174.0,
+    "text": "Hai con số trong cùng một báo cáo nhìn tưởng mâu thuẫn. Doanh thu cả năm 2015 lên gần 1,62 tỷ đô, cao hơn năm trước. Nhưng riêng quý cuối năm, doanh thu thấp hơn cùng quý năm trước khoảng 31 phần trăm. Một năm có thể lập thành tích nhờ các quý đầu, trong lúc quầy hàng cuối năm đã nguội. Nếu chỉ nhìn con số cả năm, bạn sẽ đến muộn đúng một khúc cua.",
+    "n": 580,
+    "shots": [],
+    "pages": [
+      {
+        "at": 84,
+        "n": 138,
+        "args": [
+          "ar15",
+          41,
+          "1,619,971",
+          "Doanh thu",
+          "Cả năm 2015",
+          "GoPro · 10-K 2015 · tr. 35",
+          "1,62 tỷ USD",
+          "Trang gốc: nghìn USD"
+        ]
+      },
+      {
+        "at": 222,
+        "n": 132,
+        "args": [
+          "fy15",
+          1,
+          "31.1",
+          "Doanh thu quý IV",
+          "2015 so với cùng kỳ 2014",
+          "GoPro · KQKD 2015 · tr. 1",
+          "Giảm 31,1%",
+          "Không phải mức giảm của cả năm"
+        ]
+      }
+    ],
+    "switch": 7.395229166666667
+  },
+  {
+    "id": "s11",
+    "kind": "drone",
+    "title": "Đưa máy lên không",
+    "start": 174.0,
+    "end": 193.0,
+    "text": "Muốn tạo một góc quay mới, GoPro còn thử đưa máy lên trời. Thay vì gắn máy vào người quay, chiếc máy bay nhỏ Karma mang máy ra xa để nhìn cả người chơi lẫn khoảng không quanh họ. Ý tưởng có lý. Người đã thích góc nhìn từ tay lái có thể cũng muốn một cảnh toàn từ trên cao. Nhưng làm ra máy quay chịu rung và làm ra thiết bị bay an toàn là hai bài toán khác nhau.",
+    "n": 570,
+    "shots": [
+      {
+        "at": 0,
+        "n": 276,
+        "sourceAt": 12.7,
+        "file": "media/karma.webm",
+        "id": "aerial-rise",
+        "action": "View from the actual Karma flight lifts off the sand toward sea horizon.",
+        "corner": "upper-left-in-open-sky",
+        "effect": "lift",
+        "url": "https://commons.wikimedia.org/wiki/File:GoPro_Karma_Drone-_flying_in_Valencia.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 9.248874999999998
+  },
+  {
+    "id": "s12",
+    "kind": "drone",
+    "title": "Một cái chốt giữ pin",
+    "start": 193.0,
+    "end": 213.66666666666666,
+    "text": "Tháng 11 năm 2016, GoPro thông báo thu hồi khoảng 2.500 chiếc Karma đã được khách mua. Một số ít chiếc bị mất điện khi đang hoạt động. Hãng cho trả lại máy để nhận đủ tiền. Khi đưa sản phẩm trở lại, GoPro giải thích chốt giữ pin có vấn đề. Chỉ cần pin mất tiếp xúc, chiếc máy quay có thể còn nguyên. Nhưng thứ đang giữ nó trên không thì không còn lực nâng.",
+    "n": 620,
+    "shots": [],
+    "pages": [
+      {
+        "at": 0,
+        "n": 132,
+        "args": [
+          "karma-recall",
+          1,
+          "2500",
+          "Thu hồi Karma",
+          "Tháng 11 / 2016",
+          "GoPro · 08/11/2016 · tr. 1",
+          "≈ 2.500 máy",
+          "Chương trình hoàn tiền"
+        ]
+      }
+    ],
+    "switch": 10.768333333333345
+  },
+  {
+    "id": "s13",
+    "kind": "drone",
+    "title": "Sau lần thu hồi",
+    "start": 213.66666666666666,
+    "end": 230.83333333333334,
+    "text": "Với một chiếc máy quay, mất điện làm bạn hụt một đoạn phim. Với một thiết bị đang bay, mất điện còn tạo rủi ro cho thứ nằm bên dưới. Cùng một lỗi, hậu quả đã đổi hẳn. Thu hồi không chỉ là chuyển tiền ngược về cho khách. Hàng phải quay về, đội kỹ thuật phải sửa, rồi hãng còn phải thuyết phục người mua thử lần nữa. Trong lúc ấy, đối thủ vẫn bán hàng.",
+    "n": 515,
+    "shots": [],
+    "pages": [],
+    "switch": 8.280500000000018
+  },
+  {
+    "id": "s14",
+    "kind": "drone",
+    "title": "Một góc nhìn đắt giá",
+    "start": 230.83333333333334,
+    "end": 251.33333333333334,
+    "text": "Nhìn cảnh đường bờ biển trải ra dưới máy quay, bạn sẽ hiểu vì sao hãng muốn đặt cược. Dưới mặt đất người quay chỉ nhìn ngang. Khi điểm nhìn nhấc lên, bãi cát và mặt nước hiện ra trong cùng một khung. Nhưng có được cảnh đẹp chưa trả lời được câu hỏi ai làm ra nó với chi phí thấp hơn. Đầu năm 2018, GoPro nói sẽ rời thị trường máy bay không người lái sau khi bán hết lượng Karma còn lại.",
+    "n": 615,
+    "shots": [
+      {
+        "at": 0,
+        "n": 415,
+        "sourceAt": 44.0,
+        "file": "media/karma.webm",
+        "id": "aerial-travel",
+        "action": "Genuine Karma aerial moving along the length of the beach.",
+        "corner": "upper-left-in-empty-area",
+        "effect": "coast",
+        "url": "https://commons.wikimedia.org/wiki/File:GoPro_Karma_Drone-_flying_in_Valencia.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 6.323958333333337
+  },
+  {
+    "id": "s15",
+    "kind": "phone",
+    "title": "Chiếc máy đã có trong túi",
+    "start": 251.33333333333334,
+    "end": 268.6666666666667,
+    "text": "Trong khi GoPro lo một chiếc máy bay, có một đối thủ chẳng cần bay. Nó nằm sẵn trong túi người mua. Bạn gặp bạn bè ở quán, rút điện thoại ra, bấm quay rồi gửi luôn vào nhóm. Chiếc điện thoại không nhất thiết quay đẹp hơn ở mọi góc. Nó chỉ cần đủ tốt trong khoảnh khắc này. Và để làm đoạn phim ấy, người dùng không phải mua thêm gì cả.",
+    "n": 520,
+    "shots": [],
+    "pages": [],
+    "switch": 9.520791666666668
+  },
+  {
+    "id": "s16",
+    "kind": "pov",
+    "title": "Chiếc điện thoại nào ở đây?",
+    "start": 268.6666666666667,
+    "end": 288.0,
+    "text": "Quay lại đoạn đường đổ dốc. Ngay khi người lái ôm cua, lợi thế của chiếc máy gắn cố định lại hiện ra. Không ai muốn vừa cầm điện thoại trên một tay vừa điều khiển chiếc xe trên nền đường xóc. Xuống nước cũng thế. Khi bơi qua rạn san hô, điều đáng giá là mang được mắt nhìn theo mình xuống dưới mặt sóng. Vậy nên sẽ sai nếu bảo từ khi điện thoại quay đẹp, GoPro trở thành món đồ vô dụng.",
+    "n": 580,
+    "shots": [
+      {
+        "at": 0,
+        "n": 285,
+        "sourceAt": 98.0,
+        "file": "media/enduro.webm",
+        "id": "bike-ridge",
+        "action": "Camera follows narrow stony bends along open ridgeline.",
+        "corner": "upper-left",
+        "effect": "turn",
+        "url": "https://commons.wikimedia.org/wiki/File:Enduro_Madeira_Island%2C_GoPro.webm"
+      },
+      {
+        "at": 285,
+        "n": 287,
+        "sourceAt": 52.0,
+        "file": "media/underwater.webm",
+        "id": "reef-follow",
+        "action": "Camera follows textured rocky reef and coral growth.",
+        "corner": "upper-right-in-water;-leave-foreground-untouched",
+        "effect": "water",
+        "url": "https://commons.wikimedia.org/wiki/File:Underwater_Videos_8.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 9.633333333333326
+  },
+  {
+    "id": "s17",
+    "kind": "phone",
+    "title": "Cuộc đua sau khi bấm dừng",
+    "start": 288.0,
+    "end": 306.1666666666667,
+    "text": "Thử nghĩ tới việc xảy ra sau chuyến đi. Trong máy có một đoạn đường khá dài. Bạn chỉ muốn gửi đúng khúc cua mình vừa vượt qua. Còn phải tìm đoạn đó, cắt đầu đuôi, chuyển sang điện thoại rồi gửi đi. Ai làm ngắn được quãng đường từ thẻ nhớ tới màn hình của người bạn sẽ lấy lại được một phần lợi thế. Cuộc cạnh tranh lúc này nằm cả sau khi ống kính đã ngừng quay.",
+    "n": 545,
+    "shots": [
+      {
+        "at": 0,
+        "n": 207,
+        "sourceAt": 107.5,
+        "file": "media/enduro.webm",
+        "id": "bike-ridge",
+        "action": "Camera follows narrow stony bends along open ridgeline.",
+        "corner": "upper-left",
+        "effect": "share",
+        "url": "https://commons.wikimedia.org/wiki/File:Enduro_Madeira_Island%2C_GoPro.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 6.378395833333343
+  },
+  {
+    "id": "s18",
+    "kind": "service",
+    "title": "Thứ bán được lần sau",
+    "start": 306.1666666666667,
+    "end": 323.8333333333333,
+    "text": "Đó là lý do đáng nhìn sang dịch vụ. Với những gói phù hợp, người dùng có thể đưa phim lên kho lưu trữ trực tuyến, rồi dùng công cụ của hãng để quản lý và biên tập. Lần sau gặp khách, GoPro không nhất thiết phải thuyết phục họ bỏ chiếc máy đang dùng. Hãng có thể hỏi một câu dễ hơn: bạn còn muốn giữ và dùng bộ phim của mình theo cách này không?",
+    "n": 530,
+    "shots": [],
+    "pages": [],
+    "switch": 8.233729166666649
+  },
+  {
+    "id": "s19",
+    "kind": "service",
+    "title": "Hai cột doanh thu",
+    "start": 323.8333333333333,
+    "end": 345.3333333333333,
+    "text": "Mở trang 50 của báo cáo thường niên năm 2025 đã điều chỉnh. Trong bảng doanh thu của GoPro, dòng thuê bao và dịch vụ là khoảng 106,3 triệu đô cho cả năm. Kéo mắt lên dòng phần cứng: khoảng 545,3 triệu đô. Như vậy trong sáu đồng doanh thu, xấp xỉ năm đồng vẫn đến từ phần cứng. Có dịch vụ không đồng nghĩa hãng đã thôi phụ thuộc vào những chiếc hộp.",
+    "n": 645,
+    "shots": [],
+    "pages": [
+      {
+        "at": 130,
+        "n": 150,
+        "args": [
+          "fy25-amended",
+          50,
+          "106,275",
+          "Thuê bao và dịch vụ",
+          "Cả năm 2025",
+          "GoPro · 10-K/A 2025 · tr. 50",
+          "106,3 triệu USD",
+          "Trang gốc: nghìn USD"
+        ]
+      },
+      {
+        "at": 311,
+        "n": 135,
+        "args": [
+          "fy25-amended",
+          50,
+          "545,267",
+          "Phần cứng",
+          "Cả năm 2025",
+          "GoPro · 10-K/A 2025 · tr. 50",
+          "545,3 triệu USD",
+          "Trang gốc: nghìn USD"
+        ]
+      }
+    ],
+    "switch": 10.376125000000002
+  },
+  {
+    "id": "s20",
+    "kind": "cash",
+    "title": "Một năm mất đi bao nhiêu?",
+    "start": 345.3333333333333,
+    "end": 368.6666666666667,
+    "text": "Ngay ở trang 50, dòng tổng cho thấy doanh thu từ khoảng 801,5 triệu đô năm 2024 xuống còn 651,5 triệu đô năm 2025. Chênh nhau gần 150 triệu đô chỉ sau một năm. Đặt hai con số cạnh nhau, bạn thấy vì sao thuê bao chưa đủ sức kéo cả hãng. Một dòng doanh thu có thể hữu ích và khá ổn định, nhưng nếu dòng lớn hơn co lại nhanh, tổng cộng vẫn đi xuống.",
+    "n": 700,
+    "shots": [],
+    "pages": [
+      {
+        "at": 150,
+        "n": 165,
+        "args": [
+          "fy25-amended",
+          50,
+          "651,542",
+          "Tổng doanh thu",
+          "Cả năm 2025",
+          "GoPro · 10-K/A 2025 · tr. 50",
+          "651,5 triệu USD",
+          "Trang gốc: nghìn USD"
+        ]
+      },
+      {
+        "at": 0,
+        "n": 150,
+        "args": [
+          "fy25-amended",
+          50,
+          "801,473",
+          "Tổng doanh thu",
+          "Cả năm 2024",
+          "GoPro · 10-K/A 2025 · tr. 50",
+          "801,5 triệu USD",
+          "Trang gốc: nghìn USD"
+        ]
+      }
+    ],
+    "switch": 13.41052083333335
+  },
+  {
+    "id": "s21",
+    "kind": "retail",
+    "title": "Hàng xuất đi, hàng bán tới tay",
+    "start": 368.6666666666667,
+    "end": 388.8333333333333,
+    "text": "Cũng theo bảng đó, trong năm 2025 GoPro xuất đi khoảng 1,8 triệu máy quay. Xuất đi là cách công ty đếm máy giao vào các kênh bán, không phải con số đo từng người mua mới. Báo cáo của hãng nêu nhiều nguyên nhân cùng lúc: lịch và cơ cấu sản phẩm, sức mua yếu và cạnh tranh. Không có cơ sở để khoanh tròn một chiếc điện thoại rồi bảo đó là thủ phạm của toàn bộ phần giảm.",
+    "n": 605,
+    "shots": [],
+    "pages": [
+      {
+        "at": 0,
+        "n": 150,
+        "args": [
+          "fy25-amended",
+          50,
+          "1,826",
+          "Máy xuất đi",
+          "Cả năm 2025",
+          "GoPro · 10-K/A 2025 · tr. 50",
+          "1,826 triệu máy",
+          "Trang gốc: nghìn máy"
+        ]
+      }
+    ],
+    "switch": 10.158312499999965
+  },
+  {
+    "id": "s22",
+    "kind": "cash",
+    "title": "Đến ngày phải trả",
+    "start": 388.8333333333333,
+    "end": 409.8333333333333,
+    "text": "Đến đây mình gấp bảng doanh thu lại. Giả sử bạn mở một xưởng: tiền linh kiện phải trả tuần này, còn cửa hàng hẹn thanh toán lô máy vào tháng tới. Được hẹn trả không giúp bạn trả nhà cung cấp hôm nay. Quay về GoPro, trong báo cáo quý kết thúc tháng 9 năm 2026, hãng cho biết thỏa thuận với một nhà sản xuất đã thay đổi. Hãng phải mua hàng tồn kho trực tiếp từ nhà cung cấp trước khi sản phẩm được làm ra.",
+    "n": 630,
+    "shots": [],
+    "pages": [],
+    "switch": 6.873333333333335
+  },
+  {
+    "id": "s23",
+    "kind": "cash",
+    "title": "Tiền ra trước",
+    "start": 409.8333333333333,
+    "end": 429.1666666666667,
+    "text": "Nghĩa là cần tiền sớm hơn trong vòng sản xuất. Linh kiện có thể vẫn đang trên bàn lắp ráp, mà một phần tiền đã rời tay. Bán chậm một nhịp thì thời gian phải tự gánh khoản đó lại dài thêm. Trang 11 báo cáo quý cho biết trong chín tháng đầu năm, hoạt động kinh doanh dùng ròng khoảng 52 triệu rưỡi đô. Đây là dòng tiền thực của cả kỳ, khác với một con số lỗ kế toán.",
+    "n": 580,
+    "shots": [],
+    "pages": [
+      {
+        "at": 287,
+        "n": 150,
+        "args": [
+          "q3-26",
+          13,
+          "$52.5 million",
+          "Tiền dùng ròng",
+          "Hoạt động kinh doanh · 9T/2026",
+          "GoPro · 10-Q quý III/2026 · tr. 11",
+          "52,5 triệu USD",
+          "Dòng tiền trong kỳ"
+        ]
+      }
+    ],
+    "switch": 6.263791666666691
+  },
+  {
+    "id": "s24",
+    "kind": "cash",
+    "title": "Hai mốc chụp số dư",
+    "start": 429.1666666666667,
+    "end": 451.0,
+    "text": "Cũng tại trang ấy, cuối tháng 9 hãng có khoảng 33 triệu rưỡi đô tiền và tương đương tiền. Đây là số dư ở một ngày. Đừng trừ thêm khoản đã dùng trong chín tháng khỏi số dư cuối kỳ một lần nữa. Và cũng đừng lấy số dư chia máy móc cho mức chi vừa rồi để đoán ngày hết tiền. Lịch vay, hạn thanh toán và tiến độ thu tiền không chạy đều như đồng hồ. Điều rõ hơn là hãng không còn nhiều chỗ để sai.",
+    "n": 655,
+    "shots": [],
+    "pages": [
+      {
+        "at": 0,
+        "n": 150,
+        "args": [
+          "q3-26",
+          13,
+          "$33.5 million",
+          "Tiền và tương đương",
+          "Tại 30/09/2026",
+          "GoPro · 10-Q quý III/2026 · tr. 11",
+          "33,5 triệu USD",
+          "Số dư tại ngày báo cáo"
+        ]
+      }
+    ],
+    "switch": 10.731249999999989
+  },
+  {
+    "id": "s25",
+    "kind": "deal",
+    "title": "Ký chưa phải là xong",
+    "start": 451.0,
+    "end": 472.8333333333333,
+    "text": "Tháng 5 năm 2026, hội đồng quản trị công bố việc xem xét các phương án, trong đó có bán công ty hoặc sáp nhập. Ở mốc này mới có quyết định tìm phương án, chưa có chữ ký chuyển giao nào. Ngày 1 tháng 9, GoPro ký thỏa thuận sáp nhập với Action Acquisition và công ty con của bên đó. Văn bản sau đó được sửa ngày 6 tháng 11. Bây giờ mới có một giao dịch cụ thể để cổ đông cân nhắc.",
+    "n": 655,
+    "shots": [],
+    "pages": [],
+    "switch": 10.60347916666666
+  },
+  {
+    "id": "s26",
+    "kind": "deal",
+    "title": "Cổ đông sẽ nhận gì?",
+    "start": 472.8333333333333,
+    "end": 493.0,
+    "text": "Theo hồ sơ gửi cổ đông, nếu thương vụ hoàn tất như thỏa thuận, mỗi cổ phần đủ điều kiện đổi lấy 1,14 đô tiền mặt, kèm một phần mười cổ phần loại A của công ty còn lại sau sáp nhập. Phần bằng tiền và phần bằng cổ phiếu là hai thứ khác nhau. Đừng nhìn riêng khoản tiền mặt rồi nhân lên để gọi đó là toàn bộ giá mua. Cổ đông cũ còn có một phần lợi ích gắn với tương lai của công ty.",
+    "n": 605,
+    "shots": [],
+    "pages": [
+      {
+        "at": 0,
+        "n": 165,
+        "args": [
+          "proxy-nov23",
+          3,
+          "$1.14",
+          "Phần tiền mặt",
+          "Cho mỗi cổ phần đủ điều kiện",
+          "GoPro · Hồ sơ sơ bộ 23/11 · tr. ii",
+          "1,14 USD",
+          "Còn có phần bằng cổ phiếu"
+        ]
+      },
+      {
+        "at": 165,
+        "n": 123,
+        "args": [
+          "proxy-nov23",
+          3,
+          "0.1 of a",
+          "Phần cổ phiếu",
+          "Cho mỗi cổ phần đủ điều kiện",
+          "GoPro · Hồ sơ sơ bộ 23/11 · tr. ii",
+          "0,1 cổ phần A",
+          "Nếu giao dịch hoàn tất"
+        ]
+      }
+    ],
+    "switch": 12.92404166666671
+  },
+  {
+    "id": "s27",
+    "kind": "deal",
+    "title": "Ai cầm quyền kiểm soát?",
+    "start": 493.0,
+    "end": 517.6666666666666,
+    "text": "Theo cấu trúc dự kiến, bên mua nắm khoảng 90 phần trăm cổ phần loại A của công ty sau sáp nhập, nhóm cổ đông cũ giữ khoảng 10 phần trăm. Chiếc máy vẫn có thể mang tên cũ, nhưng người nắm phần lớn quyền sở hữu thay đổi. Tính đến ngày 25 tháng 11 năm 2026, tài liệu sơ bộ gửi cổ đông vẫn đặt thỏa thuận ra biểu quyết. Nói GoPro đã ký để bán quyền kiểm soát thì có căn cứ. Nói công ty đã hoàn tất việc đổi chủ thì đi xa hơn hồ sơ.",
+    "n": 740,
+    "shots": [],
+    "pages": [
+      {
+        "at": 0,
+        "n": 162,
+        "args": [
+          "proxy-nov23",
+          5,
+          "90%",
+          "Quyền sở hữu dự kiến",
+          "Bên mua · nếu hoàn tất",
+          "GoPro · Hồ sơ sơ bộ 23/11 · tr. iv",
+          "Khoảng 90%",
+          "Cổ phần loại A sau sáp nhập"
+        ]
+      }
+    ],
+    "switch": 11.321895833333315
+  },
+  {
+    "id": "s28",
+    "kind": "end",
+    "title": "Thứ gì thực sự sụp đổ?",
+    "start": 517.6666666666666,
+    "end": 551.8333333333334,
+    "text": "Nhớ lại khúc cua đầu phim. Người lái vẫn cần cả hai tay. Góc nhìn mà GoPro giúp ghi lại vẫn đáng giá như trước. Thứ sụp trước tiên là kỳ vọng chiếc máy này sẽ làm doanh nghiệp lớn mãi theo cùng một cách. Lúc khách hàng đầu tiên hỏi mua, hãng đã giải được một bài toán rất thật. Đến lần mua sau, họ có thể dùng lại máy cũ, rút điện thoại ra, hoặc chọn máy khác. Ba quyết định nhỏ ấy cộng lại thành bài toán lớn của cả công ty. Từ mức vốn hóa khoảng 10 tỷ đô tới bàn đàm phán là khoảng cách giữa thứ người ta từng kỳ vọng và tiền một công ty thực sự có thể tạo ra. Mình là Cú Đèn. Cảm ơn bạn đã xem Sự thật ẩn giấu. Hẹn gặp bạn ở tập sau.",
+    "n": 1025,
+    "shots": [
+      {
+        "at": 0,
+        "n": 207,
+        "sourceAt": 21.766666666666666,
+        "file": "media/enduro.webm",
+        "id": "bike-line",
+        "action": "Camera rolls down the winding singletrack, trees then open hillside.",
+        "corner": "upper-left",
+        "effect": "turn",
+        "url": "https://commons.wikimedia.org/wiki/File:Enduro_Madeira_Island%2C_GoPro.webm"
+      }
+    ],
+    "pages": [],
+    "switch": 14.552937499999985
+  }
+]

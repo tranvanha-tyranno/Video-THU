@@ -1,0 +1,13 @@
+{
+  "id": "29",
+  "text": "Điểm nghẽn không nằm ở phép cộng cuối kỳ, mà ở thời điểm giữa đường. Dự án cần vốn dự phòng hoặc nguồn tiền khác. Nếu đi vay thêm để bù, lại phát sinh chi phí. Rồi còn rủi ro chậm tiến độ hay bán chậm. Đó là lý do mình đọc dòng tiền và lịch nợ cùng nhau, thay vì dùng một tỷ lệ đẹp để thay thế mọi câu hỏi.",
+  "requestSHA256": "9b893d18f9a36d1ec3318166f1539f1ac50dd433fa578ea5ed9b3f61d541c917",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.65,
+  "sha256": "90fcd8c07b8de984291de05c77316196a3f4bc69deb928297c9e602e38c7eea1",
+  "wallSeconds": 21.699068299960345,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

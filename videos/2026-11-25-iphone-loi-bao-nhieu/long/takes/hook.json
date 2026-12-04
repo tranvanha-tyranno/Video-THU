@@ -1,0 +1,27 @@
+{
+  "id": "hook",
+  "kind": "shop",
+  "label": "Giá trên hóa đơn",
+  "value": "30 triệu",
+  "pose": "06-idea",
+  "beats": [
+    {
+      "caption": "Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản.",
+      "spoken": "Bạn cầm chiếc ai phôn, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản.",
+      "file": "23be8f54266221df.wav",
+      "samples": 199680
+    },
+    {
+      "caption": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Apple giữ lại bao nhiêu sau khi trừ giá vốn?",
+      "spoken": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Áp pồ giữ lại bao nhiêu sau khi trừ giá vốn?",
+      "file": "7f1eea7420d19c17.wav",
+      "samples": 253440
+    },
+    {
+      "caption": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.",
+      "spoken": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.",
+      "file": "166da9f9dd3b698b.wav",
+      "samples": 257280
+    }
+  ]
+}

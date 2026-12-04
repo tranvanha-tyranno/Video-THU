@@ -1,0 +1,15 @@
+{
+  "id": "e07",
+  "text": "Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều dữ liệu thật nhanh. hát bê em xếp chồng các lớp bộ nhớ và nối chúng với nhau. Dữ liệu đến kịp, bộ xử lý bớt phải chờ. Sam-sung bán bộ nhớ cho nhu cầu ấy, cùng những loại dùng trong máy chủ và thiết bị khác. Không phải toàn bộ khoản lãi bán dẫn đều đến từ riêng hát bê em.",
+  "captionText": "Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều dữ liệu thật nhanh. HBM xếp chồng các lớp bộ nhớ và nối chúng với nhau. Dữ liệu đến kịp, bộ xử lý bớt phải chờ. Samsung bán bộ nhớ cho nhu cầu ấy, cùng những loại dùng trong máy chủ và thiết bị khác. Không phải toàn bộ khoản lãi bán dẫn đều đến từ riêng HBM.",
+  "requestSHA256": "b3e5d6ec9c8568ba7102fabb7b674ccd2421f55b3a2880e345170eb687415d76",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.06,
+  "sha256": "a7d3e6a344af80f48dba8c68d16a740fb4e1f93ad5f694a433bba18f3349ea62",
+  "wallSeconds": 17.54218230000697,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

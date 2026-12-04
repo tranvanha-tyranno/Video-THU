@@ -1,0 +1,15 @@
+{
+  "id": "u30",
+  "captionText": "Lần sau đọc một tiêu đề tương tự, bạn thử hỏi ba câu. Một: số này thuộc dòng nào, kỳ nào? Hai: khoản nào tạo ra lợi nhuận, còn hoạt động nào đem tiền thực thu về? Ba: tiền về có kịp lúc nghĩa vụ đến hạn không? Trả lời được ba câu ấy, mình sẽ hiểu hơn rất nhiều so với chỉ sợ một con số lớn.",
+  "text": "Lần sau đọc một tiêu đề tương tự, bạn thử hỏi ba câu. Một: số này thuộc dòng nào, kỳ nào? Hai: khoản nào tạo ra lợi nhuận, còn hoạt động nào đem tiền thực thu về? Ba: tiền về có kịp lúc nghĩa vụ đến hạn không? Trả lời được ba câu ấy, mình sẽ hiểu hơn rất nhiều so với chỉ sợ một con số lớn.",
+  "requestSHA256": "dbe5db4e79059e5fe9b245b8284ecea4afe8fb8e2c26732f42609439bad31a4b",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.54,
+  "sha256": "101fbe45cd9e4760cb42a619951ed5fba244f46c905f7fe02804afe77e6511b5",
+  "wallSeconds": 21.712281199987046,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

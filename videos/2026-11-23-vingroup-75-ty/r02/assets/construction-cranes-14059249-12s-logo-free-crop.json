@@ -1,0 +1,52 @@
+{
+  "originalFilename": "construction-cranes-14059249-12s.mp4",
+  "newFilename": "construction-cranes-14059249-12s-logo-free-crop.mp4",
+  "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-cranes-14059249-12s.mp4",
+  "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-cranes-14059249-12s-logo-free-crop.mp4",
+  "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\construction-cranes-14059249-12s-logo-free-crop.mp4",
+  "sourceSHA256": "7d84e033bf3aeb1a23aa2899ac026ad26137b4d17cfd85d5b8d82751123562ab",
+  "outputSHA256": "b7c6927fd5945e7b96cabb2ffbe6dcaa68a20781a18201951d76128b299468c0",
+  "cropCoordinatesXYWH": [
+    0,
+    0,
+    1280,
+    620
+  ],
+  "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+  "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+  "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+  "frames": 360,
+  "fps": 30.0,
+  "durationSeconds": 12.0,
+  "inspection": {
+    "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-cranes-14059249-12s-logo-free-crop.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.966666666666667
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "result": "No visible recognizable logo/wordmark found in all inspected 1Hz and endpoint samples. This is sampled crop review, not every-frame certification."
+  },
+  "fullDecode": "passed",
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "sourceSegments": null,
+  "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+  "sourceRawSHA256": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+  "publicSHA256": "b7c6927fd5945e7b96cabb2ffbe6dcaa68a20781a18201951d76128b299468c0"
+}

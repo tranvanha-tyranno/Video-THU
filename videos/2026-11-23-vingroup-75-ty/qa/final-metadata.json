@@ -1,0 +1,246 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\exports\\Vingroup-75-ty-moi-ngay-1080p.mp4",
+  "sha256": "c5ff98d330c47dcdcceb8b46a77e0f3e6c5a149531eab38223b02edc71efd530",
+  "bytes": 29964556,
+  "metadata": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "framesReported": 15348.0
+  },
+  "fullDecodedFrames": 15348,
+  "plannedFrames": 15348,
+  "durationSeconds": 511.6,
+  "exportedMixMeasurement": {
+    "input_i": "-16.05",
+    "input_tp": "-5.26",
+    "input_lra": "1.50",
+    "input_thresh": "-26.30",
+    "output_i": "-15.98",
+    "output_tp": "-5.05",
+    "output_lra": "1.50",
+    "output_thresh": "-26.23",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.02"
+  },
+  "decodeAndMeasureWallSeconds": 110.24872879998293,
+  "samples": [
+    {
+      "scene": "01",
+      "frame": 295,
+      "time": 9.833333333333334,
+      "sample": "qa\\exported-frames\\01.jpg"
+    },
+    {
+      "scene": "02",
+      "frame": 637,
+      "time": 21.233333333333334,
+      "sample": "qa\\exported-frames\\02.jpg"
+    },
+    {
+      "scene": "03",
+      "frame": 1021,
+      "time": 34.03333333333333,
+      "sample": "qa\\exported-frames\\03.jpg"
+    },
+    {
+      "scene": "04",
+      "frame": 1415,
+      "time": 47.166666666666664,
+      "sample": "qa\\exported-frames\\04.jpg"
+    },
+    {
+      "scene": "05",
+      "frame": 1831,
+      "time": 61.03333333333333,
+      "sample": "qa\\exported-frames\\05.jpg"
+    },
+    {
+      "scene": "06",
+      "frame": 2228,
+      "time": 74.26666666666667,
+      "sample": "qa\\exported-frames\\06.jpg"
+    },
+    {
+      "scene": "06b",
+      "frame": 2707,
+      "time": 90.23333333333333,
+      "sample": "qa\\exported-frames\\06b.jpg"
+    },
+    {
+      "scene": "08",
+      "frame": 3080,
+      "time": 102.66666666666667,
+      "sample": "qa\\exported-frames\\08.jpg"
+    },
+    {
+      "scene": "09",
+      "frame": 3524,
+      "time": 117.46666666666667,
+      "sample": "qa\\exported-frames\\09.jpg"
+    },
+    {
+      "scene": "10",
+      "frame": 4019,
+      "time": 133.96666666666667,
+      "sample": "qa\\exported-frames\\10.jpg"
+    },
+    {
+      "scene": "11",
+      "frame": 4551,
+      "time": 151.7,
+      "sample": "qa\\exported-frames\\11.jpg"
+    },
+    {
+      "scene": "12",
+      "frame": 4982,
+      "time": 166.06666666666666,
+      "sample": "qa\\exported-frames\\12.jpg"
+    },
+    {
+      "scene": "13",
+      "frame": 5442,
+      "time": 181.4,
+      "sample": "qa\\exported-frames\\13.jpg"
+    },
+    {
+      "scene": "14",
+      "frame": 5925,
+      "time": 197.5,
+      "sample": "qa\\exported-frames\\14.jpg"
+    },
+    {
+      "scene": "15",
+      "frame": 6369,
+      "time": 212.3,
+      "sample": "qa\\exported-frames\\15.jpg"
+    },
+    {
+      "scene": "16",
+      "frame": 6804,
+      "time": 226.8,
+      "sample": "qa\\exported-frames\\16.jpg"
+    },
+    {
+      "scene": "17",
+      "frame": 7154,
+      "time": 238.46666666666667,
+      "sample": "qa\\exported-frames\\17.jpg"
+    },
+    {
+      "scene": "18",
+      "frame": 7603,
+      "time": 253.43333333333334,
+      "sample": "qa\\exported-frames\\18.jpg"
+    },
+    {
+      "scene": "19",
+      "frame": 8103,
+      "time": 270.1,
+      "sample": "qa\\exported-frames\\19.jpg"
+    },
+    {
+      "scene": "20",
+      "frame": 8489,
+      "time": 282.96666666666664,
+      "sample": "qa\\exported-frames\\20.jpg"
+    },
+    {
+      "scene": "21",
+      "frame": 8931,
+      "time": 297.7,
+      "sample": "qa\\exported-frames\\21.jpg"
+    },
+    {
+      "scene": "22",
+      "frame": 9329,
+      "time": 310.96666666666664,
+      "sample": "qa\\exported-frames\\22.jpg"
+    },
+    {
+      "scene": "23",
+      "frame": 9780,
+      "time": 326.0,
+      "sample": "qa\\exported-frames\\23.jpg"
+    },
+    {
+      "scene": "24",
+      "frame": 10258,
+      "time": 341.93333333333334,
+      "sample": "qa\\exported-frames\\24.jpg"
+    },
+    {
+      "scene": "25",
+      "frame": 10690,
+      "time": 356.3333333333333,
+      "sample": "qa\\exported-frames\\25.jpg"
+    },
+    {
+      "scene": "26",
+      "frame": 11154,
+      "time": 371.8,
+      "sample": "qa\\exported-frames\\26.jpg"
+    },
+    {
+      "scene": "27",
+      "frame": 11620,
+      "time": 387.3333333333333,
+      "sample": "qa\\exported-frames\\27.jpg"
+    },
+    {
+      "scene": "28",
+      "frame": 12081,
+      "time": 402.7,
+      "sample": "qa\\exported-frames\\28.jpg"
+    },
+    {
+      "scene": "29",
+      "frame": 12588,
+      "time": 419.6,
+      "sample": "qa\\exported-frames\\29.jpg"
+    },
+    {
+      "scene": "30",
+      "frame": 12984,
+      "time": 432.8,
+      "sample": "qa\\exported-frames\\30.jpg"
+    },
+    {
+      "scene": "31",
+      "frame": 13367,
+      "time": 445.56666666666666,
+      "sample": "qa\\exported-frames\\31.jpg"
+    },
+    {
+      "scene": "32",
+      "frame": 13698,
+      "time": 456.6,
+      "sample": "qa\\exported-frames\\32.jpg"
+    },
+    {
+      "scene": "33",
+      "frame": 14125,
+      "time": 470.8333333333333,
+      "sample": "qa\\exported-frames\\33.jpg"
+    },
+    {
+      "scene": "34",
+      "frame": 14642,
+      "time": 488.06666666666666,
+      "sample": "qa\\exported-frames\\34.jpg"
+    },
+    {
+      "scene": "35",
+      "frame": 14873,
+      "time": 495.76666666666665,
+      "sample": "qa\\exported-frames\\35.jpg"
+    },
+    {
+      "scene": "36",
+      "frame": 15315,
+      "time": 510.5,
+      "sample": "qa\\exported-frames\\36.jpg"
+    }
+  ],
+  "scope": "Full decode and audio measurements, all-scene sampled rendered frames; not continuous AV listening or user aesthetic approval."
+}

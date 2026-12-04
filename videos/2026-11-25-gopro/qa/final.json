@@ -1,0 +1,16 @@
+{
+  "frames": 16555,
+  "seconds": 551.8333333333334,
+  "fps": 30.000000604047127,
+  "width": 1920,
+  "height": 1080,
+  "full_video_decode": true,
+  "subtitleStream": true,
+  "originalMatches": 3311,
+  "meanPixelDifference": 2.34,
+  "p95PixelDifference": 3.19,
+  "loudness": "-16.59",
+  "truePeak": "-4.55",
+  "size": 217563549,
+  "sha256": "f0e361b71208410e865830611737a92d22140b5fc311f5ff8b92140461c090d4"
+}

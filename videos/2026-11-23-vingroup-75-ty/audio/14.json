@@ -1,0 +1,13 @@
+{
+  "id": "14",
+  "text": "Với những hoạt động cần đầu tư lớn, vốn thường phải đi trước. Tiền vào đất, công trình, thiết bị và sản xuất trước khi sản phẩm được bán hoặc dự án được bàn giao. Khoản vay nối khoảng cách đó, nhưng đổi lại là nghĩa vụ trả lãi và gốc theo hợp đồng. Vấn đề nằm ở việc hai chiếc lịch có gặp nhau không.",
+  "requestSHA256": "4765f973b8e7c128663d7e21757da23c15531a25b043ab6ca7bc8198f702a624",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.8,
+  "sha256": "9468e681028ef6894a3a8225a286f89e40b7c73f812925a4234c97733a002972",
+  "wallSeconds": 18.505302699981257,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

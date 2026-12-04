@@ -1,0 +1,1092 @@
+[
+  {
+    "time": 0.05,
+    "frame": 2,
+    "scene": "s01",
+    "phrase": "Ba tháng đầu năm hai nghìn không",
+    "action": "Điện thoại được đặt lên quầy",
+    "asset": "paper",
+    "duration": 0.45,
+    "peakGain": 0.04
+  },
+  {
+    "time": 6.6499999999999995,
+    "frame": 199,
+    "scene": "s01",
+    "phrase": "Cả năm trước là bốn mươi ba",
+    "action": "Lịch quý hiện cạnh mốc năm",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.04
+  },
+  {
+    "time": 10.67,
+    "frame": 320,
+    "scene": "s01",
+    "phrase": "Bạn có thể đang nghĩ đến những",
+    "action": "Mức quý vượt mốc năm",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.04
+  },
+  {
+    "time": 12.690000000000001,
+    "frame": 381,
+    "scene": "s01",
+    "phrase": "Nhưng muốn hiểu khoản lãi này, mình",
+    "action": "Cửa phía sau mở",
+    "asset": "k7",
+    "duration": 0.45,
+    "peakGain": 0.04
+  },
+  {
+    "time": 17.066666666666666,
+    "frame": 512,
+    "scene": "s02",
+    "phrase": "Mình là Cú Đèn của Sự Thật",
+    "action": "Cú chào ngắn",
+    "asset": "steps",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 19.306666666666665,
+    "frame": 579,
+    "scene": "s02",
+    "phrase": "Đây là thông tin được chúng tôi",
+    "action": "Anh Lương nhận máy",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.035
+  },
+  {
+    "time": 24.626666666666665,
+    "frame": 739,
+    "scene": "s02",
+    "phrase": "Hôm nay, mình cùng bạn theo một",
+    "action": "Cửa hàng mở ra xưởng",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 30.346666666666668,
+    "frame": 910,
+    "scene": "s02",
+    "phrase": "Mình bắt đầu nhé.",
+    "action": "Máy chủ hiện phía sau",
+    "asset": "door",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 31.73333333333333,
+    "frame": 952,
+    "scene": "s03",
+    "phrase": "Trước hết, đây là Samsung Electronics trong",
+    "action": "Phạm vi một doanh nghiệp được giữ",
+    "asset": "steps",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 37.97333333333333,
+    "frame": 1139,
+    "scene": "s03",
+    "phrase": "Lãi hoạt động là phần còn lại",
+    "action": "Hàng bán đi, chi phí được tách",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.035
+  },
+  {
+    "time": 45.43333333333333,
+    "frame": 1363,
+    "scene": "s03",
+    "phrase": "Tiền thực thu lại là chuyện khác.",
+    "action": "Phần lãi còn lại",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 46.71333333333333,
+    "frame": 1401,
+    "scene": "s03",
+    "phrase": "Nội dung mang tính chia sẻ góc",
+    "action": "Cú nhấn phạm vi",
+    "asset": "door",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 51.13,
+    "frame": 1534,
+    "scene": "s04",
+    "phrase": "chọn máy",
+    "action": "chọn máy",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.044
+  },
+  {
+    "time": 52.12,
+    "frame": 1564,
+    "scene": "s04",
+    "phrase": "thẻ chạm máy thanh toán",
+    "action": "thẻ chạm máy thanh toán",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 52.68,
+    "frame": 1580,
+    "scene": "s04",
+    "phrase": "nhận máy",
+    "action": "nhận máy",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 60.92,
+    "frame": 1828,
+    "scene": "s04",
+    "phrase": "chi phí tách khỏi doanh thu",
+    "action": "chi phí tách khỏi doanh thu",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 69.5,
+    "frame": 2085,
+    "scene": "s05",
+    "phrase": "Anh Lương hỏi: vậy cứ bán thêm",
+    "action": "Lương hỏi người dẫn",
+    "asset": "steps",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 73.08000000000001,
+    "frame": 2192,
+    "scene": "s05",
+    "phrase": "Mình đáp: cần xem cả chi phí",
+    "action": "Nhân viên đặt hai loại máy",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.035
+  },
+  {
+    "time": 76.7,
+    "frame": 2301,
+    "scene": "s05",
+    "phrase": "Một chiếc máy cao cấp có thể",
+    "action": "Camera theo linh kiện ra phía sau",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 80.14,
+    "frame": 2404,
+    "scene": "s05",
+    "phrase": "Và phía sau quầy điện thoại còn",
+    "action": "Khách doanh nghiệp đến nhận hàng",
+    "asset": "door",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 85.9,
+    "frame": 2577,
+    "scene": "s06",
+    "phrase": "Ở phía linh kiện, khách hàng có",
+    "action": "Đơn đặt hàng đến xưởng",
+    "asset": "k4",
+    "duration": 0.09866666666666667,
+    "peakGain": 0.045
+  },
+  {
+    "time": 90.82,
+    "frame": 2725,
+    "scene": "s06",
+    "phrase": "Họ cần bộ nhớ, màn hình hay",
+    "action": "Bộ nhớ và màn hình được chọn",
+    "asset": "machine",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 93.78000000000002,
+    "frame": 2813,
+    "scene": "s06",
+    "phrase": "Samsung cũng có hoạt động thiết kế",
+    "action": "Kỹ thuật viên kiểm linh kiện",
+    "asset": "crate",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 97.50000000000001,
+    "frame": 2925,
+    "scene": "s06",
+    "phrase": "Hãy hình dung quầy phía trước bán",
+    "action": "Lô hàng được bàn giao",
+    "asset": "k5",
+    "duration": 0.0938125,
+    "peakGain": 0.045
+  },
+  {
+    "time": 103.41666666666667,
+    "frame": 3102,
+    "scene": "s08",
+    "phrase": "Vậy ở quý đầu năm hai nghìn",
+    "action": "Trang nguồn được mở",
+    "asset": "page",
+    "duration": 0.45158333333333334,
+    "peakGain": 0.055
+  },
+  {
+    "time": 107.05666666666667,
+    "frame": 3212,
+    "scene": "s08",
+    "phrase": "Trong tài liệu kết quả quý một",
+    "action": "Cú chỉ vào cột đúng kỳ",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.055
+  },
+  {
+    "time": 120.28333333333335,
+    "frame": 3609,
+    "scene": "s09",
+    "phrase": "Ở trang mười của cùng tài liệu,",
+    "action": "Khung chuyển sang dòng MX và Networks",
+    "asset": "page",
+    "duration": 0.45158333333333334,
+    "peakGain": 0.055
+  },
+  {
+    "time": 131.50333333333336,
+    "frame": 3945,
+    "scene": "s09",
+    "phrase": "Nhưng trong quý đang xét, chỉ nhìn",
+    "action": "Camera quay lại xưởng",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.055
+  },
+  {
+    "time": 137.73333333333335,
+    "frame": 4132,
+    "scene": "s10",
+    "phrase": "Có một chỗ rất dễ nhầm: DS",
+    "action": "Xưởng chia thành hoạt động cụ thể",
+    "asset": "k4",
+    "duration": 0.09866666666666667,
+    "peakGain": 0.045
+  },
+  {
+    "time": 143.15333333333334,
+    "frame": 4295,
+    "scene": "s10",
+    "phrase": "Con số của DS không phải lợi",
+    "action": "Cụm bộ nhớ được chọn",
+    "asset": "machine",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 145.77333333333334,
+    "frame": 4373,
+    "scene": "s10",
+    "phrase": "Samsung cho biết bộ nhớ lập kết",
+    "action": "Những hoạt động khác vẫn còn",
+    "asset": "crate",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 151.85333333333335,
+    "frame": 4556,
+    "scene": "s10",
+    "phrase": "Đó là hướng giải thích mình sẽ",
+    "action": "Cú giới hạn kết luận",
+    "asset": "k5",
+    "duration": 0.0938125,
+    "peakGain": 0.045
+  },
+  {
+    "time": 157.35000000000002,
+    "frame": 4721,
+    "scene": "s11",
+    "phrase": "Hai số ở đầu bài cũng cần",
+    "action": "Mở nguồn năm trước",
+    "asset": "page",
+    "duration": 0.45158333333333334,
+    "peakGain": 0.055
+  },
+  {
+    "time": 169.91000000000003,
+    "frame": 5097,
+    "scene": "s11",
+    "phrase": "Mình đang so một quý với cả",
+    "action": "Chuyển sang đúng ô quý một",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.055
+  },
+  {
+    "time": 174.75000000000003,
+    "frame": 5243,
+    "scene": "s12",
+    "phrase": "Bây giờ, thử rời cửa hàng và",
+    "action": "Footage phòng máy minh họa",
+    "asset": "key",
+    "duration": 0.4,
+    "peakGain": 0.038
+  },
+  {
+    "time": 177.99000000000004,
+    "frame": 5340,
+    "scene": "s12",
+    "phrase": "Phía sau những dịch vụ trực tuyến",
+    "action": "Người vận hành thao tác",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.038
+  },
+  {
+    "time": 187.87000000000003,
+    "frame": 5636,
+    "scene": "s12",
+    "phrase": "Khả năng tính toán rất mạnh vẫn",
+    "action": "Tác vụ gửi tới hệ thống",
+    "asset": "k3",
+    "duration": 0.204375,
+    "peakGain": 0.038
+  },
+  {
+    "time": 191.23000000000002,
+    "frame": 5737,
+    "scene": "s12",
+    "phrase": "Đây là chỗ bộ nhớ trở nên",
+    "action": "Cắt cận mô hình bộ nhớ",
+    "asset": "k0",
+    "duration": 0.09445833333333334,
+    "peakGain": 0.038
+  },
+  {
+    "time": 193.7166666666667,
+    "frame": 5812,
+    "scene": "s13",
+    "phrase": "Bạn hình dung bộ xử lý như",
+    "action": "Nhân vật xử lý nhận tác vụ",
+    "asset": "key",
+    "duration": 0.4,
+    "peakGain": 0.038
+  },
+  {
+    "time": 198.4966666666667,
+    "frame": 5955,
+    "scene": "s13",
+    "phrase": "Nếu thông tin đến chậm, người làm",
+    "action": "Dữ liệu đi qua đường hẹp",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.038
+  },
+  {
+    "time": 201.1766666666667,
+    "frame": 6035,
+    "scene": "s13",
+    "phrase": "Trên mô hình đơn giản này, mình",
+    "action": "Nhân vật chờ dữ liệu",
+    "asset": "k3",
+    "duration": 0.204375,
+    "peakGain": 0.038
+  },
+  {
+    "time": 206.6766666666667,
+    "frame": 6200,
+    "scene": "s13",
+    "phrase": "Hình giúp hiểu quan hệ, không phải",
+    "action": "Tác vụ hoàn tất khi dữ liệu tới",
+    "asset": "k0",
+    "duration": 0.09445833333333334,
+    "peakGain": 0.038
+  },
+  {
+    "time": 210.95000000000002,
+    "frame": 6329,
+    "scene": "s14",
+    "phrase": "Vì thế, thêm chỗ chứa chưa giải",
+    "action": "Giữ tác vụ và lượng dữ liệu",
+    "asset": "key",
+    "duration": 0.4,
+    "peakGain": 0.038
+  },
+  {
+    "time": 213.63000000000002,
+    "frame": 6409,
+    "scene": "s14",
+    "phrase": "Hệ thống còn cần đưa dữ liệu",
+    "action": "Mở thêm đường truyền",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.038
+  },
+  {
+    "time": 222.57000000000002,
+    "frame": 6677,
+    "scene": "s14",
+    "phrase": "Mình giữ nguyên tác vụ, mở rộng",
+    "action": "Dữ liệu tới đều hơn",
+    "asset": "k3",
+    "duration": 0.204375,
+    "peakGain": 0.038
+  },
+  {
+    "time": 226.81000000000003,
+    "frame": 6804,
+    "scene": "s14",
+    "phrase": "Đường rộng hơn ở đây là cách",
+    "action": "Bộ xử lý tiếp tục công việc",
+    "asset": "k0",
+    "duration": 0.09445833333333334,
+    "peakGain": 0.038
+  },
+  {
+    "time": 230.05,
+    "frame": 6902,
+    "scene": "s15",
+    "phrase": "HBM dùng nhiều lớp bộ nhớ xếp",
+    "action": "Từng lớp được hạ vào đúng vị trí",
+    "asset": "key",
+    "duration": 0.4,
+    "peakGain": 0.038
+  },
+  {
+    "time": 235.95000000000002,
+    "frame": 7079,
+    "scene": "s15",
+    "phrase": "Nó giúp đáp ứng nhu cầu di",
+    "action": "Các kết nối xuyên lớp hiện ra",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.038
+  },
+  {
+    "time": 238.25,
+    "frame": 7148,
+    "scene": "s15",
+    "phrase": "Nhưng sản phẩm thực tế còn phụ",
+    "action": "Cụm bộ nhớ đặt cạnh bộ xử lý",
+    "asset": "k3",
+    "duration": 0.204375,
+    "peakGain": 0.038
+  },
+  {
+    "time": 242.59,
+    "frame": 7278,
+    "scene": "s15",
+    "phrase": "Mình sẽ không biến hình xếp chồng",
+    "action": "Dữ liệu chuyển giữa hai khối",
+    "asset": "k0",
+    "duration": 0.09445833333333334,
+    "peakGain": 0.038
+  },
+  {
+    "time": 248.91666666666669,
+    "frame": 7468,
+    "scene": "s16",
+    "phrase": "Bên cạnh nơi làm việc còn có",
+    "action": "Dữ liệu cần dùng được đặt lên bàn",
+    "asset": "key",
+    "duration": 0.4,
+    "peakGain": 0.038
+  },
+  {
+    "time": 252.05666666666667,
+    "frame": 7562,
+    "scene": "s16",
+    "phrase": "Trong cách ví von của mình, đó",
+    "action": "Hồ sơ được cất vào kho",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.038
+  },
+  {
+    "time": 259.95666666666665,
+    "frame": 7799,
+    "scene": "s16",
+    "phrase": "Các trung tâm dữ liệu cần nhiều",
+    "action": "Kỹ thuật viên lắp bộ nhớ",
+    "asset": "k3",
+    "duration": 0.204375,
+    "peakGain": 0.038
+  },
+  {
+    "time": 263.2966666666667,
+    "frame": 7899,
+    "scene": "s16",
+    "phrase": "Vì vậy, câu chuyện hưởng lợi từ",
+    "action": "Nhân vật lắp thêm ổ lưu trữ",
+    "asset": "k0",
+    "duration": 0.09445833333333334,
+    "peakGain": 0.038
+  },
+  {
+    "time": 273.7,
+    "frame": 8211,
+    "scene": "s17",
+    "phrase": "lô đầu bắt đầu rời kho sau tư liệu",
+    "action": "lô đầu bắt đầu rời kho sau tư liệu",
+    "asset": "k4",
+    "duration": 0.09866666666666667,
+    "peakGain": 0.044
+  },
+  {
+    "time": 274.8,
+    "frame": 8244,
+    "scene": "s17",
+    "phrase": "người mua thứ nhất nhận hàng",
+    "action": "người mua thứ nhất nhận hàng",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 276.2,
+    "frame": 8286,
+    "scene": "s17",
+    "phrase": "người mua thứ hai nhận hàng",
+    "action": "người mua thứ hai nhận hàng",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 277.6,
+    "frame": 8328,
+    "scene": "s17",
+    "phrase": "người mua thứ ba nhận hàng",
+    "action": "người mua thứ ba nhận hàng",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 278.9,
+    "frame": 8367,
+    "scene": "s17",
+    "phrase": "đơn thứ tư phải chờ",
+    "action": "đơn thứ tư phải chờ",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 286.5,
+    "frame": 8595,
+    "scene": "s18",
+    "phrase": "Anh Lương lại hỏi: vậy giá bán",
+    "action": "Lương đặt câu hỏi",
+    "asset": "rustle",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 291.04,
+    "frame": 8731,
+    "scene": "s18",
+    "phrase": "Mình lấy một ví dụ để bạn",
+    "action": "Một lô hàng được giao",
+    "asset": "paper",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 296.66,
+    "frame": 8900,
+    "scene": "s18",
+    "phrase": "Giả sử một lô hàng bán được",
+    "action": "Doanh thu 100 đi vào mô hình",
+    "asset": "k6",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 300.86,
+    "frame": 9026,
+    "scene": "s18",
+    "phrase": "Sau khi trừ chi phí, phần còn",
+    "action": "Chi phí 80 tách ra, còn 20",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.05
+  },
+  {
+    "time": 303.7,
+    "frame": 9111,
+    "scene": "s19",
+    "phrase": "Bây giờ vẫn lô hàng đó, lượng",
+    "action": "Giữ nguyên khay hàng",
+    "asset": "rustle",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 306.15999999999997,
+    "frame": 9185,
+    "scene": "s19",
+    "phrase": "Giả sử giá thuận lợi hơn, doanh",
+    "action": "Doanh thu tăng từ100 lên120",
+    "asset": "paper",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 312.92,
+    "frame": 9388,
+    "scene": "s19",
+    "phrase": "Doanh thu thêm hai mươi phần trăm,",
+    "action": "Chi phí80 giữ nguyên",
+    "asset": "k6",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 317.2,
+    "frame": 9516,
+    "scene": "s19",
+    "phrase": "Đó là lý do một thay đổi",
+    "action": "Lãi20 mở thành40",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.05
+  },
+  {
+    "time": 321.8666666666667,
+    "frame": 9656,
+    "scene": "s20",
+    "phrase": "Chị Tằn nhìn vào sổ và hỏi:",
+    "action": "Chị Tằn đưa sổ chi phí",
+    "asset": "rustle",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 326.56666666666666,
+    "frame": 9797,
+    "scene": "s20",
+    "phrase": "Đúng rồi, lúc ấy phần chi phí",
+    "action": "Một chi phí tăng đi vào mô hình",
+    "asset": "paper",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 332.7266666666667,
+    "frame": 9982,
+    "scene": "s20",
+    "phrase": "Phép tính vừa rồi chỉ tách tác",
+    "action": "Phần lãi thu hẹp",
+    "asset": "k6",
+    "duration": 0.65,
+    "peakGain": 0.05
+  },
+  {
+    "time": 335.24666666666667,
+    "frame": 10057,
+    "scene": "s20",
+    "phrase": "Để giải thích Samsung thật, mình phải",
+    "action": "Cú trở về dữ kiện doanh nghiệp",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.05
+  },
+  {
+    "time": 341.4,
+    "frame": 10242,
+    "scene": "s21",
+    "phrase": "Còn một nút nữa là cơ cấu",
+    "action": "Khách gửi hai nhu cầu khác nhau",
+    "asset": "k4",
+    "duration": 0.09866666666666667,
+    "peakGain": 0.045
+  },
+  {
+    "time": 344.15,
+    "frame": 10324,
+    "scene": "s21",
+    "phrase": "Một xưởng có thể phục vụ các",
+    "action": "Xưởng phân luồng đơn",
+    "asset": "machine",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 351.49999999999994,
+    "frame": 10545,
+    "scene": "s21",
+    "phrase": "Tuy vậy, sản phẩm phức tạp cũng",
+    "action": "Kiểm tra sản phẩm theo yêu cầu",
+    "asset": "crate",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 355.03999999999996,
+    "frame": 10651,
+    "scene": "s21",
+    "phrase": "Cần giao được hàng phù hợp và",
+    "action": "Khách nhận lô đạt yêu cầu",
+    "asset": "k5",
+    "duration": 0.0938125,
+    "peakGain": 0.045
+  },
+  {
+    "time": 360.1333333333333,
+    "frame": 10804,
+    "scene": "s22",
+    "phrase": "Nghe đến hàng khan và giá cao,",
+    "action": "Kỹ thuật viên nhận đơn thêm",
+    "asset": "k4",
+    "duration": 0.09866666666666667,
+    "peakGain": 0.045
+  },
+  {
+    "time": 365.05333333333334,
+    "frame": 10952,
+    "scene": "s22",
+    "phrase": "Trong sản xuất bán dẫn, tăng năng",
+    "action": "Máy đang xử lý đủ khay",
+    "asset": "machine",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 372.05333333333334,
+    "frame": 11162,
+    "scene": "s22",
+    "phrase": "Một kế hoạch đầu tư cần thời",
+    "action": "Đội mở rộng chuẩn bị thiết bị",
+    "asset": "crate",
+    "duration": 0.35,
+    "peakGain": 0.045
+  },
+  {
+    "time": 375.9733333333333,
+    "frame": 11279,
+    "scene": "s22",
+    "phrase": "Cánh cửa xưởng phía sau quầy vì",
+    "action": "Khách chờ sản phẩm thực",
+    "asset": "k5",
+    "duration": 0.0938125,
+    "peakGain": 0.045
+  },
+  {
+    "time": 382.18333333333334,
+    "frame": 11466,
+    "scene": "s23",
+    "phrase": "đầu kiểm chạm chip",
+    "action": "đầu kiểm chạm chip",
+    "asset": "machine",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 387.25333333333333,
+    "frame": 11618,
+    "scene": "s23",
+    "phrase": "khay đạt đi thẳng",
+    "action": "khay đạt đi thẳng",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.044
+  },
+  {
+    "time": 388.2033333333333,
+    "frame": 11646,
+    "scene": "s23",
+    "phrase": "đầu kiểm chạm khay tiếp",
+    "action": "đầu kiểm chạm khay tiếp",
+    "asset": "machine",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 388.7033333333333,
+    "frame": 11661,
+    "scene": "s23",
+    "phrase": "khay chưa đạt chuyển nhánh",
+    "action": "khay chưa đạt chuyển nhánh",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 406.75333333333333,
+    "frame": 12203,
+    "scene": "s24",
+    "phrase": "đặt linh kiện vào khe",
+    "action": "đặt linh kiện vào khe",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 407.47333333333336,
+    "frame": 12224,
+    "scene": "s24",
+    "phrase": "bắt đầu kiểm",
+    "action": "bắt đầu kiểm",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 408.56333333333333,
+    "frame": 12257,
+    "scene": "s24",
+    "phrase": "khách xác nhận",
+    "action": "khách xác nhận",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.044
+  },
+  {
+    "time": 412.56333333333333,
+    "frame": 12377,
+    "scene": "s24",
+    "phrase": "bàn giao linh kiện",
+    "action": "bàn giao linh kiện",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 419.1,
+    "frame": 12573,
+    "scene": "s25",
+    "phrase": "chuyển linh kiện",
+    "action": "chuyển linh kiện",
+    "asset": "crate",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 429.42,
+    "frame": 12883,
+    "scene": "s25",
+    "phrase": "đối chiếu cặp nội bộ",
+    "action": "đối chiếu cặp nội bộ",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 431.42,
+    "frame": 12943,
+    "scene": "s25",
+    "phrase": "loại cặp nội bộ",
+    "action": "loại cặp nội bộ",
+    "asset": "rustle",
+    "duration": 0.55,
+    "peakGain": 0.044
+  },
+  {
+    "time": 432.42,
+    "frame": 12973,
+    "scene": "s25",
+    "phrase": "giữ giao dịch bên ngoài",
+    "action": "giữ giao dịch bên ngoài",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.044
+  },
+  {
+    "time": 436.45000000000005,
+    "frame": 13094,
+    "scene": "s26",
+    "phrase": "Đến đây, câu hỏi hay hơn là",
+    "action": "Khay hàng được bổ sung",
+    "asset": "paper",
+    "duration": 0.45,
+    "peakGain": 0.04
+  },
+  {
+    "time": 439.93000000000006,
+    "frame": 13198,
+    "scene": "s26",
+    "phrase": "Nếu năng lực cung ứng tăng, nhu",
+    "action": "Một số khách giảm đơn",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.04
+  },
+  {
+    "time": 449.37000000000006,
+    "frame": 13481,
+    "scene": "s26",
+    "phrase": "Lợi thế khan cung giảm. Một quý",
+    "action": "Hàng tồn ở lại",
+    "asset": "k2",
+    "duration": 0.03770833333333334,
+    "peakGain": 0.04
+  },
+  {
+    "time": 450.77000000000004,
+    "frame": 13523,
+    "scene": "s26",
+    "phrase": "Một quý rất tốt cho biết chuyện",
+    "action": "Giá và lãi thu hẹp trên mô hình",
+    "asset": "k7",
+    "duration": 0.45,
+    "peakGain": 0.04
+  },
+  {
+    "time": 455.65000000000003,
+    "frame": 13670,
+    "scene": "s28",
+    "phrase": "Mình cũng cập nhật để bạn không",
+    "action": "Lịch chuyển sang quý ba",
+    "asset": "page",
+    "duration": 0.45158333333333334,
+    "peakGain": 0.055
+  },
+  {
+    "time": 466.03000000000003,
+    "frame": 13981,
+    "scene": "s28",
+    "phrase": "Báo cáo kết quả quý ba, trang",
+    "action": "Khoanh ô107,4",
+    "asset": "paper",
+    "duration": 0.55,
+    "peakGain": 0.055
+  },
+  {
+    "time": 475.1,
+    "frame": 14253,
+    "scene": "s29",
+    "phrase": "Với người xem ở Việt Nam, bài",
+    "action": "Lương đọc tin trên máy",
+    "asset": "steps",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 479.56,
+    "frame": 14387,
+    "scene": "s29",
+    "phrase": "Khi đọc tin một công ty lãi",
+    "action": "Theo sản phẩm về nguồn thu",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.035
+  },
+  {
+    "time": 486.5,
+    "frame": 14595,
+    "scene": "s29",
+    "phrase": "Một thương hiệu quen ngoài cửa hàng",
+    "action": "Chị Tằn so chi phí",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 489.68,
+    "frame": 14690,
+    "scene": "s29",
+    "phrase": "Cánh cửa phía sau mới giải thích",
+    "action": "Cánh cửa xưởng mở lại",
+    "asset": "door",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 493.1333333333334,
+    "frame": 14794,
+    "scene": "s30",
+    "phrase": "Vậy vì sao ba tháng vượt một",
+    "action": "Quầy thiết bị hoạt động",
+    "asset": "steps",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 495.18333333333334,
+    "frame": 14856,
+    "scene": "s30",
+    "phrase": "Một, Samsung Electronics có cả thiết bị",
+    "action": "Xưởng giao linh kiện",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.035
+  },
+  {
+    "time": 503.83333333333337,
+    "frame": 15115,
+    "scene": "s30",
+    "phrase": "Ba, nhu cầu, nguồn cung, giá và",
+    "action": "Ba mắt xích được nối bằng hành động",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 508.3533333333334,
+    "frame": 15251,
+    "scene": "s30",
+    "phrase": "Mình đã đi từ quầy điện thoại",
+    "action": "Trở lại chiếc điện thoại đầu bài",
+    "asset": "door",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 512.7333333333333,
+    "frame": 15382,
+    "scene": "s31",
+    "phrase": "Trong quý đang xét, bạn từng nghĩ",
+    "action": "Lương và Tằn quay lại cửa hàng",
+    "asset": "steps",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 518.2333333333333,
+    "frame": 15547,
+    "scene": "s31",
+    "phrase": "Kể mình nghe ở phần bình luận",
+    "action": "Cú hướng về người xem",
+    "asset": "k1",
+    "duration": 0.03697916666666667,
+    "peakGain": 0.035
+  },
+  {
+    "time": 525.2133333333334,
+    "frame": 15756,
+    "scene": "s31",
+    "phrase": "Đèn mình vẫn để sáng ở đây.",
+    "action": "Đèn được đưa lên nhẹ",
+    "asset": "key",
+    "duration": 0.55,
+    "peakGain": 0.035
+  },
+  {
+    "time": 526.4133333333334,
+    "frame": 15792,
+    "scene": "s31",
+    "phrase": "Hẹn bạn ở sự thật tiếp theo.",
+    "action": "Cú vẫy chào, giữ hình tới hết lời",
+    "asset": "door",
+    "duration": 0.55,
+    "peakGain": 0.035
+  }
+]

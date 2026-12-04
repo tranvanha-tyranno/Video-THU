@@ -1,0 +1,15 @@
+{
+  "id": "u29",
+  "captionText": "Vậy phía sau con số mở đầu là gì? Trong nửa năm đó, tiền kinh doanh thuần dương, đầu tư thuần âm lớn hơn, hoạt động tài chính bổ sung tiền. Những dòng tổng hợp chưa chỉ ra đồng tiền nào trả từng kỳ lãi. Con số bảy mươi lăm phẩy tám tỷ cho thấy quy mô chi phí ghi nhận. Khả năng xoay tiền vẫn phải đọc bằng hai lịch.",
+  "text": "Vậy phía sau con số mở đầu là gì? Trong nửa năm đó, tiền kinh doanh thuần dương, đầu tư thuần âm lớn hơn, hoạt động tài chính bổ sung tiền. Những dòng tổng hợp chưa chỉ ra đồng tiền nào trả từng kỳ lãi. Con số bảy mươi lăm phẩy tám tỷ cho thấy quy mô chi phí ghi nhận. Khả năng xoay tiền vẫn phải đọc bằng hai lịch.",
+  "requestSHA256": "c340cc24a83f5bbad3df0e99a96f3f962d059066a958fa87a07982a59cf84a42",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.98,
+  "sha256": "e3a6f2fd2c2e28ac48d1fd98b7f23ba599f7dad21acb3a942aab7919b080159a",
+  "wallSeconds": 27.18855279998388,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

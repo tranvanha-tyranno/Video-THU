@@ -1,0 +1,15 @@
+{
+  "id": "u31",
+  "captionText": "Nếu phải chọn một trang để đọc tiếp, bạn muốn xem lợi nhuận đến từ đâu, hay lịch trả nợ sắp tới? Kể mình nghe ở bình luận nhé. Bạn có thể đăng ký để cùng mở những báo cáo khác. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "text": "Nếu phải chọn một trang để đọc tiếp, bạn muốn xem lợi nhuận đến từ đâu, hay lịch trả nợ sắp tới? Kể mình nghe ở bình luận nhé. Bạn có thể đăng ký để cùng mở những báo cáo khác. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "requestSHA256": "22a19cf7239e44416029a32fc1ff6f1e1e9373afa82533c4a3e89e73a4bb957d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.54,
+  "sha256": "aec5cdd14591a7f27b875bf8bf3fea93425035a17ed5282e938bc23d0d09dbec",
+  "wallSeconds": 15.804239099961706,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

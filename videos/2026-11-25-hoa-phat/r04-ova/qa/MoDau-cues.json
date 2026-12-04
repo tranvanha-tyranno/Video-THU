@@ -1,0 +1,82 @@
+[
+  {
+    "frame": 9,
+    "kind": "lamp",
+    "duration": 0.48,
+    "gain": 0.052,
+    "trigger": "Sự thật ẩn giấu.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 255,
+    "kind": "wood",
+    "duration": 0.2,
+    "gain": 0.07,
+    "trigger": "Anh Lương mang tin ấy về nhà.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 306,
+    "kind": "paper",
+    "duration": 0.45,
+    "gain": 0.068,
+    "trigger": "Chị Tằn không hỏi anh đọc ở đâu.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 380,
+    "kind": "pencil",
+    "duration": 1.39,
+    "gain": 0.047,
+    "trigger": "Chị lấy bút khoanh hai chữ trên tờ tin: chín tháng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 468,
+    "kind": "pencil",
+    "duration": 1.36,
+    "gain": 0.048,
+    "trigger": "Rồi chị khoanh hai chữ trên bảng giá: ba tháng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 1120,
+    "kind": "paper",
+    "duration": 0.42,
+    "gain": 0.047,
+    "trigger": "Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 1412,
+    "kind": "hoist",
+    "duration": 1.28,
+    "gain": 0.026,
+    "trigger": "Lúc cuộn thép nằm ở xưởng, ta hỏi làm ra nó tốn bao nhiêu.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 1442,
+    "kind": "metal",
+    "duration": 0.29,
+    "gain": 0.037,
+    "trigger": "Lúc nó tới tay khách, ta hỏi bán được bao nhiêu.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 1464,
+    "kind": "hoist",
+    "duration": 1.51,
+    "gain": 0.034,
+    "trigger": "Lúc nó tới tay khách, ta hỏi bán được bao nhiêu.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 1514,
+    "kind": "wood",
+    "duration": 0.26,
+    "gain": 0.084,
+    "trigger": "Lúc nó tới tay khách, ta hỏi bán được bao nhiêu.",
+    "source": "original synthesized local"
+  }
+]

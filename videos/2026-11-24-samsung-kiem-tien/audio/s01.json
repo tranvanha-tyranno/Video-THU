@@ -1,0 +1,15 @@
+{
+  "id": "s01",
+  "text": "Ba tháng đầu năm hai nghìn không trăm hai mươi sáu, Sam-sung Ê-léc-trô-ních báo lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won. Cả năm trước là bốn mươi ba phẩy sáu nghìn tỷ. Một quý đã vượt một năm. Bạn có thể đang nghĩ đến những chiếc điện thoại. Nhưng muốn hiểu khoản lãi này, mình cần mở cánh cửa phía sau quầy bán hàng.",
+  "captionText": "Ba tháng đầu năm hai nghìn không trăm hai mươi sáu, Samsung Electronics báo lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won. Cả năm trước là bốn mươi ba phẩy sáu nghìn tỷ. Một quý đã vượt một năm. Bạn có thể đang nghĩ đến những chiếc điện thoại. Nhưng muốn hiểu khoản lãi này, mình cần mở cánh cửa phía sau quầy bán hàng.",
+  "requestSHA256": "2551a339f7a789425d8424793c88bd3966d5d044e227e75c5bab88525b1859cb",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.56,
+  "sha256": "cecc082b58f4f70b3dd2ff10863a224832656aeadf0decaaea977e34eed2eda1",
+  "wallSeconds": 10.370994600001723,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

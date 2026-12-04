@@ -1,0 +1,742 @@
+1
+00:00:00,400 --> 00:00:02,640
+Sự thật ẩn giấu. Mình là Cú Đèn.
+
+2
+00:00:02,933 --> 00:00:06,693
+Ở đây, mình cùng bạn lần theo những con số
+trong chuyện tiền bạc hằng ngày.
+
+3
+00:00:07,533 --> 00:00:11,693
+Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy
+ba mươi triệu đồng vừa rời tài khoản.
+
+4
+00:00:11,967 --> 00:00:16,587
+Mình hỏi một câu rất cụ thể. Trong ba mươi
+triệu đó, Apple giữ lại bao nhiêu sau khi
+
+5
+00:00:16,587 --> 00:00:17,247
+trừ giá vốn?
+
+6
+00:00:17,533 --> 00:00:22,175
+Mình sẽ theo chiếc máy từ quầy bán hàng vào
+tận trang báo cáo để tìm xem có thể tính
+
+7
+00:00:22,175 --> 00:00:22,893
+được đến đâu.
+
+8
+00:00:23,733 --> 00:00:28,047
+Nếu mua trực tiếp, con số tính mẫu của mình
+là khoảng mười triệu chín trăm nghìn đồng
+
+9
+00:00:28,047 --> 00:00:28,453
+lãi gộp.
+
+10
+00:00:28,733 --> 00:00:33,154
+Phép tính mượn biên lãi của cả nhóm sản
+phẩm Apple, nên nó cho bạn một mốc để hiểu
+
+11
+00:00:33,154 --> 00:00:33,693
+cách tính.
+
+12
+00:00:33,967 --> 00:00:38,522
+Mình cần đi qua ba bàn: bàn thu tiền, bàn
+tính giá vốn và bàn ghi chi phí. Mỗi bàn
+
+13
+00:00:38,522 --> 00:00:39,967
+trả lời một câu khác nhau.
+
+14
+00:00:40,800 --> 00:00:44,000
+Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba
+mươi triệu đồng.
+
+15
+00:00:44,267 --> 00:00:48,628
+Khi Apple bán trực tiếp trên cửa hàng trực
+tuyến ở Việt Nam, giá hiện cho khách đã bao
+
+16
+00:00:48,628 --> 00:00:49,947
+gồm thuế giá trị gia tăng.
+
+17
+00:00:50,233 --> 00:00:54,636
+Với giao dịch mẫu của mình, thuế suất là
+tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ
+
+18
+00:00:54,636 --> 00:00:57,353
+thấy giá trước thuế và tiền thuế ở hai dòng
+riêng.
+
+19
+00:00:58,200 --> 00:01:02,853
+Giả sử giá trước thuế là một trăm đồng.
+Cộng tám đồng thuế thì bạn trả một trăm lẻ
+
+20
+00:01:02,853 --> 00:01:03,080
+tám.
+
+21
+00:01:03,367 --> 00:01:07,850
+Hóa đơn ba mươi triệu đã là số ở cuối phép
+cộng đó. Muốn đi ngược, mình lấy ba mươi
+
+22
+00:01:07,850 --> 00:01:09,687
+triệu chia cho một phẩy không tám.
+
+23
+00:01:09,967 --> 00:01:13,844
+Kết quả xấp xỉ hai mươi bảy triệu bảy trăm
+tám mươi nghìn đồng. Phần còn lại khoảng
+
+24
+00:01:13,844 --> 00:01:15,807
+hai triệu hai trăm hai mươi nghìn là thuế.
+
+25
+00:01:16,667 --> 00:01:21,216
+Bây giờ cho tờ hóa đơn trước thuế chạy vào
+sổ của bên bán. Nhìn từ quầy Apple bán trực
+
+26
+00:01:21,216 --> 00:01:23,227
+tiếp, đây là điểm bắt đầu để minh họa.
+
+27
+00:01:23,500 --> 00:01:27,569
+Bên bán vẫn phải giao một chiếc máy, từ
+linh kiện đến lắp ráp và các chi phí liên
+
+28
+00:01:27,569 --> 00:01:27,820
+quan.
+
+29
+00:01:28,100 --> 00:01:32,656
+Nếu tiền thuế nằm lẫn trong cùng một cột
+với tiền bán máy, phép nhân ở bước sau sẽ
+
+30
+00:01:32,656 --> 00:01:34,100
+đưa ra một con số quá cao.
+
+31
+00:01:34,933 --> 00:01:39,388
+Mình mở chiếc máy bằng hình mô phỏng. Có
+màn hình phía trên, pin ở giữa và bo mạch ở
+
+32
+00:01:39,388 --> 00:01:39,653
+cạnh.
+
+33
+00:01:39,933 --> 00:01:44,212
+Hãy tưởng tượng bạn được xem bảng báo giá
+của từng linh kiện. Cộng các dòng đó lại,
+
+34
+00:01:44,212 --> 00:01:46,893
+bạn sẽ biết tổng tiền linh kiện mà bảng ấy
+ước tính.
+
+35
+00:01:47,167 --> 00:01:51,485
+Máy xuất xưởng còn phải được lắp, kiểm tra
+và chuyển đi. Cái giá để đưa máy đến tay
+
+36
+00:01:51,485 --> 00:01:53,567
+bạn vì thế rộng hơn danh sách linh kiện.
+
+37
+00:01:54,400 --> 00:01:58,913
+Ở bàn lắp ráp, một màn hình đặt nhầm sẽ
+phải tháo ra làm lại. Một hộp có pin và bo
+
+38
+00:01:58,913 --> 00:02:02,160
+mạch vẫn cần người và thiết bị để thành
+chiếc máy bán được.
+
+39
+00:02:02,433 --> 00:02:06,640
+Apple mô tả trong báo cáo rằng phần lớn
+hoạt động sản xuất do các đối tác gia công
+
+40
+00:02:06,640 --> 00:02:07,153
+thực hiện.
+
+41
+00:02:07,433 --> 00:02:11,544
+Bản dựng cho bạn thấy nguyên lý đi từ linh
+kiện đến thành phẩm. Chi phí thật cần sổ
+
+42
+00:02:11,544 --> 00:02:12,633
+sách của doanh nghiệp.
+
+43
+00:02:13,467 --> 00:02:17,467
+Thành phẩm được đặt vào hộp rồi đi qua kho,
+điểm phân phối và quầy giao hàng.
+
+44
+00:02:17,733 --> 00:02:22,188
+Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời
+kệ, một chiếc máy chuyển sang chặng tiếp
+
+45
+00:02:22,188 --> 00:02:22,453
+theo.
+
+46
+00:02:22,733 --> 00:02:26,735
+Nếu thấy ảnh tháo máy kèm giá từng linh
+kiện trên mạng, bạn dùng được ảnh đó để
+
+47
+00:02:26,735 --> 00:02:30,939
+hiểu cấu tạo. Muốn biết lãi, mình vẫn cần
+giá Apple ghi nhận và khoản giá vốn Apple
+
+48
+00:02:30,939 --> 00:02:31,293
+ghi sổ.
+
+49
+00:02:32,133 --> 00:02:36,090
+Mở trang hai mươi sáu báo cáo năm tài chính
+hai nghìn không trăm hai mươi sáu. Tìm dòng
+
+50
+00:02:36,090 --> 00:02:38,773
+iPhone, rồi nhìn cột năm hai nghìn không
+trăm hai mươi sáu.
+
+51
+00:02:39,067 --> 00:02:43,553
+Apple ghi doanh thu iPhone khoảng hai trăm
+năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị
+
+52
+00:02:43,553 --> 00:02:44,187
+triệu đô la.
+
+53
+00:02:44,467 --> 00:02:48,903
+Doanh thu ấy gom nhiều đời máy, cấu hình và
+thị trường. Câu hỏi mình đang cầm trên tay
+
+54
+00:02:48,903 --> 00:02:49,987
+chỉ hỏi về một chiếc.
+
+55
+00:02:50,833 --> 00:02:54,433
+Ở trang doanh thu, mình thấy được bao nhiêu
+tiền bán iPhone trong cả năm.
+
+56
+00:02:54,700 --> 00:02:59,202
+Muốn biết phần lời của chiếc máy tại quầy,
+mình cần thêm hai ô: doanh thu Apple ghi
+
+57
+00:02:59,202 --> 00:03:01,100
+cho chiếc đó và giá vốn gắn với nó.
+
+58
+00:03:01,367 --> 00:03:05,210
+Hãy thử lật sang ô giá vốn riêng của
+iPhone. Báo cáo này cho mình một bảng lớn
+
+59
+00:03:05,210 --> 00:03:07,527
+hơn, nơi nhiều nhóm thiết bị được gộp với
+nhau.
+
+60
+00:03:08,367 --> 00:03:12,872
+Trang hai mươi bảy là chỗ cần nhìn. Ở mục
+tỷ lệ lãi gộp, dòng Products và cột năm hai
+
+61
+00:03:12,872 --> 00:03:16,847
+nghìn không trăm hai mươi sáu giao nhau tại
+ba mươi chín phẩy ba phần trăm.
+
+62
+00:03:17,133 --> 00:03:21,795
+Nhóm sản phẩm ở đây có iPhone, máy Mac,
+iPad, thiết bị đeo, đồ gia dụng và phụ
+
+63
+00:03:21,795 --> 00:03:22,093
+kiện.
+
+64
+00:03:22,367 --> 00:03:26,808
+Nói theo cách dễ hình dung, mỗi một trăm
+đồng doanh thu sản phẩm để lại bình quân ba
+
+65
+00:03:26,808 --> 00:03:28,447
+mươi chín đồng ba tiền lãi gộp.
+
+66
+00:03:29,300 --> 00:03:33,674
+Mình lấy một quầy giả định chỉ có hai món.
+Món thứ nhất bán ba mươi đồng, lời gộp mười
+
+67
+00:03:33,674 --> 00:03:36,420
+hai đồng. Món thứ hai bán mười đồng, lời
+gộp hai đồng.
+
+68
+00:03:36,700 --> 00:03:41,085
+Gộp sổ lại, quầy bán được bốn mươi đồng và
+lời gộp mười bốn đồng, tức ba mươi lăm phần
+
+69
+00:03:41,085 --> 00:03:41,340
+trăm.
+
+70
+00:03:41,633 --> 00:03:46,220
+Một món lời bốn mươi phần trăm, món kia lời
+hai mươi phần trăm. Bình quân của quầy nằm
+
+71
+00:03:46,220 --> 00:03:46,593
+ở giữa.
+
+72
+00:03:47,433 --> 00:03:51,800
+Ngày sau, nếu quầy bán thêm món thứ hai,
+trong khi giá và tiền lời của từng món giữ
+
+73
+00:03:51,800 --> 00:03:53,273
+nguyên, tỷ lệ chung vẫn đổi.
+
+74
+00:03:53,567 --> 00:03:57,487
+Bạn thấy giỏ bên phải nặng lên, còn mỗi
+chiếc tem giá vẫn ở chỗ cũ.
+
+75
+00:03:57,767 --> 00:04:02,087
+Với Apple, tỷ lệ chung cũng chịu tác động
+của cơ cấu hàng bán. Báo cáo năm hai nghìn
+
+76
+00:04:02,087 --> 00:04:05,687
+không trăm hai mươi sáu còn nêu tiền hoàn
+thuế quan và chi phí bộ nhớ.
+
+77
+00:04:06,533 --> 00:04:10,610
+Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu
+thứ nhất là khoảng hai mươi bảy phẩy bảy
+
+78
+00:04:10,610 --> 00:04:14,133
+tám triệu đồng trước thuế. Mẩu kia ghi ba
+mươi chín phẩy ba phần trăm.
+
+79
+00:04:14,400 --> 00:04:18,568
+Lấy số tiền trước thuế nhân tỷ lệ này, mình
+ra khoảng mười triệu chín trăm nghìn đồng
+
+80
+00:04:18,568 --> 00:04:18,960
+lãi gộp.
+
+81
+00:04:19,233 --> 00:04:24,047
+Điều kiện của phép nhân là chiếc máy này có
+cùng biên lãi với nhóm sản phẩm trong báo
+
+82
+00:04:24,047 --> 00:04:24,273
+cáo.
+
+83
+00:04:25,133 --> 00:04:29,547
+Cùng phép tính ấy còn cho thấy phần giá vốn
+tương ứng. Từ hai mươi bảy phẩy bảy tám
+
+84
+00:04:29,547 --> 00:04:33,962
+triệu, trừ đi khoảng mười phẩy chín hai
+triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám
+
+85
+00:04:33,962 --> 00:04:34,493
+sáu triệu.
+
+86
+00:04:34,767 --> 00:04:37,007
+Đây là số suy ra từ giả định của mình.
+
+87
+00:04:37,300 --> 00:04:41,792
+Muốn biết Apple thật sự hạch toán bao nhiêu
+cho chiếc đó, mình sẽ cần giá vốn từ sổ
+
+88
+00:04:41,792 --> 00:04:42,820
+riêng của sản phẩm.
+
+89
+00:04:43,667 --> 00:04:48,307
+Giữ nguyên giá trước thuế, mình thử hai mức
+tỷ lệ tự chọn để xem kết quả nhạy tới đâu.
+
+90
+00:04:48,600 --> 00:04:52,779
+Nếu dùng ba mươi phần trăm, lãi gộp khoảng
+tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm
+
+91
+00:04:52,779 --> 00:04:55,160
+phần trăm, phép tính lên mười hai phẩy năm
+triệu.
+
+92
+00:04:55,433 --> 00:04:59,737
+Hai mốc đó chỉ giúp nhìn tác động của tỷ
+lệ. Chiếc máy thực tế có thể mang một tỷ lệ
+
+93
+00:04:59,737 --> 00:04:59,993
+khác.
+
+94
+00:05:00,833 --> 00:05:05,186
+Bây giờ người mua bước sang quầy đại lý.
+Trên thẻ vẫn có thể là ba mươi triệu đồng,
+
+95
+00:05:05,186 --> 00:05:07,073
+và bạn vẫn mang về một chiếc iPhone.
+
+96
+00:05:07,367 --> 00:05:11,341
+Thử nhìn phiếu giao hàng ở phía sau quầy.
+Đại lý đã nhận hàng từ một mắt xích khác
+
+97
+00:05:11,341 --> 00:05:12,407
+với mức giá mua riêng.
+
+98
+00:05:12,700 --> 00:05:17,100
+Vậy tại sao cùng một thẻ giá, phép tính cho
+Apple lại phải bắt đầu ở một số khác?
+
+99
+00:05:17,933 --> 00:05:22,678
+Ở đây mình có hai giao dịch. Lần thứ nhất,
+hàng đi từ bên cung cấp tới đại lý. Lần thứ
+
+100
+00:05:22,678 --> 00:05:24,333
+hai, máy đi từ đại lý tới bạn.
+
+101
+00:05:24,600 --> 00:05:29,095
+Hóa đơn bạn cầm giải thích lần mua thứ hai.
+Hóa đơn của lần thứ nhất còn nằm ở phía bên
+
+102
+00:05:29,095 --> 00:05:29,560
+kia quầy.
+
+103
+00:05:29,833 --> 00:05:34,444
+Từ giá bán lẻ, mình chưa đọc được mức doanh
+thu Apple ghi qua kênh phân phối của chiếc
+
+104
+00:05:34,444 --> 00:05:34,873
+máy này.
+
+105
+00:05:35,733 --> 00:05:40,010
+Báo cáo năm tài chính hai nghìn không trăm
+hai mươi sáu nêu ngay phần kênh phân phối,
+
+106
+00:05:40,010 --> 00:05:40,613
+ở trang hai.
+
+107
+00:05:40,900 --> 00:05:45,028
+Apple cho biết khoảng sáu mươi phần trăm
+tổng doanh thu thuần đi qua các kênh gián
+
+108
+00:05:45,028 --> 00:05:46,740
+tiếp, như nhà mạng và nhà bán lại.
+
+109
+00:05:47,033 --> 00:05:51,467
+Lưu ý mẫu số là toàn công ty trên toàn cầu.
+Báo cáo này không cho tỷ lệ riêng của
+
+110
+00:05:51,467 --> 00:05:53,273
+iPhone bán qua đại lý ở Việt Nam.
+
+111
+00:05:54,133 --> 00:05:58,453
+Giả sử đại lý dời thẻ từ ba mươi triệu
+xuống hai mươi chín triệu để bán chiếc máy
+
+112
+00:05:58,453 --> 00:05:59,093
+còn trên kệ.
+
+113
+00:05:59,367 --> 00:06:03,706
+Nếu khoản giảm đến từ ngân sách của đại lý,
+tiền thu ở quầy thay đổi. Khi hãng có thỏa
+
+114
+00:06:03,706 --> 00:06:05,927
+thuận hỗ trợ, cách chia chi phí có thể
+khác.
+
+115
+00:06:06,200 --> 00:06:10,284
+Chỉ nhìn thông báo giảm giá, mình không
+biết ai gánh phần giảm, hay Apple đã ghi
+
+116
+00:06:10,284 --> 00:06:11,560
+nhận giá nào cho lô hàng.
+
+117
+00:06:12,400 --> 00:06:16,548
+Giả sử đại lý nhập một lô máy trước khi
+khách đến. Hàng nằm thêm một tuần thì quầy
+
+118
+00:06:16,548 --> 00:06:19,280
+vẫn phải giữ chỗ trưng bày, trả nhân viên
+và xoay vốn.
+
+119
+00:06:19,567 --> 00:06:23,779
+Vì thế, ngay cả khi mình nhìn thấy giá mua
+của đại lý, phần chênh với giá bán ở quầy
+
+120
+00:06:23,779 --> 00:06:26,287
+vẫn là khoản trước các chi phí riêng của
+cửa hàng.
+
+121
+00:06:26,567 --> 00:06:29,527
+Mỗi mắt xích có một sổ và một bài toán lời
+khác nhau.
+
+122
+00:06:30,367 --> 00:06:34,810
+Quay lại trang hai mươi bảy báo cáo Apple.
+Ngay dưới phần lãi gộp là các khoản chi phí
+
+123
+00:06:34,810 --> 00:06:35,327
+hoạt động.
+
+124
+00:06:35,600 --> 00:06:39,312
+Công ty ghi riêng nghiên cứu và phát triển,
+cùng với bán hàng, quản lý và điều hành
+
+125
+00:06:39,312 --> 00:06:42,978
+chung. Tổng hai dòng khoảng bảy mươi lăm
+phẩy năm tỷ đô la trong năm tài chính hai
+
+126
+00:06:42,978 --> 00:06:44,320
+nghìn không trăm hai mươi sáu.
+
+127
+00:06:44,600 --> 00:06:49,480
+Đó là chi phí của toàn Apple. Mình chưa có
+cách chia con số đó cho từng chiếc iPhone.
+
+128
+00:06:50,333 --> 00:06:54,994
+Hãy nhìn đội thiết kế trên bàn làm việc. Họ
+thử một mẫu máy, đọc kết quả, sửa rồi thử
+
+129
+00:06:54,994 --> 00:06:55,213
+lại.
+
+130
+00:06:55,500 --> 00:06:59,954
+Có việc phục vụ một đời sản phẩm, có việc
+còn dùng cho nhiều mẫu về sau. Một cửa hàng
+
+131
+00:06:59,954 --> 00:07:02,940
+của hãng cũng có thể bán điện thoại, máy
+tính và đồng hồ.
+
+132
+00:07:03,233 --> 00:07:07,888
+Muốn chia các chi phí chung, bạn cần một
+quy tắc phân bổ. Đổi quy tắc, phần chi gắn
+
+133
+00:07:07,888 --> 00:07:09,233
+với từng máy có thể đổi.
+
+134
+00:07:10,067 --> 00:07:14,627
+Trong sổ công ty, từ lãi gộp còn đi qua chi
+phí hoạt động để ra lãi hoạt động.
+
+135
+00:07:14,900 --> 00:07:19,300
+Khi tính đến lãi ròng, công ty còn có các
+khoản ngoài hoạt động và thuế thu nhập.
+
+136
+00:07:19,567 --> 00:07:23,980
+Mỗi bước mang theo một dòng khác trên sổ.
+Vì vậy câu nói Apple bỏ túi mười triệu chín
+
+137
+00:07:23,980 --> 00:07:27,407
+trăm nghìn sau khi bán một chiếc máy đã đi
+xa hơn dữ liệu mình có.
+
+138
+00:07:28,267 --> 00:07:32,241
+Ở cùng trang đó, bạn còn thấy dòng
+Services, tức dịch vụ. Biên lãi gộp FY hai
+
+139
+00:07:32,241 --> 00:07:36,267
+nghìn không trăm hai mươi sáu của nhóm này
+là bảy mươi sáu phẩy hai phần trăm.
+
+140
+00:07:36,533 --> 00:07:39,573
+Mình để dòng ấy ở một ngăn riêng vì nó đo
+hoạt động khác.
+
+141
+00:07:39,867 --> 00:07:44,577
+Nếu sau khi mua máy, bạn trả tiền dùng một
+gói lưu trữ, tiền thuê bao có lịch riêng và
+
+142
+00:07:44,577 --> 00:07:45,947
+có giá vốn dịch vụ riêng.
+
+143
+00:07:46,800 --> 00:07:51,200
+Báo cáo còn mô tả một chi tiết về tiền bán
+máy. Với một số dịch vụ đi kèm thiết bị,
+
+144
+00:07:51,200 --> 00:07:55,495
+Apple phân bổ một phần giá giao dịch cho
+quyền dùng dịch vụ và ghi nhận theo thời
+
+145
+00:07:55,495 --> 00:07:55,760
+gian.
+
+146
+00:07:56,033 --> 00:08:00,033
+Phần chủ yếu thuộc phần cứng cùng phần mềm
+đi kèm được ghi khi giao sản phẩm.
+
+147
+00:08:00,300 --> 00:08:05,100
+Vì vậy phép lấy cả giá trước thuế nhân biên
+lãi nhóm vẫn chỉ là cách minh họa nhanh.
+
+148
+00:08:05,933 --> 00:08:10,493
+Lần sau thấy ai đó đưa ra một số lãi lẻ đến
+từng đồng, bạn thử lần theo ba thứ.
+
+149
+00:08:10,767 --> 00:08:15,247
+Một, khoản tiền ấy là giá bạn trả hay giá
+hãng ghi nhận? Hai, nguồn nào cho biết giá
+
+150
+00:08:15,247 --> 00:08:18,447
+vốn của đúng mẫu máy? Ba, họ đang tính lãi
+gộp hay lãi ròng?
+
+151
+00:08:18,733 --> 00:08:23,720
+Ba câu này giúp mình nhìn ra con số nào đến
+từ báo cáo, con số nào còn nằm ở phần giả
+
+152
+00:08:23,720 --> 00:08:24,013
+định.
+
+153
+00:08:24,867 --> 00:08:29,206
+Quay về thẻ giá ba mươi triệu. Giả định mua
+trực tiếp, tách thuế tám phần trăm thì còn
+
+154
+00:08:29,206 --> 00:08:31,427
+khoảng hai mươi bảy phẩy bảy tám triệu
+đồng.
+
+155
+00:08:31,700 --> 00:08:35,950
+Dùng mức ba mươi chín phẩy ba phần trăm của
+nhóm sản phẩm, phép tính cho lãi gộp minh
+
+156
+00:08:35,950 --> 00:08:38,100
+họa khoảng mười triệu chín trăm nghìn đồng.
+
+157
+00:08:38,367 --> 00:08:42,847
+Với máy mua qua đại lý, cần biết thêm giá
+hãng bán. Với lãi ròng riêng theo máy, báo
+
+158
+00:08:42,847 --> 00:08:44,447
+cáo công khai chưa đủ để tính.
+
+159
+00:08:45,300 --> 00:08:48,500
+Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự
+thật tiếp theo.

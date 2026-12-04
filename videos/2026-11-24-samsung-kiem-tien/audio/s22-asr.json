@@ -1,0 +1,488 @@
+{
+  "audioSHA256": "7d1ed15f8403c3b02de72892e6a7033678b0c5497c7598b45341aedd99e9ebda",
+  "text": "Nghe đến hàng khăn và giá cao, bạn có thể hỏi sao không mở máy làm thật nhiều trong sản xuất bán dẫn, tăng năng được không giống bật thêm một chiếc bếp. Nhà sườn, thiết bị, con người và quy trình phải cùng đáp ứng. Một kế hoạch đầu tư cần thời gian trước khi thành những lồ hàng có thể giao. Cánh cửa sườn phía sau quay vì thế không mở rộng chỉ bằng một cái bấm nút.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "text": " Nghe",
+      "probability": 0.9148112833499908
+    },
+    {
+      "start": 0.22,
+      "end": 0.38,
+      "text": " đến",
+      "probability": 0.996787428855896
+    },
+    {
+      "start": 0.38,
+      "end": 0.56,
+      "text": " hàng",
+      "probability": 0.9941031336784363
+    },
+    {
+      "start": 0.56,
+      "end": 0.88,
+      "text": " khăn",
+      "probability": 0.6246724426746368
+    },
+    {
+      "start": 0.88,
+      "end": 1.22,
+      "text": " và",
+      "probability": 0.9485424757003784
+    },
+    {
+      "start": 1.22,
+      "end": 1.42,
+      "text": " giá",
+      "probability": 0.9616504013538361
+    },
+    {
+      "start": 1.42,
+      "end": 1.72,
+      "text": " cao,",
+      "probability": 0.9862454235553741
+    },
+    {
+      "start": 2.1,
+      "end": 2.18,
+      "text": " bạn",
+      "probability": 0.9947559833526611
+    },
+    {
+      "start": 2.18,
+      "end": 2.38,
+      "text": " có",
+      "probability": 0.9981350898742676
+    },
+    {
+      "start": 2.38,
+      "end": 2.5,
+      "text": " thể",
+      "probability": 0.9987595081329346
+    },
+    {
+      "start": 2.5,
+      "end": 2.8,
+      "text": " hỏi",
+      "probability": 0.97891965508461
+    },
+    {
+      "start": 2.8,
+      "end": 3.14,
+      "text": " sao",
+      "probability": 0.25488975644111633
+    },
+    {
+      "start": 3.14,
+      "end": 3.38,
+      "text": " không",
+      "probability": 0.9949771761894226
+    },
+    {
+      "start": 3.38,
+      "end": 3.56,
+      "text": " mở",
+      "probability": 0.9922348856925964
+    },
+    {
+      "start": 3.56,
+      "end": 3.78,
+      "text": " máy",
+      "probability": 0.9403943121433258
+    },
+    {
+      "start": 3.78,
+      "end": 3.92,
+      "text": " làm",
+      "probability": 0.9623872637748718
+    },
+    {
+      "start": 3.92,
+      "end": 4.08,
+      "text": " thật",
+      "probability": 0.9953316748142242
+    },
+    {
+      "start": 4.08,
+      "end": 4.32,
+      "text": " nhiều",
+      "probability": 0.9960319399833679
+    },
+    {
+      "start": 4.32,
+      "end": 4.66,
+      "text": " trong",
+      "probability": 0.9657317996025085
+    },
+    {
+      "start": 4.66,
+      "end": 4.88,
+      "text": " sản",
+      "probability": 0.9820964932441711
+    },
+    {
+      "start": 4.88,
+      "end": 5.08,
+      "text": " xuất",
+      "probability": 0.9970514476299286
+    },
+    {
+      "start": 5.08,
+      "end": 5.3,
+      "text": " bán",
+      "probability": 0.9870418608188629
+    },
+    {
+      "start": 5.3,
+      "end": 5.52,
+      "text": " dẫn,",
+      "probability": 0.9697038233280182
+    },
+    {
+      "start": 5.84,
+      "end": 5.96,
+      "text": " tăng",
+      "probability": 0.929527997970581
+    },
+    {
+      "start": 5.96,
+      "end": 6.16,
+      "text": " năng",
+      "probability": 0.9824926555156708
+    },
+    {
+      "start": 6.16,
+      "end": 6.28,
+      "text": " được",
+      "probability": 0.9343523383140564
+    },
+    {
+      "start": 6.28,
+      "end": 6.52,
+      "text": " không",
+      "probability": 0.9800604581832886
+    },
+    {
+      "start": 6.52,
+      "end": 6.72,
+      "text": " giống",
+      "probability": 0.964687705039978
+    },
+    {
+      "start": 6.72,
+      "end": 6.9,
+      "text": " bật",
+      "probability": 0.9554612636566162
+    },
+    {
+      "start": 6.9,
+      "end": 7.06,
+      "text": " thêm",
+      "probability": 0.7856377363204956
+    },
+    {
+      "start": 7.06,
+      "end": 7.18,
+      "text": " một",
+      "probability": 0.9336845874786377
+    },
+    {
+      "start": 7.18,
+      "end": 7.34,
+      "text": " chiếc",
+      "probability": 0.833680252234141
+    },
+    {
+      "start": 7.34,
+      "end": 7.6,
+      "text": " bếp.",
+      "probability": 0.9669663111368815
+    },
+    {
+      "start": 7.94,
+      "end": 8.16,
+      "text": " Nhà",
+      "probability": 0.7546086013317108
+    },
+    {
+      "start": 8.16,
+      "end": 8.44,
+      "text": " sườn,",
+      "probability": 0.618521511554718
+    },
+    {
+      "start": 8.8,
+      "end": 8.94,
+      "text": " thiết",
+      "probability": 0.9816668331623077
+    },
+    {
+      "start": 8.94,
+      "end": 9.12,
+      "text": " bị,",
+      "probability": 0.9814305901527405
+    },
+    {
+      "start": 9.5,
+      "end": 9.6,
+      "text": " con",
+      "probability": 0.998609185218811
+    },
+    {
+      "start": 9.6,
+      "end": 9.88,
+      "text": " người",
+      "probability": 0.9934506416320801
+    },
+    {
+      "start": 9.88,
+      "end": 10.04,
+      "text": " và",
+      "probability": 0.9807934761047363
+    },
+    {
+      "start": 10.04,
+      "end": 10.18,
+      "text": " quy",
+      "probability": 0.7873833775520325
+    },
+    {
+      "start": 10.18,
+      "end": 10.46,
+      "text": " trình",
+      "probability": 0.9780184626579285
+    },
+    {
+      "start": 10.46,
+      "end": 10.64,
+      "text": " phải",
+      "probability": 0.9361074566841125
+    },
+    {
+      "start": 10.64,
+      "end": 10.82,
+      "text": " cùng",
+      "probability": 0.5141729116439819
+    },
+    {
+      "start": 10.82,
+      "end": 11.0,
+      "text": " đáp",
+      "probability": 0.5843601077795029
+    },
+    {
+      "start": 11.0,
+      "end": 11.18,
+      "text": " ứng.",
+      "probability": 0.9927542209625244
+    },
+    {
+      "start": 11.72,
+      "end": 11.88,
+      "text": " Một",
+      "probability": 0.9866649806499481
+    },
+    {
+      "start": 11.88,
+      "end": 12.0,
+      "text": " kế",
+      "probability": 0.9302768707275391
+    },
+    {
+      "start": 12.0,
+      "end": 12.18,
+      "text": " hoạch",
+      "probability": 0.9957912762959799
+    },
+    {
+      "start": 12.18,
+      "end": 12.32,
+      "text": " đầu",
+      "probability": 0.97386234998703
+    },
+    {
+      "start": 12.32,
+      "end": 12.54,
+      "text": " tư",
+      "probability": 0.9836916029453278
+    },
+    {
+      "start": 12.54,
+      "end": 12.8,
+      "text": " cần",
+      "probability": 0.9774938821792603
+    },
+    {
+      "start": 12.8,
+      "end": 13.04,
+      "text": " thời",
+      "probability": 0.9934654831886292
+    },
+    {
+      "start": 13.04,
+      "end": 13.28,
+      "text": " gian",
+      "probability": 0.9983646273612976
+    },
+    {
+      "start": 13.28,
+      "end": 13.46,
+      "text": " trước",
+      "probability": 0.9980525970458984
+    },
+    {
+      "start": 13.46,
+      "end": 13.72,
+      "text": " khi",
+      "probability": 0.9997543692588806
+    },
+    {
+      "start": 13.72,
+      "end": 13.9,
+      "text": " thành",
+      "probability": 0.9932968020439148
+    },
+    {
+      "start": 13.9,
+      "end": 14.08,
+      "text": " những",
+      "probability": 0.9855794906616211
+    },
+    {
+      "start": 14.08,
+      "end": 14.22,
+      "text": " lồ",
+      "probability": 0.6051494777202606
+    },
+    {
+      "start": 14.22,
+      "end": 14.4,
+      "text": " hàng",
+      "probability": 0.8548309803009033
+    },
+    {
+      "start": 14.4,
+      "end": 14.56,
+      "text": " có",
+      "probability": 0.998654842376709
+    },
+    {
+      "start": 14.56,
+      "end": 14.68,
+      "text": " thể",
+      "probability": 0.9996942281723022
+    },
+    {
+      "start": 14.68,
+      "end": 14.96,
+      "text": " giao.",
+      "probability": 0.797945648431778
+    },
+    {
+      "start": 15.44,
+      "end": 15.56,
+      "text": " Cánh",
+      "probability": 0.8826768398284912
+    },
+    {
+      "start": 15.56,
+      "end": 15.8,
+      "text": " cửa",
+      "probability": 0.990697999795278
+    },
+    {
+      "start": 15.8,
+      "end": 16.04,
+      "text": " sườn",
+      "probability": 0.9689611395200094
+    },
+    {
+      "start": 16.04,
+      "end": 16.2,
+      "text": " phía",
+      "probability": 0.8992331922054291
+    },
+    {
+      "start": 16.2,
+      "end": 16.38,
+      "text": " sau",
+      "probability": 0.9883422255516052
+    },
+    {
+      "start": 16.38,
+      "end": 16.64,
+      "text": " quay",
+      "probability": 0.7690760493278503
+    },
+    {
+      "start": 16.64,
+      "end": 17.14,
+      "text": " vì",
+      "probability": 0.6045728921890259
+    },
+    {
+      "start": 17.14,
+      "end": 17.36,
+      "text": " thế",
+      "probability": 0.9931208491325378
+    },
+    {
+      "start": 17.36,
+      "end": 17.58,
+      "text": " không",
+      "probability": 0.9823465347290039
+    },
+    {
+      "start": 17.58,
+      "end": 17.78,
+      "text": " mở",
+      "probability": 0.9954735934734344
+    },
+    {
+      "start": 17.78,
+      "end": 18.04,
+      "text": " rộng",
+      "probability": 0.8962017695109049
+    },
+    {
+      "start": 18.04,
+      "end": 18.26,
+      "text": " chỉ",
+      "probability": 0.8901350498199463
+    },
+    {
+      "start": 18.26,
+      "end": 18.46,
+      "text": " bằng",
+      "probability": 0.7729286551475525
+    },
+    {
+      "start": 18.46,
+      "end": 18.6,
+      "text": " một",
+      "probability": 0.8342355489730835
+    },
+    {
+      "start": 18.6,
+      "end": 18.76,
+      "text": " cái",
+      "probability": 0.8508726358413696
+    },
+    {
+      "start": 18.76,
+      "end": 18.96,
+      "text": " bấm",
+      "probability": 0.9925350149472555
+    },
+    {
+      "start": 18.96,
+      "end": 19.18,
+      "text": " nút.",
+      "probability": 0.9704908132553101
+    }
+  ],
+  "tokenSimilarity": 0.925,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

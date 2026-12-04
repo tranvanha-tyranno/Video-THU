@@ -1,0 +1,15 @@
+{
+  "id": "n05",
+  "captionText": "Trở lại công trình minh họa. Chủ đầu tư vay tiền xây nhà. Cuối tháng, lãi đã phát sinh, dù hợp đồng hẹn sang tháng mới thanh toán. Người làm sổ ghi chi phí; nhân viên ngân hàng chưa nhận lệnh chuyển tiền. Hai việc ấy có thể diễn ra khác ngày. Đến hạn, tiền mới rời tài khoản và khoản lãi phải trả được thanh toán.",
+  "text": "Trở lại công trình minh họa. Chủ đầu tư vay tiền xây nhà. Cuối tháng, lãi đã phát sinh, dù hợp đồng hẹn sang tháng mới thanh toán. Người làm sổ ghi chi phí; nhân viên ngân hàng chưa nhận lệnh chuyển tiền. Hai việc ấy có thể diễn ra khác ngày. Đến hạn, tiền mới rời tài khoản và khoản lãi phải trả được thanh toán.",
+  "requestSHA256": "c1db06572a0eb17c5831c6cd2ada0b4b89fb6f172b3c7a42632bb789ae49a87a",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.26,
+  "sha256": "e7f1450404f993093ff8b7f1dbcc2013afde3df444badfdd9caadfc0a19a9e4b",
+  "wallSeconds": 22.190618699998595,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "path": "vingroup-upgrade/brand/cu-den-canonical-transparent-tight.png",
+    "sha256": "793ba11590796fa07805ed88a1448e9f1adc87e87a73f8b4f28e46bfa628033b"
+  },
+  {
+    "path": "vingroup-upgrade/cfo.png",
+    "sha256": "52adc6258c4b4fc9a4ab59d05623f1206eca1d9046edcb2f5aaa29a093298bc3"
+  },
+  {
+    "path": "vingroup-upgrade/expense.png",
+    "sha256": "629c5a07f18b2e8b242d761b9a8874e5e06d79ff60e29bb0adf75f1e49ddeab0"
+  },
+  {
+    "path": "vingroup-upgrade/media/apartments-sunset-13761469-12s.mp4",
+    "sha256": "2f8c503bf17eb1af3a1b7e39aeb4abc9e29410f0e600edd3912ffaa9fde38a43"
+  },
+  {
+    "path": "vingroup-upgrade/media/construction-cranes-14059249-12s-logo-free-crop.mp4",
+    "sha256": "b7c6927fd5945e7b96cabb2ffbe6dcaa68a20781a18201951d76128b299468c0"
+  },
+  {
+    "path": "vingroup-upgrade/media/construction-process-disjoint-12s-logo-free-crop.mp4",
+    "sha256": "1e5120f07b135ac7427d84735fc3b7a649e21ffba69a49a6f58ccacfd6e1fc34"
+  },
+  {
+    "path": "vingroup-upgrade/media/construction-workers-9991145-12s-logo-free-crop.mp4",
+    "sha256": "37ffe2a0861fee9eeff3a821a4ff7022073de6be8fe0bc0961d9b25e6d70212d"
+  },
+  {
+    "path": "vingroup-upgrade/media/document-closeup-7646681-12s.mp4",
+    "sha256": "067717967722b3a6d523b6fae21e1ee52307a691838570be92bae6571548547b"
+  },
+  {
+    "path": "vingroup-upgrade/media/office-report-8731467-12s.mp4",
+    "sha256": "317c8208c927bc2731467c2c29e31e739a479206df64e98bdd6257728bc034a6"
+  },
+  {
+    "path": "vingroup-upgrade/media/pexels-14059249-s012-024-logo-free-crop.mp4",
+    "sha256": "7edd29cf1f6194cf4efc3304dd9ceea6750621583a0f151f452933200d8b98cb"
+  },
+  {
+    "path": "vingroup-upgrade/media/pexels-8731467-s012-024.mp4",
+    "sha256": "d494e568db172ae1642594df9f10f8207f1b8ff56ed4b191fd702da33cc35093"
+  },
+  {
+    "path": "vingroup-upgrade/media/residential-city-aerial-14335821-12s.mp4",
+    "sha256": "b479b1597f6f8d45787f1a5da53aefc40768f4a983cde6d4831f6ab265b0ea25"
+  },
+  {
+    "path": "vingroup-upgrade/media/vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+    "sha256": "1fa5e4b4ddd0b443504eb636f25fc5df15b34bb347f785b9fea6b827e4c6681b"
+  },
+  {
+    "path": "vingroup-upgrade/media/vinfast-vf8-logo-free-detail.jpg",
+    "sha256": "808b6e64e56b5bcaae6282f7f367492a1397f24c751363a4a11ab680dd2db3fe"
+  },
+  {
+    "path": "vingroup-upgrade/media/vinfast-vfe34-logo-free-detail.jpg",
+    "sha256": "48ec6b3a3de213dd46b7b37c83cf64fc8fd425b4e0c4207c8d875b768b558a14"
+  },
+  {
+    "path": "vingroup-upgrade/media/vingroup-times-city-logo-free-architecture.jpg",
+    "sha256": "e48ef3c9ff4d6dea3973c2cd7e8facf6cf4fb92c024f776c295b2968f507ffc2"
+  },
+  {
+    "path": "vingroup-upgrade/media/vinhomes-central-park-fit.jpg",
+    "sha256": "2337c863fa9346913bceff6b5999575b347ead2103d0de0f1963034b12d5aff7"
+  },
+  {
+    "path": "vingroup-upgrade/paid.png",
+    "sha256": "a987f96f3940c26b42fe7d8a74ec0c49c7cc7d6effe3aced744bb744341cd33d"
+  },
+  {
+    "path": "vingroup-upgrade/support.png",
+    "sha256": "62446f960506d5d3e7e573fe97da43e8c2e1ec2f9ca4e32dad9c0e6b7b382670"
+  }
+]

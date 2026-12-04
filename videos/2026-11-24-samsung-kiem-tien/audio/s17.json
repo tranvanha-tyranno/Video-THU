@@ -1,0 +1,15 @@
+{
+  "id": "s17",
+  "text": "Trong công bố kết quả quý một, Sam-sung mô tả nhu cầu bộ nhớ phục vụ trí tuệ nhân tạo và giá bán tăng trong điều kiện nguồn cung hạn chế. Hãy theo những đơn đặt hàng trên hình: khi khách muốn mua thêm mà hàng phù hợp chưa tăng kịp, áp lực lên nguồn cung xuất hiện. Đây là mô hình quan hệ cung cầu. Các đơn trên hình không đại diện hợp đồng hay khách hàng cụ thể nào.",
+  "captionText": "Trong công bố kết quả quý một, Samsung mô tả nhu cầu bộ nhớ phục vụ trí tuệ nhân tạo và giá bán tăng trong điều kiện nguồn cung hạn chế. Hãy theo những đơn đặt hàng trên hình: khi khách muốn mua thêm mà hàng phù hợp chưa tăng kịp, áp lực lên nguồn cung xuất hiện. Đây là mô hình quan hệ cung cầu. Các đơn trên hình không đại diện hợp đồng hay khách hàng cụ thể nào.",
+  "requestSHA256": "f5d4b26873be65c0452a0a9e50fe907a41dcc4df640a3f676f410b7e75adb178",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.71,
+  "sha256": "d45becbde072b3df40e41ae596ff226ae16bb62ad67d10b0b42cdab2d334be74",
+  "wallSeconds": 14.446383300004527,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "scene": "P01",
+    "start": 527,
+    "n": 91,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\9AkVxjDu1zU.mp4",
+    "sourceTime": 39.95,
+    "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+    "filter": "null"
+  },
+  {
+    "scene": "P01",
+    "start": 618,
+    "n": 50,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\9AkVxjDu1zU.mp4",
+    "sourceTime": 48.6,
+    "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+    "filter": "null"
+  },
+  {
+    "scene": "P01",
+    "start": 668,
+    "n": 87,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\NBAhZmsKqOQ.mp4",
+    "sourceTime": 35.65,
+    "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+    "filter": "null"
+  },
+  {
+    "scene": "P01",
+    "start": 755,
+    "n": 48,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\NBAhZmsKqOQ.mp4",
+    "sourceTime": 41.95,
+    "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+    "filter": "null"
+  },
+  {
+    "scene": "P02",
+    "start": 1584,
+    "n": 114,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\9AkVxjDu1zU.mp4",
+    "sourceTime": 12.35,
+    "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+    "filter": "null"
+  },
+  {
+    "scene": "P02",
+    "start": 1698,
+    "n": 142,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\9AkVxjDu1zU.mp4",
+    "sourceTime": 17.04,
+    "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+    "filter": "null"
+  },
+  {
+    "scene": "P02",
+    "start": 1840,
+    "n": 74,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\9AkVxjDu1zU.mp4",
+    "sourceTime": 45.35,
+    "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+    "filter": "null"
+  },
+  {
+    "scene": "P03",
+    "start": 2262,
+    "n": 165,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\9AkVxjDu1zU.mp4",
+    "sourceTime": 58.6,
+    "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+    "filter": "null"
+  },
+  {
+    "scene": "P03",
+    "start": 2427,
+    "n": 123,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\NBAhZmsKqOQ.mp4",
+    "sourceTime": 23.94,
+    "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+    "filter": "null"
+  },
+  {
+    "scene": "P06",
+    "start": 3333,
+    "n": 71,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\EPMO5qnh4B4.mp4",
+    "sourceTime": 53.6,
+    "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+    "filter": "crop=1728:972:96:100"
+  },
+  {
+    "scene": "P06",
+    "start": 3404,
+    "n": 97,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\EPMO5qnh4B4.mp4",
+    "sourceTime": 98.1,
+    "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+    "filter": "crop=1728:972:96:100"
+  },
+  {
+    "scene": "P06",
+    "start": 3501,
+    "n": 102,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\EPMO5qnh4B4.mp4",
+    "sourceTime": 112.9,
+    "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+    "filter": "crop=1728:972:96:100"
+  },
+  {
+    "scene": "P07",
+    "start": 4385,
+    "n": 79,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\EPMO5qnh4B4.mp4",
+    "sourceTime": 217.5,
+    "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+    "filter": "crop=1728:972:96:100"
+  },
+  {
+    "scene": "P07",
+    "start": 4464,
+    "n": 88,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\EPMO5qnh4B4.mp4",
+    "sourceTime": 231.8,
+    "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+    "filter": "crop=1728:972:96:100"
+  },
+  {
+    "scene": "P07",
+    "start": 4552,
+    "n": 87,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\EPMO5qnh4B4.mp4",
+    "sourceTime": 257.7,
+    "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+    "filter": "crop=1728:972:96:100"
+  },
+  {
+    "scene": "P09",
+    "start": 5003,
+    "n": 50,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r06-footage\\originals\\dungquat.mp4",
+    "sourceTime": 153,
+    "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+    "filter": "crop=1664:936:128:0"
+  },
+  {
+    "scene": "P09",
+    "start": 5053,
+    "n": 49,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r06-footage\\originals\\dungquat.mp4",
+    "sourceTime": 157.6,
+    "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+    "filter": "crop=1664:936:128:0"
+  },
+  {
+    "scene": "P09",
+    "start": 5102,
+    "n": 48,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r07-xuong\\originals\\NBAhZmsKqOQ.mp4",
+    "sourceTime": 99.1,
+    "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+    "filter": "null"
+  },
+  {
+    "scene": "P09",
+    "start": 5150,
+    "n": 61,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r06-footage\\originals\\dungquat.mp4",
+    "sourceTime": 77,
+    "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+    "filter": "crop=1664:936:128:0"
+  },
+  {
+    "scene": "P09",
+    "start": 5211,
+    "n": 24,
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-25-hoa-phat\\r06-footage\\originals\\dungquat.mp4",
+    "sourceTime": 357,
+    "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+    "filter": "crop=1664:936:128:0"
+  }
+]

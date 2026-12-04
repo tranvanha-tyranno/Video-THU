@@ -1,0 +1,15 @@
+{
+  "id": "s12",
+  "text": "Bây giờ, thử rời cửa hàng và nhìn vào một trung tâm dữ liệu nói chung. Phía sau những dịch vụ trực tuyến là máy chủ, kết nối và hệ thống điện, làm mát. Khi người dùng yêu cầu một hệ thống trí tuệ nhân tạo xử lý công việc, bộ xử lý cần dữ liệu để làm việc. Khả năng tính toán rất mạnh vẫn cần được cấp dữ liệu phù hợp. Đây là chỗ bộ nhớ trở nên đáng chú ý.",
+  "captionText": "Bây giờ, thử rời cửa hàng và nhìn vào một trung tâm dữ liệu nói chung. Phía sau những dịch vụ trực tuyến là máy chủ, kết nối và hệ thống điện, làm mát. Khi người dùng yêu cầu một hệ thống trí tuệ nhân tạo xử lý công việc, bộ xử lý cần dữ liệu để làm việc. Khả năng tính toán rất mạnh vẫn cần được cấp dữ liệu phù hợp. Đây là chỗ bộ nhớ trở nên đáng chú ý.",
+  "requestSHA256": "3411c08da0a8b8756488278d449abc3007dd07690e5dda73f072e5d1d390cac0",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.76,
+  "sha256": "d0f2fe5cfc5cda3503307c34d842db8c9505bdfa34617e26eb740715eb7e7511",
+  "wallSeconds": 17.767623299965635,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

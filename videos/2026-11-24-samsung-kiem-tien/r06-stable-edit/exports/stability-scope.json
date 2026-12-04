@@ -1,0 +1,22 @@
+{
+  "totalFrames": 7103,
+  "explicitFootageWindowsFrames": 1422,
+  "explicitFootageWindowsPercent": 20.019709981697876,
+  "inheritedAdditionalFootageFrames": 0,
+  "totalActualFootageFrames": 1422,
+  "totalActualFootagePercent": 20.019709981697876,
+  "coverageNote": "20 explicit windows. Top-level full-footage branches suppress native room underlay, including f2149-2254; no double count. Reports/photos excluded. Temporal rather than area-weighted.",
+  "fullPageBounds": [
+    392,
+    141,
+    1848,
+    960
+  ],
+  "evidenceFrames": 809,
+  "reportCameraScaleConstant": 1,
+  "globalSimulationCameraScale": 1,
+  "shotClockUnchanged": true,
+  "captionTextTimingUnchanged": true,
+  "sampledFinalFrames": 433,
+  "cameraRegisteredSeams": 8
+}

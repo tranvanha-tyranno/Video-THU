@@ -1,0 +1,25 @@
+{
+  "pexelsID": 14117669,
+  "pageURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+  "actualSubject": "Workers placing concrete on building slab; construction illustration only",
+  "id": "pexels-14117669",
+  "file": "assets/raw/pexels-14117669.mp4",
+  "sha256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+  "bytes": 11363413,
+  "durationSeconds": 30.04,
+  "downloadURL": "https://videos.pexels.com/video-files/14117669/14117669-hd_1280_720_30fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 8.26,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-14117669.jpg"
+  },
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

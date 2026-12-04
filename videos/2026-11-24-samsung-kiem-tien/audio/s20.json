@@ -1,0 +1,15 @@
+{
+  "id": "s20",
+  "text": "Chị Tằn nhìn vào sổ và hỏi: nếu tiền điện, vật liệu hay công làm cũng tăng thì sao? Đúng rồi, lúc ấy phần chi phí phải thay đổi theo. Mình nâng chi phí trên cùng mô hình, phần lãi co lại ngay. Phép tính vừa rồi chỉ tách tác động của giá. Để giải thích Sam-sung thật, mình phải quay về sản lượng, giá bán, cơ cấu sản phẩm và chi phí thực trong báo cáo.",
+  "captionText": "Chị Tằn nhìn vào sổ và hỏi: nếu tiền điện, vật liệu hay công làm cũng tăng thì sao? Đúng rồi, lúc ấy phần chi phí phải thay đổi theo. Mình nâng chi phí trên cùng mô hình, phần lãi co lại ngay. Phép tính vừa rồi chỉ tách tác động của giá. Để giải thích Samsung thật, mình phải quay về sản lượng, giá bán, cơ cấu sản phẩm và chi phí thực trong báo cáo.",
+  "requestSHA256": "36982831a58c5566a9f9c46c0b744cf78fe054d1dc0c8425f5d03310bddd620a",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.44,
+  "sha256": "3f2b8b0361e5360537842518810ffbf750f417ce769d72543c9831a23f9ca2cd",
+  "wallSeconds": 13.887181599973701,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

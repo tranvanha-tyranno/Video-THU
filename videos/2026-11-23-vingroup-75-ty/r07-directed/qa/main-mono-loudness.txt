@@ -1,0 +1,56 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r07-directed\exports\Vingroup-r07-16x9.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:05:51.30, start: 0.000000, bitrate: 620 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 345 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 266 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.542
+    encoder         : Lavf61.7.100
+  Stream #0:0(und): Video: wrapped_avframe, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 wrapped_avframe
+      Side data:
+        ICC Profile
+  Stream #0:1(und): Audio: pcm_s16le, 192000 Hz, mono, s16, 3072 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 pcm_s16le
+frame=  198 fps=0.0 q=-0.0 size=N/A time=00:00:03.60 bitrate=N/A speed=6.87x    frame=  420 fps=405 q=-0.0 size=N/A time=00:00:11.00 bitrate=N/A speed=10.6x    frame=  620 fps=396 q=-0.0 size=N/A time=00:00:17.70 bitrate=N/A speed=11.3x    frame=  813 fps=389 q=-0.0 size=N/A time=00:00:24.10 bitrate=N/A speed=11.5x    frame= 1002 fps=384 q=-0.0 size=N/A time=00:00:30.40 bitrate=N/A speed=11.6x    frame= 1179 fps=377 q=-0.0 size=N/A time=00:00:36.30 bitrate=N/A speed=11.6x    frame= 1368 fps=376 q=-0.0 size=N/A time=00:00:42.60 bitrate=N/A speed=11.7x    frame= 1587 fps=381 q=-0.0 size=N/A time=00:00:49.90 bitrate=N/A speed=  12x    frame= 1805 fps=386 q=-0.0 size=N/A time=00:00:57.20 bitrate=N/A speed=12.2x    frame= 2040 fps=393 q=-0.0 size=N/A time=00:01:05.00 bitrate=N/A speed=12.5x    frame= 2259 fps=396 q=-0.0 size=N/A time=00:01:12.30 bitrate=N/A speed=12.7x    frame= 2481 fps=399 q=-0.0 size=N/A time=00:01:19.70 bitrate=N/A speed=12.8x    frame= 2715 fps=403 q=-0.0 size=N/A time=00:01:27.50 bitrate=N/A speed=  13x    frame= 2946 fps=406 q=-0.0 size=N/A time=00:01:35.20 bitrate=N/A speed=13.1x    frame= 3158 fps=407 q=-0.0 size=N/A time=00:01:42.30 bitrate=N/A speed=13.2x    frame= 3360 fps=406 q=-0.0 size=N/A time=00:01:49.00 bitrate=N/A speed=13.2x    frame= 3585 fps=407 q=-0.0 size=N/A time=00:01:56.50 bitrate=N/A speed=13.2x    frame= 3810 fps=409 q=-0.0 size=N/A time=00:02:04.00 bitrate=N/A speed=13.3x    frame= 4050 fps=412 q=-0.0 size=N/A time=00:02:12.00 bitrate=N/A speed=13.4x    frame= 4266 fps=412 q=-0.0 size=N/A time=00:02:19.20 bitrate=N/A speed=13.4x    frame= 4502 fps=414 q=-0.0 size=N/A time=00:02:27.10 bitrate=N/A speed=13.5x    frame= 4737 fps=416 q=-0.0 size=N/A time=00:02:34.90 bitrate=N/A speed=13.6x    frame= 4947 fps=415 q=-0.0 size=N/A time=00:02:41.90 bitrate=N/A speed=13.6x    frame= 5136 fps=413 q=-0.0 size=N/A time=00:02:48.20 bitrate=N/A speed=13.5x    frame= 5364 fps=414 q=-0.0 size=N/A time=00:02:55.80 bitrate=N/A speed=13.6x    frame= 5601 fps=416 q=-0.0 size=N/A time=00:03:03.70 bitrate=N/A speed=13.6x    frame= 5829 fps=417 q=-0.0 size=N/A time=00:03:11.40 bitrate=N/A speed=13.7x    frame= 6042 fps=416 q=-0.0 size=N/A time=00:03:18.40 bitrate=N/A speed=13.7x    frame= 6291 fps=419 q=-0.0 size=N/A time=00:03:26.70 bitrate=N/A speed=13.8x    frame= 6565 fps=422 q=-0.0 size=N/A time=00:03:35.90 bitrate=N/A speed=13.9x    frame= 6864 fps=428 q=-0.0 size=N/A time=00:03:45.80 bitrate=N/A speed=14.1x    frame= 7140 fps=431 q=-0.0 size=N/A time=00:03:55.10 bitrate=N/A speed=14.2x    frame= 7473 fps=437 q=-0.0 size=N/A time=00:04:06.10 bitrate=N/A speed=14.4x    frame= 7812 fps=444 q=-0.0 size=N/A time=00:04:17.40 bitrate=N/A speed=14.6x    frame= 8136 fps=449 q=-0.0 size=N/A time=00:04:28.20 bitrate=N/A speed=14.8x    frame= 8433 fps=453 q=-0.0 size=N/A time=00:04:38.10 bitrate=N/A speed=14.9x    frame= 8774 fps=458 q=-0.0 size=N/A time=00:04:49.50 bitrate=N/A speed=15.1x    frame= 9114 fps=464 q=-0.0 size=N/A time=00:05:00.80 bitrate=N/A speed=15.3x    frame= 9453 fps=469 q=-0.0 size=N/A time=00:05:12.10 bitrate=N/A speed=15.5x    frame= 9773 fps=472 q=-0.0 size=N/A time=00:05:22.80 bitrate=N/A speed=15.6x    frame=10118 fps=477 q=-0.0 size=N/A time=00:05:34.30 bitrate=N/A speed=15.8x    frame=10449 fps=481 q=-0.0 size=N/A time=00:05:45.30 bitrate=N/A speed=15.9x    [Parsed_loudnorm_0 @ 0000018d5dea1c00] 
+{
+	"input_i" : "-16.06",
+	"input_tp" : "-5.25",
+	"input_lra" : "1.70",
+	"input_thresh" : "-26.41",
+	"output_i" : "-16.00",
+	"output_tp" : "-5.24",
+	"output_lra" : "1.60",
+	"output_thresh" : "-26.35",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.00"
+}
+[out#0/null @ 0000018d5ca20fc0] video:4528KiB audio:131744KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=10539 fps=481 q=-0.0 Lsize=N/A time=00:05:51.30 bitrate=N/A speed=  16x    

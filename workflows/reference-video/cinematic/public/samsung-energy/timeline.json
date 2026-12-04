@@ -1,0 +1,3496 @@
+{
+  "title": "Samsung kiếm tiền thế nào? Vì sao 3 tháng lãi hơn cả một năm?",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationFrames": 7103,
+  "scenes": [
+    {
+      "id": "e01",
+      "chapter": 1,
+      "kind": "hook",
+      "title": "Một quý vượt cả năm",
+      "text": "Samsung Electronics lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won chỉ trong quý một năm hai nghìn không trăm hai mươi sáu. Cả năm trước: bốn mươi ba phẩy sáu nghìn tỷ. Hai báo cáo kết quả, cùng ở trang năm, cho thấy sự chênh lệch ấy. Điện thoại bán chạy đến thế sao? Cánh cửa dẫn đến khoản lãi lớn nhất lại nằm phía sau quầy điện thoại.",
+      "poses": [
+        "04-surprised",
+        "05-questioning",
+        "11-point-right"
+      ],
+      "actions": [
+        "Quý một bật vượt mốc năm",
+        "Đối chiếu hai trang báo cáo",
+        "Người mua đặt máy lên quầy",
+        "Cửa quầy bật mở dẫn vào linh kiện"
+      ],
+      "shots": [
+        {
+          "phrase": "Samsung Electronics",
+          "action": "Quý một bật vượt mốc năm",
+          "view": "hook",
+          "id": "e01-0-0",
+          "start": 0.0,
+          "duration": 3.1333333333333333,
+          "phaseStart": 0,
+          "phaseDuration": 6.266666666666667,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 0,
+          "durationFrames": 94
+        },
+        {
+          "phrase": "Samsung Electronics",
+          "action": "Quý một bật vượt mốc năm",
+          "view": "hook",
+          "id": "e01-0-1",
+          "start": 3.1333333333333333,
+          "duration": 3.1333333333333333,
+          "phaseStart": 0,
+          "phaseDuration": 6.266666666666667,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 94,
+          "durationFrames": 94
+        },
+        {
+          "phrase": "Cả năm trước",
+          "action": "Đối chiếu hai trang báo cáo",
+          "view": "source-pair",
+          "id": "e01-1-0",
+          "start": 6.266666666666667,
+          "duration": 3.000000000000001,
+          "phaseStart": 6.266666666666667,
+          "phaseDuration": 6.033333333333334,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 188,
+          "durationFrames": 90
+        },
+        {
+          "phrase": "Cả năm trước",
+          "action": "Đối chiếu hai trang báo cáo",
+          "view": "source-pair",
+          "id": "e01-1-1",
+          "start": 9.266666666666667,
+          "duration": 3.033333333333333,
+          "phaseStart": 6.266666666666667,
+          "phaseDuration": 6.033333333333334,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 278,
+          "durationFrames": 91
+        },
+        {
+          "phrase": "Điện thoại bán chạy",
+          "action": "Người mua đặt máy lên quầy",
+          "view": "shop",
+          "id": "e01-2-0",
+          "start": 12.3,
+          "duration": 1.799999999999999,
+          "phaseStart": 12.3,
+          "phaseDuration": 1.799999999999999,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 369,
+          "durationFrames": 54
+        },
+        {
+          "phrase": "Cánh cửa",
+          "action": "Cửa quầy bật mở dẫn vào linh kiện",
+          "view": "portal",
+          "id": "e01-3-0",
+          "start": 14.1,
+          "duration": 3.5000000000000018,
+          "phaseStart": 14.1,
+          "phaseDuration": 3.5000000000000018,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 423,
+          "durationFrames": 105
+        }
+      ],
+      "start": 0,
+      "duration": 17.6,
+      "durationFrames": 528,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Samsung Electronics lãi hoạt động năm mươi",
+          "action": "Quý một bật vượt mốc năm",
+          "wordIndex": 0
+        },
+        {
+          "time": 6.26,
+          "phrase": "Cả năm trước: bốn mươi ba phẩy",
+          "action": "Đối chiếu hai trang báo cáo",
+          "wordIndex": 25
+        },
+        {
+          "time": 12.3,
+          "phrase": "Điện thoại bán chạy đến thế sao?",
+          "action": "Người mua đặt máy lên quầy",
+          "wordIndex": 50
+        },
+        {
+          "time": 14.1,
+          "phrase": "Cánh cửa dẫn đến khoản lãi lớn",
+          "action": "Cửa quầy bật mở dẫn vào linh kiện",
+          "wordIndex": 57
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "04-surprised"
+        },
+        {
+          "time": 6.266666666666667,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 12.3,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 14.1,
+          "pose": "11-point-right"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.34,
+        1.22,
+        1.44,
+        1.58,
+        1.762857142857143,
+        1.9457142857142857,
+        2.1285714285714286,
+        2.3114285714285714,
+        2.494285714285714,
+        2.677142857142857,
+        2.86,
+        3.33,
+        3.8,
+        3.88,
+        4.08,
+        4.28,
+        4.48,
+        4.702500000000001,
+        4.925000000000001,
+        5.1475,
+        5.37,
+        5.5925,
+        5.8149999999999995,
+        6.0375,
+        6.26,
+        6.42,
+        6.52,
+        6.728571428571429,
+        6.937142857142857,
+        7.145714285714286,
+        7.354285714285714,
+        7.562857142857143,
+        7.771428571428572,
+        7.98,
+        8.66,
+        8.8,
+        8.96,
+        9.2,
+        9.36,
+        9.9,
+        10.04,
+        10.22,
+        10.4,
+        10.92,
+        10.98,
+        11.18,
+        11.379999999999999,
+        11.58,
+        11.82,
+        12.3,
+        12.46,
+        12.64,
+        12.8,
+        13.06,
+        13.18,
+        13.64,
+        14.1,
+        14.24,
+        14.54,
+        14.72,
+        14.82,
+        15.06,
+        15.28,
+        15.46,
+        15.6,
+        15.88,
+        16.1,
+        16.26,
+        16.48,
+        16.68,
+        16.84
+      ],
+      "alignmentSimilarity": 0.7076923076923077
+    },
+    {
+      "id": "e02",
+      "chapter": 1,
+      "kind": "intro",
+      "title": "Vào phía sau quầy",
+      "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Mình bắt đầu nhé.",
+      "poses": [
+        "12-waving",
+        "01-normal",
+        "14-point-up"
+      ],
+      "actions": [
+        "Cú chào giữa phố đêm",
+        "Điện thoại tách phần lưng",
+        "Theo linh kiện vào xưởng",
+        "Cận bộ nhớ thành cảnh tiếp"
+      ],
+      "shots": [
+        {
+          "phrase": "Mình là Cú Đèn",
+          "action": "Cú chào giữa phố đêm",
+          "view": "host",
+          "id": "e02-0-0",
+          "start": 0.0,
+          "duration": 2.033333333333333,
+          "phaseStart": 0,
+          "phaseDuration": 2.033333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 528,
+          "durationFrames": 61
+        },
+        {
+          "phrase": "Đây là thông tin",
+          "action": "Điện thoại tách phần lưng",
+          "view": "explode",
+          "id": "e02-1-0",
+          "start": 2.033333333333333,
+          "duration": 2.4000000000000004,
+          "phaseStart": 2.033333333333333,
+          "phaseDuration": 2.4000000000000004,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 589,
+          "durationFrames": 72
+        },
+        {
+          "phrase": "chỗ nào chưa đúng",
+          "action": "Theo linh kiện vào xưởng",
+          "view": "factory",
+          "id": "e02-2-0",
+          "start": 4.433333333333334,
+          "duration": 3.033333333333333,
+          "phaseStart": 4.433333333333334,
+          "phaseDuration": 3.033333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 661,
+          "durationFrames": 91
+        },
+        {
+          "phrase": "Mình bắt đầu",
+          "action": "Cận bộ nhớ thành cảnh tiếp",
+          "view": "chip-close",
+          "id": "e02-3-0",
+          "start": 7.466666666666667,
+          "duration": 1.1999999999999993,
+          "phaseStart": 7.466666666666667,
+          "phaseDuration": 1.1999999999999993,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 752,
+          "durationFrames": 36
+        }
+      ],
+      "start": 17.6,
+      "duration": 8.666666666666666,
+      "durationFrames": 260,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Mình là Cú Đèn của Sự Thật",
+          "action": "Cú chào giữa phố đêm",
+          "wordIndex": 0
+        },
+        {
+          "time": 2.04,
+          "phrase": "Đây là thông tin được chúng tôi",
+          "action": "Điện thoại tách phần lưng",
+          "wordIndex": 9
+        },
+        {
+          "time": 2.04,
+          "phrase": "Đây là thông tin được chúng tôi",
+          "action": "Theo linh kiện vào xưởng",
+          "wordIndex": 9
+        },
+        {
+          "time": 7.46,
+          "phrase": "Mình bắt đầu nhé.",
+          "action": "Cận bộ nhớ thành cảnh tiếp",
+          "wordIndex": 35
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "12-waving"
+        },
+        {
+          "time": 2.033333333333333,
+          "pose": "01-normal"
+        },
+        {
+          "time": 4.433333333333334,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 7.466666666666667,
+          "pose": "14-point-up"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.22,
+        0.36,
+        0.54,
+        0.78,
+        0.9,
+        1.02,
+        1.22,
+        1.63,
+        2.04,
+        2.22,
+        2.36,
+        2.5,
+        2.68,
+        2.86,
+        3.04,
+        3.24,
+        3.56,
+        3.78,
+        3.88,
+        4.04,
+        4.44,
+        4.62,
+        4.78,
+        4.94,
+        5.12,
+        5.3,
+        5.54,
+        5.72,
+        5.94,
+        6.12,
+        6.28,
+        6.48,
+        6.68,
+        7.07,
+        7.46,
+        7.58,
+        7.74,
+        7.74
+      ],
+      "alignmentSimilarity": 0.8974358974358975
+    },
+    {
+      "id": "e03",
+      "chapter": 1,
+      "kind": "shop",
+      "title": "Tiền đến từ hai phía",
+      "text": "Anh Lương mua một chiếc máy, Samsung có tiền từ thiết bị hoàn chỉnh. Ti vi, đồ gia dụng cũng đi theo phía này. Nhưng một khách hàng khác chẳng cần chiếc điện thoại nào. Họ đặt mua linh kiện để làm thiết bị và hệ thống của chính họ. Cùng một hãng, hai phía khách hàng.",
+      "poses": [
+        "01-normal",
+        "05-questioning",
+        "11-point-right"
+      ],
+      "actions": [
+        "Thẻ chạm, máy sang tay người mua",
+        "Ba thiết bị chuyển tới các nhà",
+        "Đơn doanh nghiệp đẩy vào xưởng",
+        "Khay chip giao cho khách doanh nghiệp"
+      ],
+      "shots": [
+        {
+          "phrase": "Anh Lương",
+          "action": "Thẻ chạm, máy sang tay người mua",
+          "view": "purchase",
+          "id": "e03-0-0",
+          "start": 0.0,
+          "duration": 3.4,
+          "phaseStart": 0,
+          "phaseDuration": 3.4,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 788,
+          "durationFrames": 102
+        },
+        {
+          "phrase": "Ti vi",
+          "action": "Ba thiết bị chuyển tới các nhà",
+          "view": "devices",
+          "id": "e03-1-0",
+          "start": 3.4,
+          "duration": 2.566666666666667,
+          "phaseStart": 3.4,
+          "phaseDuration": 2.566666666666667,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 890,
+          "durationFrames": 77
+        },
+        {
+          "phrase": "Nhưng một khách hàng",
+          "action": "Đơn doanh nghiệp đẩy vào xưởng",
+          "view": "order-in",
+          "id": "e03-2-0",
+          "start": 5.966666666666667,
+          "duration": 2.5,
+          "phaseStart": 5.966666666666667,
+          "phaseDuration": 2.5,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 967,
+          "durationFrames": 75
+        },
+        {
+          "phrase": "Họ đặt mua linh kiện",
+          "action": "Khay chip giao cho khách doanh nghiệp",
+          "view": "deliver",
+          "id": "e03-3-0",
+          "start": 8.466666666666667,
+          "duration": 2.533333333333333,
+          "phaseStart": 8.466666666666667,
+          "phaseDuration": 5.066666666666666,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 1042,
+          "durationFrames": 76
+        },
+        {
+          "phrase": "Họ đặt mua linh kiện",
+          "action": "Khay chip giao cho khách doanh nghiệp",
+          "view": "deliver",
+          "id": "e03-3-1",
+          "start": 11.0,
+          "duration": 2.533333333333333,
+          "phaseStart": 8.466666666666667,
+          "phaseDuration": 5.066666666666666,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 1118,
+          "durationFrames": 76
+        }
+      ],
+      "start": 26.266666666666666,
+      "duration": 13.533333333333333,
+      "durationFrames": 406,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Anh Lương mua một chiếc máy, Samsung",
+          "action": "Thẻ chạm, máy sang tay người mua",
+          "wordIndex": 0
+        },
+        {
+          "time": 3.4066666666666667,
+          "phrase": "Ti vi, đồ gia dụng cũng đi",
+          "action": "Ba thiết bị chuyển tới các nhà",
+          "wordIndex": 14
+        },
+        {
+          "time": 8.48,
+          "phrase": "Họ đặt mua linh kiện để làm",
+          "action": "Đơn doanh nghiệp đẩy vào xưởng",
+          "wordIndex": 35
+        },
+        {
+          "time": 11.16,
+          "phrase": "Cùng một hãng, hai phía khách hàng.",
+          "action": "Khay chip giao cho khách doanh nghiệp",
+          "wordIndex": 50
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "01-normal"
+        },
+        {
+          "time": 3.4,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 5.966666666666667,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 8.466666666666667,
+          "pose": "11-point-right"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.18,
+        0.4,
+        0.64,
+        0.74,
+        0.92,
+        1.41,
+        1.9,
+        2.0,
+        2.24,
+        2.46,
+        2.62,
+        2.78,
+        3.0,
+        3.4066666666666667,
+        3.813333333333333,
+        4.22,
+        4.35,
+        4.48,
+        4.72,
+        4.82,
+        4.98,
+        5.14,
+        5.28,
+        5.98,
+        6.16,
+        6.28,
+        6.42,
+        6.58,
+        6.78,
+        7.08,
+        7.26,
+        7.46,
+        7.58,
+        7.76,
+        8.48,
+        8.62,
+        8.76,
+        8.93,
+        9.1,
+        9.34,
+        9.52,
+        9.68,
+        9.9,
+        10.1,
+        10.3,
+        10.42,
+        10.66,
+        10.78,
+        10.94,
+        11.16,
+        11.58,
+        11.78,
+        12.1,
+        12.38,
+        12.6,
+        12.76
+      ],
+      "alignmentSimilarity": 0.8947368421052632
+    },
+    {
+      "id": "e04",
+      "chapter": 1,
+      "kind": "ds",
+      "title": "Khoản lãi ở phía nào?",
+      "text": "Và quý này, phía sau kéo rất mạnh. Trang sáu tài liệu kết quả quý một của Samsung ghi mảng bán dẫn lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. So với năm mươi bảy phẩy hai của toàn công ty, nó chiếm gần hết bức tranh. Muốn tìm động cơ, mình phải nhìn vào linh kiện.",
+      "poses": [
+        "14-point-up",
+        "16-confident",
+        "11-point-right"
+      ],
+      "actions": [
+        "Bán dẫn chiếm phần lớn lợi nhuận hoạt động",
+        "Trang nguồn trượt vào, đóng khung53,7",
+        "Phần bán dẫn lấp phần lớn thanh lợi nhuận",
+        "Camera theo khay bộ nhớ"
+      ],
+      "shots": [
+        {
+          "phrase": "Và quý này",
+          "action": "Bán dẫn chiếm phần lớn lợi nhuận hoạt động",
+          "view": "engine",
+          "id": "e04-0-0",
+          "start": 0.0,
+          "duration": 2.1,
+          "phaseStart": 0,
+          "phaseDuration": 2.1,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 1194,
+          "durationFrames": 63
+        },
+        {
+          "phrase": "Trang sáu",
+          "action": "Trang nguồn trượt vào, đóng khung53,7",
+          "view": "evidence-ds",
+          "id": "e04-1-0",
+          "start": 2.1,
+          "duration": 3.066666666666667,
+          "phaseStart": 2.1,
+          "phaseDuration": 6.133333333333333,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 1257,
+          "durationFrames": 92
+        },
+        {
+          "phrase": "Trang sáu",
+          "action": "Trang nguồn trượt vào, đóng khung53,7",
+          "view": "evidence-ds",
+          "id": "e04-1-1",
+          "start": 5.166666666666667,
+          "duration": 3.0666666666666655,
+          "phaseStart": 2.1,
+          "phaseDuration": 6.133333333333333,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 1349,
+          "durationFrames": 92
+        },
+        {
+          "phrase": "So với",
+          "action": "Phần bán dẫn lấp phần lớn thanh lợi nhuận",
+          "view": "share",
+          "id": "e04-2-0",
+          "start": 8.233333333333333,
+          "duration": 3.833333333333334,
+          "phaseStart": 8.233333333333333,
+          "phaseDuration": 3.833333333333334,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 1441,
+          "durationFrames": 115
+        },
+        {
+          "phrase": "Muốn tìm động cơ",
+          "action": "Camera theo khay bộ nhớ",
+          "view": "chip-close",
+          "id": "e04-3-0",
+          "start": 12.066666666666666,
+          "duration": 2.5666666666666664,
+          "phaseStart": 12.066666666666666,
+          "phaseDuration": 2.5666666666666664,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 1556,
+          "durationFrames": 77
+        }
+      ],
+      "start": 39.8,
+      "duration": 14.633333333333333,
+      "durationFrames": 439,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Và quý này, phía sau kéo rất",
+          "action": "Bán dẫn chiếm phần lớn lợi nhuận hoạt động",
+          "wordIndex": 0
+        },
+        {
+          "time": 2.1066666666666665,
+          "phrase": "Trang sáu tài liệu kết quả quý",
+          "action": "Trang nguồn trượt vào, đóng khung53,7",
+          "wordIndex": 8
+        },
+        {
+          "time": 8.24,
+          "phrase": "So với năm mươi bảy phẩy hai",
+          "action": "Phần bán dẫn lấp phần lớn thanh lợi nhuận",
+          "wordIndex": 33
+        },
+        {
+          "time": 12.06,
+          "phrase": "Muốn tìm động cơ, mình phải nhìn",
+          "action": "Camera theo khay bộ nhớ",
+          "wordIndex": 50
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 2.1,
+          "pose": "16-confident"
+        },
+        {
+          "time": 8.233333333333333,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 12.066666666666666,
+          "pose": "11-point-right"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.18,
+        0.4,
+        0.92,
+        1.12,
+        1.32,
+        1.58,
+        1.7,
+        2.1066666666666665,
+        2.513333333333333,
+        2.92,
+        3.08,
+        3.26,
+        3.42,
+        3.64,
+        3.84,
+        4.04,
+        4.26,
+        4.62,
+        5.22,
+        5.44,
+        5.64,
+        5.82,
+        6.0,
+        6.12,
+        6.3,
+        6.48,
+        6.66,
+        6.84,
+        7.02,
+        7.2,
+        7.38,
+        7.8100000000000005,
+        8.24,
+        8.64,
+        8.813333333333334,
+        8.986666666666666,
+        9.16,
+        9.333333333333334,
+        9.506666666666666,
+        9.68,
+        9.76,
+        9.96,
+        10.08,
+        10.7,
+        10.78,
+        11.04,
+        11.22,
+        11.32,
+        11.48,
+        12.06,
+        12.22,
+        12.5,
+        12.62,
+        13.24,
+        13.34,
+        13.5,
+        13.76,
+        13.86,
+        14.0
+      ],
+      "alignmentSimilarity": 0.7304347826086957
+    },
+    {
+      "id": "e05",
+      "chapter": 2,
+      "kind": "mx",
+      "title": "Điện thoại chưa phải câu trả lời",
+      "text": "Trong khi đó, điện thoại và mạng viễn thông gộp lại lãi hoạt động hai phẩy tám nghìn tỷ won, ở trang mười cùng tài liệu. Quầy điện thoại vẫn làm ra tiền. Nhưng nếu chỉ đếm máy bán được, mình sẽ tìm sai chỗ tạo cú nhảy. Samsung cho biết bộ nhớ đạt kết quả kỷ lục trong quý này.",
+      "poses": [
+        "05-questioning",
+        "14-point-up",
+        "06-idea"
+      ],
+      "actions": [
+        "Trang10, đóng khung2,8",
+        "Người bán nhận thanh toán",
+        "Điện thoại nhường trung tâm cho khay chip",
+        "Khay bộ nhớ vào hệ thống"
+      ],
+      "shots": [
+        {
+          "phrase": "Trong khi đó",
+          "action": "Trang10, đóng khung2,8",
+          "view": "evidence-mx",
+          "id": "e05-0-0",
+          "start": 0.0,
+          "duration": 3.0,
+          "phaseStart": 0,
+          "phaseDuration": 5.966666666666667,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 1633,
+          "durationFrames": 90
+        },
+        {
+          "phrase": "Trong khi đó",
+          "action": "Trang10, đóng khung2,8",
+          "view": "evidence-mx",
+          "id": "e05-0-1",
+          "start": 3.0,
+          "duration": 2.966666666666667,
+          "phaseStart": 0,
+          "phaseDuration": 5.966666666666667,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 1723,
+          "durationFrames": 89
+        },
+        {
+          "phrase": "Quầy điện thoại",
+          "action": "Người bán nhận thanh toán",
+          "view": "purchase",
+          "id": "e05-1-0",
+          "start": 5.966666666666667,
+          "duration": 1.7000000000000002,
+          "phaseStart": 5.966666666666667,
+          "phaseDuration": 1.7000000000000002,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 1812,
+          "durationFrames": 51
+        },
+        {
+          "phrase": "Nhưng nếu",
+          "action": "Điện thoại nhường trung tâm cho khay chip",
+          "view": "portal",
+          "id": "e05-2-0",
+          "start": 7.666666666666667,
+          "duration": 3.6000000000000005,
+          "phaseStart": 7.666666666666667,
+          "phaseDuration": 3.6000000000000005,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 1863,
+          "durationFrames": 108
+        },
+        {
+          "phrase": "Samsung cho biết",
+          "action": "Khay bộ nhớ vào hệ thống",
+          "view": "rack",
+          "id": "e05-3-0",
+          "start": 11.266666666666667,
+          "duration": 3.433333333333332,
+          "phaseStart": 11.266666666666667,
+          "phaseDuration": 3.433333333333332,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 1971,
+          "durationFrames": 103
+        }
+      ],
+      "start": 54.43333333333333,
+      "duration": 14.7,
+      "durationFrames": 441,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Trong khi đó, điện thoại và mạng",
+          "action": "Trang10, đóng khung2,8",
+          "wordIndex": 0
+        },
+        {
+          "time": 5.98,
+          "phrase": "Quầy điện thoại vẫn làm ra tiền.",
+          "action": "Người bán nhận thanh toán",
+          "wordIndex": 26
+        },
+        {
+          "time": 7.68,
+          "phrase": "Nhưng nếu chỉ đếm máy bán được,",
+          "action": "Điện thoại nhường trung tâm cho khay chip",
+          "wordIndex": 33
+        },
+        {
+          "time": 11.26,
+          "phrase": "Samsung cho biết bộ nhớ đạt kết",
+          "action": "Khay bộ nhớ vào hệ thống",
+          "wordIndex": 48
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 5.966666666666667,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 7.666666666666667,
+          "pose": "06-idea"
+        },
+        {
+          "time": 11.266666666666667,
+          "pose": "06-idea"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.16,
+        0.3,
+        0.82,
+        0.96,
+        1.2,
+        1.34,
+        1.56,
+        1.72,
+        1.94,
+        2.32,
+        2.42,
+        2.66,
+        2.82,
+        3.032,
+        3.2439999999999998,
+        3.456,
+        3.668,
+        3.88,
+        4.07,
+        4.26,
+        4.64,
+        4.83,
+        5.02,
+        5.2,
+        5.4,
+        5.98,
+        6.06,
+        6.24,
+        6.46,
+        6.6,
+        6.8,
+        6.94,
+        7.68,
+        7.88,
+        8.04,
+        8.18,
+        8.32,
+        8.46,
+        8.66,
+        9.2,
+        9.32,
+        9.48,
+        9.76,
+        9.92,
+        10.2,
+        10.45,
+        10.7,
+        11.26,
+        11.6,
+        11.84,
+        12.02,
+        12.38,
+        12.6,
+        12.78,
+        12.96,
+        13.22,
+        13.42,
+        13.6,
+        13.8,
+        13.98
+      ],
+      "alignmentSimilarity": 0.8264462809917356
+    },
+    {
+      "id": "e06",
+      "chapter": 2,
+      "kind": "ai",
+      "title": "AI kéo nhu cầu bộ nhớ",
+      "text": "Samsung nêu nhu cầu AI là một động lực. Phòng máy cần bộ xử lý mạnh, nhưng bộ xử lý không làm việc một mình. Dữ liệu phải được đưa đến liên tục. Thử nhìn người thợ này: máy đã sẵn sàng mà nguyên liệu cứ đến nhỏ giọt. Đứng chờ là phí cả cỗ máy. Với hệ thống AI, bộ nhớ và đường truyền dữ liệu cũng quan trọng như vậy.",
+      "poses": [
+        "06-idea",
+        "05-questioning",
+        "14-point-up"
+      ],
+      "actions": [
+        "Cắt hành động phòng máy thật",
+        "Kỹ thuật viên gắn khay vào máy chủ",
+        "Dữ liệu đi vào bộ xử lý",
+        "Bộ xử lý dừng do hàng chờ hẹp"
+      ],
+      "shots": [
+        {
+          "phrase": "Samsung nêu",
+          "action": "Cắt hành động phòng máy thật",
+          "view": "media-room",
+          "id": "e06-0-0",
+          "start": 0.0,
+          "duration": 2.5,
+          "phaseStart": 0,
+          "phaseDuration": 2.5,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2074,
+          "durationFrames": 75
+        },
+        {
+          "phrase": "Phòng máy cần",
+          "action": "Kỹ thuật viên gắn khay vào máy chủ",
+          "view": "rack",
+          "id": "e06-1-0",
+          "start": 2.5,
+          "duration": 3.533333333333333,
+          "phaseStart": 2.5,
+          "phaseDuration": 3.533333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2149,
+          "durationFrames": 106
+        },
+        {
+          "phrase": "Dữ liệu phải",
+          "action": "Dữ liệu đi vào bộ xử lý",
+          "view": "feed",
+          "id": "e06-2-0",
+          "start": 6.033333333333333,
+          "duration": 1.9000000000000004,
+          "phaseStart": 6.033333333333333,
+          "phaseDuration": 1.9000000000000004,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2255,
+          "durationFrames": 57
+        },
+        {
+          "phrase": "Thử nhìn",
+          "action": "Bộ xử lý dừng do hàng chờ hẹp",
+          "view": "bottleneck",
+          "id": "e06-3-0",
+          "start": 7.933333333333334,
+          "duration": 3.4333333333333336,
+          "phaseStart": 7.933333333333334,
+          "phaseDuration": 3.4333333333333336,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2312,
+          "durationFrames": 103
+        },
+        {
+          "phrase": "Đứng chờ",
+          "action": "Công việc mắc ở cổ chai",
+          "view": "bottleneck",
+          "id": "e06-4-0",
+          "start": 11.366666666666667,
+          "duration": 2.9000000000000004,
+          "phaseStart": 11.366666666666667,
+          "phaseDuration": 5.833333333333332,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 2415,
+          "durationFrames": 87
+        },
+        {
+          "phrase": "Đứng chờ",
+          "action": "Công việc mắc ở cổ chai",
+          "view": "bottleneck",
+          "id": "e06-4-1",
+          "start": 14.266666666666667,
+          "duration": 2.933333333333332,
+          "phaseStart": 11.366666666666667,
+          "phaseDuration": 5.833333333333332,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 2502,
+          "durationFrames": 88
+        }
+      ],
+      "start": 69.13333333333333,
+      "duration": 17.2,
+      "durationFrames": 516,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Samsung nêu nhu cầu AI là một",
+          "action": "Cắt hành động phòng máy thật",
+          "wordIndex": 0
+        },
+        {
+          "time": 6.02,
+          "phrase": "Dữ liệu phải được đưa đến liên",
+          "action": "Kỹ thuật viên gắn khay vào máy chủ",
+          "wordIndex": 25
+        },
+        {
+          "time": 7.92,
+          "phrase": "Thử nhìn người thợ này: máy đã",
+          "action": "Dữ liệu đi vào bộ xử lý",
+          "wordIndex": 33
+        },
+        {
+          "time": 13.22,
+          "phrase": "Với hệ thống AI, bộ nhớ và",
+          "action": "Bộ xử lý dừng do hàng chờ hẹp",
+          "wordIndex": 56
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "06-idea"
+        },
+        {
+          "time": 2.5,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 6.033333333333333,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 7.933333333333334,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 11.366666666666667,
+          "pose": "14-point-up"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.36,
+        0.7,
+        0.88,
+        1.02,
+        1.34,
+        1.6,
+        1.7,
+        1.84,
+        2.5,
+        2.62,
+        2.82,
+        2.96,
+        3.12,
+        3.28,
+        3.42,
+        3.62,
+        3.92,
+        4.12,
+        4.26,
+        4.46,
+        4.66,
+        4.84,
+        5.0,
+        5.16,
+        6.02,
+        6.14,
+        6.36,
+        6.52,
+        6.64,
+        6.88,
+        7.04,
+        7.24,
+        7.92,
+        8.059999999999999,
+        8.2,
+        8.28,
+        8.46,
+        9.04,
+        9.18,
+        9.32,
+        9.56,
+        9.8,
+        9.94,
+        10.1,
+        10.3,
+        10.44,
+        10.6,
+        10.78,
+        11.36,
+        11.46,
+        11.74,
+        11.88,
+        12.08,
+        12.26,
+        12.44,
+        13.22,
+        13.36,
+        13.44,
+        13.56,
+        14.38,
+        14.5,
+        14.8,
+        15.1,
+        15.309999999999999,
+        15.52,
+        15.66,
+        15.86,
+        16.04,
+        16.22,
+        16.44,
+        16.52
+      ],
+      "alignmentSimilarity": 0.9166666666666666
+    },
+    {
+      "id": "e07",
+      "chapter": 2,
+      "kind": "hbm",
+      "title": "Bộ nhớ theo kịp cỗ máy",
+      "text": "Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều dữ liệu thật nhanh. HBM xếp chồng các lớp bộ nhớ và nối chúng với nhau. Dữ liệu đến kịp, bộ xử lý bớt phải chờ. Samsung bán bộ nhớ cho nhu cầu ấy, cùng những loại dùng trong máy chủ và thiết bị khác. Không phải toàn bộ khoản lãi bán dẫn đều đến từ riêng HBM.",
+      "poses": [
+        "14-point-up",
+        "06-idea",
+        "16-confident"
+      ],
+      "actions": [
+        "Đổi góc cận đường cấp dữ liệu",
+        "Các lớp ghép và nối xuyên tầng",
+        "Mở bốn đường, tác vụ hoàn thành",
+        "Khay bộ nhớ đi tới nhiều khách"
+      ],
+      "shots": [
+        {
+          "phrase": "Vì thế",
+          "action": "Đổi góc cận đường cấp dữ liệu",
+          "view": "feed",
+          "id": "e07-0-0",
+          "start": 0.0,
+          "duration": 3.6333333333333333,
+          "phaseStart": 0,
+          "phaseDuration": 3.6333333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2590,
+          "durationFrames": 109
+        },
+        {
+          "phrase": "HBM xếp chồng",
+          "action": "Các lớp ghép và nối xuyên tầng",
+          "view": "stack",
+          "id": "e07-1-0",
+          "start": 3.6333333333333333,
+          "duration": 3.1333333333333333,
+          "phaseStart": 3.6333333333333333,
+          "phaseDuration": 3.1333333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2699,
+          "durationFrames": 94
+        },
+        {
+          "phrase": "Dữ liệu đến kịp",
+          "action": "Mở bốn đường, tác vụ hoàn thành",
+          "view": "bandwidth",
+          "id": "e07-2-0",
+          "start": 6.766666666666667,
+          "duration": 2.500000000000001,
+          "phaseStart": 6.766666666666667,
+          "phaseDuration": 2.500000000000001,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 2793,
+          "durationFrames": 75
+        },
+        {
+          "phrase": "Samsung bán",
+          "action": "Khay bộ nhớ đi tới nhiều khách",
+          "view": "deliver",
+          "id": "e07-3-0",
+          "start": 9.266666666666667,
+          "duration": 2.2333333333333325,
+          "phaseStart": 9.266666666666667,
+          "phaseDuration": 4.466666666666665,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 2868,
+          "durationFrames": 67
+        },
+        {
+          "phrase": "Samsung bán",
+          "action": "Khay bộ nhớ đi tới nhiều khách",
+          "view": "deliver",
+          "id": "e07-3-1",
+          "start": 11.5,
+          "duration": 2.2333333333333325,
+          "phaseStart": 9.266666666666667,
+          "phaseDuration": 4.466666666666665,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 2935,
+          "durationFrames": 67
+        },
+        {
+          "phrase": "Không phải toàn bộ",
+          "action": "Trở lại các loại linh kiện trong xưởng",
+          "view": "chip-close",
+          "id": "e07-4-0",
+          "start": 13.733333333333333,
+          "duration": 3.533333333333333,
+          "phaseStart": 13.733333333333333,
+          "phaseDuration": 3.533333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3002,
+          "durationFrames": 106
+        }
+      ],
+      "start": 86.33333333333333,
+      "duration": 17.266666666666666,
+      "durationFrames": 518,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Vì thế, khách hàng cần loại bộ",
+          "action": "Đổi góc cận đường cấp dữ liệu",
+          "wordIndex": 0
+        },
+        {
+          "time": 3.62,
+          "phrase": "HBM xếp chồng các lớp bộ nhớ",
+          "action": "Các lớp ghép và nối xuyên tầng",
+          "wordIndex": 15
+        },
+        {
+          "time": 9.26,
+          "phrase": "Samsung bán bộ nhớ cho nhu cầu",
+          "action": "Mở bốn đường, tác vụ hoàn thành",
+          "wordIndex": 37
+        },
+        {
+          "time": 13.72,
+          "phrase": "Không phải toàn bộ khoản lãi bán",
+          "action": "Khay bộ nhớ đi tới nhiều khách",
+          "wordIndex": 56
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 3.6333333333333333,
+          "pose": "06-idea"
+        },
+        {
+          "time": 6.766666666666667,
+          "pose": "16-confident"
+        },
+        {
+          "time": 9.266666666666667,
+          "pose": "16-confident"
+        },
+        {
+          "time": 13.733333333333333,
+          "pose": "16-confident"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.16,
+        0.74,
+        0.86,
+        1.04,
+        1.22,
+        1.46,
+        1.62,
+        1.88,
+        2.04,
+        2.2,
+        2.36,
+        2.56,
+        2.76,
+        2.9,
+        3.62,
+        3.98,
+        4.42,
+        4.62,
+        4.78,
+        4.92,
+        5.06,
+        5.36,
+        5.62,
+        5.76,
+        5.94,
+        6.06,
+        6.78,
+        6.9,
+        7.1,
+        7.24,
+        7.78,
+        7.9,
+        8.08,
+        8.26,
+        8.5,
+        8.62,
+        9.26,
+        9.48,
+        9.78,
+        9.94,
+        10.22,
+        10.370000000000001,
+        10.52,
+        10.7,
+        11.16,
+        11.28,
+        11.42,
+        11.64,
+        11.84,
+        12.0,
+        12.22,
+        12.44,
+        12.74,
+        12.86,
+        13.04,
+        13.72,
+        13.86,
+        14.04,
+        14.3,
+        14.46,
+        14.64,
+        14.84,
+        15.0,
+        15.58,
+        15.7,
+        15.9,
+        16.08,
+        16.34
+      ],
+      "alignmentSimilarity": 0.9565217391304348
+    },
+    {
+      "id": "e08",
+      "chapter": 2,
+      "kind": "orders",
+      "title": "Đơn tăng, hàng chưa kịp",
+      "text": "Nhưng nhu cầu tăng không có nghĩa ngày mai đã có đủ hàng. Ba khay phù hợp, bốn người muốn mua. Ba khay giao hết, người thứ tư vẫn chờ. Khi khách cần mà hàng chưa tăng kịp, người bán có vị thế tốt hơn về giá. Samsung cũng nêu giá bán thuận lợi trong kết quả quý này.",
+      "poses": [
+        "05-questioning",
+        "04-surprised",
+        "14-point-up"
+      ],
+      "actions": [
+        "Đơn dồn tới xưởng",
+        "Ba chip đối diện bốn đơn",
+        "Ba lần chuyển tới đúng bàn tay",
+        "Kho hết, khách cuối giữ đơn chờ"
+      ],
+      "shots": [
+        {
+          "phrase": "Nhưng nhu cầu",
+          "action": "Đơn dồn tới xưởng",
+          "view": "order-in",
+          "id": "e08-0-0",
+          "start": 0.0,
+          "duration": 2.4,
+          "phaseStart": 0,
+          "phaseDuration": 2.4,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3108,
+          "durationFrames": 72
+        },
+        {
+          "phrase": "Ba khay phù hợp",
+          "action": "Ba chip đối diện bốn đơn",
+          "view": "shortage",
+          "id": "e08-1-0",
+          "start": 2.4,
+          "duration": 1.9333333333333331,
+          "phaseStart": 2.4,
+          "phaseDuration": 1.9333333333333331,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3180,
+          "durationFrames": 58
+        },
+        {
+          "phrase": "Ba khay giao hết",
+          "action": "Ba lần chuyển tới đúng bàn tay",
+          "view": "three-deliveries",
+          "id": "e08-2-0",
+          "start": 4.333333333333333,
+          "duration": 1.2666666666666666,
+          "phaseStart": 4.333333333333333,
+          "phaseDuration": 1.2666666666666666,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3238,
+          "durationFrames": 38
+        },
+        {
+          "phrase": "người thứ tư",
+          "action": "Kho hết, khách cuối giữ đơn chờ",
+          "view": "waiting",
+          "id": "e08-3-0",
+          "start": 5.6,
+          "duration": 1.3000000000000007,
+          "phaseStart": 5.6,
+          "phaseDuration": 1.3000000000000007,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3276,
+          "durationFrames": 39
+        },
+        {
+          "phrase": "Khi khách cần",
+          "action": "Giá nhích lên bên lô có thể giao",
+          "view": "price-power",
+          "id": "e08-4-0",
+          "start": 6.9,
+          "duration": 3.633333333333333,
+          "phaseStart": 6.9,
+          "phaseDuration": 7.266666666666666,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 3315,
+          "durationFrames": 109
+        },
+        {
+          "phrase": "Khi khách cần",
+          "action": "Giá nhích lên bên lô có thể giao",
+          "view": "price-power",
+          "id": "e08-4-1",
+          "start": 10.533333333333333,
+          "duration": 3.633333333333333,
+          "phaseStart": 6.9,
+          "phaseDuration": 7.266666666666666,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 3424,
+          "durationFrames": 109
+        }
+      ],
+      "start": 103.6,
+      "duration": 14.166666666666666,
+      "durationFrames": 425,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Nhưng nhu cầu tăng không có nghĩa",
+          "action": "Đơn dồn tới xưởng",
+          "wordIndex": 0
+        },
+        {
+          "time": 2.3866666666666667,
+          "phrase": "Ba khay phù hợp, bốn người muốn",
+          "action": "Ba chip đối diện bốn đơn",
+          "wordIndex": 13
+        },
+        {
+          "time": 6.9,
+          "phrase": "Khi khách cần mà hàng chưa tăng",
+          "action": "Ba lần chuyển tới đúng bàn tay",
+          "wordIndex": 30
+        },
+        {
+          "time": 10.86,
+          "phrase": "Samsung cũng nêu giá bán thuận lợi",
+          "action": "Kho hết, khách cuối giữ đơn chờ",
+          "wordIndex": 47
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 2.4,
+          "pose": "04-surprised"
+        },
+        {
+          "time": 4.333333333333333,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 5.6,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 6.9,
+          "pose": "14-point-up"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.2,
+        0.36,
+        0.52,
+        0.74,
+        0.92,
+        1.04,
+        1.26,
+        1.36,
+        1.58,
+        1.76,
+        1.88,
+        2.08,
+        2.3866666666666667,
+        2.6933333333333334,
+        3.0,
+        3.16,
+        3.4000000000000004,
+        3.64,
+        3.84,
+        3.98,
+        4.32,
+        4.66,
+        5.0,
+        5.16,
+        5.6,
+        5.72,
+        5.84,
+        6.02,
+        6.46,
+        6.9,
+        7.12,
+        7.34,
+        7.6,
+        7.8,
+        7.94,
+        8.14,
+        8.34,
+        8.86,
+        8.94,
+        9.22,
+        9.38,
+        9.5,
+        9.66,
+        9.86,
+        10.04,
+        10.18,
+        10.86,
+        11.1,
+        11.46,
+        11.72,
+        11.92,
+        12.14,
+        12.3,
+        12.6,
+        12.76,
+        12.96,
+        13.16,
+        13.36
+      ],
+      "alignmentSimilarity": 0.8983050847457628
+    },
+    {
+      "id": "e09",
+      "chapter": 3,
+      "kind": "margin",
+      "title": "Giá nhích, lãi bật",
+      "text": "Giá nhích lên thì lãi nhích tương ứng thôi à? Chưa chắc, bạn xem phép tính giả định này. Cùng một lô hàng, bán được một trăm, chi phí tám mươi, còn hai mươi. Giờ vẫn lô ấy, bán được một trăm hai mươi, chi phí giữ tám mươi. Phần còn lại thành bốn mươi. Doanh thu tăng hai mươi phần trăm, phần lãi tăng gấp đôi.",
+      "poses": [
+        "05-questioning",
+        "14-point-up",
+        "04-surprised"
+      ],
+      "actions": [
+        "Người mua hỏi, khay hàng giữ nguyên",
+        "Một trăm tách thành80chi phí và20lãi",
+        "Thêm20tiền vào cùng lượng hàng",
+        "20biến thành40 bằng phần tăng thêm"
+      ],
+      "shots": [
+        {
+          "phrase": "Giá nhích",
+          "action": "Người mua hỏi, khay hàng giữ nguyên",
+          "view": "margin-question",
+          "id": "e09-0-0",
+          "start": 0.0,
+          "duration": 2.1,
+          "phaseStart": 0,
+          "phaseDuration": 4.2,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 3533,
+          "durationFrames": 63
+        },
+        {
+          "phrase": "Giá nhích",
+          "action": "Người mua hỏi, khay hàng giữ nguyên",
+          "view": "margin-question",
+          "id": "e09-0-1",
+          "start": 2.1,
+          "duration": 2.1,
+          "phaseStart": 0,
+          "phaseDuration": 4.2,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 3596,
+          "durationFrames": 63
+        },
+        {
+          "phrase": "Cùng một lô",
+          "action": "Một trăm tách thành80chi phí và20lãi",
+          "view": "margin-base",
+          "id": "e09-1-0",
+          "start": 4.2,
+          "duration": 3.7666666666666666,
+          "phaseStart": 4.2,
+          "phaseDuration": 3.7666666666666666,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3659,
+          "durationFrames": 113
+        },
+        {
+          "phrase": "Giờ vẫn lô ấy",
+          "action": "Thêm20tiền vào cùng lượng hàng",
+          "view": "margin-raise",
+          "id": "e09-2-0",
+          "start": 7.966666666666667,
+          "duration": 3.4000000000000004,
+          "phaseStart": 7.966666666666667,
+          "phaseDuration": 3.4000000000000004,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 3772,
+          "durationFrames": 102
+        },
+        {
+          "phrase": "Phần còn lại",
+          "action": "20biến thành40 bằng phần tăng thêm",
+          "view": "margin-result",
+          "id": "e09-3-0",
+          "start": 11.366666666666667,
+          "duration": 2.133333333333333,
+          "phaseStart": 11.366666666666667,
+          "phaseDuration": 4.266666666666666,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 3874,
+          "durationFrames": 64
+        },
+        {
+          "phrase": "Phần còn lại",
+          "action": "20biến thành40 bằng phần tăng thêm",
+          "view": "margin-result",
+          "id": "e09-3-1",
+          "start": 13.5,
+          "duration": 2.133333333333333,
+          "phaseStart": 11.366666666666667,
+          "phaseDuration": 4.266666666666666,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 3938,
+          "durationFrames": 64
+        }
+      ],
+      "start": 117.76666666666667,
+      "duration": 15.633333333333333,
+      "durationFrames": 469,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Giá nhích lên thì lãi nhích tương",
+          "action": "Người mua hỏi, khay hàng giữ nguyên",
+          "wordIndex": 0
+        },
+        {
+          "time": 4.2,
+          "phrase": "Cùng một lô hàng, bán được một",
+          "action": "Một trăm tách thành80chi phí và20lãi",
+          "wordIndex": 19
+        },
+        {
+          "time": 7.96,
+          "phrase": "Giờ vẫn lô ấy, bán được một",
+          "action": "Thêm20tiền vào cùng lượng hàng",
+          "wordIndex": 34
+        },
+        {
+          "time": 12.72,
+          "phrase": "Doanh thu tăng hai mươi phần trăm,",
+          "action": "20biến thành40 bằng phần tăng thêm",
+          "wordIndex": 55
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 4.2,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 7.966666666666667,
+          "pose": "04-surprised"
+        },
+        {
+          "time": 11.366666666666667,
+          "pose": "04-surprised"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.26,
+        0.42,
+        0.6,
+        0.84,
+        0.98,
+        1.2,
+        1.32,
+        1.46,
+        1.64,
+        2.2,
+        2.3,
+        2.54,
+        2.84,
+        3.04,
+        3.24,
+        3.46,
+        3.64,
+        3.8,
+        4.2,
+        4.46,
+        4.64,
+        4.76,
+        4.96,
+        5.32,
+        5.58,
+        5.84,
+        6.1,
+        6.18,
+        6.346666666666667,
+        6.513333333333333,
+        6.68,
+        7.1066666666666665,
+        7.533333333333333,
+        7.96,
+        8.2,
+        8.32,
+        8.52,
+        8.94,
+        9.08,
+        9.288,
+        9.496,
+        9.703999999999999,
+        9.911999999999999,
+        10.12,
+        10.24,
+        10.48,
+        10.773333333333333,
+        11.066666666666666,
+        11.36,
+        11.54,
+        11.66,
+        11.86,
+        12.146666666666667,
+        12.433333333333334,
+        12.72,
+        12.88,
+        13.0,
+        13.164,
+        13.328,
+        13.492,
+        13.656,
+        13.82,
+        14.26,
+        14.52,
+        14.68,
+        14.84
+      ],
+      "alignmentSimilarity": 0.7419354838709677
+    },
+    {
+      "id": "e10",
+      "chapter": 3,
+      "kind": "cost",
+      "title": "Phần lãi không tự tăng mãi",
+      "text": "Chị Tằn kéo hóa đơn lại: còn tiền điện, vật liệu và sản xuất thì sao? Đúng, nếu chi phí cũng tăng, phần lãi sẽ co lại. Samsung còn phải chọn bán loại sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao hơn có thể cải thiện kết quả, nhưng làm sản phẩm khó hơn cũng tốn kém hơn. ",
+      "poses": [
+        "05-questioning",
+        "07-worried",
+        "14-point-up"
+      ],
+      "actions": [
+        "Hóa đơn trượt vào, nhân vật đỡ lấy",
+        "Chi phí lấy bớt tiền từ ngăn lãi",
+        "Chuyển một vị trí sang bộ nhớ xếp tầng",
+        "Khay giá trị cao giao tới khách"
+      ],
+      "shots": [
+        {
+          "phrase": "Chị Tằn",
+          "action": "Hóa đơn trượt vào, nhân vật đỡ lấy",
+          "view": "bill",
+          "id": "e10-0-0",
+          "start": 0.0,
+          "duration": 3.566666666666667,
+          "phaseStart": 0,
+          "phaseDuration": 3.566666666666667,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4002,
+          "durationFrames": 107
+        },
+        {
+          "phrase": "Đúng, nếu",
+          "action": "Chi phí lấy bớt tiền từ ngăn lãi",
+          "view": "cost-rise",
+          "id": "e10-1-0",
+          "start": 3.566666666666667,
+          "duration": 3.1,
+          "phaseStart": 3.566666666666667,
+          "phaseDuration": 3.1,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4109,
+          "durationFrames": 93
+        },
+        {
+          "phrase": "Samsung còn phải",
+          "action": "Chuyển một vị trí sang bộ nhớ xếp tầng",
+          "view": "mix",
+          "id": "e10-2-0",
+          "start": 6.666666666666667,
+          "duration": 2.3,
+          "phaseStart": 6.666666666666667,
+          "phaseDuration": 2.3,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4202,
+          "durationFrames": 69
+        },
+        {
+          "phrase": "Bán được nhiều",
+          "action": "Khay giá trị cao giao tới khách",
+          "view": "deliver",
+          "id": "e10-3-0",
+          "start": 8.966666666666667,
+          "duration": 3.166666666666666,
+          "phaseStart": 8.966666666666667,
+          "phaseDuration": 6.333333333333334,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 4271,
+          "durationFrames": 95
+        },
+        {
+          "phrase": "Bán được nhiều",
+          "action": "Khay giá trị cao giao tới khách",
+          "view": "deliver",
+          "id": "e10-3-1",
+          "start": 12.133333333333333,
+          "duration": 3.166666666666668,
+          "phaseStart": 8.966666666666667,
+          "phaseDuration": 6.333333333333334,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 4366,
+          "durationFrames": 95
+        }
+      ],
+      "start": 133.4,
+      "duration": 15.3,
+      "durationFrames": 459,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Chị Tằn kéo hóa đơn lại: còn",
+          "action": "Hóa đơn trượt vào, nhân vật đỡ lấy",
+          "wordIndex": 0
+        },
+        {
+          "time": 3.56,
+          "phrase": "Đúng, nếu chi phí cũng tăng, phần",
+          "action": "Chi phí lấy bớt tiền từ ngăn lãi",
+          "wordIndex": 16
+        },
+        {
+          "time": 6.68,
+          "phrase": "Samsung còn phải chọn bán loại sản",
+          "action": "Chuyển một vị trí sang bộ nhớ xếp tầng",
+          "wordIndex": 27
+        },
+        {
+          "time": 8.98,
+          "phrase": "Bán được nhiều bộ nhớ giá trị",
+          "action": "Khay giá trị cao giao tới khách",
+          "wordIndex": 36
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 3.566666666666667,
+          "pose": "07-worried"
+        },
+        {
+          "time": 6.666666666666667,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 8.966666666666667,
+          "pose": "14-point-up"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.2,
+        0.3,
+        0.5,
+        0.66,
+        0.78,
+        1.2,
+        1.32,
+        1.52,
+        1.96,
+        2.06,
+        2.32,
+        2.46,
+        2.6,
+        2.77,
+        2.94,
+        3.56,
+        4.14,
+        4.34,
+        4.5,
+        4.68,
+        4.86,
+        5.38,
+        5.48,
+        5.66,
+        5.82,
+        6.06,
+        6.68,
+        7.0,
+        7.34,
+        7.52,
+        7.66,
+        7.86,
+        8.04,
+        8.18,
+        8.34,
+        8.98,
+        9.16,
+        9.3,
+        9.5,
+        9.76,
+        9.98,
+        10.18,
+        10.34,
+        10.62,
+        11.08,
+        11.22,
+        11.34,
+        11.54,
+        11.74,
+        11.92,
+        12.56,
+        12.74,
+        12.88,
+        13.12,
+        13.34,
+        13.54,
+        13.78,
+        14.06,
+        14.28,
+        14.48
+      ],
+      "alignmentSimilarity": 0.9016393442622951
+    },
+    {
+      "id": "e11",
+      "chapter": 3,
+      "kind": "factory",
+      "title": "Sao không làm thêm ngay?",
+      "text": "Vậy cứ xây thêm xưởng là xong? Nút tăng sản lượng không dễ bấm như thế. Cần nhà xưởng, thiết bị và quy trình chạy ổn định. Làm ra rồi còn phải kiểm tra. Khay đạt đi tiếp, khay chưa đạt phải xử lý. Tiền đầu tư hôm nay chưa lập tức biến thành lô hàng tốt giao được ngày mai.",
+      "poses": [
+        "05-questioning",
+        "07-worried",
+        "14-point-up"
+      ],
+      "actions": [
+        "Người bấm nút nhưng khay chưa xuất hiện",
+        "Thiết bị được lắp vào dây chuyền",
+        "Cắt kiểm linh kiện thật",
+        "Đầu dò chạm, khay tách hai nhánh"
+      ],
+      "shots": [
+        {
+          "phrase": "Vậy cứ",
+          "action": "Người bấm nút nhưng khay chưa xuất hiện",
+          "view": "button",
+          "id": "e11-0-0",
+          "start": 0.0,
+          "duration": 3.7666666666666666,
+          "phaseStart": 0,
+          "phaseDuration": 3.7666666666666666,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4461,
+          "durationFrames": 113
+        },
+        {
+          "phrase": "Cần nhà xưởng",
+          "action": "Thiết bị được lắp vào dây chuyền",
+          "view": "build",
+          "id": "e11-1-0",
+          "start": 3.7666666666666666,
+          "duration": 2.7,
+          "phaseStart": 3.7666666666666666,
+          "phaseDuration": 2.7,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4574,
+          "durationFrames": 81
+        },
+        {
+          "phrase": "Làm ra rồi",
+          "action": "Cắt kiểm linh kiện thật",
+          "view": "media-board",
+          "id": "e11-2-0",
+          "start": 6.466666666666667,
+          "duration": 1.4666666666666668,
+          "phaseStart": 6.466666666666667,
+          "phaseDuration": 1.4666666666666668,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4655,
+          "durationFrames": 44
+        },
+        {
+          "phrase": "Khay đạt",
+          "action": "Đầu dò chạm, khay tách hai nhánh",
+          "view": "test",
+          "id": "e11-3-0",
+          "start": 7.933333333333334,
+          "duration": 2.799999999999999,
+          "phaseStart": 7.933333333333334,
+          "phaseDuration": 2.799999999999999,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4699,
+          "durationFrames": 84
+        },
+        {
+          "phrase": "Tiền đầu tư",
+          "action": "Lịch đổi, hàng tốt mới tới đầu ra",
+          "view": "factory",
+          "id": "e11-4-0",
+          "start": 10.733333333333333,
+          "duration": 3.466666666666667,
+          "phaseStart": 10.733333333333333,
+          "phaseDuration": 3.466666666666667,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4783,
+          "durationFrames": 104
+        }
+      ],
+      "start": 148.70000000000002,
+      "duration": 14.2,
+      "durationFrames": 426,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Vậy cứ xây thêm xưởng là xong?",
+          "action": "Người bấm nút nhưng khay chưa xuất hiện",
+          "wordIndex": 0
+        },
+        {
+          "time": 3.78,
+          "phrase": "Cần nhà xưởng, thiết bị và quy",
+          "action": "Thiết bị được lắp vào dây chuyền",
+          "wordIndex": 16
+        },
+        {
+          "time": 6.48,
+          "phrase": "Làm ra rồi còn phải kiểm tra.",
+          "action": "Cắt kiểm linh kiện thật",
+          "wordIndex": 27
+        },
+        {
+          "time": 10.72,
+          "phrase": "Tiền đầu tư hôm nay chưa lập",
+          "action": "Đầu dò chạm, khay tách hai nhánh",
+          "wordIndex": 44
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 3.7666666666666666,
+          "pose": "07-worried"
+        },
+        {
+          "time": 6.466666666666667,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 7.933333333333334,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 10.733333333333333,
+          "pose": "14-point-up"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.22,
+        0.36,
+        0.56,
+        0.76,
+        0.94,
+        1.08,
+        1.64,
+        1.88,
+        2.02,
+        2.24,
+        2.42,
+        2.64,
+        2.86,
+        3.04,
+        3.14,
+        3.78,
+        3.9,
+        4.06,
+        4.54,
+        4.66,
+        4.84,
+        5.16,
+        5.36,
+        5.62,
+        5.82,
+        5.94,
+        6.48,
+        6.6,
+        6.82,
+        6.98,
+        7.12,
+        7.28,
+        7.48,
+        7.94,
+        8.4,
+        8.56,
+        8.66,
+        8.99,
+        9.32,
+        9.46,
+        9.68,
+        9.84,
+        9.96,
+        10.72,
+        10.88,
+        11.0,
+        11.16,
+        11.32,
+        11.44,
+        11.64,
+        11.78,
+        11.98,
+        12.22,
+        12.34,
+        12.56,
+        12.72,
+        12.96,
+        13.16,
+        13.26,
+        13.42
+      ],
+      "alignmentSimilarity": 0.9180327868852459
+    },
+    {
+      "id": "e12",
+      "chapter": 3,
+      "kind": "customer",
+      "title": "Khách chấp nhận mới giao",
+      "text": "Còn khách hàng cũng cần đúng loại phù hợp với hệ thống của họ. Kỹ thuật viên lắp linh kiện, chạy kiểm tra, khách xác nhận rồi mới nhận hàng. Có công nghệ chưa có nghĩa giao được hàng ngay; sản phẩm còn phải phù hợp với khách.",
+      "poses": [
+        "07-worried",
+        "14-point-up",
+        "16-confident"
+      ],
+      "actions": [
+        "Khách đưa yêu cầu vào bàn kiểm",
+        "Linh kiện vào khe, chạy thử",
+        "Dấu xác nhận và hàng sang tay",
+        "Theo hàng từ xưởng tới khách"
+      ],
+      "shots": [
+        {
+          "phrase": "Còn khách hàng",
+          "action": "Khách đưa yêu cầu vào bàn kiểm",
+          "view": "spec",
+          "id": "e12-0-0",
+          "start": 0.0,
+          "duration": 2.933333333333333,
+          "phaseStart": 0,
+          "phaseDuration": 2.933333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4887,
+          "durationFrames": 88
+        },
+        {
+          "phrase": "Kỹ thuật viên",
+          "action": "Linh kiện vào khe, chạy thử",
+          "view": "install",
+          "id": "e12-1-0",
+          "start": 2.933333333333333,
+          "duration": 2.2000000000000006,
+          "phaseStart": 2.933333333333333,
+          "phaseDuration": 2.2000000000000006,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 4975,
+          "durationFrames": 66
+        },
+        {
+          "phrase": "khách xác nhận",
+          "action": "Dấu xác nhận và hàng sang tay",
+          "view": "accept",
+          "id": "e12-2-0",
+          "start": 5.133333333333334,
+          "duration": 1.833333333333333,
+          "phaseStart": 5.133333333333334,
+          "phaseDuration": 1.833333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5041,
+          "durationFrames": 55
+        },
+        {
+          "phrase": "Có công nghệ",
+          "action": "Theo hàng từ xưởng tới khách",
+          "view": "deliver",
+          "id": "e12-3-0",
+          "start": 6.966666666666667,
+          "duration": 4.033333333333333,
+          "phaseStart": 6.966666666666667,
+          "phaseDuration": 4.033333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5096,
+          "durationFrames": 121
+        }
+      ],
+      "start": 162.9,
+      "duration": 11.0,
+      "durationFrames": 330,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Còn khách hàng cũng cần đúng loại",
+          "action": "Khách đưa yêu cầu vào bàn kiểm",
+          "wordIndex": 0
+        },
+        {
+          "time": 2.94,
+          "phrase": "Kỹ thuật viên lắp linh kiện, chạy",
+          "action": "Linh kiện vào khe, chạy thử",
+          "wordIndex": 14
+        },
+        {
+          "time": 2.94,
+          "phrase": "Kỹ thuật viên lắp linh kiện, chạy",
+          "action": "Dấu xác nhận và hàng sang tay",
+          "wordIndex": 14
+        },
+        {
+          "time": 6.96,
+          "phrase": "Có công nghệ chưa có nghĩa giao",
+          "action": "Theo hàng từ xưởng tới khách",
+          "wordIndex": 30
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "07-worried"
+        },
+        {
+          "time": 2.933333333333333,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 5.133333333333334,
+          "pose": "16-confident"
+        },
+        {
+          "time": 6.966666666666667,
+          "pose": "16-confident"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.16,
+        0.34,
+        0.52,
+        0.74,
+        0.94,
+        1.14,
+        1.34,
+        1.5,
+        1.74,
+        1.86,
+        2.0,
+        2.18,
+        2.34,
+        2.94,
+        3.12,
+        3.28,
+        3.52,
+        3.74,
+        4.0600000000000005,
+        4.38,
+        4.54,
+        4.68,
+        5.14,
+        5.3,
+        5.5,
+        5.7,
+        5.94,
+        6.08,
+        6.24,
+        6.96,
+        7.12,
+        7.3,
+        7.5,
+        7.66,
+        7.8,
+        8.04,
+        8.22,
+        8.34,
+        8.48,
+        9.06,
+        9.26,
+        9.5,
+        9.64,
+        9.84,
+        10.02,
+        10.24,
+        10.34
+      ],
+      "alignmentSimilarity": 0.9791666666666666
+    },
+    {
+      "id": "e13",
+      "chapter": 4,
+      "kind": "cycle",
+      "title": "Khi lợi thế đổi chiều",
+      "text": "Nếu nguồn cung tăng hoặc khách mua chậm lại, cán cân có thể đổi. Trong tình huống minh họa, cũng bốn người mua lúc nãy, giờ hàng đầy hơn mà ba đơn bị rút. Giá có thể chịu áp lực, phần lãi cũng vậy. Một quý thắng lớn không phải lời hứa cho mọi quý về sau.",
+      "poses": [
+        "07-worried",
+        "05-questioning",
+        "09-angry"
+      ],
+      "actions": [
+        "Kho được bổ sung hàng",
+        "Một dây chuyền khác hoàn thành lô",
+        "Ba đơn rút, hàng nằm lại",
+        "Giá và ngăn lãi hạ xuống"
+      ],
+      "shots": [
+        {
+          "phrase": "Nếu nguồn cung",
+          "action": "Kho được bổ sung hàng",
+          "view": "restock",
+          "id": "e13-0-0",
+          "start": 0.0,
+          "duration": 3.566666666666667,
+          "phaseStart": 0,
+          "phaseDuration": 3.566666666666667,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5217,
+          "durationFrames": 107
+        },
+        {
+          "phrase": "Trong tình huống",
+          "action": "Một dây chuyền khác hoàn thành lô",
+          "view": "factory",
+          "id": "e13-1-0",
+          "start": 3.566666666666667,
+          "duration": 1.1,
+          "phaseStart": 3.566666666666667,
+          "phaseDuration": 1.1,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5324,
+          "durationFrames": 33
+        },
+        {
+          "phrase": "cũng bốn người",
+          "action": "Ba đơn rút, hàng nằm lại",
+          "view": "withdraw",
+          "id": "e13-2-0",
+          "start": 4.666666666666667,
+          "duration": 3.6000000000000005,
+          "phaseStart": 4.666666666666667,
+          "phaseDuration": 3.6000000000000005,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5357,
+          "durationFrames": 108
+        },
+        {
+          "phrase": "Giá có thể",
+          "action": "Giá và ngăn lãi hạ xuống",
+          "view": "cycle-drop",
+          "id": "e13-3-0",
+          "start": 8.266666666666667,
+          "duration": 2.666666666666666,
+          "phaseStart": 8.266666666666667,
+          "phaseDuration": 5.299999999999999,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 5465,
+          "durationFrames": 80
+        },
+        {
+          "phrase": "Giá có thể",
+          "action": "Giá và ngăn lãi hạ xuống",
+          "view": "cycle-drop",
+          "id": "e13-3-1",
+          "start": 10.933333333333334,
+          "duration": 2.633333333333333,
+          "phaseStart": 8.266666666666667,
+          "phaseDuration": 5.299999999999999,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 5545,
+          "durationFrames": 79
+        }
+      ],
+      "start": 173.9,
+      "duration": 13.566666666666666,
+      "durationFrames": 407,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Nếu nguồn cung tăng hoặc khách mua",
+          "action": "Kho được bổ sung hàng",
+          "wordIndex": 0
+        },
+        {
+          "time": 3.58,
+          "phrase": "Trong tình huống minh họa, cũng bốn",
+          "action": "Một dây chuyền khác hoàn thành lô",
+          "wordIndex": 14
+        },
+        {
+          "time": 8.28,
+          "phrase": "Giá có thể chịu áp lực, phần",
+          "action": "Ba đơn rút, hàng nằm lại",
+          "wordIndex": 34
+        },
+        {
+          "time": 10.66,
+          "phrase": "Một quý thắng lớn không phải lời",
+          "action": "Giá và ngăn lãi hạ xuống",
+          "wordIndex": 44
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "07-worried"
+        },
+        {
+          "time": 3.566666666666667,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 4.666666666666667,
+          "pose": "09-angry"
+        },
+        {
+          "time": 8.266666666666667,
+          "pose": "09-angry"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.22,
+        0.48,
+        0.62,
+        0.86,
+        1.26,
+        1.46,
+        1.72,
+        1.9,
+        2.36,
+        2.48,
+        2.66,
+        2.8,
+        2.92,
+        3.58,
+        3.72,
+        3.9,
+        4.06,
+        4.24,
+        4.68,
+        4.78,
+        5.02,
+        5.18,
+        5.4,
+        5.5,
+        5.76,
+        6.08,
+        6.28,
+        6.54,
+        6.7,
+        7.08,
+        7.28,
+        7.46,
+        7.58,
+        8.28,
+        8.54,
+        8.7,
+        8.82,
+        9.02,
+        9.28,
+        9.54,
+        9.72,
+        9.94,
+        10.06,
+        10.66,
+        10.8,
+        10.92,
+        11.08,
+        11.46,
+        11.7,
+        11.86,
+        12.06,
+        12.28,
+        12.42,
+        12.6,
+        12.78,
+        12.92
+      ],
+      "alignmentSimilarity": 0.9298245614035088
+    },
+    {
+      "id": "e14",
+      "chapter": 4,
+      "kind": "update",
+      "title": "Cập nhật tới quý ba",
+      "text": "Và câu chuyện đã đi tiếp. Công bố quý ba năm hai nghìn không trăm hai mươi sáu ghi lãi hoạt động một trăm lẻ bảy phẩy bốn nghìn tỷ won, tại trang năm tài liệu kết quả. Đó là kết quả đã công bố. Còn chuyện sau đó phải nhìn lại đơn hàng, giá bán và khả năng giao hàng, chứ không kéo thẳng một đường đi lên.",
+      "poses": [
+        "14-point-up",
+        "04-surprised",
+        "07-worried"
+      ],
+      "actions": [
+        "Lịch quý1lật sang quý3",
+        "Trang thật107,4 với khung số",
+        "Mốc kết quả dừng ở quý đã công bố",
+        "Đơn, giá và khay hàng quay lại"
+      ],
+      "shots": [
+        {
+          "phrase": "Và câu chuyện",
+          "action": "Lịch quý1lật sang quý3",
+          "view": "calendar",
+          "id": "e14-0-0",
+          "start": 0.0,
+          "duration": 1.6333333333333333,
+          "phaseStart": 0,
+          "phaseDuration": 1.6333333333333333,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5624,
+          "durationFrames": 49
+        },
+        {
+          "phrase": "Công bố quý ba",
+          "action": "Trang thật107,4 với khung số",
+          "view": "evidence-latest",
+          "id": "e14-1-0",
+          "start": 1.6333333333333333,
+          "duration": 3.5000000000000004,
+          "phaseStart": 1.6333333333333333,
+          "phaseDuration": 7.033333333333333,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 5673,
+          "durationFrames": 105
+        },
+        {
+          "phrase": "Công bố quý ba",
+          "action": "Trang thật107,4 với khung số",
+          "view": "evidence-latest",
+          "id": "e14-1-1",
+          "start": 5.133333333333334,
+          "duration": 3.5333333333333323,
+          "phaseStart": 1.6333333333333333,
+          "phaseDuration": 7.033333333333333,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 5778,
+          "durationFrames": 106
+        },
+        {
+          "phrase": "Đó là kết quả",
+          "action": "Mốc kết quả dừng ở quý đã công bố",
+          "view": "latest-result",
+          "id": "e14-2-0",
+          "start": 8.666666666666666,
+          "duration": 1.8000000000000007,
+          "phaseStart": 8.666666666666666,
+          "phaseDuration": 1.8000000000000007,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 5884,
+          "durationFrames": 54
+        },
+        {
+          "phrase": "Còn chuyện sau",
+          "action": "Đơn, giá và khay hàng quay lại",
+          "view": "levers",
+          "id": "e14-3-0",
+          "start": 10.466666666666667,
+          "duration": 2.8000000000000007,
+          "phaseStart": 10.466666666666667,
+          "phaseDuration": 5.6,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 5938,
+          "durationFrames": 84
+        },
+        {
+          "phrase": "Còn chuyện sau",
+          "action": "Đơn, giá và khay hàng quay lại",
+          "view": "levers",
+          "id": "e14-3-1",
+          "start": 13.266666666666667,
+          "duration": 2.799999999999999,
+          "phaseStart": 10.466666666666667,
+          "phaseDuration": 5.6,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 6022,
+          "durationFrames": 84
+        }
+      ],
+      "start": 187.46666666666667,
+      "duration": 16.066666666666666,
+      "durationFrames": 482,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Và câu chuyện đã đi tiếp. Công",
+          "action": "Lịch quý1lật sang quý3",
+          "wordIndex": 0
+        },
+        {
+          "time": 1.62,
+          "phrase": "Công bố quý ba năm hai nghìn",
+          "action": "Trang thật107,4 với khung số",
+          "wordIndex": 6
+        },
+        {
+          "time": 8.66,
+          "phrase": "Đó là kết quả đã công bố.",
+          "action": "Mốc kết quả dừng ở quý đã công bố",
+          "wordIndex": 38
+        },
+        {
+          "time": 10.48,
+          "phrase": "Còn chuyện sau đó phải nhìn lại",
+          "action": "Đơn, giá và khay hàng quay lại",
+          "wordIndex": 45
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 1.6333333333333333,
+          "pose": "04-surprised"
+        },
+        {
+          "time": 8.666666666666666,
+          "pose": "07-worried"
+        },
+        {
+          "time": 10.466666666666667,
+          "pose": "07-worried"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.2,
+        0.44,
+        0.62,
+        0.76,
+        0.9,
+        1.62,
+        1.7,
+        1.82,
+        2.0,
+        2.18,
+        2.3325,
+        2.4850000000000003,
+        2.6375,
+        2.79,
+        2.9425,
+        3.0949999999999998,
+        3.2475,
+        3.4,
+        3.96,
+        4.16,
+        4.28,
+        4.446666666666667,
+        4.613333333333333,
+        4.78,
+        5.0440000000000005,
+        5.308,
+        5.572,
+        5.836,
+        6.1,
+        6.29,
+        6.48,
+        6.98,
+        7.220000000000001,
+        7.46,
+        7.66,
+        7.84,
+        7.98,
+        8.66,
+        8.88,
+        9.0,
+        9.18,
+        9.42,
+        9.58,
+        9.76,
+        10.48,
+        10.6,
+        10.84,
+        10.98,
+        11.2,
+        11.36,
+        11.58,
+        11.72,
+        11.86,
+        12.48,
+        12.64,
+        12.92,
+        13.16,
+        13.34,
+        13.52,
+        13.7,
+        14.18,
+        14.32,
+        14.52,
+        14.74,
+        14.98,
+        15.08,
+        15.26,
+        15.36
+      ],
+      "alignmentSimilarity": 0.8
+    },
+    {
+      "id": "e15",
+      "chapter": 4,
+      "kind": "payoff",
+      "title": "Mở đúng cánh cửa",
+      "text": "Vậy vì sao ba tháng vượt cả một năm? Điện thoại là thứ mình thấy mỗi ngày, nhưng trong quý đang xét, mảng bán dẫn mới kéo phần lãi lớn nhất. Nhu cầu AI, nguồn cung chưa theo kịp, giá và sản phẩm giá trị cao cùng tạo lực đẩy. Lần sau đọc tin một hãng lãi lớn, bạn thử mở cánh cửa phía sau: họ thực sự đang bán thứ gì?",
+      "poses": [
+        "06-idea",
+        "16-confident",
+        "11-point-right"
+      ],
+      "actions": [
+        "Quay lại quầy ban đầu, mở cửa sau",
+        "Máy bán lẻ sang tay, sau cửa là khay chip",
+        "Chip kéo phần lớn thanh lợi nhuận",
+        "Ba hành động nối thành lực đẩy"
+      ],
+      "shots": [
+        {
+          "phrase": "Vậy vì sao",
+          "action": "Quay lại quầy ban đầu, mở cửa sau",
+          "view": "portal",
+          "id": "e15-0-0",
+          "start": 0.0,
+          "duration": 2.1666666666666665,
+          "phaseStart": 0,
+          "phaseDuration": 2.1666666666666665,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 6106,
+          "durationFrames": 65
+        },
+        {
+          "phrase": "Điện thoại là",
+          "action": "Máy bán lẻ sang tay, sau cửa là khay chip",
+          "view": "purchase",
+          "id": "e15-1-0",
+          "start": 2.1666666666666665,
+          "duration": 2.9,
+          "phaseStart": 2.1666666666666665,
+          "phaseDuration": 2.9,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 6171,
+          "durationFrames": 87
+        },
+        {
+          "phrase": "mảng bán dẫn",
+          "action": "Chip kéo phần lớn thanh lợi nhuận",
+          "view": "share",
+          "id": "e15-2-0",
+          "start": 5.066666666666666,
+          "duration": 2.0,
+          "phaseStart": 5.066666666666666,
+          "phaseDuration": 2.0,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 6258,
+          "durationFrames": 60
+        },
+        {
+          "phrase": "Nhu cầu AI",
+          "action": "Ba hành động nối thành lực đẩy",
+          "view": "payoff",
+          "id": "e15-3-0",
+          "start": 7.066666666666666,
+          "duration": 2.366666666666667,
+          "phaseStart": 7.066666666666666,
+          "phaseDuration": 4.700000000000001,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 6318,
+          "durationFrames": 71
+        },
+        {
+          "phrase": "Nhu cầu AI",
+          "action": "Ba hành động nối thành lực đẩy",
+          "view": "payoff",
+          "id": "e15-3-1",
+          "start": 9.433333333333334,
+          "duration": 2.333333333333334,
+          "phaseStart": 7.066666666666666,
+          "phaseDuration": 4.700000000000001,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 6389,
+          "durationFrames": 70
+        },
+        {
+          "phrase": "Lần sau",
+          "action": "Người mua nhìn lại thứ trong tay",
+          "view": "shop",
+          "id": "e15-4-0",
+          "start": 11.766666666666667,
+          "duration": 2.666666666666666,
+          "phaseStart": 11.766666666666667,
+          "phaseDuration": 5.333333333333334,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 6459,
+          "durationFrames": 80
+        },
+        {
+          "phrase": "Lần sau",
+          "action": "Người mua nhìn lại thứ trong tay",
+          "view": "shop",
+          "id": "e15-4-1",
+          "start": 14.433333333333334,
+          "duration": 2.666666666666668,
+          "phaseStart": 11.766666666666667,
+          "phaseDuration": 5.333333333333334,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 6539,
+          "durationFrames": 80
+        }
+      ],
+      "start": 203.53333333333333,
+      "duration": 17.1,
+      "durationFrames": 513,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Vậy vì sao ba tháng vượt cả",
+          "action": "Quay lại quầy ban đầu, mở cửa sau",
+          "wordIndex": 0
+        },
+        {
+          "time": 2.16,
+          "phrase": "Điện thoại là thứ mình thấy mỗi",
+          "action": "Máy bán lẻ sang tay, sau cửa là khay chip",
+          "wordIndex": 9
+        },
+        {
+          "time": 7.08,
+          "phrase": "Nhu cầu AI, nguồn cung chưa theo",
+          "action": "Chip kéo phần lớn thanh lợi nhuận",
+          "wordIndex": 31
+        },
+        {
+          "time": 11.78,
+          "phrase": "Lần sau đọc tin một hãng lãi",
+          "action": "Ba hành động nối thành lực đẩy",
+          "wordIndex": 50
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "06-idea"
+        },
+        {
+          "time": 2.1666666666666665,
+          "pose": "16-confident"
+        },
+        {
+          "time": 5.066666666666666,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 7.066666666666666,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 11.766666666666667,
+          "pose": "11-point-right"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.2,
+        0.4066666666666666,
+        0.6133333333333333,
+        0.82,
+        1.04,
+        1.28,
+        1.4,
+        1.52,
+        2.16,
+        2.28,
+        2.5,
+        2.6,
+        2.7,
+        2.88,
+        3.06,
+        3.26,
+        3.76,
+        3.88,
+        4.06,
+        4.25,
+        4.44,
+        5.06,
+        5.18,
+        5.38,
+        5.56,
+        5.76,
+        5.98,
+        6.16,
+        6.32,
+        6.5,
+        7.08,
+        7.28,
+        7.42,
+        7.64,
+        8.2,
+        8.36,
+        8.54,
+        8.68,
+        9.3,
+        9.48,
+        9.6,
+        9.76,
+        9.98,
+        10.14,
+        10.32,
+        10.58,
+        10.74,
+        10.92,
+        11.06,
+        11.78,
+        11.92,
+        12.1,
+        12.32,
+        12.5,
+        12.68,
+        12.92,
+        13.0,
+        13.58,
+        13.7,
+        13.9,
+        14.06,
+        14.22,
+        14.46,
+        14.56,
+        15.22,
+        15.36,
+        15.54,
+        15.76,
+        15.94,
+        16.22,
+        16.34
+      ],
+      "alignmentSimilarity": 0.875
+    },
+    {
+      "id": "e16",
+      "chapter": 4,
+      "kind": "outro",
+      "title": "Hẹn bạn tập sau",
+      "text": "Bạn từng nghĩ điện thoại hay bộ nhớ mới là động cơ kiếm lãi của Samsung? Kể mình nghe ở bình luận nhé. Nếu thích cùng Cú Đèn mở những cánh cửa như vậy, bạn có thể đăng ký kênh. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "poses": [
+        "05-questioning",
+        "12-waving",
+        "12-waving"
+      ],
+      "actions": [
+        "Hai vật quay về bên Cú Đèn",
+        "Cú mời xem tập tiếp, cửa sổ phố sáng",
+        "Giữ bối cảnh, lời ngắn trước kết",
+        "Đèn sáng, câu kết trọn vẹn"
+      ],
+      "shots": [
+        {
+          "phrase": "Bạn từng nghĩ",
+          "action": "Hai vật quay về bên Cú Đèn",
+          "view": "host",
+          "id": "e16-0-0",
+          "start": 0.0,
+          "duration": 2.7666666666666666,
+          "phaseStart": 0,
+          "phaseDuration": 5.533333333333333,
+          "part": 0,
+          "parts": 2,
+          "fromFrame": 6619,
+          "durationFrames": 83
+        },
+        {
+          "phrase": "Bạn từng nghĩ",
+          "action": "Hai vật quay về bên Cú Đèn",
+          "view": "host",
+          "id": "e16-0-1",
+          "start": 2.7666666666666666,
+          "duration": 2.7666666666666666,
+          "phaseStart": 0,
+          "phaseDuration": 5.533333333333333,
+          "part": 1,
+          "parts": 2,
+          "fromFrame": 6702,
+          "durationFrames": 83
+        },
+        {
+          "phrase": "Nếu thích",
+          "action": "Cú mời xem tập tiếp, cửa sổ phố sáng",
+          "view": "host",
+          "id": "e16-1-0",
+          "start": 5.533333333333333,
+          "duration": 3.9000000000000004,
+          "phaseStart": 5.533333333333333,
+          "phaseDuration": 3.9000000000000004,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 6785,
+          "durationFrames": 117
+        },
+        {
+          "phrase": "Nội dung",
+          "action": "Giữ bối cảnh, lời ngắn trước kết",
+          "view": "host",
+          "id": "e16-2-0",
+          "start": 9.433333333333334,
+          "duration": 3.333333333333334,
+          "phaseStart": 9.433333333333334,
+          "phaseDuration": 3.333333333333334,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 6902,
+          "durationFrames": 100
+        },
+        {
+          "phrase": "Đèn mình",
+          "action": "Đèn sáng, câu kết trọn vẹn",
+          "view": "end",
+          "id": "e16-3-0",
+          "start": 12.766666666666667,
+          "duration": 3.3666666666666654,
+          "phaseStart": 12.766666666666667,
+          "phaseDuration": 3.3666666666666654,
+          "part": 0,
+          "parts": 1,
+          "fromFrame": 7002,
+          "durationFrames": 101
+        }
+      ],
+      "start": 220.63333333333333,
+      "duration": 16.133333333333333,
+      "durationFrames": 484,
+      "cues": [
+        {
+          "time": 0,
+          "phrase": "Bạn từng nghĩ điện thoại hay bộ",
+          "action": "Hai vật quay về bên Cú Đèn",
+          "wordIndex": 0
+        },
+        {
+          "time": 5.54,
+          "phrase": "Nếu thích cùng Cú Đèn mở những",
+          "action": "Cú mời xem tập tiếp, cửa sổ phố sáng",
+          "wordIndex": 23
+        },
+        {
+          "time": 9.42,
+          "phrase": "Nội dung mang tính chia sẻ góc",
+          "action": "Giữ bối cảnh, lời ngắn trước kết",
+          "wordIndex": 40
+        },
+        {
+          "time": 14.46,
+          "phrase": "Hẹn bạn ở sự thật tiếp theo.",
+          "action": "Đèn sáng, câu kết trọn vẹn",
+          "wordIndex": 61
+        }
+      ],
+      "poseCues": [
+        {
+          "time": 0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 5.533333333333333,
+          "pose": "12-waving"
+        },
+        {
+          "time": 9.433333333333334,
+          "pose": "12-waving"
+        },
+        {
+          "time": 12.766666666666667,
+          "pose": "12-waving"
+        }
+      ],
+      "wordTimes": [
+        0,
+        0.28,
+        0.46,
+        0.56,
+        0.74,
+        1.04,
+        1.34,
+        1.56,
+        1.74,
+        1.96,
+        2.42,
+        2.58,
+        2.78,
+        3.0,
+        3.24,
+        3.32,
+        4.08,
+        4.16,
+        4.32,
+        4.43,
+        4.54,
+        4.72,
+        5.13,
+        5.54,
+        5.7,
+        5.92,
+        6.15,
+        6.38,
+        6.54,
+        6.78,
+        6.9,
+        7.1,
+        7.28,
+        7.36,
+        7.92,
+        8.0,
+        8.18,
+        8.32,
+        8.52,
+        8.68,
+        9.42,
+        9.52,
+        9.72,
+        9.9,
+        10.12,
+        10.28,
+        10.54,
+        10.7,
+        10.98,
+        11.34,
+        11.58,
+        11.78,
+        11.96,
+        12.06,
+        12.78,
+        12.98,
+        13.16,
+        13.34,
+        13.52,
+        13.76,
+        13.86,
+        14.46,
+        14.62,
+        14.74,
+        14.88,
+        15.0,
+        15.18,
+        15.32
+      ],
+      "alignmentSimilarity": 0.9185185185185185
+    }
+  ],
+  "assets": {
+    "phone": {
+      "file": "media/phone.mp4",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/person-using-a-smartphone-5592670/",
+      "creator": "Thirdman",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "checkedOn": "2026-11-24",
+      "sourceSHA256": "7e8c03cef03319e8bb79a7a6ef66b3d644df339d34b335af2b331d3940c72c72",
+      "sha256": "ba394d939f98a3bbb3ce606712f9c99b875e2d87033eba9420447324cd9665fa",
+      "crop": "scale=1920:1080",
+      "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+    },
+    "room": {
+      "file": "media/room.mp4",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+      "creator": "ALL IZ Well",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "checkedOn": "2026-11-24",
+      "sourceSHA256": "a5b58393bebe28787d075d230347e0706686974d4b2bc9c4ca8a3d8f90b805b9",
+      "sha256": "d228835d596beca0ec1ef3f4efaf0f3ff0ff696ad5cccb2aaddcf0338ccc504b",
+      "crop": "crop=2500:1406:1200:0,scale=1920:1080",
+      "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+    },
+    "cables": {
+      "file": "media/cables.mp4",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/blue-colored-cables-1085656/",
+      "creator": "Dima Krivoy",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "checkedOn": "2026-11-24",
+      "sourceSHA256": "cad30123977d318d0cba1f5573fa41f2083458615f5a6d55975ede0aa46f8765",
+      "sha256": "05dea18eefe9a50dd7aab0a65dfd5d4a5e18916f61ec1724470d194d721d1e4b",
+      "crop": "crop=3000:1400:0:0,scale=1920:1080",
+      "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+    },
+    "board": {
+      "file": "media/board-intra.mp4",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/circuit-board-undder-magnifying-lens-2376866/",
+      "creator": "Video Kickstarter",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "checkedOn": "2026-11-24",
+      "sourceSHA256": "c24cb385f7bafbe17a6a84c73e050350cd45e4acda150e783d9a9681ca70da68",
+      "sha256": "199a7178c760c8c4f1c41a061b8cb1b0d7ef2e7a5c659feaf0a0691e79971ae0",
+      "crop": "scale=1920:1080",
+      "scope": "Generic illustrative action; not a Samsung facility, employee or transaction.",
+      "derivativeSHA256": "51170035e5881665cb9af60e547286814933de4b50ced0dd1b9111a2b33d8634",
+      "derivativeNote": "All-intra CFR30 re-encode after compositor seek failed at source2.2s; original bytes retained."
+    },
+    "samsung-camera": {
+      "file": "media/samsung-camera.jpg",
+      "kind": "photo",
+      "sourceURL": "https://www.pexels.com/photo/close-up-of-a-samsung-smartphone-in-hand-30466750/",
+      "creator": "Imad Clicks",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "sourceSHA256": "1b441976bdec9c3659c7e1d6db9c756e5b28bed5fa6f73ece502c4a4ec7d0b08",
+      "crop": [
+        1634,
+        990,
+        3168,
+        3403
+      ],
+      "scope": "Actual Samsung phone detail, not a claim of model/year/current sales. Brand text excluded by crop."
+    }
+  },
+  "evidence": {
+    "quarter": {
+      "file": "evidence/quarter.png",
+      "ratio": 2.3684210526315788,
+      "box": [
+        0.3,
+        0.4842105263157895,
+        0.4288888888888889,
+        0.45263157894736844
+      ],
+      "source": "Samsung · 2026 1Q",
+      "page": 5,
+      "unit": "KRW trillion",
+      "label": "QUÝ I/2026 · LÃI HOẠT ĐỘNG",
+      "value": "quarter"
+    },
+    "annual": {
+      "file": "evidence/annual.png",
+      "ratio": 0.7213114754098361,
+      "box": [
+        0.4590909090909091,
+        0.17868852459016393,
+        0.3431818181818182,
+        0.12459016393442623
+      ],
+      "source": "Samsung · 2025 4Q",
+      "page": 5,
+      "unit": "KRW trillion",
+      "label": "CẢ NĂM 2025 · LÃI HOẠT ĐỘNG",
+      "value": "annual"
+    },
+    "latest": {
+      "file": "evidence/latest.png",
+      "ratio": 2.35,
+      "box": [
+        0.2872340425531915,
+        0.45,
+        0.5042553191489362,
+        0.5
+      ],
+      "source": "Samsung · 2026 3Q",
+      "page": 5,
+      "unit": "KRW trillion",
+      "label": "QUÝ III/2026 · LÃI HOẠT ĐỘNG",
+      "value": "latest"
+    },
+    "ds": {
+      "file": "evidence/ds.png",
+      "ratio": 2.3545454545454545,
+      "box": [
+        0.805019305019305,
+        0.4636363636363636,
+        0.1274131274131274,
+        0.18181818181818182
+      ],
+      "source": "Samsung · 2026 1Q",
+      "page": 6,
+      "unit": "KRW trillion · cột Op. Profit",
+      "label": "BÁN DẪN DS · QUÝ I/2026",
+      "value": "ds"
+    },
+    "mx": {
+      "file": "evidence/mx.png",
+      "ratio": 0.6728971962616822,
+      "box": [
+        0.675,
+        0.7850467289719626,
+        0.14166666666666666,
+        0.07663551401869159
+      ],
+      "source": "Samsung · 2026 1Q",
+      "page": 10,
+      "unit": "KRW trillion · OP · 1Q26",
+      "label": "ĐIỆN THOẠI & MẠNG · QUÝ I/2026",
+      "value": "mx"
+    }
+  },
+  "alignment": "ASR matching with neighboring interpolation; not phoneme-verified/direct-listening approval.",
+  "shotClock": "Meaningful clauses aligned to ASR; long reads split to focused subviews. No post TTS speedup."
+}

@@ -1,0 +1,8 @@
+{
+  "file": "sample-reloaded.wav",
+  "expectedText": "Chào bạn. Một ý tưởng tốt mới chỉ là khởi đầu. Muốn đi đường dài, chúng ta cần hiểu điều gì khiến người khác tin tưởng và quay lại.",
+  "asrText": "Chào bạn, một ý tưởng tốt mới chỉ là khởi đầu. Muốn đi đường dài, chúng ta cần hiểu điều gì khiến người khác tin tưởng và quay lại.",
+  "tokenSimilarity": 1.0,
+  "offlinePresetReload": true,
+  "note": "ASR diagnostic, not direct listening or voice identity verification."
+}

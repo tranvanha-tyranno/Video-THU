@@ -1,0 +1,327 @@
+{
+  "frames": 17550,
+  "actualFootageFrames": 3510,
+  "seconds": 585.0,
+  "footagePercent": 20.0,
+  "sources": [
+    {
+      "id": "P01",
+      "frame": 634,
+      "count": 59,
+      "source": "film",
+      "sourceIn": 48.9,
+      "sourceCorrelation": 0.997,
+      "meanMotion": 6.73
+    },
+    {
+      "id": "P01",
+      "frame": 693,
+      "count": 68,
+      "source": "film",
+      "sourceIn": 22.4,
+      "sourceCorrelation": 0.998,
+      "meanMotion": 5.12
+    },
+    {
+      "id": "P01",
+      "frame": 761,
+      "count": 67,
+      "source": "film",
+      "sourceIn": 25.05,
+      "sourceCorrelation": 0.934,
+      "meanMotion": 34.03
+    },
+    {
+      "id": "P01",
+      "frame": 828,
+      "count": 83,
+      "source": "film",
+      "sourceIn": 285.95,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 7.15
+    },
+    {
+      "id": "P01",
+      "frame": 911,
+      "count": 103,
+      "source": "film",
+      "sourceIn": 287.75,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 15.53
+    },
+    {
+      "id": "P02",
+      "frame": 1609,
+      "count": 66,
+      "source": "film",
+      "sourceIn": 70.35,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 3.84
+    },
+    {
+      "id": "P02",
+      "frame": 1675,
+      "count": 84,
+      "source": "film",
+      "sourceIn": 76.65,
+      "sourceCorrelation": 0.997,
+      "meanMotion": 15.79
+    },
+    {
+      "id": "P02",
+      "frame": 1759,
+      "count": 40,
+      "source": "film",
+      "sourceIn": 79.45,
+      "sourceCorrelation": 0.998,
+      "meanMotion": 10.4
+    },
+    {
+      "id": "P02",
+      "frame": 1799,
+      "count": 59,
+      "source": "film",
+      "sourceIn": 84,
+      "sourceCorrelation": 0.997,
+      "meanMotion": 6.84
+    },
+    {
+      "id": "P02",
+      "frame": 1858,
+      "count": 87,
+      "source": "film",
+      "sourceIn": 281.4,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 1.61
+    },
+    {
+      "id": "P03",
+      "frame": 3256,
+      "count": 139,
+      "source": "qsp",
+      "sourceIn": 54.25,
+      "sourceCorrelation": 0.996,
+      "meanMotion": 23.34
+    },
+    {
+      "id": "P03",
+      "frame": 3395,
+      "count": 50,
+      "source": "film",
+      "sourceIn": 119.1,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 25.7
+    },
+    {
+      "id": "P03",
+      "frame": 3445,
+      "count": 74,
+      "source": "film",
+      "sourceIn": 122.8,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 21.43
+    },
+    {
+      "id": "P04",
+      "frame": 4433,
+      "count": 240,
+      "source": "qsp",
+      "sourceIn": 34.6,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 19.19
+    },
+    {
+      "id": "P05",
+      "frame": 4778,
+      "count": 257,
+      "source": "qsp",
+      "sourceIn": 44.5,
+      "sourceCorrelation": 0.998,
+      "meanMotion": 22.4
+    },
+    {
+      "id": "P06",
+      "frame": 5926,
+      "count": 57,
+      "source": "film",
+      "sourceIn": 345.93,
+      "sourceCorrelation": 0.998,
+      "meanMotion": 17.44
+    },
+    {
+      "id": "P06",
+      "frame": 5983,
+      "count": 73,
+      "source": "film",
+      "sourceIn": 124.79,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 9.77
+    },
+    {
+      "id": "P06",
+      "frame": 6056,
+      "count": 65,
+      "source": "film",
+      "sourceIn": 129.8,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 4.56
+    },
+    {
+      "id": "P06",
+      "frame": 6121,
+      "count": 176,
+      "source": "qsp",
+      "sourceIn": 64.1,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 19.25
+    },
+    {
+      "id": "P07",
+      "frame": 6297,
+      "count": 212,
+      "source": "qsp",
+      "sourceIn": 72.35,
+      "sourceCorrelation": 0.998,
+      "meanMotion": 3.05
+    },
+    {
+      "id": "P07",
+      "frame": 6509,
+      "count": 148,
+      "source": "film",
+      "sourceIn": 156.83,
+      "sourceCorrelation": 0.998,
+      "meanMotion": 11.83
+    },
+    {
+      "id": "P07",
+      "frame": 6657,
+      "count": 13,
+      "source": "film",
+      "sourceIn": 161.77,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 6.74
+    },
+    {
+      "id": "P08",
+      "frame": 8082,
+      "count": 238,
+      "source": "qsp",
+      "sourceIn": 84.75,
+      "sourceCorrelation": 0.997,
+      "meanMotion": 6.64
+    },
+    {
+      "id": "P09",
+      "frame": 9846,
+      "count": 80,
+      "source": "film",
+      "sourceIn": 154.15,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 8.31
+    },
+    {
+      "id": "P09",
+      "frame": 9926,
+      "count": 77,
+      "source": "film",
+      "sourceIn": 113.11,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 11.13
+    },
+    {
+      "id": "P09",
+      "frame": 10003,
+      "count": 56,
+      "source": "film",
+      "sourceIn": 343.45,
+      "sourceCorrelation": 0.991,
+      "meanMotion": 28.79
+    },
+    {
+      "id": "P09",
+      "frame": 10059,
+      "count": 42,
+      "source": "film",
+      "sourceIn": 357,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 36.59
+    },
+    {
+      "id": "P10",
+      "frame": 11897,
+      "count": 246,
+      "source": "qsp",
+      "sourceIn": 95.3,
+      "sourceCorrelation": 0.996,
+      "meanMotion": 8.17
+    },
+    {
+      "id": "P11",
+      "frame": 13714,
+      "count": 57,
+      "source": "film",
+      "sourceIn": 86.97,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 7.71
+    },
+    {
+      "id": "P11",
+      "frame": 13771,
+      "count": 85,
+      "source": "film",
+      "sourceIn": 93.2,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 9.31
+    },
+    {
+      "id": "P11",
+      "frame": 13856,
+      "count": 209,
+      "source": "qsp",
+      "sourceIn": 104.55,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 12.54
+    },
+    {
+      "id": "P12",
+      "frame": 16065,
+      "count": 47,
+      "source": "film",
+      "sourceIn": 52.06,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 27.58
+    },
+    {
+      "id": "P12",
+      "frame": 16112,
+      "count": 76,
+      "source": "film",
+      "sourceIn": 358.54,
+      "sourceCorrelation": 1.0,
+      "meanMotion": 14.56
+    },
+    {
+      "id": "P12",
+      "frame": 16188,
+      "count": 77,
+      "source": "film",
+      "sourceIn": 288.18,
+      "sourceCorrelation": 0.999,
+      "meanMotion": 8.73
+    }
+  ],
+  "audio": {
+    "input_i": "-16.80",
+    "input_tp": "-4.71",
+    "input_lra": "2.40",
+    "input_thresh": "-27.38",
+    "output_i": "-16.02",
+    "output_tp": "-4.00",
+    "output_lra": "2.40",
+    "output_thresh": "-26.61",
+    "normalization_type": "dynamic",
+    "target_offset": "0.02"
+  },
+  "sha256": "508324de44816e85f4251ff8991dee8fbc1b6a262253f7a16bae6430aed987bf"
+}

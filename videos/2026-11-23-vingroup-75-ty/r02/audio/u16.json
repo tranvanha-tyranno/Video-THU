@@ -1,0 +1,15 @@
+{
+  "id": "u16",
+  "captionText": "Vậy lợi nhuận dương có thể chứa khoản hỗ trợ lớn. Còn tiền có về kịp ngày phải trả không? Chị Tằn nhìn hai lịch rồi hỏi: có lãi mà thiếu tiền được à? Cú Đèn trả lời: được chứ, nếu bán chịu mà hóa đơn đến trước. Muốn xem khoảng lệch ấy ở doanh nghiệp, mình cần báo cáo dòng tiền.",
+  "text": "Vậy lợi nhuận dương có thể chứa khoản hỗ trợ lớn. Còn tiền có về kịp ngày phải trả không? Chị Tằn nhìn hai lịch rồi hỏi: có lãi mà thiếu tiền được à? Cú Đèn trả lời: được chứ, nếu bán chịu mà hóa đơn đến trước. Muốn xem khoảng lệch ấy ở doanh nghiệp, mình cần báo cáo dòng tiền.",
+  "requestSHA256": "b368f7bd9d3a73d851bb093b033f4968c77bf016235bfbfcb46b67e62cec86cc",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.4,
+  "sha256": "31455a2736ca5b96cc3fa7a655e0be0b9186a079c5e24b28280d4423022377b8",
+  "wallSeconds": 21.97247919999063,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

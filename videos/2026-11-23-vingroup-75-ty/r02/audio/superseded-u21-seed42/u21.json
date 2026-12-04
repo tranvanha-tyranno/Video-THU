@@ -1,0 +1,15 @@
+{
+  "id": "u21",
+  "captionText": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Đồng thời đã trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Một cửa tiền vào, một cửa tiền ra. Chênh riêng hai cửa này dương khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ.",
+  "text": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Đồng thời đã trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Một cửa tiền vào, một cửa tiền ra. Chênh riêng hai cửa này dương khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ.",
+  "requestSHA256": "240defec5f707005d4e47cdc5aef6d108cb108609e332b4fc6e6b5048cd131b5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.63,
+  "sha256": "51a6948507c96f4b74be2ad559283046aba4ab78dbb9c6ecc5847c8fe30ee920",
+  "wallSeconds": 29.55951739999,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

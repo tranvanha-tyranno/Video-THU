@@ -1,0 +1,15 @@
+{
+  "id": "n02",
+  "captionText": "Mình là Cú Đèn. Căn hộ sắp theo dõi là ví dụ minh họa, không phải giao dịch cụ thể của Vingroup. Chủ đầu tư cần tiền xây, người mua muốn nhận nhà, nhà thầu cần được thanh toán. Mỗi bên có một ngày hẹn. Mình sẽ dùng câu chuyện ấy để đọc báo cáo, không đưa lời khuyên đầu tư. Bắt đầu từ khoản tiền dễ bị hiểu nhầm nhất: chi phí.",
+  "text": "Mình là Cú Đèn. Căn hộ sắp theo dõi là ví dụ minh họa, không phải giao dịch cụ thể của Vin-grúp. Chủ đầu tư cần tiền xây, người mua muốn nhận nhà, nhà thầu cần được thanh toán. Mỗi bên có một ngày hẹn. Mình sẽ dùng câu chuyện ấy để đọc báo cáo, không đưa lời khuyên đầu tư. Bắt đầu từ khoản tiền dễ bị hiểu nhầm nhất: chi phí.",
+  "requestSHA256": "4dc765c617f42718575414d41dc60b144d652e3287622ecdd2cd4310aa431507",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.27,
+  "sha256": "268ea9d274431028d697383f677395260c722e5011888f74390643323880bdb1",
+  "wallSeconds": 13.220300800050609,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "path": "render-vingroup-directed.mjs",
+    "sha256": "654ea0634da6b2cd724d6450022f34843407473384b2a4ed14671f6fcb03c957"
+  },
+  {
+    "path": "vingroup-directed-entry.tsx",
+    "sha256": "5b324720d1d518f2cd79487a8bf1bcf52e59b3fed691fe9c7fccb25f2e17bcbd"
+  },
+  {
+    "path": "VINGROUP_DIRECTED.md",
+    "sha256": "51efc5efa508619ac960241fc2541c53c839526e5cfae69a1e40faaa6d4dc0bc"
+  },
+  {
+    "path": "vingroup_directed.py",
+    "sha256": "f9203c2e25a47b9e4c191dd3a757ea102c6006ec7cf915f9f93837f3ed743a3b"
+  },
+  {
+    "path": "vingroup_directed_qa.py",
+    "sha256": "e11d44e74523a24ab906bae2ae37537466e795502d8dd7445c2a84efe42f8354"
+  },
+  {
+    "path": "vingroup_rebuild_content.py",
+    "sha256": "4168d9837228479343676da54bb038158bb381f3a5bbae4d6c70ea709c84fd27"
+  },
+  {
+    "path": "vingroup-directed/concepts.tsx",
+    "sha256": "d9596c14cb9710ef5c06626b0ed8cde7cd4e93f9d8632d7609997e4dea8d9367"
+  },
+  {
+    "path": "vingroup-directed/design.tsx",
+    "sha256": "1d266ad88928319fd0debb4d055f72afa7963712c6068839d0ad80c64ab5dd9b"
+  },
+  {
+    "path": "vingroup-directed/evidence.tsx",
+    "sha256": "74b5d158e2af18c923b4592dd6d15665a3354333a265649b5558bea5c3e46eaf"
+  },
+  {
+    "path": "vingroup-directed/index.tsx",
+    "sha256": "07a3bdbd7aa165845c23613d0f6aa2f2ac7bade768356bc2487197d1fa048b77"
+  }
+]

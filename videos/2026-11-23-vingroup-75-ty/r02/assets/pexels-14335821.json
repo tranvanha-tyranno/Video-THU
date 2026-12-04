@@ -1,0 +1,62 @@
+{
+  "id": "pexels-14335821",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/drone-footage-of-apartment-buildings-14335821/",
+  "mediaURL": "https://videos.pexels.com/video-files/14335821/14335821-hd_1280_720_30fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Grind 4K videos",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "943bc808ba48677cce84b3ae943607498728e26d696468db3368ebec60522ed8",
+    "derivative": "b479b1597f6f8d45787f1a5da53aefc40768f4a983cde6d4831f6ab265b0ea25"
+  },
+  "rawPath": "raw/pexels-14335821.mp4",
+  "derivativePath": "derivatives/residential-city-aerial-14335821-12s.mp4",
+  "actualSubject": "Aerial moving view over low-rise residential roofs and a tree-filled urban grid; distant city skyline. Not a close view of apartment towers.",
+  "intendedSubject": "residential-city-aerial",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/residential-city-aerial-14335821-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Aerial moving view over low-rise residential roofs and a tree-filled urban grid; distant city skyline. Not a close view of apartment towers. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  },
+  "sourceReportedLocation": "Santa Monica, California — Pexels description only; independent geolocation not performed."
+}

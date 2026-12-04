@@ -1,0 +1,51 @@
+{
+  "originalFilename": "vietnam-saigon-twilight-3450024-12s.mp4",
+  "newFilename": "vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+  "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-saigon-twilight-3450024-12s.mp4",
+  "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+  "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+  "sourceSHA256": "0f77cfb74a4e6aa4a1925cae0ff895eb9ef1622b1d02bf7db8d0ca5addf50deb",
+  "outputSHA256": "1fa5e4b4ddd0b443504eb636f25fc5df15b34bb347f785b9fea6b827e4c6681b",
+  "cropCoordinatesXYWH": [
+    0,
+    0,
+    1280,
+    540
+  ],
+  "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+  "filter": "crop=1280:540:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+  "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+  "frames": 321,
+  "fps": 30.0,
+  "durationSeconds": 10.7,
+  "inspection": {
+    "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-saigon-twilight-3450024-12s-logo-free-crop.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      10.666666666666666
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "result": "No visible recognizable logo/wordmark found in all inspected 1Hz and endpoint samples. This is sampled crop review, not every-frame certification."
+  },
+  "fullDecode": "passed",
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 10.710700000000001,
+    "derivativeDurationSeconds": 10.7
+  },
+  "sourceSegments": null,
+  "sourceURL": "https://www.pexels.com/video/view-of-a-city-in-vietnam-3450024/",
+  "sourceRawSHA256": "f7d275ae4e2d603385c66679074c91f9afbfe48dcf6538e656a02dd869e9fde8",
+  "publicSHA256": "1fa5e4b4ddd0b443504eb636f25fc5df15b34bb347f785b9fea6b827e4c6681b"
+}

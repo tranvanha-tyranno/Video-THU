@@ -1,0 +1,15 @@
+{
+  "id": "e09",
+  "text": "Giá nhích lên thì lãi nhích tương ứng thôi à? Chưa chắc, bạn xem phép tính giả định này. Cùng một lô hàng, bán được một trăm, chi phí tám mươi, còn hai mươi. Giờ vẫn lô ấy, bán được một trăm hai mươi, chi phí giữ tám mươi. Phần còn lại thành bốn mươi. Doanh thu tăng hai mươi phần trăm, phần lãi tăng gấp đôi.",
+  "captionText": "Giá nhích lên thì lãi nhích tương ứng thôi à? Chưa chắc, bạn xem phép tính giả định này. Cùng một lô hàng, bán được một trăm, chi phí tám mươi, còn hai mươi. Giờ vẫn lô ấy, bán được một trăm hai mươi, chi phí giữ tám mươi. Phần còn lại thành bốn mươi. Doanh thu tăng hai mươi phần trăm, phần lãi tăng gấp đôi.",
+  "requestSHA256": "9eaef68e7481e1c9545a1639723719dd007e19fc19ca55fd44efae3d0aa11482",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.43,
+  "sha256": "9d36184c65ca2966f5596f530f22ca6a289c408a9185e7ea8c4a789c668e0383",
+  "wallSeconds": 19.759142499999143,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

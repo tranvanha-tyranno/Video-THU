@@ -1,0 +1,27 @@
+{
+  "id": "receipt",
+  "kind": "receipt",
+  "label": "Tổng thanh toán",
+  "value": "30 triệu",
+  "pose": "05-questioning",
+  "beats": [
+    {
+      "caption": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng.",
+      "spoken": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng.",
+      "file": "7a391b5d1e0febd8.wav",
+      "samples": 153600
+    },
+    {
+      "caption": "Khi Apple bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng.",
+      "spoken": "Khi Áp pồ bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng.",
+      "file": "41fb49a6e3de8c36.wav",
+      "samples": 272640
+    },
+    {
+      "caption": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng.",
+      "spoken": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng.",
+      "file": "7c4d6f5d2113cde9.wav",
+      "samples": 341760
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "audioSHA256": "38b1ec62ee5edaa86a6897b192a2dfb88a647a14f4b63205d262e087ad503814",
+  "text": "Đến đây, bạn có thể hỏi, lãi vầy lớn thế thì công ty còn có lãi không? Quay lại trang 10, lợi nhuận sao thuế vẫn dương khoảng 4540 tỷ đồng, thì lãi vầy đã được tính trong kết quả này rồi. Mình không chư thêm một lần nữa.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "text": " Đến",
+      "probability": 0.7877829372882843
+    },
+    {
+      "start": 0.18,
+      "end": 0.36,
+      "text": " đây,",
+      "probability": 0.9991793036460876
+    },
+    {
+      "start": 0.64,
+      "end": 0.78,
+      "text": " bạn",
+      "probability": 0.9988802075386047
+    },
+    {
+      "start": 0.78,
+      "end": 0.98,
+      "text": " có",
+      "probability": 0.9996209144592285
+    },
+    {
+      "start": 0.98,
+      "end": 1.1,
+      "text": " thể",
+      "probability": 0.9982104301452637
+    },
+    {
+      "start": 1.1,
+      "end": 1.32,
+      "text": " hỏi,",
+      "probability": 0.9748843610286713
+    },
+    {
+      "start": 1.68,
+      "end": 1.86,
+      "text": " lãi",
+      "probability": 0.7568189005057017
+    },
+    {
+      "start": 1.86,
+      "end": 2.04,
+      "text": " vầy",
+      "probability": 0.709012528260549
+    },
+    {
+      "start": 2.04,
+      "end": 2.28,
+      "text": " lớn",
+      "probability": 0.998647004365921
+    },
+    {
+      "start": 2.28,
+      "end": 2.42,
+      "text": " thế",
+      "probability": 0.990212619304657
+    },
+    {
+      "start": 2.42,
+      "end": 2.72,
+      "text": " thì",
+      "probability": 0.9565367102622986
+    },
+    {
+      "start": 2.72,
+      "end": 2.92,
+      "text": " công",
+      "probability": 0.9518119692802429
+    },
+    {
+      "start": 2.92,
+      "end": 3.12,
+      "text": " ty",
+      "probability": 0.9809501767158508
+    },
+    {
+      "start": 3.12,
+      "end": 3.34,
+      "text": " còn",
+      "probability": 0.9948827028274536
+    },
+    {
+      "start": 3.34,
+      "end": 3.5,
+      "text": " có",
+      "probability": 0.9949266910552979
+    },
+    {
+      "start": 3.5,
+      "end": 3.7,
+      "text": " lãi",
+      "probability": 0.9571187098821005
+    },
+    {
+      "start": 3.7,
+      "end": 3.84,
+      "text": " không?",
+      "probability": 0.9947841763496399
+    },
+    {
+      "start": 4.38,
+      "end": 4.52,
+      "text": " Quay",
+      "probability": 0.9209122955799103
+    },
+    {
+      "start": 4.52,
+      "end": 4.64,
+      "text": " lại",
+      "probability": 0.9986295700073242
+    },
+    {
+      "start": 4.64,
+      "end": 4.8,
+      "text": " trang",
+      "probability": 0.7028151452541351
+    },
+    {
+      "start": 4.8,
+      "end": 5.0,
+      "text": " 10,",
+      "probability": 0.7553586363792419
+    },
+    {
+      "start": 5.38,
+      "end": 5.48,
+      "text": " lợi",
+      "probability": 0.9398776292800903
+    },
+    {
+      "start": 5.48,
+      "end": 5.62,
+      "text": " nhuận",
+      "probability": 0.853791336218516
+    },
+    {
+      "start": 5.62,
+      "end": 5.76,
+      "text": " sao",
+      "probability": 0.48314768075942993
+    },
+    {
+      "start": 5.76,
+      "end": 5.98,
+      "text": " thuế",
+      "probability": 0.7400707006454468
+    },
+    {
+      "start": 5.98,
+      "end": 6.18,
+      "text": " vẫn",
+      "probability": 0.978690505027771
+    },
+    {
+      "start": 6.18,
+      "end": 6.44,
+      "text": " dương",
+      "probability": 0.7339422702789307
+    },
+    {
+      "start": 6.44,
+      "end": 6.66,
+      "text": " khoảng",
+      "probability": 0.9919853210449219
+    },
+    {
+      "start": 6.66,
+      "end": 7.66,
+      "text": " 4540",
+      "probability": 0.7773512899875641
+    },
+    {
+      "start": 7.66,
+      "end": 7.88,
+      "text": " tỷ",
+      "probability": 0.8874367872873942
+    },
+    {
+      "start": 7.88,
+      "end": 8.06,
+      "text": " đồng,",
+      "probability": 0.9230055510997772
+    },
+    {
+      "start": 8.36,
+      "end": 8.54,
+      "text": " thì",
+      "probability": 0.8647264242172241
+    },
+    {
+      "start": 8.54,
+      "end": 8.78,
+      "text": " lãi",
+      "probability": 0.9949733217557272
+    },
+    {
+      "start": 8.78,
+      "end": 8.96,
+      "text": " vầy",
+      "probability": 0.9972845117251078
+    },
+    {
+      "start": 8.96,
+      "end": 9.06,
+      "text": " đã",
+      "probability": 0.9921614527702332
+    },
+    {
+      "start": 9.06,
+      "end": 9.22,
+      "text": " được",
+      "probability": 0.9951240420341492
+    },
+    {
+      "start": 9.22,
+      "end": 9.42,
+      "text": " tính",
+      "probability": 0.9931244552135468
+    },
+    {
+      "start": 9.42,
+      "end": 9.62,
+      "text": " trong",
+      "probability": 0.9812629818916321
+    },
+    {
+      "start": 9.62,
+      "end": 9.76,
+      "text": " kết",
+      "probability": 0.991277277469635
+    },
+    {
+      "start": 9.76,
+      "end": 10.0,
+      "text": " quả",
+      "probability": 0.9915594458580017
+    },
+    {
+      "start": 10.0,
+      "end": 10.12,
+      "text": " này",
+      "probability": 0.9321109652519226
+    },
+    {
+      "start": 10.12,
+      "end": 10.32,
+      "text": " rồi.",
+      "probability": 0.9958867430686951
+    },
+    {
+      "start": 10.84,
+      "end": 11.02,
+      "text": " Mình",
+      "probability": 0.9566297233104706
+    },
+    {
+      "start": 11.02,
+      "end": 11.2,
+      "text": " không",
+      "probability": 0.9922198057174683
+    },
+    {
+      "start": 11.2,
+      "end": 11.36,
+      "text": " chư",
+      "probability": 0.4743485599756241
+    },
+    {
+      "start": 11.36,
+      "end": 11.56,
+      "text": " thêm",
+      "probability": 0.8536561727523804
+    },
+    {
+      "start": 11.56,
+      "end": 11.66,
+      "text": " một",
+      "probability": 0.5573059916496277
+    },
+    {
+      "start": 11.66,
+      "end": 11.8,
+      "text": " lần",
+      "probability": 0.9933120906352997
+    },
+    {
+      "start": 11.8,
+      "end": 11.96,
+      "text": " nữa.",
+      "probability": 0.9998138546943665
+    }
+  ],
+  "tokenSimilarity": 0.8155339805825242,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

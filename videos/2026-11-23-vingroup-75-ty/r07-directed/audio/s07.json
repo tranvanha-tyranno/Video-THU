@@ -1,0 +1,15 @@
+{
+  "id": "s07",
+  "captionText": "Lấy một ví dụ cho dễ hình dung nhé. Cuối tháng Sáu, tiền lãi đã phát sinh nên được ghi vào chi phí. Đến tháng Bảy mới tới hẹn chuyển tiền. Vậy chi phí có trước, tiền ra sau. Ví dụ này giải thích chuyện lệch ngày, không phải lời giải cho toàn bộ chênh lệch của Vingroup.",
+  "text": "Lấy một ví dụ cho dễ hình dung nhé. Cuối tháng Sáu, tiền lãi đã phát sinh nên được ghi vào chi phí. Đến tháng Bảy mới tới hẹn chuyển tiền. Vậy chi phí có trước, tiền ra sau. Ví dụ này giải thích chuyện lệch ngày, không phải lời giải cho toàn bộ chênh lệch của Vin-grúp.",
+  "requestSHA256": "26c4c6850899e81028f04caba567d611405bd6258d9da634b51928a13d5303d4",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.63,
+  "sha256": "b2caf13d545de53fbec143d6345728ba8309d2428d7dce9fd21723be0cabfdfb",
+  "wallSeconds": 15.122871900093742,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

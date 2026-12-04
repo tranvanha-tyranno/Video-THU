@@ -1,0 +1,1112 @@
+[
+  {
+    "scene": "s01",
+    "start": 0.0,
+    "mode": "city",
+    "label": "VINGROUP ·75,8 TỶ/NGÀY?",
+    "phrase": "",
+    "end": 2.8666666666666667,
+    "duration": 2.8666666666666667,
+    "id": "s01-01"
+  },
+  {
+    "scene": "s01",
+    "start": 2.8666666666666667,
+    "mode": "daily",
+    "label": "Ngày nào cũng chuyển?",
+    "phrase": "Có phải",
+    "end": 5.0,
+    "duration": 2.1333333333333333,
+    "id": "s01-02"
+  },
+  {
+    "scene": "s01",
+    "start": 5.0,
+    "mode": "split-cost",
+    "label": "Lãi vay + phí phát hành",
+    "phrase": "Nhưng khoan",
+    "end": 10.466666666666667,
+    "duration": 5.466666666666667,
+    "id": "s01-03"
+  },
+  {
+    "scene": "s01",
+    "start": 10.466666666666667,
+    "mode": "two-ledgers",
+    "label": "Trên sổ khác tiền thực trả",
+    "phrase": "Chi phí đã ghi",
+    "end": 13.966666666666667,
+    "duration": 3.5,
+    "id": "s01-04"
+  },
+  {
+    "scene": "s01",
+    "start": 13.966666666666667,
+    "mode": "funding",
+    "label": "Tiền trả nợ từ đâu?",
+    "phrase": "Vậy tiền",
+    "end": 16.0,
+    "duration": 2.033333333333333,
+    "id": "s01-05"
+  },
+  {
+    "scene": "s02",
+    "start": 0.0,
+    "mode": "city",
+    "label": "CÚ ĐÈN",
+    "phrase": "",
+    "end": 2.0,
+    "duration": 2.0,
+    "id": "s02-01"
+  },
+  {
+    "scene": "s02",
+    "start": 2.0,
+    "mode": "open-report",
+    "label": "Mở đúng báo cáo",
+    "phrase": "Hôm nay",
+    "end": 4.933333333333334,
+    "duration": 2.9333333333333336,
+    "id": "s02-02"
+  },
+  {
+    "scene": "s02",
+    "start": 4.933333333333334,
+    "mode": "period",
+    "label": "6T2025 · hợp nhất soát xét",
+    "phrase": "cho nửa đầu",
+    "end": 7.233333333333333,
+    "duration": 2.3,
+    "id": "s02-03"
+  },
+  {
+    "scene": "s02",
+    "start": 7.233333333333333,
+    "mode": "inspect",
+    "label": "Chỉ đúng dòng số",
+    "phrase": "Mình sẽ",
+    "end": 9.266666666666667,
+    "duration": 2.033333333333334,
+    "id": "s02-04"
+  },
+  {
+    "scene": "s02",
+    "start": 9.266666666666667,
+    "mode": "scope",
+    "label": "Chia sẻ cách đọc · không phải khuyên đầu tư",
+    "phrase": "Đây là chia sẻ",
+    "end": 12.366666666666667,
+    "duration": 3.0999999999999996,
+    "id": "s02-05"
+  },
+  {
+    "scene": "s03",
+    "start": 0.0,
+    "mode": "report",
+    "label": "Trang10 · chi phí lãi vay và phí phát hành",
+    "phrase": "",
+    "end": 3.8666666666666667,
+    "duration": 3.8666666666666667,
+    "id": "s03-01"
+  },
+  {
+    "scene": "s03",
+    "start": 3.8666666666666667,
+    "mode": "cost-total",
+    "label": "13.716,558 tỷ · cả kỳ",
+    "phrase": "Quy ra tỷ",
+    "end": 7.4,
+    "duration": 3.5333333333333337,
+    "id": "s03-02"
+  },
+  {
+    "scene": "s03",
+    "start": 7.4,
+    "mode": "period",
+    "label": "CẢ NỬA NĂM",
+    "phrase": "Đó là tổng",
+    "end": 9.4,
+    "duration": 2.0,
+    "id": "s03-03"
+  },
+  {
+    "scene": "s03",
+    "start": 9.4,
+    "mode": "daily",
+    "label": "Không phải hóa đơn mỗi sáng",
+    "phrase": "không phải một hóa đơn",
+    "end": 12.033333333333333,
+    "duration": 2.633333333333333,
+    "id": "s03-04"
+  },
+  {
+    "scene": "s04",
+    "start": 0.0,
+    "mode": "calendar",
+    "label": "181 NGÀY",
+    "phrase": "",
+    "end": 2.1,
+    "duration": 2.1,
+    "id": "s04-01"
+  },
+  {
+    "scene": "s04",
+    "start": 2.1,
+    "mode": "divide",
+    "label": "Chia đều để hình dung quy mô",
+    "phrase": "Lấy tổng",
+    "end": 6.066666666666666,
+    "duration": 3.9666666666666663,
+    "id": "s04-02"
+  },
+  {
+    "scene": "s04",
+    "start": 6.066666666666666,
+    "mode": "cost-total",
+    "label": "≈75,8 TỶ / NGÀY",
+    "phrase": "Con số nghe",
+    "end": 7.4,
+    "duration": 1.333333333333334,
+    "id": "s04-03"
+  },
+  {
+    "scene": "s04",
+    "start": 7.4,
+    "mode": "calendar-pay",
+    "label": "Lịch trả phụ thuộc ngày hẹn",
+    "phrase": "Nhưng phép chia",
+    "end": 12.966666666666667,
+    "duration": 5.566666666666666,
+    "id": "s04-04"
+  },
+  {
+    "scene": "s05",
+    "start": 0.0,
+    "mode": "split-cost",
+    "label": "Tổng gồm lãi + phí",
+    "phrase": "",
+    "end": 4.633333333333334,
+    "duration": 4.633333333333334,
+    "id": "s05-01"
+  },
+  {
+    "scene": "s05",
+    "start": 4.633333333333334,
+    "mode": "report",
+    "label": "TM32 · trang80",
+    "phrase": "Ở thuyết minh",
+    "end": 9.6,
+    "duration": 4.966666666666666,
+    "id": "s05-02"
+  },
+  {
+    "scene": "s05",
+    "start": 9.6,
+    "mode": "split-cost",
+    "label": "Không gọi toàn bộ là lãi riêng",
+    "phrase": "Vì vậy",
+    "end": 14.666666666666666,
+    "duration": 5.066666666666666,
+    "id": "s05-03"
+  },
+  {
+    "scene": "s06",
+    "start": 0.0,
+    "mode": "open-report",
+    "label": "Trang12 · báo cáo dòng tiền",
+    "phrase": "",
+    "end": 3.8333333333333335,
+    "duration": 3.8333333333333335,
+    "id": "s06-01"
+  },
+  {
+    "scene": "s06",
+    "start": 3.8333333333333335,
+    "mode": "report",
+    "label": "TIỀN LÃI VAY ĐÃ TRẢ",
+    "phrase": "Dòng tiền lãi",
+    "end": 7.133333333333334,
+    "duration": 3.3000000000000003,
+    "id": "s06-02"
+  },
+  {
+    "scene": "s06",
+    "start": 7.133333333333334,
+    "mode": "pay",
+    "label": "≈12.085 tỷ · tiền đã ra",
+    "phrase": "Đây là tiền",
+    "end": 8.866666666666667,
+    "duration": 1.7333333333333334,
+    "id": "s06-03"
+  },
+  {
+    "scene": "s06",
+    "start": 8.866666666666667,
+    "mode": "two-ledgers",
+    "label": "Chi phí và tiền trả khác thời điểm",
+    "phrase": "Nó khác",
+    "end": 12.6,
+    "duration": 3.7333333333333325,
+    "id": "s06-04"
+  },
+  {
+    "scene": "s07",
+    "start": 0.0,
+    "mode": "accrual-start",
+    "label": "Ví dụ: cùng khoản lãi",
+    "phrase": "",
+    "end": 1.7,
+    "duration": 1.7,
+    "id": "s07-01"
+  },
+  {
+    "scene": "s07",
+    "start": 1.7,
+    "mode": "ledger",
+    "label": "THÁNG SÁU · GHI CHI PHÍ",
+    "phrase": "Cuối tháng Sáu",
+    "end": 4.666666666666667,
+    "duration": 2.966666666666667,
+    "id": "s07-02"
+  },
+  {
+    "scene": "s07",
+    "start": 4.666666666666667,
+    "mode": "pay",
+    "label": "THÁNG BẢY · CHUYỂN TIỀN",
+    "phrase": "Đến tháng Bảy",
+    "end": 6.966666666666667,
+    "duration": 2.3,
+    "id": "s07-03"
+  },
+  {
+    "scene": "s07",
+    "start": 6.966666666666667,
+    "mode": "two-ledgers",
+    "label": "Ghi trước → trả sau",
+    "phrase": "Vậy chi phí",
+    "end": 9.233333333333333,
+    "duration": 2.2666666666666657,
+    "id": "s07-04"
+  },
+  {
+    "scene": "s07",
+    "start": 9.233333333333333,
+    "mode": "scope",
+    "label": "Ví dụ lệch ngày · không đối chiếu toàn bộ chênh lệch",
+    "phrase": "Ví dụ này",
+    "end": 14.033333333333333,
+    "duration": 4.800000000000001,
+    "id": "s07-05"
+  },
+  {
+    "scene": "s08",
+    "start": 0.0,
+    "mode": "profit-question",
+    "label": "Còn lợi nhuận không?",
+    "phrase": "",
+    "end": 4.366666666666666,
+    "duration": 4.366666666666666,
+    "id": "s08-01"
+  },
+  {
+    "scene": "s08",
+    "start": 4.366666666666666,
+    "mode": "report",
+    "label": "Trang10 · lợi nhuận sau thuế",
+    "phrase": "Quay lại trang",
+    "end": 8.2,
+    "duration": 3.833333333333333,
+    "id": "s08-02"
+  },
+  {
+    "scene": "s08",
+    "start": 8.2,
+    "mode": "profit-close",
+    "label": "Chi phí lãi đã được tính",
+    "phrase": "Tiền lãi vay",
+    "end": 10.833333333333334,
+    "duration": 2.6333333333333346,
+    "id": "s08-03"
+  },
+  {
+    "scene": "s08",
+    "start": 10.833333333333334,
+    "mode": "no-double",
+    "label": "Không trừ lãi lần hai",
+    "phrase": "Mình không trừ",
+    "end": 12.8,
+    "duration": 1.9666666666666668,
+    "id": "s08-04"
+  },
+  {
+    "scene": "s09",
+    "start": 0.0,
+    "mode": "report",
+    "label": "Trang10 · nguồn lợi nhuận",
+    "phrase": "",
+    "end": 5.3,
+    "duration": 5.3,
+    "id": "s09-01"
+  },
+  {
+    "scene": "s09",
+    "start": 5.3,
+    "mode": "report-other",
+    "label": "Lợi nhuận khác bù phần âm",
+    "phrase": "Dòng lợi nhuận khác",
+    "end": 8.6,
+    "duration": 3.3,
+    "id": "s09-02"
+  },
+  {
+    "scene": "s09",
+    "start": 8.6,
+    "mode": "profit-close",
+    "label": "Sau thuế, kết quả vẫn dương",
+    "phrase": "Sau thuế",
+    "end": 10.5,
+    "duration": 1.9000000000000004,
+    "id": "s09-03"
+  },
+  {
+    "scene": "s09",
+    "start": 10.5,
+    "mode": "group",
+    "label": "CẢ NHÓM CÔNG TY",
+    "phrase": "Đây là số hợp nhất",
+    "end": 14.533333333333333,
+    "duration": 4.033333333333333,
+    "id": "s09-04"
+  },
+  {
+    "scene": "s09",
+    "start": 14.533333333333333,
+    "mode": "group",
+    "label": "Không suy thành riêng lỗ bán ô tô",
+    "phrase": "không phải riêng",
+    "end": 17.0,
+    "duration": 2.466666666666667,
+    "id": "s09-05"
+  },
+  {
+    "scene": "s10",
+    "start": 0.0,
+    "mode": "report",
+    "label": "TM34 · trang81",
+    "phrase": "",
+    "end": 5.533333333333333,
+    "duration": 5.533333333333333,
+    "id": "s10-01"
+  },
+  {
+    "scene": "s10",
+    "start": 5.533333333333333,
+    "mode": "report-note",
+    "label": "ĐỌC NGUYÊN CHÚ THÍCH",
+    "phrase": "Báo cáo giải thích",
+    "end": 10.4,
+    "duration": 4.866666666666667,
+    "id": "s10-02"
+  },
+  {
+    "scene": "s10",
+    "start": 10.4,
+    "mode": "sales-support",
+    "label": "Khác tiền khách mua xe",
+    "phrase": "Khoản này khác",
+    "end": 13.166666666666666,
+    "duration": 2.7666666666666657,
+    "id": "s10-03"
+  },
+  {
+    "scene": "s11",
+    "start": 0.0,
+    "mode": "ledger",
+    "label": "THU NHẬP ĐƯỢC GHI NHẬN",
+    "phrase": "",
+    "end": 3.3333333333333335,
+    "duration": 3.3333333333333335,
+    "id": "s11-01"
+  },
+  {
+    "scene": "s11",
+    "start": 3.3333333333333335,
+    "mode": "cash-probe",
+    "label": "Chưa biết tiền đã nhận lúc nào",
+    "phrase": "Nhưng chỉ dòng ấy",
+    "end": 5.866666666666666,
+    "duration": 2.5333333333333328,
+    "id": "s11-02"
+  },
+  {
+    "scene": "s11",
+    "start": 5.866666666666666,
+    "mode": "cash-probe",
+    "label": "Chưa biết còn lại hoặc đã dùng",
+    "phrase": "còn lại bao nhiêu",
+    "end": 8.566666666666666,
+    "duration": 2.7,
+    "id": "s11-03"
+  },
+  {
+    "scene": "s11",
+    "start": 8.566666666666666,
+    "mode": "open-report",
+    "label": "Mở tiếp dòng tiền",
+    "phrase": "Đó là lý do",
+    "end": 10.833333333333334,
+    "duration": 2.2666666666666675,
+    "id": "s11-04"
+  },
+  {
+    "scene": "s11",
+    "start": 10.833333333333334,
+    "mode": "two-ledgers",
+    "label": "Lợi nhuận khác tiền sẵn có",
+    "phrase": "Lợi nhuận và",
+    "end": 14.2,
+    "duration": 3.3666666666666654,
+    "id": "s11-05"
+  },
+  {
+    "scene": "s12",
+    "start": 0.0,
+    "mode": "handover",
+    "label": "Căn hộ bàn giao · cảnh minh họa",
+    "phrase": "",
+    "end": 1.8,
+    "duration": 1.8,
+    "id": "s12-01"
+  },
+  {
+    "scene": "s12",
+    "start": 1.8,
+    "mode": "customer-delay",
+    "label": "KHÁCH HẸN TRẢ SAU",
+    "phrase": "nhưng khách",
+    "end": 4.033333333333333,
+    "duration": 2.2333333333333334,
+    "id": "s12-02"
+  },
+  {
+    "scene": "s12",
+    "start": 4.033333333333333,
+    "mode": "due",
+    "label": "HÓA ĐƠN ĐẾN HẠN",
+    "phrase": "Cùng lúc",
+    "end": 6.166666666666667,
+    "duration": 2.1333333333333337,
+    "id": "s12-03"
+  },
+  {
+    "scene": "s12",
+    "start": 6.166666666666667,
+    "mode": "cash-gap",
+    "label": "Trên sổ có lãi, tiền chưa đủ",
+    "phrase": "Trên sổ",
+    "end": 10.866666666666667,
+    "duration": 4.7,
+    "id": "s12-04"
+  },
+  {
+    "scene": "s12",
+    "start": 10.866666666666667,
+    "mode": "dates",
+    "label": "HAI NGÀY HẸN KHÁC NHAU",
+    "phrase": "Mấu chốt",
+    "end": 13.566666666666666,
+    "duration": 2.6999999999999993,
+    "id": "s12-05"
+  },
+  {
+    "scene": "s13",
+    "start": 0.0,
+    "mode": "open-report",
+    "label": "Tiền kinh doanh trong kỳ?",
+    "phrase": "",
+    "end": 2.8333333333333335,
+    "duration": 2.8333333333333335,
+    "id": "s13-01"
+  },
+  {
+    "scene": "s13",
+    "start": 2.8333333333333335,
+    "mode": "report",
+    "label": "Trang12 · tiền kinh doanh thuần",
+    "phrase": "Ở trang mười hai",
+    "end": 7.766666666666667,
+    "duration": 4.933333333333334,
+    "id": "s13-02"
+  },
+  {
+    "scene": "s13",
+    "start": 7.766666666666667,
+    "mode": "cfo-net",
+    "label": "ĐÃ TRỪ LÃI VÀ THUẾ",
+    "phrase": "Số này đã trừ",
+    "end": 10.6,
+    "duration": 2.833333333333333,
+    "id": "s13-03"
+  },
+  {
+    "scene": "s13",
+    "start": 10.6,
+    "mode": "no-double",
+    "label": "Không trừ tiền lãi thêm lần nữa",
+    "phrase": "Đừng lấy",
+    "end": 13.1,
+    "duration": 2.5,
+    "id": "s13-04"
+  },
+  {
+    "scene": "s14",
+    "start": 0.0,
+    "mode": "cash-probe",
+    "label": "Tiền dương chưa phải bán hàng lời từng ấy",
+    "phrase": "",
+    "end": 2.6666666666666665,
+    "duration": 2.6666666666666665,
+    "id": "s14-01"
+  },
+  {
+    "scene": "s14",
+    "start": 2.6666666666666665,
+    "mode": "report",
+    "label": "Trang12 · tăng các khoản phải trả",
+    "phrase": "Cũng ở trang",
+    "end": 9.3,
+    "duration": 6.633333333333335,
+    "id": "s14-02"
+  },
+  {
+    "scene": "s14",
+    "start": 9.3,
+    "mode": "included",
+    "label": "Đã nằm trong tổng dòng tiền",
+    "phrase": "Khoản này đã nằm",
+    "end": 12.666666666666666,
+    "duration": 3.3666666666666654,
+    "id": "s14-03"
+  },
+  {
+    "scene": "s14",
+    "start": 12.666666666666666,
+    "mode": "due-neutral",
+    "label": "Chưa thể kết luận trả chậm",
+    "phrase": "Chưa thể",
+    "end": 15.4,
+    "duration": 2.7333333333333343,
+    "id": "s14-04"
+  },
+  {
+    "scene": "s15",
+    "start": 0.0,
+    "mode": "construction",
+    "label": "MỘT CÔNG TRÌNH",
+    "phrase": "",
+    "end": 1.7,
+    "duration": 1.7,
+    "id": "s15-01"
+  },
+  {
+    "scene": "s15",
+    "start": 1.7,
+    "mode": "receive",
+    "label": "NGƯỜI MUA CHUYỂN TRƯỚC",
+    "phrase": "Người mua",
+    "end": 3.3333333333333335,
+    "duration": 1.6333333333333335,
+    "id": "s15-02"
+  },
+  {
+    "scene": "s15",
+    "start": 3.3333333333333335,
+    "mode": "materials",
+    "label": "NHẬN VẬT TƯ · HÓA ĐƠN KỲ SAU",
+    "phrase": "Vật tư đã tới",
+    "end": 6.866666666666666,
+    "duration": 3.5333333333333328,
+    "id": "s15-03"
+  },
+  {
+    "scene": "s15",
+    "start": 6.866666666666666,
+    "mode": "balance-rise",
+    "label": "Tài khoản có thể đầy hơn",
+    "phrase": "Hôm nay",
+    "end": 8.433333333333334,
+    "duration": 1.5666666666666673,
+    "id": "s15-04"
+  },
+  {
+    "scene": "s15",
+    "start": 8.433333333333334,
+    "mode": "build-due",
+    "label": "VẪN PHẢI GIAO NHÀ, TRẢ HÓA ĐƠN",
+    "phrase": "Song nhà",
+    "end": 11.466666666666667,
+    "duration": 3.033333333333333,
+    "id": "s15-05"
+  },
+  {
+    "scene": "s15",
+    "start": 11.466666666666667,
+    "mode": "obligations",
+    "label": "TIỀN CÒN · NGHĨA VỤ CÒN",
+    "phrase": "Tiền còn đó",
+    "end": 13.666666666666666,
+    "duration": 2.1999999999999993,
+    "id": "s15-06"
+  },
+  {
+    "scene": "s15",
+    "start": 13.666666666666666,
+    "mode": "construction-model",
+    "label": "Mô hình minh họa · không phải mọi khoản phải trả",
+    "phrase": "Đây là mô hình",
+    "end": 18.1,
+    "duration": 4.433333333333335,
+    "id": "s15-07"
+  },
+  {
+    "scene": "s16",
+    "start": 0.0,
+    "mode": "open-report",
+    "label": "TIỀN ĐẦU TƯ",
+    "phrase": "",
+    "end": 1.0333333333333334,
+    "duration": 1.0333333333333334,
+    "id": "s16-01"
+  },
+  {
+    "scene": "s16",
+    "start": 1.0333333333333334,
+    "mode": "report",
+    "label": "Trang12 · tiền đầu tư thuần",
+    "phrase": "Vẫn ở trang",
+    "end": 5.266666666666667,
+    "duration": 4.233333333333333,
+    "id": "s16-02"
+  },
+  {
+    "scene": "s16",
+    "start": 5.266666666666667,
+    "mode": "investment",
+    "label": "NHIỀU HOẠT ĐỘNG ĐẦU TƯ",
+    "phrase": "Trong đó",
+    "end": 8.333333333333334,
+    "duration": 3.0666666666666673,
+    "id": "s16-03"
+  },
+  {
+    "scene": "s16",
+    "start": 8.333333333333334,
+    "mode": "cash-gap",
+    "label": "Dòng tiền kinh doanh có thể chưa đủ bù",
+    "phrase": "Vì thế",
+    "end": 12.733333333333333,
+    "duration": 4.399999999999999,
+    "id": "s16-04"
+  },
+  {
+    "scene": "s16",
+    "start": 12.733333333333333,
+    "mode": "funding",
+    "label": "Cần xem thêm tiền huy động",
+    "phrase": "Mình cần",
+    "end": 14.933333333333334,
+    "duration": 2.200000000000001,
+    "id": "s16-05"
+  },
+  {
+    "scene": "s17",
+    "start": 0.0,
+    "mode": "report",
+    "label": "Trang13 · thu từ đi vay",
+    "phrase": "",
+    "end": 4.666666666666667,
+    "duration": 4.666666666666667,
+    "id": "s17-01"
+  },
+  {
+    "scene": "s17",
+    "start": 4.666666666666667,
+    "mode": "report-other",
+    "label": "Trả nợ gốc vay trong cùng kỳ",
+    "phrase": "Cùng kỳ",
+    "end": 8.066666666666666,
+    "duration": 3.3999999999999995,
+    "id": "s17-02"
+  },
+  {
+    "scene": "s17",
+    "start": 8.066666666666666,
+    "mode": "loan-both",
+    "label": "XEM CẢ HAI CHIỀU",
+    "phrase": "Cần nhìn",
+    "end": 9.666666666666666,
+    "duration": 1.5999999999999996,
+    "id": "s17-03"
+  },
+  {
+    "scene": "s17",
+    "start": 9.666666666666666,
+    "mode": "cash-probe",
+    "label": "Một số dư chưa đủ giải thích",
+    "phrase": "Chỉ nhìn",
+    "end": 13.933333333333334,
+    "duration": 4.2666666666666675,
+    "id": "s17-04"
+  },
+  {
+    "scene": "s18",
+    "start": 0.0,
+    "mode": "contract",
+    "label": "MỘT KHOẢN VAY MỚI",
+    "phrase": "",
+    "end": 2.1,
+    "duration": 2.1,
+    "id": "s18-01"
+  },
+  {
+    "scene": "s18",
+    "start": 2.1,
+    "mode": "borrow",
+    "label": "TIỀN VÀO HÔM NAY",
+    "phrase": "Nó thêm tiền",
+    "end": 3.9,
+    "duration": 1.7999999999999998,
+    "id": "s18-02"
+  },
+  {
+    "scene": "s18",
+    "start": 3.9,
+    "mode": "new-debt",
+    "label": "NGHĨA VỤ TRẢ SAU",
+    "phrase": "đồng thời",
+    "end": 5.933333333333334,
+    "duration": 2.0333333333333337,
+    "id": "s18-03"
+  },
+  {
+    "scene": "s18",
+    "start": 5.933333333333334,
+    "mode": "bridge-time",
+    "label": "NỐI KHOẢNG CHỜ TIỀN",
+    "phrase": "Khoản vay có thể",
+    "end": 8.566666666666666,
+    "duration": 2.633333333333333,
+    "id": "s18-04"
+  },
+  {
+    "scene": "s18",
+    "start": 8.566666666666666,
+    "mode": "obligations",
+    "label": "Tiền tăng, nghĩa vụ vẫn còn",
+    "phrase": "Nhưng không vì",
+    "end": 11.866666666666667,
+    "duration": 3.3000000000000007,
+    "id": "s18-05"
+  },
+  {
+    "scene": "s18",
+    "start": 11.866666666666667,
+    "mode": "scope",
+    "label": "Chưa truy vết khoản vay vào từng dự án",
+    "phrase": "Báo cáo tổng hợp",
+    "end": 16.133333333333333,
+    "duration": 4.266666666666666,
+    "id": "s18-06"
+  },
+  {
+    "scene": "s19",
+    "start": 0.0,
+    "mode": "report",
+    "label": "Trang13 · tiền đầu và cuối kỳ",
+    "phrase": "",
+    "end": 4.966666666666667,
+    "duration": 4.966666666666667,
+    "id": "s19-01"
+  },
+  {
+    "scene": "s19",
+    "start": 4.966666666666667,
+    "mode": "waterfall",
+    "label": "THEO ĐƯỜNG ĐI CỦA TIỀN",
+    "phrase": "Kinh doanh bổ sung",
+    "end": 10.533333333333333,
+    "duration": 5.566666666666666,
+    "id": "s19-02"
+  },
+  {
+    "scene": "s19",
+    "start": 10.533333333333333,
+    "mode": "report-other",
+    "label": "TIỀN CUỐI KỲ",
+    "phrase": "Cuối kỳ",
+    "end": 14.2,
+    "duration": 3.666666666666666,
+    "id": "s19-03"
+  },
+  {
+    "scene": "s19",
+    "start": 14.2,
+    "mode": "waterfall",
+    "label": "CẢ ĐƯỜNG ĐI, KHÔNG CHỌN MỘT SỐ",
+    "phrase": "Phải nhìn",
+    "end": 17.1,
+    "duration": 2.900000000000002,
+    "id": "s19-04"
+  },
+  {
+    "scene": "s20",
+    "start": 0.0,
+    "mode": "construction-model",
+    "label": "TRỞ LẠI CÔNG TRÌNH",
+    "phrase": "",
+    "end": 1.4333333333333333,
+    "duration": 1.4333333333333333,
+    "id": "s20-01"
+  },
+  {
+    "scene": "s20",
+    "start": 1.4333333333333333,
+    "mode": "dates",
+    "label": "NGÀY THU VÀ NGÀY TRẢ",
+    "phrase": "Một lịch",
+    "end": 5.0,
+    "duration": 3.5666666666666664,
+    "id": "s20-02"
+  },
+  {
+    "scene": "s20",
+    "start": 5.0,
+    "mode": "delay",
+    "label": "NGÀY THU LÙI, HẠN TRẢ GIỮ NGUYÊN",
+    "phrase": "Nếu tiền",
+    "end": 7.466666666666667,
+    "duration": 2.466666666666667,
+    "id": "s20-03"
+  },
+  {
+    "scene": "s20",
+    "start": 7.466666666666667,
+    "mode": "reserve",
+    "label": "DÙNG TIỀN DỰ TRỮ / NGUỒN KHÁC",
+    "phrase": "doanh nghiệp phải",
+    "end": 11.466666666666667,
+    "duration": 4.0,
+    "id": "s20-04"
+  },
+  {
+    "scene": "s20",
+    "start": 11.466666666666667,
+    "mode": "asset-not-cash",
+    "label": "TÀI SẢN KHÔNG TỰ TRẢ HÓA ĐƠN",
+    "phrase": "Một tòa nhà",
+    "end": 15.966666666666667,
+    "duration": 4.5,
+    "id": "s20-05"
+  },
+  {
+    "scene": "s21",
+    "start": 0.0,
+    "mode": "rollover",
+    "label": "VAY MỚI TRẢ CŨ?",
+    "phrase": "",
+    "end": 2.466666666666667,
+    "duration": 2.466666666666667,
+    "id": "s21-01"
+  },
+  {
+    "scene": "s21",
+    "start": 2.466666666666667,
+    "mode": "contract",
+    "label": "CẦN XEM ĐIỀU KIỆN",
+    "phrase": "Chưa thể",
+    "end": 4.766666666666667,
+    "duration": 2.3,
+    "id": "s21-02"
+  },
+  {
+    "scene": "s21",
+    "start": 4.766666666666667,
+    "mode": "bridge-time",
+    "label": "DỰ ÁN CÓ THÊM THỜI GIAN",
+    "phrase": "Tái cấp vốn",
+    "end": 7.333333333333333,
+    "duration": 2.5666666666666664,
+    "id": "s21-03"
+  },
+  {
+    "scene": "s21",
+    "start": 7.333333333333333,
+    "mode": "loan-conditions",
+    "label": "GIÁ VỐN · KHẢ NĂNG VAY · NGÀY THU",
+    "phrase": "Điều cần theo dõi",
+    "end": 12.866666666666667,
+    "duration": 5.533333333333334,
+    "id": "s21-04"
+  },
+  {
+    "scene": "s21",
+    "start": 12.866666666666667,
+    "mode": "reserve",
+    "label": "ĐIỀU KIỆN XẤU ĐI, ĐỆM MỎNG ĐI",
+    "phrase": "Các điều kiện",
+    "end": 15.666666666666666,
+    "duration": 2.799999999999999,
+    "id": "s21-05"
+  },
+  {
+    "scene": "s22",
+    "start": 0.0,
+    "mode": "period",
+    "label": "NỬA ĐẦU NĂM2025",
+    "phrase": "",
+    "end": 5.2,
+    "duration": 5.2,
+    "id": "s22-01"
+  },
+  {
+    "scene": "s22",
+    "start": 5.2,
+    "mode": "calendar-pay",
+    "label": "Kỳ cũ không phải hóa đơn hôm nay",
+    "phrase": "Đừng lấy",
+    "end": 9.166666666666666,
+    "duration": 3.966666666666666,
+    "id": "s22-02"
+  },
+  {
+    "scene": "s22",
+    "start": 9.166666666666666,
+    "mode": "open-report",
+    "label": "BÁO CÁO MỚI: ĐỌC LẠI KỲ VÀ TÊN DÒNG",
+    "phrase": "Khi có",
+    "end": 13.366666666666667,
+    "duration": 4.200000000000001,
+    "id": "s22-03"
+  },
+  {
+    "scene": "s23",
+    "start": 0.0,
+    "mode": "funding",
+    "label": "TIỀN Ở ĐÂU?",
+    "phrase": "",
+    "end": 0.9666666666666667,
+    "duration": 0.9666666666666667,
+    "id": "s23-01"
+  },
+  {
+    "scene": "s23",
+    "start": 0.9666666666666667,
+    "mode": "funding",
+    "label": "KINH DOANH VÀ TÀI CHÍNH BỔ SUNG",
+    "phrase": "Trong kỳ này",
+    "end": 4.2,
+    "duration": 3.2333333333333334,
+    "id": "s23-02"
+  },
+  {
+    "scene": "s23",
+    "start": 4.2,
+    "mode": "investment",
+    "label": "ĐẦU TƯ, TRẢ GỐC LẤY TIỀN RA",
+    "phrase": "đồng thời",
+    "end": 6.833333333333333,
+    "duration": 2.633333333333333,
+    "id": "s23-03"
+  },
+  {
+    "scene": "s23",
+    "start": 6.833333333333333,
+    "mode": "scope",
+    "label": "Chưa truy vết từng đồng trả nợ",
+    "phrase": "Báo cáo chưa",
+    "end": 9.666666666666666,
+    "duration": 2.833333333333333,
+    "id": "s23-04"
+  },
+  {
+    "scene": "s23",
+    "start": 9.666666666666666,
+    "mode": "divide",
+    "label": "75,8 TỶ/NGÀY LÀ BÌNH QUÂN CHI PHÍ",
+    "phrase": "Còn bảy",
+    "end": 14.6,
+    "duration": 4.933333333333334,
+    "id": "s23-05"
+  },
+  {
+    "scene": "s23",
+    "start": 14.6,
+    "mode": "recap-cost",
+    "label": "CHI PHÍ HAY TIỀN ĐÃ TRẢ?",
+    "phrase": "Khi gặp",
+    "end": 19.033333333333335,
+    "duration": 4.433333333333335,
+    "id": "s23-06"
+  },
+  {
+    "scene": "s23",
+    "start": 19.033333333333335,
+    "mode": "recap-source",
+    "label": "TIỀN ĐẾN TỪ ĐÂU?",
+    "phrase": "Tiền đến từ đâu",
+    "end": 19.633333333333333,
+    "duration": 0.5999999999999979,
+    "id": "s23-07"
+  },
+  {
+    "scene": "s23",
+    "start": 19.633333333333333,
+    "mode": "recap-time",
+    "label": "CÓ VỀ KỊP NGÀY PHẢI TRẢ?",
+    "phrase": "Và có",
+    "end": 22.166666666666668,
+    "duration": 2.533333333333335,
+    "id": "s23-08"
+  },
+  {
+    "scene": "s24",
+    "start": 0.0,
+    "mode": "outro-report",
+    "label": "BẠN MUỐN MỞ TIẾP TRANG NÀO?",
+    "phrase": "",
+    "end": 2.2333333333333334,
+    "duration": 2.2333333333333334,
+    "id": "s24-01"
+  },
+  {
+    "scene": "s24",
+    "start": 2.2333333333333334,
+    "mode": "comment",
+    "label": "BÌNH LUẬN CÂU HỎI CỦA BẠN",
+    "phrase": "Kể mình",
+    "end": 3.8,
+    "duration": 1.5666666666666664,
+    "id": "s24-02"
+  },
+  {
+    "scene": "s24",
+    "start": 3.8,
+    "mode": "outro-journey",
+    "label": "CÙNG ĐỌC CÂU CHUYỆN KHÁC",
+    "phrase": "Bạn có thể",
+    "end": 6.0,
+    "duration": 2.2,
+    "id": "s24-03"
+  },
+  {
+    "scene": "s24",
+    "start": 6.0,
+    "mode": "outro-lamp",
+    "label": "ĐÈN MÌNH VẪN ĐỂ SÁNG Ở ĐÂY",
+    "phrase": "Đèn mình",
+    "end": 10.033333333333333,
+    "duration": 4.033333333333333,
+    "id": "s24-04"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "u21",
+  "captionText": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Đồng thời đã trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Một cửa tiền vào, một cửa tiền ra. Chênh riêng hai cửa này dương khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ.",
+  "text": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Đồng thời đã trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Một cửa tiền vào, một cửa tiền ra. Chênh riêng hai cửa này dương khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ.",
+  "requestSHA256": "2740e9aa23bb074406a12e6ea90f295f4fc076bf2e5bce9b4edc7782ae995f53",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.43,
+  "sha256": "18f84319746fcbabc0127bd1a5ff067bcb1cf34c1ccabd74f0332619688f68bf",
+  "wallSeconds": null,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 77,
+  "timeStretch": false,
+  "maxChars": 110,
+  "repairReason": "Two ASR diagnostics read incorrect final figure in seed42 take; seed77/110 candidate recognizes 52.309. Original take retained. Diagnostic not subjective listening.",
+  "repairSynthesisWallMeasured": false
+}

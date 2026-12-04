@@ -1,0 +1,13 @@
+{
+  "id": "10",
+  "text": "Hãy tưởng tượng một khoản vay tính lãi trong tháng sáu, nhưng đến tháng bảy mới thanh toán. Chi phí đã thuộc kỳ này, còn dòng tiền có thể nằm ở kỳ sau. Theo chiều ngược lại, một khoản trả trong kỳ có thể liên quan đến chi phí ghi nhận trước đó. Đây là ví dụ nguyên lý, không phải lịch trả nợ cụ thể của Vingroup.",
+  "requestSHA256": "4f0e7a598cb08d1c96866ea3a58769d0df35f6be5753a91d03e3ecfb82149f47",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.26,
+  "sha256": "ee6f6de2fd199a684d5d740294a2643ecc20aff7277cd3fde9022c347e0d268c",
+  "wallSeconds": 19.76759979990311,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

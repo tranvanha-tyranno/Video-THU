@@ -1,0 +1,2 @@
+Pexels official license read2026-11-24: free use/editing and social video permitted; no implied endorsement or standalone stock redistribution. https://www.pexels.com/license/
+Per-asset source pages and original/derivative hashes in assets/media-manifest.json. New candidates solder/test/RGB RAM remain excluded; source RAM contains GSkillwordmarks. Laundry crop omits Electroluxpanels; actual selected interval must be inspected.

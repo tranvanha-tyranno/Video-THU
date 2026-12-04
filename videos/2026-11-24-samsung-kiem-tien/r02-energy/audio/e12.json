@@ -1,0 +1,15 @@
+{
+  "id": "e12",
+  "text": "Còn khách hàng cũng cần đúng loại phù hợp với hệ thống của họ. Kỹ thuật viên lắp linh kiện, chạy kiểm tra, khách xác nhận rồi mới nhận hàng. Có công nghệ chưa có nghĩa giao được hàng ngay; sản phẩm còn phải phù hợp với khách.",
+  "captionText": "Còn khách hàng cũng cần đúng loại phù hợp với hệ thống của họ. Kỹ thuật viên lắp linh kiện, chạy kiểm tra, khách xác nhận rồi mới nhận hàng. Có công nghệ chưa có nghĩa giao được hàng ngay; sản phẩm còn phải phù hợp với khách.",
+  "requestSHA256": "471c17555fc88242afbec6970c5922afe2968a530eac16edaf3f24d88db753a0",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 10.82,
+  "sha256": "3dbd2698514b853dc8b214a077be8376c4ad0df2917af849be966f0182222005",
+  "wallSeconds": 13.152762199984863,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

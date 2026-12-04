@@ -1,0 +1,40 @@
+[
+  {
+    "id": "cpu",
+    "pexelsID": 11537353,
+    "url": "https://videos.pexels.com/video-files/11537353/11537353-hd_1920_1080_30fps.mp4",
+    "file": "videos\\2026-11-24-samsung-kiem-tien\\r03-real20\\assets\\originals\\cpu.mp4",
+    "sha256": "18c883d01a28fef7a158096e353d361c17038f25e6d3de9b02a83db7aa862abb",
+    "width": 1920.0,
+    "height": 1080.0,
+    "fps": 30.0,
+    "frames": 301.0
+  },
+  {
+    "id": "pc-build",
+    "pexelsID": 11537351,
+    "url": "https://videos.pexels.com/video-files/11537351/11537351-hd_1920_1080_30fps.mp4",
+    "file": "videos\\2026-11-24-samsung-kiem-tien\\r03-real20\\assets\\originals\\pc-build.mp4",
+    "sha256": "d024e8a229b5336fcf07e5bd4ca13019beeee16195f5922b0cba898cc252c252",
+    "width": 1280.0,
+    "height": 720.0,
+    "fps": 30.0,
+    "frames": 347.0
+  },
+  {
+    "id": "laundry",
+    "pexelsID": 8756882,
+    "url": "https://videos.pexels.com/video-files/8756882/8756882-uhd_4096_2160_25fps.mp4",
+    "file": "videos\\2026-11-24-samsung-kiem-tien\\r03-real20\\assets\\originals\\laundry.mp4",
+    "sha256": "65e84a115d9e42b27087a5d74505c7ee426c7f914df244901842d0828dab8b70",
+    "width": 4096.0,
+    "height": 2160.0,
+    "fps": 25.0,
+    "frames": 518.0
+  },
+  {
+    "id": "solder",
+    "status": 404,
+    "url": "https://videos.pexels.com/video-files/5736195/5736195-hd_1920_1080_30fps.mp4"
+  }
+]

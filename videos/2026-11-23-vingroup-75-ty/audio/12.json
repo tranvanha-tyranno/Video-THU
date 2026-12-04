@@ -1,0 +1,13 @@
+{
+  "id": "12",
+  "text": "Ba ngăn cần để riêng là chi phí trên báo cáo kết quả kinh doanh, tiền đã trả trên lưu chuyển tiền tệ, và chi phí vốn hóa trong thuyết minh. Không lấy ba số bất kỳ rồi cộng lại, vì chúng có thể khác phạm vi và thời điểm. Muốn cộng phải đối chiếu được cách ghi nhận trước.",
+  "requestSHA256": "554ad1da66375c7b202ee3f54fd79800fdee8288a3a0d3bc7c09f1d4ff1a0f54",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.77,
+  "sha256": "4213e7dd29f53be4f68437dd51175fea92cbb1376f7b481ed5fb3cdc2d2bdc49",
+  "wallSeconds": 16.35187039989978,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

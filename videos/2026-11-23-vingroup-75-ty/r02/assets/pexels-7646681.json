@@ -1,0 +1,58 @@
+{
+  "id": "pexels-7646681",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/close-up-view-of-people-reading-a-document-7646681/",
+  "mediaURL": "https://videos.pexels.com/video-files/7646681/7646681-hd_1280_720_25fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Alena Darmel",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "a177ccd3fa2beb2129c759bb3b69d64d3f5d652d25443f2ad8f19cb09b157ed7",
+    "derivative": "067717967722b3a6d523b6fae21e1ee52307a691838570be92bae6571548547b"
+  },
+  "rawPath": "raw/pexels-7646681.mp4",
+  "derivativePath": "derivatives/document-closeup-7646681-12s.mp4",
+  "actualSubject": "Close view of people holding and pointing at clipboard papers and turning a page; text is not readable as a real financial report.",
+  "intendedSubject": "document-closeup",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 8.44,
+    "derivativeDurationSeconds": 8.433333333333334
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 253,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/document-closeup-7646681-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      8.4
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Close view of people holding and pointing at clipboard papers and turning a page; text is not readable as a real financial report. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

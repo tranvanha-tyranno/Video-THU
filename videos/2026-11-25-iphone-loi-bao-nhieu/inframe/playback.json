@@ -1,0 +1,22 @@
+[
+  {
+    "scene": "hook",
+    "presentationCallbacks": 115,
+    "width": 400
+  },
+  {
+    "scene": "retail",
+    "presentationCallbacks": 167,
+    "width": 400
+  },
+  {
+    "scene": "cost",
+    "presentationCallbacks": 123,
+    "width": 400
+  },
+  {
+    "scene": "answer",
+    "presentationCallbacks": 101,
+    "width": 400
+  }
+]

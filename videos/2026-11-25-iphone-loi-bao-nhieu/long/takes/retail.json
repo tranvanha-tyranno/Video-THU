@@ -1,0 +1,27 @@
+{
+  "id": "retail",
+  "kind": "shop",
+  "label": "Cùng giá người mua",
+  "value": "30 triệu",
+  "pose": "05-questioning",
+  "beats": [
+    {
+      "caption": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc iPhone.",
+      "spoken": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc ai phôn.",
+      "file": "33246afec4ea102a.wav",
+      "samples": 299520
+    },
+    {
+      "caption": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng.",
+      "spoken": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng.",
+      "file": "5b14096099e9425f.wav",
+      "samples": 241920
+    },
+    {
+      "caption": "Vậy tại sao cùng một thẻ giá, phép tính cho Apple lại phải bắt đầu ở một số khác?",
+      "spoken": "Vậy tại sao cùng một thẻ giá, phép tính cho Áp pồ lại phải bắt đầu ở một số khác?",
+      "file": "05a7f5f7a4d7218d.wav",
+      "samples": 211200
+    }
+  ]
+}

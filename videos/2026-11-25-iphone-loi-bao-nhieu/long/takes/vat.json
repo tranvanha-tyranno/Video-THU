@@ -1,0 +1,27 @@
+{
+  "id": "vat",
+  "kind": "receipt",
+  "label": "Giá trước thuế",
+  "value": "27,78 triệu",
+  "pose": "13-point-left",
+  "beats": [
+    {
+      "caption": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám.",
+      "spoken": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám.",
+      "file": "9102925556f08ee4.wav",
+      "samples": 234240
+    },
+    {
+      "caption": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám.",
+      "spoken": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám.",
+      "file": "d4bbdee4dd14caae.wav",
+      "samples": 303360
+    },
+    {
+      "caption": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.",
+      "spoken": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.",
+      "file": "381734174d68ae30.wav",
+      "samples": 280320
+    }
+  ]
+}

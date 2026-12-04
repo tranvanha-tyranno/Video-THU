@@ -1,0 +1,3 @@
+Construction supplement: James Cheney and utopia 36; Pexels License https://www.pexels.com/license/ ; source URLs and interval/hash receipts in construction-process-disjoint-12s.json.
+Coastal supplement: Đình Luật; Pexels License https://www.pexels.com/license/ ; source URL and interval/hash receipt in pexels-4388349-s012-024.json.
+Carry original selected-photo credits from CREDITS.txt. Excluded dollar/factory assets are not part of current selection.

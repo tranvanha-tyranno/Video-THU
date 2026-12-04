@@ -1,0 +1,342 @@
+{
+  "samples": [
+    {
+      "format": "main",
+      "unit": "u01",
+      "frame": 0,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.3250342309474945
+    },
+    {
+      "format": "main",
+      "unit": "u01",
+      "frame": 431,
+      "patchLocalFrame": 431,
+      "meanAbsolutePixelDifference": 0.12803514301776886
+    },
+    {
+      "format": "main",
+      "unit": "u02",
+      "frame": 432,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.48062580823898315
+    },
+    {
+      "format": "main",
+      "unit": "u02",
+      "frame": 891,
+      "patchLocalFrame": 459,
+      "meanAbsolutePixelDifference": 0.11944637447595596
+    },
+    {
+      "format": "main",
+      "unit": "u10",
+      "frame": 3892,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.380626916885376
+    },
+    {
+      "format": "main",
+      "unit": "u10",
+      "frame": 4365,
+      "patchLocalFrame": 473,
+      "meanAbsolutePixelDifference": 0.14097672700881958
+    },
+    {
+      "format": "main",
+      "unit": "u12",
+      "frame": 4800,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.1129523515701294
+    },
+    {
+      "format": "main",
+      "unit": "u12",
+      "frame": 5221,
+      "patchLocalFrame": 421,
+      "meanAbsolutePixelDifference": 0.09002362936735153
+    },
+    {
+      "format": "main",
+      "unit": "u14",
+      "frame": 5678,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.1285693198442459
+    },
+    {
+      "format": "main",
+      "unit": "u14",
+      "frame": 6090,
+      "patchLocalFrame": 412,
+      "meanAbsolutePixelDifference": 0.07201758772134781
+    },
+    {
+      "format": "main",
+      "unit": "u18",
+      "frame": 6975,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.29184672236442566
+    },
+    {
+      "format": "main",
+      "unit": "u18",
+      "frame": 7460,
+      "patchLocalFrame": 485,
+      "meanAbsolutePixelDifference": 0.08878118544816971
+    },
+    {
+      "format": "main",
+      "unit": "u19",
+      "frame": 7461,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.13328398764133453
+    },
+    {
+      "format": "main",
+      "unit": "u19",
+      "frame": 7936,
+      "patchLocalFrame": 475,
+      "meanAbsolutePixelDifference": 0.09072370082139969
+    },
+    {
+      "format": "main",
+      "unit": "u20",
+      "frame": 7937,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.4783555269241333
+    },
+    {
+      "format": "main",
+      "unit": "u20",
+      "frame": 8369,
+      "patchLocalFrame": 432,
+      "meanAbsolutePixelDifference": 0.11767826974391937
+    },
+    {
+      "format": "main",
+      "unit": "u22",
+      "frame": 8814,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.12117765843868256
+    },
+    {
+      "format": "main",
+      "unit": "u22",
+      "frame": 9352,
+      "patchLocalFrame": 538,
+      "meanAbsolutePixelDifference": 0.09126301854848862
+    },
+    {
+      "format": "main",
+      "unit": "u26",
+      "frame": 10882,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.16904352605342865
+    },
+    {
+      "format": "main",
+      "unit": "u26",
+      "frame": 11360,
+      "patchLocalFrame": 478,
+      "meanAbsolutePixelDifference": 0.1297847479581833
+    },
+    {
+      "format": "main",
+      "unit": "u29",
+      "frame": 11792,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.2893846333026886
+    },
+    {
+      "format": "main",
+      "unit": "u29",
+      "frame": 12311,
+      "patchLocalFrame": 519,
+      "meanAbsolutePixelDifference": 0.0628063902258873
+    },
+    {
+      "format": "main",
+      "unit": "u30",
+      "frame": 12312,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.2696071267127991
+    },
+    {
+      "format": "main",
+      "unit": "u30",
+      "frame": 12818,
+      "patchLocalFrame": 506,
+      "meanAbsolutePixelDifference": 0.2057979702949524
+    },
+    {
+      "format": "square",
+      "unit": "u01",
+      "frame": 0,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.2595001757144928
+    },
+    {
+      "format": "square",
+      "unit": "u01",
+      "frame": 431,
+      "patchLocalFrame": 431,
+      "meanAbsolutePixelDifference": 0.09436500072479248
+    },
+    {
+      "format": "square",
+      "unit": "u02",
+      "frame": 432,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.4088945984840393
+    },
+    {
+      "format": "square",
+      "unit": "u02",
+      "frame": 891,
+      "patchLocalFrame": 459,
+      "meanAbsolutePixelDifference": 0.09654806554317474
+    },
+    {
+      "format": "square",
+      "unit": "u10",
+      "frame": 3892,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.3802257776260376
+    },
+    {
+      "format": "square",
+      "unit": "u10",
+      "frame": 4365,
+      "patchLocalFrame": 473,
+      "meanAbsolutePixelDifference": 0.10812671482563019
+    },
+    {
+      "format": "square",
+      "unit": "u12",
+      "frame": 4800,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.1270253211259842
+    },
+    {
+      "format": "square",
+      "unit": "u12",
+      "frame": 5221,
+      "patchLocalFrame": 421,
+      "meanAbsolutePixelDifference": 0.06767518073320389
+    },
+    {
+      "format": "square",
+      "unit": "u14",
+      "frame": 5678,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.1424054056406021
+    },
+    {
+      "format": "square",
+      "unit": "u14",
+      "frame": 6090,
+      "patchLocalFrame": 412,
+      "meanAbsolutePixelDifference": 0.07034550607204437
+    },
+    {
+      "format": "square",
+      "unit": "u18",
+      "frame": 6975,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.2911136746406555
+    },
+    {
+      "format": "square",
+      "unit": "u18",
+      "frame": 7460,
+      "patchLocalFrame": 485,
+      "meanAbsolutePixelDifference": 0.08097764849662781
+    },
+    {
+      "format": "square",
+      "unit": "u19",
+      "frame": 7461,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.14068758487701416
+    },
+    {
+      "format": "square",
+      "unit": "u19",
+      "frame": 7936,
+      "patchLocalFrame": 475,
+      "meanAbsolutePixelDifference": 0.08619770407676697
+    },
+    {
+      "format": "square",
+      "unit": "u20",
+      "frame": 7937,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.3585319519042969
+    },
+    {
+      "format": "square",
+      "unit": "u20",
+      "frame": 8369,
+      "patchLocalFrame": 432,
+      "meanAbsolutePixelDifference": 0.08041580766439438
+    },
+    {
+      "format": "square",
+      "unit": "u22",
+      "frame": 8814,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.13311386108398438
+    },
+    {
+      "format": "square",
+      "unit": "u22",
+      "frame": 9352,
+      "patchLocalFrame": 538,
+      "meanAbsolutePixelDifference": 0.08653120696544647
+    },
+    {
+      "format": "square",
+      "unit": "u26",
+      "frame": 10882,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.17509716749191284
+    },
+    {
+      "format": "square",
+      "unit": "u26",
+      "frame": 11360,
+      "patchLocalFrame": 478,
+      "meanAbsolutePixelDifference": 0.1156238541007042
+    },
+    {
+      "format": "square",
+      "unit": "u29",
+      "frame": 11792,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.2681601643562317
+    },
+    {
+      "format": "square",
+      "unit": "u29",
+      "frame": 12311,
+      "patchLocalFrame": 519,
+      "meanAbsolutePixelDifference": 0.061199989169836044
+    },
+    {
+      "format": "square",
+      "unit": "u30",
+      "frame": 12312,
+      "patchLocalFrame": 0,
+      "meanAbsolutePixelDifference": 0.267835795879364
+    },
+    {
+      "format": "square",
+      "unit": "u30",
+      "frame": 12818,
+      "patchLocalFrame": 506,
+      "meanAbsolutePixelDifference": 0.18198131024837494
+    }
+  ],
+  "thresholdMAD": 6,
+  "scope": "First and last decoded frame of each exact-frame replacement compared with encoded patch source. Compression differences allowed; not a full-frame identity guarantee."
+}

@@ -1,0 +1,239 @@
+{
+  "takes": [
+    {
+      "id": "01",
+      "duration": 10.26,
+      "sha256": "50f08ee2fd4564d8c682b1a2d2df488516c3c8e8b5bcb47daa62f7087768f4a7",
+      "exactTextMatches": true
+    },
+    {
+      "id": "02",
+      "duration": 11.12,
+      "sha256": "4b186dc9cd0eade59933fd3a3f378a59cff1018993fb6eef83d7c75ea6d37d8c",
+      "exactTextMatches": true
+    },
+    {
+      "id": "03",
+      "duration": 12.55,
+      "sha256": "6de9cc35f612272ee9ba96ffeb1f5525540c36a54a08d53afdc73864f0ba0ab6",
+      "exactTextMatches": true
+    },
+    {
+      "id": "04",
+      "duration": 12.81,
+      "sha256": "0e089fe21445e34e49168b19fd515b0a8715c943ac9f41a88fc3f692d6c7f77b",
+      "exactTextMatches": true
+    },
+    {
+      "id": "05",
+      "duration": 13.6,
+      "sha256": "f03d54c3419c328a4a3a86842d32438bc77c4a451f1df94e58371e3dcbfe92ab",
+      "exactTextMatches": true
+    },
+    {
+      "id": "06",
+      "duration": 12.84,
+      "sha256": "ab086b0793da26a18e986670bdf4abb1a7e3f378f4c7d322dfccd39d0edd1f60",
+      "exactTextMatches": true
+    },
+    {
+      "id": "06b",
+      "duration": 15.87,
+      "sha256": "79db97ea4fd3e3a39808bc9279933586757250f7b2920f2957d442ba62d3c71a",
+      "exactTextMatches": true
+    },
+    {
+      "id": "08",
+      "duration": 11.79,
+      "sha256": "977cab677c51f2ebd8c5faed956547ecc5cc762b9146f04682952b1f49367430",
+      "exactTextMatches": true
+    },
+    {
+      "id": "09",
+      "duration": 14.67,
+      "sha256": "34600d46cb5d1f8f39e4ff8a69e8010426031074d1608273606f6bf7b9d50607",
+      "exactTextMatches": true
+    },
+    {
+      "id": "10",
+      "duration": 16.26,
+      "sha256": "ee6f6de2fd199a684d5d740294a2643ecc20aff7277cd3fde9022c347e0d268c",
+      "exactTextMatches": true
+    },
+    {
+      "id": "11",
+      "duration": 17.49,
+      "sha256": "97db63d389f96fd920b0889e6e8bc6b4f9a4c8ec08a86fd65c8fc07718074d1c",
+      "exactTextMatches": true
+    },
+    {
+      "id": "12",
+      "duration": 13.77,
+      "sha256": "4213e7dd29f53be4f68437dd51175fea92cbb1376f7b481ed5fb3cdc2d2bdc49",
+      "exactTextMatches": true
+    },
+    {
+      "id": "13",
+      "duration": 15.09,
+      "sha256": "7fa8803e15e9d01e564cb05dbc30660d8f4d68ecf3d9be0f99c7e5f330dc32ef",
+      "exactTextMatches": true
+    },
+    {
+      "id": "14",
+      "duration": 15.8,
+      "sha256": "9468e681028ef6894a3a8225a286f89e40b7c73f812925a4234c97733a002972",
+      "exactTextMatches": true
+    },
+    {
+      "id": "15",
+      "duration": 14.35,
+      "sha256": "4ebc6e3fac817251e0dcfe957bc2890e0db0af79cbf8bbae62760713419d952f",
+      "exactTextMatches": true
+    },
+    {
+      "id": "16",
+      "duration": 14.15,
+      "sha256": "490a84cc88b89f862a2477784fa2b2b19f55ec9d6a544a675aa99e6455ead08e",
+      "exactTextMatches": true
+    },
+    {
+      "id": "17",
+      "duration": 11.13,
+      "sha256": "82bb4c3d7c4b4989bf07ef7ffd611397efacad31ceeaf66a694da054dae1d9d3",
+      "exactTextMatches": true
+    },
+    {
+      "id": "18",
+      "duration": 14.86,
+      "sha256": "1f5b7be214fbc82247e3247c67626195068122b45c0fe72851823559d1d43ff5",
+      "exactTextMatches": true
+    },
+    {
+      "id": "19",
+      "duration": 16.46,
+      "sha256": "80e5abca4078ddfc362cd9bb924b75c4386780954850de58c37a788cae71db92",
+      "exactTextMatches": true
+    },
+    {
+      "id": "20",
+      "duration": 12.22,
+      "sha256": "34eed04a7376f0cf383d7dc07d26fcedd404896a52ea4a2206bc23ada97c4a14",
+      "exactTextMatches": true
+    },
+    {
+      "id": "21",
+      "duration": 14.56,
+      "sha256": "718c1862d088ac822b76464d8e936aea7fff24e6181f057bba69976fb9b68a0c",
+      "exactTextMatches": true
+    },
+    {
+      "id": "22",
+      "duration": 12.79,
+      "sha256": "a74cb0876858139d38dc1f59aa9bff2f44a1521a69935b5223c3df519ba14e4f",
+      "exactTextMatches": true
+    },
+    {
+      "id": "23",
+      "duration": 14.82,
+      "sha256": "088571da022d52380962b7416c43b06e31324844fbf8a23446811bdcfcb0a4d9",
+      "exactTextMatches": true
+    },
+    {
+      "id": "24",
+      "duration": 15.68,
+      "sha256": "05cf4649d4c0af19efb6c61687ce0b4fe4defc2f7c7db84e3486dcd7951b7aea",
+      "exactTextMatches": true
+    },
+    {
+      "id": "25",
+      "duration": 13.94,
+      "sha256": "ba41c38d8a5b57bd7f9cc3401a6b2e8f68fefc150547b866584500cb4d4f2f87",
+      "exactTextMatches": true
+    },
+    {
+      "id": "26",
+      "duration": 15.22,
+      "sha256": "560f2e67b9bc2ffe81a86c549dca5fec027c6b9e674f4c268f144ee7a75893d9",
+      "exactTextMatches": true
+    },
+    {
+      "id": "27",
+      "duration": 15.2,
+      "sha256": "a7d8578ca7946b83e4b7e29e3132d7708beeba54318f7f536a2df87316189e6a",
+      "exactTextMatches": true
+    },
+    {
+      "id": "28",
+      "duration": 15.04,
+      "sha256": "6a9c5e0e0f0121129b123411bdd4e998fbedd0f91e3bf1c8291f3f668e497d62",
+      "exactTextMatches": true
+    },
+    {
+      "id": "29",
+      "duration": 16.65,
+      "sha256": "90fcd8c07b8de984291de05c77316196a3f4bc69deb928297c9e602e38c7eea1",
+      "exactTextMatches": true
+    },
+    {
+      "id": "30",
+      "duration": 12.59,
+      "sha256": "e1574cb6d975c6848d8fdd5c0b44e491c1734ab719677c3541b984490de89e3b",
+      "exactTextMatches": true
+    },
+    {
+      "id": "31",
+      "duration": 12.41,
+      "sha256": "5ed806be0a582eceefa18128b90012e7ae914d973d1ceb67d213d999a22f99bc",
+      "exactTextMatches": true
+    },
+    {
+      "id": "32",
+      "duration": 10.58,
+      "sha256": "49e99aefe536d88b6113ee37b6b6ed1fd713181998d781c09ff99bdffa093215",
+      "exactTextMatches": true
+    },
+    {
+      "id": "33",
+      "duration": 14.16,
+      "sha256": "53690c255214d3e8bd2bbc5314fc6b641c904f58d4cf1e364bd6e55e88e98afc",
+      "exactTextMatches": true
+    },
+    {
+      "id": "34",
+      "duration": 17.09,
+      "sha256": "6c40513315af144054851c609eb9e2d7459d096ab780d5368fe2bd57b2a707f7",
+      "exactTextMatches": true
+    },
+    {
+      "id": "35",
+      "duration": 6.64,
+      "sha256": "572d7cea42d10f2b226ec15de8a2c784e7a2f73327fd5ec1efe5eb2bd726b75e",
+      "exactTextMatches": true
+    },
+    {
+      "id": "36",
+      "duration": 15.01,
+      "sha256": "fff602b3a34aa7c647d3456d38e537d9941002de626d8b7601fedbdc0af55f4c",
+      "exactTextMatches": true
+    }
+  ],
+  "voicePresetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "models": [
+    {
+      "repository": "models--OpenMOSS-Team--MOSS-Audio-Tokenizer-Nano-ONNX",
+      "cachedSnapshotRevisions": [
+        "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae"
+      ]
+    },
+    {
+      "repository": "models--pnnbao-ump--VieNeu-TTS-v3-Turbo",
+      "cachedSnapshotRevisions": [
+        "61b85e3d937fbbacb387714180e8182823512523"
+      ]
+    }
+  ],
+  "frameRangeContiguous": true,
+  "durationSeconds": 511.6,
+  "timeStretch": false,
+  "claim": "Exact text/hash/contiguous timing checks; not a subjective pronunciation or similarity assessment."
+}

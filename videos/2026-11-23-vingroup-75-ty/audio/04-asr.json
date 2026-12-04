@@ -1,0 +1,296 @@
+{
+  "audioSHA256": "0e089fe21445e34e49168b19fd515b0a8715c943ac9f41a88fc3f692d6c7f77b",
+  "text": "trong báo cáo kết quả kinh doanh dòng cần tìm ghi chi phí lãi vây và chi phí phát hành. Giá trị sắp xỉ 13 .717 tỷ đồng. Báo cáo dùng đơn vị triệu đồng. Đọc nhầm đơn vị là con số lập tức lệch 1 .000 lần.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.14,
+      "text": " trong",
+      "probability": 0.8550110459327698
+    },
+    {
+      "start": 0.14,
+      "end": 0.32,
+      "text": " báo",
+      "probability": 0.8818804025650024
+    },
+    {
+      "start": 0.32,
+      "end": 0.6,
+      "text": " cáo",
+      "probability": 0.9959372580051422
+    },
+    {
+      "start": 0.6,
+      "end": 0.76,
+      "text": " kết",
+      "probability": 0.9105302691459656
+    },
+    {
+      "start": 0.76,
+      "end": 1.02,
+      "text": " quả",
+      "probability": 0.9959399700164795
+    },
+    {
+      "start": 1.02,
+      "end": 1.18,
+      "text": " kinh",
+      "probability": 0.9183753728866577
+    },
+    {
+      "start": 1.18,
+      "end": 1.44,
+      "text": " doanh",
+      "probability": 0.9911460280418396
+    },
+    {
+      "start": 1.44,
+      "end": 1.92,
+      "text": " dòng",
+      "probability": 0.6537420153617859
+    },
+    {
+      "start": 1.92,
+      "end": 2.12,
+      "text": " cần",
+      "probability": 0.9035419225692749
+    },
+    {
+      "start": 2.12,
+      "end": 2.44,
+      "text": " tìm",
+      "probability": 0.8302216331164042
+    },
+    {
+      "start": 2.44,
+      "end": 2.66,
+      "text": " ghi",
+      "probability": 0.8973831534385681
+    },
+    {
+      "start": 2.66,
+      "end": 2.8,
+      "text": " chi",
+      "probability": 0.8231428861618042
+    },
+    {
+      "start": 2.8,
+      "end": 3.06,
+      "text": " phí",
+      "probability": 0.9675881862640381
+    },
+    {
+      "start": 3.06,
+      "end": 3.28,
+      "text": " lãi",
+      "probability": 0.7819798688093821
+    },
+    {
+      "start": 3.28,
+      "end": 3.44,
+      "text": " vây",
+      "probability": 0.531699076294899
+    },
+    {
+      "start": 3.44,
+      "end": 3.72,
+      "text": " và",
+      "probability": 0.9933304190635681
+    },
+    {
+      "start": 3.72,
+      "end": 3.86,
+      "text": " chi",
+      "probability": 0.9896341562271118
+    },
+    {
+      "start": 3.86,
+      "end": 4.04,
+      "text": " phí",
+      "probability": 0.9975945353507996
+    },
+    {
+      "start": 4.04,
+      "end": 4.16,
+      "text": " phát",
+      "probability": 0.9947766065597534
+    },
+    {
+      "start": 4.16,
+      "end": 4.36,
+      "text": " hành.",
+      "probability": 0.9946815967559814
+    },
+    {
+      "start": 4.92,
+      "end": 5.16,
+      "text": " Giá",
+      "probability": 0.8801701068878174
+    },
+    {
+      "start": 5.16,
+      "end": 5.38,
+      "text": " trị",
+      "probability": 0.9877737760543823
+    },
+    {
+      "start": 5.38,
+      "end": 5.6,
+      "text": " sắp",
+      "probability": 0.7883986632029215
+    },
+    {
+      "start": 5.6,
+      "end": 5.78,
+      "text": " xỉ",
+      "probability": 0.8886263966560364
+    },
+    {
+      "start": 5.78,
+      "end": 6.12,
+      "text": " 13",
+      "probability": 0.9205349087715149
+    },
+    {
+      "start": 6.12,
+      "end": 7.14,
+      "text": ".717",
+      "probability": 0.840481678644816
+    },
+    {
+      "start": 7.14,
+      "end": 7.34,
+      "text": " tỷ",
+      "probability": 0.8990415930747986
+    },
+    {
+      "start": 7.34,
+      "end": 7.52,
+      "text": " đồng.",
+      "probability": 0.8709107041358948
+    },
+    {
+      "start": 8.06,
+      "end": 8.18,
+      "text": " Báo",
+      "probability": 0.9927626252174377
+    },
+    {
+      "start": 8.18,
+      "end": 8.5,
+      "text": " cáo",
+      "probability": 0.999536395072937
+    },
+    {
+      "start": 8.5,
+      "end": 8.66,
+      "text": " dùng",
+      "probability": 0.9888751804828644
+    },
+    {
+      "start": 8.66,
+      "end": 8.84,
+      "text": " đơn",
+      "probability": 0.9902561008930206
+    },
+    {
+      "start": 8.84,
+      "end": 9.0,
+      "text": " vị",
+      "probability": 0.9980123043060303
+    },
+    {
+      "start": 9.0,
+      "end": 9.26,
+      "text": " triệu",
+      "probability": 0.8408503830432892
+    },
+    {
+      "start": 9.26,
+      "end": 9.44,
+      "text": " đồng.",
+      "probability": 0.981177568435669
+    },
+    {
+      "start": 9.92,
+      "end": 10.08,
+      "text": " Đọc",
+      "probability": 0.8274916013081869
+    },
+    {
+      "start": 10.08,
+      "end": 10.26,
+      "text": " nhầm",
+      "probability": 0.7602306505044302
+    },
+    {
+      "start": 10.26,
+      "end": 10.44,
+      "text": " đơn",
+      "probability": 0.9954223036766052
+    },
+    {
+      "start": 10.44,
+      "end": 10.64,
+      "text": " vị",
+      "probability": 0.9994066953659058
+    },
+    {
+      "start": 10.64,
+      "end": 10.96,
+      "text": " là",
+      "probability": 0.9901152849197388
+    },
+    {
+      "start": 10.96,
+      "end": 11.12,
+      "text": " con",
+      "probability": 0.807913601398468
+    },
+    {
+      "start": 11.12,
+      "end": 11.4,
+      "text": " số",
+      "probability": 0.9992706179618835
+    },
+    {
+      "start": 11.4,
+      "end": 11.6,
+      "text": " lập",
+      "probability": 0.9805549681186676
+    },
+    {
+      "start": 11.6,
+      "end": 11.76,
+      "text": " tức",
+      "probability": 0.9779622852802277
+    },
+    {
+      "start": 11.76,
+      "end": 11.98,
+      "text": " lệch",
+      "probability": 0.7508591413497925
+    },
+    {
+      "start": 11.98,
+      "end": 12.06,
+      "text": " 1",
+      "probability": 0.8499575853347778
+    },
+    {
+      "start": 12.06,
+      "end": 12.26,
+      "text": ".000",
+      "probability": 0.8424983620643616
+    },
+    {
+      "start": 12.26,
+      "end": 12.46,
+      "text": " lần.",
+      "probability": 0.988479346036911
+    }
+  ],
+  "tokenSimilarity": 0.8316831683168316,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

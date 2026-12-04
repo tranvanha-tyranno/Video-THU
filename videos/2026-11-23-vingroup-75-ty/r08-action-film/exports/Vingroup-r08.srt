@@ -1,0 +1,619 @@
+﻿1
+00:00:00,680 --> 00:00:02,860
+Vingroup: bảy mươi lăm phẩy tám tỷ đồng mỗi ngày.
+
+2
+00:00:02,860 --> 00:00:05,000
+Có phải ngày nào cũng chuyển đi từng ấy tiền?
+
+3
+00:00:05,000 --> 00:00:08,240
+Nhưng khoan. Đây là bình quân chi phí lãi vay và phí phát
+
+4
+00:00:08,240 --> 00:00:10,460
+hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm.
+
+5
+00:00:10,460 --> 00:00:13,960
+Chi phí đã ghi vào báo cáo, còn tiền thực trả là chuyện khác.
+
+6
+00:00:13,960 --> 00:00:15,590
+Vậy tiền trả nợ đến từ đâu?
+
+7
+00:00:16,000 --> 00:00:18,000
+Mình là Cú Đèn của Sự Thật Ẩn Giấu.
+
+8
+00:00:18,000 --> 00:00:20,940
+Hôm nay, mình mở báo cáo hợp nhất đã soát xét của Vingroup,
+
+9
+00:00:20,940 --> 00:00:23,240
+cho nửa đầu năm hai nghìn không trăm hai mươi lăm.
+
+10
+00:00:23,240 --> 00:00:25,280
+Mình sẽ chỉ đúng từng dòng số.
+
+11
+00:00:25,280 --> 00:00:27,960
+Đây là chia sẻ cách đọc, không phải lời khuyên đầu tư.
+
+12
+00:00:28,367 --> 00:00:29,647
+Trước tiên, nhìn trang mười.
+
+13
+00:00:29,647 --> 00:00:32,240
+Dòng được khoanh là chi phí lãi vay và chi phí phát hành.
+
+14
+00:00:32,240 --> 00:00:35,767
+Quy ra tỷ đồng, khoảng mười ba nghìn bảy trăm mười bảy tỷ.
+
+15
+00:00:35,767 --> 00:00:38,607
+Đó là tổng chi phí của cả nửa năm, không phải một hóa đơn
+
+16
+00:00:38,607 --> 00:00:39,977
+phải trả trong một ngày.
+
+17
+00:00:40,400 --> 00:00:42,500
+Nửa năm ấy có một trăm tám mươi mốt ngày.
+
+18
+00:00:42,500 --> 00:00:45,348
+Lấy tổng chi phí chia cho số ngày, được khoảng bảy mươi lăm
+
+19
+00:00:45,348 --> 00:00:46,450
+phẩy tám tỷ mỗi ngày.
+
+20
+00:00:46,450 --> 00:00:47,800
+Con số nghe rất lớn.
+
+21
+00:00:47,800 --> 00:00:50,060
+Nhưng phép chia chỉ giúp hình dung quy mô.
+
+22
+00:00:50,060 --> 00:00:52,950
+Nó không cho biết hôm nào chuyển tiền, hôm nào chưa chuyển.
+
+23
+00:00:53,367 --> 00:00:54,827
+Còn một chi tiết dễ đọc lướt.
+
+24
+00:00:54,827 --> 00:00:58,007
+Dòng vừa rồi gộp cả tiền lãi và phí phát hành.
+
+25
+00:00:58,007 --> 00:01:00,907
+Ở thuyết minh ba mươi hai, trang tám mươi, riêng lãi vay là
+
+26
+00:01:00,907 --> 00:01:02,967
+khoảng mười hai nghìn sáu trăm năm mươi tỷ.
+
+27
+00:01:02,967 --> 00:01:06,827
+Vì vậy, gọi toàn bộ con số trên tiêu đề là tiền lãi thì chưa
+
+28
+00:01:06,827 --> 00:01:07,617
+thật chính xác.
+
+29
+00:01:08,033 --> 00:01:10,483
+Muốn biết tiền đã ra thật, mình chuyển sang trang mười hai,
+
+30
+00:01:10,483 --> 00:01:11,853
+báo cáo dòng tiền.
+
+31
+00:01:11,853 --> 00:01:14,041
+Dòng tiền lãi vay đã trả ghi khoảng mười hai nghìn không trăm
+
+32
+00:01:14,041 --> 00:01:15,173
+tám mươi lăm tỷ.
+
+33
+00:01:15,173 --> 00:01:16,893
+Đây là tiền đã thanh toán trong kỳ.
+
+34
+00:01:16,893 --> 00:01:19,673
+Nó khác với dòng chi phí vừa xem, cả về nội dung lẫn thời
+
+35
+00:01:19,673 --> 00:01:20,233
+điểm.
+
+36
+00:01:20,633 --> 00:01:22,333
+Lấy một ví dụ cho dễ hình dung nhé.
+
+37
+00:01:22,333 --> 00:01:25,073
+Cuối tháng Sáu, tiền lãi đã phát sinh nên được ghi vào chi
+
+38
+00:01:25,073 --> 00:01:27,613
+phí. Đến tháng Bảy mới tới hẹn chuyển tiền.
+
+39
+00:01:27,613 --> 00:01:29,853
+Vậy chi phí có trước, tiền ra sau.
+
+40
+00:01:29,853 --> 00:01:32,233
+Ví dụ này giải thích chuyện lệch ngày, không phải lời giải
+
+41
+00:01:32,233 --> 00:01:34,263
+cho toàn bộ chênh lệch của Vingroup.
+
+42
+00:01:34,667 --> 00:01:36,347
+Đến đây, bạn có thể hỏi:
+
+43
+00:01:36,347 --> 00:01:39,047
+lãi vay lớn thế thì công ty còn có lãi không?
+
+44
+00:01:39,047 --> 00:01:41,493
+Quay lại trang mười, lợi nhuận sau thuế vẫn dương khoảng bốn
+
+45
+00:01:41,493 --> 00:01:42,877
+nghìn năm trăm bốn mươi tỷ đồng.
+
+46
+00:01:42,877 --> 00:01:45,507
+Tiền lãi vay đã được tính trong kết quả này rồi.
+
+47
+00:01:45,507 --> 00:01:47,057
+Mình không trừ thêm một lần nữa.
+
+48
+00:01:47,467 --> 00:01:48,947
+Nhưng vì sao vẫn có lãi?
+
+49
+00:01:48,947 --> 00:01:51,347
+Trên trang mười, dòng lợi nhuận thuần từ hoạt động kinh doanh
+
+50
+00:01:51,347 --> 00:01:52,767
+âm khoảng chín nghìn tỷ.
+
+51
+00:01:52,767 --> 00:01:55,427
+Dòng lợi nhuận khác dương hơn hai mươi nghìn tỷ, bù lại phần
+
+52
+00:01:55,427 --> 00:01:57,967
+âm đó. Sau thuế, tổng kết quả vẫn dương.
+
+53
+00:01:57,967 --> 00:02:01,007
+Đây là số hợp nhất của cả nhóm công ty, đã tính cả thu nhập
+
+54
+00:02:01,007 --> 00:02:02,007
+và chi phí tài chính;
+
+55
+00:02:02,007 --> 00:02:04,067
+không phải riêng lỗ bán ô tô.
+
+56
+00:02:04,707 --> 00:02:06,847
+Đọc tiếp thuyết minh ba mươi bốn, trang tám mươi mốt.
+
+57
+00:02:06,847 --> 00:02:09,987
+Có khoản thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng.
+
+58
+00:02:09,987 --> 00:02:10,927
+Báo cáo giải thích:
+
+59
+00:02:10,927 --> 00:02:13,687
+chủ yếu là tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản
+
+60
+00:02:13,687 --> 00:02:16,567
+trị cho VinFast. Khoản này khác tiền khách mua xe trả tại
+
+61
+00:02:16,567 --> 00:02:17,207
+quầy.
+
+62
+00:02:17,833 --> 00:02:20,373
+Khoản tài trợ giúp mình hiểu vì sao có lợi nhuận được ghi
+
+63
+00:02:20,373 --> 00:02:23,513
+nhận. Nhưng chỉ dòng ấy chưa cho biết tiền đã nhận lúc nào,
+
+64
+00:02:23,513 --> 00:02:26,193
+còn lại bao nhiêu, hay đã dùng vào việc gì.
+
+65
+00:02:26,193 --> 00:02:28,473
+Đó là lý do phải đọc thêm trang dòng tiền.
+
+66
+00:02:28,473 --> 00:02:31,423
+Lợi nhuận và tiền sẵn có không phải cùng một câu hỏi.
+
+67
+00:02:31,833 --> 00:02:34,673
+Thử hình dung một căn hộ đã bàn giao, nhưng khách còn hẹn
+
+68
+00:02:34,673 --> 00:02:35,853
+trả một phần tiền sau.
+
+69
+00:02:35,853 --> 00:02:37,993
+Cùng lúc, hóa đơn nhà thầu đã tới hạn.
+
+70
+00:02:37,993 --> 00:02:39,163
+Trên sổ có thể có lãi;
+
+71
+00:02:39,163 --> 00:02:41,433
+tài khoản lại chưa đủ tiền để trả ngay.
+
+72
+00:02:41,433 --> 00:02:42,713
+Đây là ví dụ minh họa.
+
+73
+00:02:42,713 --> 00:02:44,973
+Mấu chốt nằm ở hai ngày hẹn không trùng nhau.
+
+74
+00:02:45,400 --> 00:02:48,220
+Vậy tiền kinh doanh của Vingroup trong kỳ ra sao?
+
+75
+00:02:48,220 --> 00:02:50,880
+Ở trang mười hai, dòng tiền kinh doanh thuần dương khoảng
+
+76
+00:02:50,880 --> 00:02:53,180
+bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng.
+
+77
+00:02:53,180 --> 00:02:56,000
+Số này đã trừ tiền lãi thực trả và thuế đã nộp.
+
+78
+00:02:56,000 --> 00:02:58,080
+Đừng lấy nó trừ lại tiền lãi thêm một lần.
+
+79
+00:02:58,500 --> 00:03:01,180
+Nhưng tiền dương không có nghĩa bán hàng lời từng ấy.
+
+80
+00:03:01,180 --> 00:03:03,920
+Cũng ở trang mười hai, tăng các khoản phải trả làm tăng dòng
+
+81
+00:03:03,920 --> 00:03:06,740
+tiền kinh doanh hơn sáu mươi lăm nghìn tỷ khi tính theo cách
+
+82
+00:03:06,740 --> 00:03:09,780
+của báo cáo. Khoản này đã nằm trong tổng tiền kinh doanh,
+
+83
+00:03:09,780 --> 00:03:11,160
+không cộng thêm lần nữa.
+
+84
+00:03:11,160 --> 00:03:13,490
+Chưa thể từ đây kết luận ai đang bị trả chậm.
+
+85
+00:03:13,900 --> 00:03:15,600
+Nhìn một công trình cho dễ hiểu.
+
+86
+00:03:15,600 --> 00:03:17,240
+Người mua chuyển trước một phần tiền.
+
+87
+00:03:17,240 --> 00:03:20,780
+Vật tư đã tới, nhưng hóa đơn nhà thầu hẹn đến kỳ sau mới trả.
+
+88
+00:03:20,780 --> 00:03:22,340
+Hôm nay tài khoản có thể đầy hơn.
+
+89
+00:03:22,340 --> 00:03:25,360
+Song nhà vẫn phải giao, hóa đơn vẫn phải thanh toán.
+
+90
+00:03:25,360 --> 00:03:27,580
+Tiền còn đó, nghĩa vụ cũng còn đó.
+
+91
+00:03:27,580 --> 00:03:30,220
+Đây là mô hình minh họa, không phải cơ cấu mọi khoản phải
+
+92
+00:03:30,220 --> 00:03:31,570
+trả của Vingroup.
+
+93
+00:03:32,200 --> 00:03:33,020
+Tiếp theo là tiền đầu tư.
+
+94
+00:03:33,020 --> 00:03:36,095
+Vẫn ở trang mười hai, dòng tiền đầu tư thuần âm khoảng chín
+
+95
+00:03:36,095 --> 00:03:37,260
+mươi ba nghìn tỷ.
+
+96
+00:03:37,260 --> 00:03:39,700
+Trong đó có nhiều hoạt động đầu tư, không chỉ xây một nhà
+
+97
+00:03:39,700 --> 00:03:42,940
+máy. Vì thế, tiền kinh doanh đang dương vẫn có thể chưa đủ
+
+98
+00:03:42,940 --> 00:03:44,740
+bù toàn bộ tiền đem đầu tư.
+
+99
+00:03:44,740 --> 00:03:46,530
+Mình cần xem thêm tiền huy động.
+
+100
+00:03:46,933 --> 00:03:48,173
+Sang trang mười ba.
+
+101
+00:03:48,173 --> 00:03:50,403
+Tiền thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm
+
+102
+00:03:50,403 --> 00:03:51,593
+sáu mươi bảy tỷ.
+
+103
+00:03:51,593 --> 00:03:54,213
+Cùng kỳ, tiền trả nợ gốc khoảng bảy mươi tám nghìn một trăm
+
+104
+00:03:54,213 --> 00:03:55,013
+năm mươi tám tỷ.
+
+105
+00:03:55,013 --> 00:03:56,613
+Cần nhìn cả hai cửa.
+
+106
+00:03:56,613 --> 00:03:59,593
+Chỉ nhìn vay mới, hoặc chỉ nhìn tiền còn trong tài khoản,
+
+107
+00:03:59,593 --> 00:04:00,443
+đều chưa đủ.
+
+108
+00:04:00,867 --> 00:04:02,967
+Một khoản vay mới làm hai việc cùng lúc.
+
+109
+00:04:02,967 --> 00:04:05,747
+Nó thêm tiền vào tài khoản hôm nay, đồng thời tạo nghĩa vụ
+
+110
+00:04:05,747 --> 00:04:08,687
+trả về sau. Khoản vay có thể giúp nối một khoảng chờ tiền
+
+111
+00:04:08,687 --> 00:04:11,767
+bán hàng. Nhưng không vì tiền vừa tăng mà cho rằng nghĩa vụ
+
+112
+00:04:11,767 --> 00:04:14,767
+đã biến mất. Báo cáo tổng hợp cũng chưa chỉ ra từng khoản
+
+113
+00:04:14,767 --> 00:04:16,587
+vay đã đi vào dự án nào.
+
+114
+00:04:17,000 --> 00:04:18,560
+Bây giờ nối các phần lại.
+
+115
+00:04:18,560 --> 00:04:20,853
+Theo trang mười ba, tiền đầu kỳ khoảng bốn mươi hai nghìn
+
+116
+00:04:20,853 --> 00:04:24,480
+sáu trăm tỷ. Kinh doanh bổ sung tiền, đầu tư lấy ra, hoạt
+
+117
+00:04:24,480 --> 00:04:27,540
+động tài chính bổ sung thêm, rồi có điều chỉnh tỷ giá.
+
+118
+00:04:27,540 --> 00:04:30,327
+Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám
+
+119
+00:04:30,327 --> 00:04:33,300
+trăm tỷ. Phải nhìn cả đường đi, không chọn riêng một con số
+
+120
+00:04:33,300 --> 00:04:33,680
+đẹp.
+
+121
+00:04:34,100 --> 00:04:35,520
+Quay lại công trình ban nãy.
+
+122
+00:04:35,520 --> 00:04:36,880
+Một lịch hẹn ngày thu tiền;
+
+123
+00:04:36,880 --> 00:04:39,100
+lịch kia hẹn ngày trả lãi và trả gốc.
+
+124
+00:04:39,100 --> 00:04:41,900
+Nếu tiền bán về chậm, nhưng hạn trả không đổi, doanh nghiệp
+
+125
+00:04:41,900 --> 00:04:44,580
+phải dùng tiền dự trữ, tìm nguồn vốn khác, hoặc thương lượng
+
+126
+00:04:44,580 --> 00:04:48,260
+lại kỳ hạn. Một tòa nhà rất có giá trị vẫn không tự trả giúp
+
+127
+00:04:48,260 --> 00:04:49,640
+hóa đơn đến hạn hôm nay.
+
+128
+00:04:50,067 --> 00:04:52,547
+Vậy cứ vay mới trả cũ là nguy hiểm sao?
+
+129
+00:04:52,547 --> 00:04:54,827
+Chưa thể kết luận chỉ bằng một câu như vậy.
+
+130
+00:04:54,827 --> 00:04:57,387
+Tái cấp vốn có thể cho dự án thêm thời gian.
+
+131
+00:04:57,387 --> 00:04:59,947
+Điều cần theo dõi là vốn mới có đắt hơn không, có khó vay
+
+132
+00:04:59,947 --> 00:05:02,927
+hơn không, và tiền bán hàng có về đúng dự tính không.
+
+133
+00:05:02,927 --> 00:05:05,307
+Các điều kiện xấu đi thì khoảng đệm sẽ mỏng đi.
+
+134
+00:05:05,733 --> 00:05:07,013
+Và nhớ mốc thời gian:
+
+135
+00:05:07,013 --> 00:05:09,736
+tất cả phép tính vừa xem thuộc nửa đầu năm hai nghìn không
+
+136
+00:05:09,736 --> 00:05:10,933
+trăm hai mươi lăm.
+
+137
+00:05:10,933 --> 00:05:13,833
+Đừng lấy bình quân của kỳ cũ để nói hôm nay ngày nào cũng
+
+138
+00:05:13,833 --> 00:05:14,893
+trả đúng từng ấy.
+
+139
+00:05:14,893 --> 00:05:17,893
+Khi có báo cáo mới, mình phải đọc lại kỳ báo cáo và tên chỉ
+
+140
+00:05:17,893 --> 00:05:18,693
+tiêu.
+
+141
+00:05:19,100 --> 00:05:20,060
+Vậy tiền ở đâu?
+
+142
+00:05:20,060 --> 00:05:22,340
+Trong kỳ này, tiền kinh doanh dương và hoạt động tài chính
+
+143
+00:05:22,340 --> 00:05:25,920
+bổ sung tiền; đồng thời, đầu tư và trả gốc lấy tiền ra.
+
+144
+00:05:25,920 --> 00:05:28,770
+Báo cáo chưa cho biết từng đồng dùng trả khoản nợ nào.
+
+145
+00:05:28,770 --> 00:05:31,860
+Còn bảy mươi lăm phẩy tám tỷ mỗi ngày là bình quân chi phí
+
+146
+00:05:31,860 --> 00:05:33,700
+lãi vay và phí phát hành.
+
+147
+00:05:33,700 --> 00:05:35,860
+Khi gặp một tiêu đề như vậy, bạn hỏi ba điều:
+
+148
+00:05:35,860 --> 00:05:38,140
+đang nói chi phí hay tiền đã trả?
+
+149
+00:05:38,140 --> 00:05:38,740
+Tiền đến từ đâu?
+
+150
+00:05:38,740 --> 00:05:40,860
+Và có về kịp ngày phải trả không?
+
+151
+00:05:41,267 --> 00:05:43,507
+Bạn muốn mình mở tiếp phần nào của báo cáo?
+
+152
+00:05:43,507 --> 00:05:45,067
+Kể mình nghe ở bình luận nhé.
+
+153
+00:05:45,067 --> 00:05:47,277
+Bạn có thể đăng ký để cùng đọc những câu chuyện khác.
+
+154
+00:05:47,277 --> 00:05:49,127
+Đèn mình vẫn để sáng ở đây.
+
+155
+00:05:49,127 --> 00:05:50,897
+Hẹn bạn ở sự thật tiếp theo.

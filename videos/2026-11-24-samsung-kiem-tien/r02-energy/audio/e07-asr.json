@@ -1,0 +1,422 @@
+{
+  "audioSHA256": "a7d3e6a344af80f48dba8c68d16a740fb4e1f93ad5f694a433bba18f3349ea62",
+  "text": "Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều dữ liệu thật nhanh. HBM xếp chồng các lớp bộ nhớ và nói chung với nhau. Dữ liệu đến kịp, bộ xử lý bớt phải chờ. Samsung bán bộ nhớ cho nhiều cầu ấy, cùng những loại dùng trong máy chủ và thiết bị khác. Không phải toàn bộ khoản lãi bán dẫn, đều đến từ riêng HBM.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.16,
+      "text": " Vì",
+      "probability": 0.8158369660377502
+    },
+    {
+      "start": 0.16,
+      "end": 0.28,
+      "text": " thế,",
+      "probability": 0.9971120357513428
+    },
+    {
+      "start": 0.74,
+      "end": 0.86,
+      "text": " khách",
+      "probability": 0.9661811590194702
+    },
+    {
+      "start": 0.86,
+      "end": 1.04,
+      "text": " hàng",
+      "probability": 0.9945031404495239
+    },
+    {
+      "start": 1.04,
+      "end": 1.22,
+      "text": " cần",
+      "probability": 0.9695992469787598
+    },
+    {
+      "start": 1.22,
+      "end": 1.46,
+      "text": " loại",
+      "probability": 0.9928475022315979
+    },
+    {
+      "start": 1.46,
+      "end": 1.62,
+      "text": " bộ",
+      "probability": 0.9796231389045715
+    },
+    {
+      "start": 1.62,
+      "end": 1.88,
+      "text": " nhớ",
+      "probability": 0.9906822741031647
+    },
+    {
+      "start": 1.88,
+      "end": 2.04,
+      "text": " đưa",
+      "probability": 0.9653367102146149
+    },
+    {
+      "start": 2.04,
+      "end": 2.2,
+      "text": " được",
+      "probability": 0.9969685673713684
+    },
+    {
+      "start": 2.2,
+      "end": 2.36,
+      "text": " nhiều",
+      "probability": 0.9989104270935059
+    },
+    {
+      "start": 2.36,
+      "end": 2.56,
+      "text": " dữ",
+      "probability": 0.7263366878032684
+    },
+    {
+      "start": 2.56,
+      "end": 2.76,
+      "text": " liệu",
+      "probability": 0.987838089466095
+    },
+    {
+      "start": 2.76,
+      "end": 2.9,
+      "text": " thật",
+      "probability": 0.9975109994411469
+    },
+    {
+      "start": 2.9,
+      "end": 3.34,
+      "text": " nhanh.",
+      "probability": 0.981695314248403
+    },
+    {
+      "start": 3.62,
+      "end": 3.98,
+      "text": " HBM",
+      "probability": 0.40799451619386673
+    },
+    {
+      "start": 3.98,
+      "end": 4.42,
+      "text": " xếp",
+      "probability": 0.7465488513310751
+    },
+    {
+      "start": 4.42,
+      "end": 4.62,
+      "text": " chồng",
+      "probability": 0.711288794875145
+    },
+    {
+      "start": 4.62,
+      "end": 4.78,
+      "text": " các",
+      "probability": 0.9767311811447144
+    },
+    {
+      "start": 4.78,
+      "end": 4.92,
+      "text": " lớp",
+      "probability": 0.9901860356330872
+    },
+    {
+      "start": 4.92,
+      "end": 5.06,
+      "text": " bộ",
+      "probability": 0.9924175441265106
+    },
+    {
+      "start": 5.06,
+      "end": 5.36,
+      "text": " nhớ",
+      "probability": 0.9992323815822601
+    },
+    {
+      "start": 5.36,
+      "end": 5.62,
+      "text": " và",
+      "probability": 0.9941710829734802
+    },
+    {
+      "start": 5.62,
+      "end": 5.76,
+      "text": " nói",
+      "probability": 0.8816186785697937
+    },
+    {
+      "start": 5.76,
+      "end": 5.94,
+      "text": " chung",
+      "probability": 0.9408233761787415
+    },
+    {
+      "start": 5.94,
+      "end": 6.06,
+      "text": " với",
+      "probability": 0.9968265295028687
+    },
+    {
+      "start": 6.06,
+      "end": 6.24,
+      "text": " nhau.",
+      "probability": 0.9969133734703064
+    },
+    {
+      "start": 6.78,
+      "end": 6.9,
+      "text": " Dữ",
+      "probability": 0.9220233857631683
+    },
+    {
+      "start": 6.9,
+      "end": 7.1,
+      "text": " liệu",
+      "probability": 0.9982169270515442
+    },
+    {
+      "start": 7.1,
+      "end": 7.24,
+      "text": " đến",
+      "probability": 0.9914173483848572
+    },
+    {
+      "start": 7.24,
+      "end": 7.54,
+      "text": " kịp,",
+      "probability": 0.8640072544415792
+    },
+    {
+      "start": 7.78,
+      "end": 7.9,
+      "text": " bộ",
+      "probability": 0.9640465974807739
+    },
+    {
+      "start": 7.9,
+      "end": 8.08,
+      "text": " xử",
+      "probability": 0.6960131824016571
+    },
+    {
+      "start": 8.08,
+      "end": 8.26,
+      "text": " lý",
+      "probability": 0.9861990809440613
+    },
+    {
+      "start": 8.26,
+      "end": 8.5,
+      "text": " bớt",
+      "probability": 0.9706816077232361
+    },
+    {
+      "start": 8.5,
+      "end": 8.62,
+      "text": " phải",
+      "probability": 0.993175208568573
+    },
+    {
+      "start": 8.62,
+      "end": 8.9,
+      "text": " chờ.",
+      "probability": 0.8844411671161652
+    },
+    {
+      "start": 9.26,
+      "end": 9.48,
+      "text": " Samsung",
+      "probability": 0.9914037585258484
+    },
+    {
+      "start": 9.48,
+      "end": 9.78,
+      "text": " bán",
+      "probability": 0.9933473169803619
+    },
+    {
+      "start": 9.78,
+      "end": 9.94,
+      "text": " bộ",
+      "probability": 0.9976739585399628
+    },
+    {
+      "start": 9.94,
+      "end": 10.22,
+      "text": " nhớ",
+      "probability": 0.9994514584541321
+    },
+    {
+      "start": 10.22,
+      "end": 10.38,
+      "text": " cho",
+      "probability": 0.9686259627342224
+    },
+    {
+      "start": 10.38,
+      "end": 10.52,
+      "text": " nhiều",
+      "probability": 0.6974458694458008
+    },
+    {
+      "start": 10.52,
+      "end": 10.7,
+      "text": " cầu",
+      "probability": 0.7463321685791016
+    },
+    {
+      "start": 10.7,
+      "end": 10.9,
+      "text": " ấy,",
+      "probability": 0.9480578303337097
+    },
+    {
+      "start": 11.16,
+      "end": 11.28,
+      "text": " cùng",
+      "probability": 0.9754493832588196
+    },
+    {
+      "start": 11.28,
+      "end": 11.42,
+      "text": " những",
+      "probability": 0.9752107858657837
+    },
+    {
+      "start": 11.42,
+      "end": 11.64,
+      "text": " loại",
+      "probability": 0.9876301288604736
+    },
+    {
+      "start": 11.64,
+      "end": 11.84,
+      "text": " dùng",
+      "probability": 0.8864665031433105
+    },
+    {
+      "start": 11.84,
+      "end": 12.0,
+      "text": " trong",
+      "probability": 0.995823860168457
+    },
+    {
+      "start": 12.0,
+      "end": 12.22,
+      "text": " máy",
+      "probability": 0.9900992810726166
+    },
+    {
+      "start": 12.22,
+      "end": 12.44,
+      "text": " chủ",
+      "probability": 0.9381789565086365
+    },
+    {
+      "start": 12.44,
+      "end": 12.74,
+      "text": " và",
+      "probability": 0.972080409526825
+    },
+    {
+      "start": 12.74,
+      "end": 12.86,
+      "text": " thiết",
+      "probability": 0.9891387224197388
+    },
+    {
+      "start": 12.86,
+      "end": 13.04,
+      "text": " bị",
+      "probability": 0.979044497013092
+    },
+    {
+      "start": 13.04,
+      "end": 13.24,
+      "text": " khác.",
+      "probability": 0.9963231086730957
+    },
+    {
+      "start": 13.72,
+      "end": 13.86,
+      "text": " Không",
+      "probability": 0.9844240546226501
+    },
+    {
+      "start": 13.86,
+      "end": 14.04,
+      "text": " phải",
+      "probability": 0.9989598989486694
+    },
+    {
+      "start": 14.04,
+      "end": 14.3,
+      "text": " toàn",
+      "probability": 0.9412008821964264
+    },
+    {
+      "start": 14.3,
+      "end": 14.46,
+      "text": " bộ",
+      "probability": 0.9951938986778259
+    },
+    {
+      "start": 14.46,
+      "end": 14.64,
+      "text": " khoản",
+      "probability": 0.6641599237918854
+    },
+    {
+      "start": 14.64,
+      "end": 14.84,
+      "text": " lãi",
+      "probability": 0.7816235224405924
+    },
+    {
+      "start": 14.84,
+      "end": 15.0,
+      "text": " bán",
+      "probability": 0.9851100444793701
+    },
+    {
+      "start": 15.0,
+      "end": 15.24,
+      "text": " dẫn,",
+      "probability": 0.8609705567359924
+    },
+    {
+      "start": 15.58,
+      "end": 15.7,
+      "text": " đều",
+      "probability": 0.9799101948738098
+    },
+    {
+      "start": 15.7,
+      "end": 15.9,
+      "text": " đến",
+      "probability": 0.9950039982795715
+    },
+    {
+      "start": 15.9,
+      "end": 16.08,
+      "text": " từ",
+      "probability": 0.99116450548172
+    },
+    {
+      "start": 16.08,
+      "end": 16.34,
+      "text": " riêng",
+      "probability": 0.8814553419748942
+    },
+    {
+      "start": 16.34,
+      "end": 16.7,
+      "text": " HBM.",
+      "probability": 0.9392368495464325
+    }
+  ],
+  "tokenSimilarity": 0.9565217391304348,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

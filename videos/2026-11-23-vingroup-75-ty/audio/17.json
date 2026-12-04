@@ -1,0 +1,13 @@
+{
+  "id": "17",
+  "text": "Ở bản đã soát xét này, lưu chuyển tiền thuần từ hoạt động kinh doanh dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng. Đây là dòng tiền thuần sau khi đã trừ tiền lãi vay trả trong kỳ và thuế thu nhập doanh nghiệp đã nộp.",
+  "requestSHA256": "ad6b3f1378741e48cee89a6b1605e823e89cc3b66995d725cc2946b58582cdd5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 11.13,
+  "sha256": "82bb4c3d7c4b4989bf07ef7ffd611397efacad31ceeaf66a694da054dae1d9d3",
+  "wallSeconds": 13.768632200080901,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,36 @@
+{
+  "status": "user-rejected",
+  "userApproval": "rejected",
+  "priorStages": {
+    "r08": "user-rejected",
+    "r09-photo-led-v1": "user-rejected-direction"
+  },
+  "currentDirection": "Balanced actual photographs/action footage, substantial native character/causal simulations, and original report evidence; no dominance by template or photo wallpaper.",
+  "contextDocument": "references/user-context/receipt.json",
+  "constraints": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "maxSeconds": 600,
+    "logos": false,
+    "mascot": "18-expression user family, continuous",
+    "voice": "ova6-reference-local"
+  },
+  "mechanisms": [
+    "recorded cost vs cash payment",
+    "buyer advance preserves delivery obligation",
+    "materials received creates unpaid invoice",
+    "handover preserves receivable",
+    "late receipt vs fixed due date and reserve payment",
+    "new loan pays contractor and creates future obligation; two collection outcomes"
+  ],
+  "reviewLimits": "Agent critiques and technical checks are bounded evidence, not human approval or continuous audiovisual listening.",
+  "deliveredPath": "C:\\Users\\tyranno\\Documents\\output\\Vingroup-r09-ket-hop-2026-11-24\\Vingroup - 75,8 tỷ mỗi ngày - Bản mới kết hợp (16x9).mp4",
+  "videoSHA256": "c0dbcd8213491868f6e3e39029266100ba1ec07685cf7684d142052d7defcfa0",
+  "latestUserFeedback": [
+    "Too much on-screen text",
+    "Real-world illustrative images do not match Vin subject; generic foreign worksites inappropriate",
+    "Simulation clutter with too many simultaneous elements"
+  ],
+  "supersededBy": "r10-clarity"
+}

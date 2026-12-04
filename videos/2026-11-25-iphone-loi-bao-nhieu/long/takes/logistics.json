@@ -1,0 +1,27 @@
+{
+  "id": "logistics",
+  "kind": "warehouse",
+  "label": "Máy vào kho",
+  "value": "",
+  "pose": "06-idea",
+  "beats": [
+    {
+      "caption": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng.",
+      "spoken": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng.",
+      "file": "bee26e210b5e2d88.wav",
+      "samples": 192000
+    },
+    {
+      "caption": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo.",
+      "spoken": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo.",
+      "file": "9914a98ea9f716ad.wav",
+      "samples": 226560
+    },
+    {
+      "caption": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Apple ghi nhận và khoản giá vốn Apple ghi sổ.",
+      "spoken": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Áp pồ ghi nhận và khoản giá vốn Áp pồ ghi sổ.",
+      "file": "d476ee23f5bc41b2.wav",
+      "samples": 410880
+    }
+  ]
+}

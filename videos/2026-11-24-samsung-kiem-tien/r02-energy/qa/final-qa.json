@@ -1,0 +1,25 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r02-energy\\exports\\Samsung-r02-16x9.mp4",
+  "sha256": "db3b3f3ffadae336dd949cd7ab3f18628d0b66904fb2e4ae11810ec1990dca63",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "frames": 7103,
+  "duration": 236.76666666666668,
+  "fullDecode": true,
+  "integratedLUFS": -16.1,
+  "truePeakDBTP": -4.5,
+  "owlPerFrame": {
+    "framesChecked": 7103,
+    "brightOpaquePixelMeanErrorMax": 12.69606876373291,
+    "p99": 12.675555229187012,
+    "framesOver28": 0,
+    "method": "Compare bright opaque interior pixels from the expected pose; not full image/aesthetic review."
+  },
+  "savedReviewFrames": 111,
+  "reviewLimits": [
+    "ASR alignment and sampled frames are not continuous AV listening.",
+    "Source interval/logo visual review is sampled, not exhaustive per-pixel semantic clearance.",
+    "No user aesthetic or subjective voice similarity approval."
+  ]
+}

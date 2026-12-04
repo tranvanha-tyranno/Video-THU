@@ -1,0 +1,151 @@
+[
+  {
+    "id": "P01",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/d40ba1a1-2da6-421b-81fa-59e1cf4872c3.jpg",
+    "startFrame": 634,
+    "endFrameExclusive": 1014,
+    "spoken": [
+      "Trong chuyến thăm Dung Quất năm 2024, một người đứng chụp ảnh cho người đi cùng ngay tại điểm quan sát.",
+      "Đứng ở đây, bạn có thể nhìn về phía khu liên hợp của Hòa Phát.",
+      "Nhưng không ai nhìn ra giá một cổ phiếu từ vị trí này."
+    ],
+    "display": "Dung Quất · 2024"
+  },
+  {
+    "id": "P02",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/z5290110229235-556dff2455e7ba3f10bf44cb5bc137ab.jpg",
+    "startFrame": 1609,
+    "endFrameExclusive": 1945,
+    "spoken": [
+      "Trong ảnh này, đoàn tham quan đứng chụp hình ở cảng chuyên dùng Hòa Phát Dung Quất.",
+      "Phía sau là cần cẩu và mặt nước.",
+      "Đây là nơi để nhận diện cảng của doanh nghiệp, chứ không phải hình một đơn hàng vừa được thanh toán."
+    ],
+    "display": "Cảng chuyên dùng · Dung Quất"
+  },
+  {
+    "id": "P03",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/sau-9-thang-hoa-phat-dat-23-746-ty-dong-loi-nhuan-sau-thue-vuot-8-ke-hoach-nam.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/10/hrc-anh-6t.jpg",
+    "startFrame": 3256,
+    "endFrameExclusive": 3519,
+    "spoken": [
+      "Cuộn thép màu bạc mà bạn đang thấy là ảnh Hòa Phát dùng trong thông tin chín tháng năm 2026.",
+      "Bộ gắp ở phía trên, các con lăn ở phía dưới."
+    ],
+    "display": "Thép cuộn · Hòa Phát"
+  },
+  {
+    "id": "P04",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/3f5ed5c6-00db-4a3a-9678-a2e08bc0c426.jpg",
+    "startFrame": 4433,
+    "endFrameExclusive": 4673,
+    "spoken": [
+      "Ở nhà máy cán của Hòa Phát Dung Quất, đoàn tham quan đội mũ bảo hộ và đi theo lối đánh dấu trên nền xưởng.",
+      "Đó là những người đến tìm hiểu dây chuyền."
+    ],
+    "display": "Nhà máy cán QSP · 2024"
+  },
+  {
+    "id": "P05",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/eb1b28e2-5084-4368-94e7-88b962f3af7e.jpg",
+    "startFrame": 4778,
+    "endFrameExclusive": 5035,
+    "spoken": [
+      "Ở điểm dừng bên lan can vàng, đoàn nhìn xuống dây chuyền sản xuất thép cuộn cán nóng.",
+      "Từ vị trí người xem, ta thấy máy móc nối tiếp nhau trong cùng một xưởng."
+    ],
+    "display": "Dây chuyền cán nóng"
+  },
+  {
+    "id": "P06",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/hanh-trinh-toi-cot-moc-3-trieu-tan-hrc-cua-thep-hoa-phat-dung-quat.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/12/picture3.png",
+    "startFrame": 5926,
+    "endFrameExclusive": 6297,
+    "spoken": [
+      "Ảnh tư liệu của Thép Hòa Phát Dung Quất cho thấy cụm thiết bị và một đoạn thép nóng bên trong dây chuyền.",
+      "Nhìn màu đỏ của vật liệu giúp mình hình dung công đoạn sản xuất.",
+      "Mình chưa nhìn thấy một cuộn thành phẩm được giao cho khách ở đây."
+    ],
+    "display": "Tư liệu dây chuyền · Hòa Phát"
+  },
+  {
+    "id": "P07",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/hanh-trinh-toi-cot-moc-3-trieu-tan-hrc-cua-thep-hoa-phat-dung-quat.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/12/picture4.png",
+    "startFrame": 6297,
+    "endFrameExclusive": 6670,
+    "spoken": [
+      "Đến bức tiếp theo, bạn đã nhìn thấy một cuộn thép, với lõi tròn hiện rõ ở giữa.",
+      "Hòa Phát dùng hình này khi kể lại mốc ra cuộn cán nóng đầu tiên.",
+      "Đây là tư liệu lịch sử, không phải ảnh chụp sản lượng quý ba năm 2026."
+    ],
+    "display": "Cuộn HRC · Dung Quất"
+  },
+  {
+    "id": "P08",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/53a1377f-3688-4f45-89f8-7e241719502b.jpg",
+    "startFrame": 8082,
+    "endFrameExclusive": 8320,
+    "spoken": [
+      "Trong chuyến thăm năm 2024, nhà đầu tư đứng cùng người hướng dẫn bên lan can nhà máy.",
+      "Một người giơ tay chỉ về phía dây chuyền."
+    ],
+    "display": "Nhà đầu tư và kỹ sư · 2024"
+  },
+  {
+    "id": "P09",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/hanh-trinh-toi-cot-moc-3-trieu-tan-hrc-cua-thep-hoa-phat-dung-quat.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/12/picture11.png",
+    "startFrame": 9846,
+    "endFrameExclusive": 10101,
+    "spoken": [
+      "Đây là buổi ghi nhận mốc sản lượng HRC của Thép Hòa Phát Dung Quất tháng mười hai năm 2021.",
+      "Những người có mặt đứng trước phông sự kiện."
+    ],
+    "display": "Dấu mốc HRC · tháng 12/2021"
+  },
+  {
+    "id": "P10",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/0d9da85d-32eb-49de-9cb4-297d27434dca-1.jpg",
+    "startFrame": 11897,
+    "endFrameExclusive": 12143,
+    "spoken": [
+      "Trong buổi gặp của Hòa Phát, một nhà đầu tư cầm micro đứng lên trao đổi giữa khán phòng.",
+      "Đây là ảnh của sự kiện năm 2024."
+    ],
+    "display": "Cuộc gặp nhà đầu tư · 2024"
+  },
+  {
+    "id": "P11",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/77a9e8a3-4205-4a82-993f-01243e5c631d.jpg",
+    "startFrame": 13714,
+    "endFrameExclusive": 14065,
+    "spoken": [
+      "Ở một điểm dừng khác, đoàn chụp hình lưu niệm bên biểu tượng cuộn HRC đầu tiên của Hòa Phát.",
+      "Họ đứng cạnh một dấu mốc đã thành hiện thực.",
+      "Còn phần lãi những cuộn thép trong tương lai mang về thì chưa ai có thể cầm trên tay."
+    ],
+    "display": "Chuyến thăm Dung Quất · 2024"
+  },
+  {
+    "id": "P12",
+    "source": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+    "asset": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/123456.png",
+    "startFrame": 16065,
+    "endFrameExclusive": 16265,
+    "spoken": [
+      "Kết thúc chuyến thăm, các nhà đầu tư chụp ảnh cùng ban lãnh đạo Hòa Phát.",
+      "Bức ảnh tập thể cho mình biết buổi gặp đã diễn ra."
+    ],
+    "display": "Hòa Phát và nhà đầu tư · 2024"
+  }
+]

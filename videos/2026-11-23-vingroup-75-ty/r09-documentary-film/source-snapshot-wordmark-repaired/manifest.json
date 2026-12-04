@@ -1,0 +1,34 @@
+{
+  "extends": "../source-snapshot/manifest.json",
+  "overrides": [
+    {
+      "file": "workflows/reference-video/vingroup_documentary.py",
+      "sha256": "57436b3bd996a2965cae037da32b5cbad60aca966ee35f94388f726195e2e610"
+    },
+    {
+      "file": "workflows/reference-video/vingroup_documentary_repair.py",
+      "sha256": "8e95af0a35d7021959117a06e97a5b10102dd173d517a05371710fceb4e16957"
+    },
+    {
+      "file": "workflows/reference-video/vingroup_documentary_qa.py",
+      "sha256": "b2d414f311c6571527ddfec5771929a141bba0f4fa9730cf802ea9ee5fb721ab"
+    },
+    {
+      "file": "workflows/reference-video/cinematic/scripts/render-vingroup-documentary.mjs",
+      "sha256": "4356e8223a002c89859a2acd1e738ee99200f55b38c8a00fb5e02fe0098b82e7"
+    },
+    {
+      "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/timeline.json",
+      "sha256": "ab96eff9dea4b51dd61b8a20287c2bcbd539e36a1b45ed101724ccd03341f415"
+    },
+    {
+      "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/assets/media-manifest.json",
+      "sha256": "ac4d5f38f4f04c2458689f598b1fee6972e11261886444fc23d78a9671b8aaaf"
+    }
+  ],
+  "repairScope": [
+    "n07",
+    "n08",
+    "n14"
+  ]
+}

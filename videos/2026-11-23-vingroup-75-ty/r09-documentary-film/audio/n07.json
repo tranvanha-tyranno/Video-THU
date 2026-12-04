@@ -1,0 +1,15 @@
+{
+  "id": "n07",
+  "captionText": "Bây giờ theo tiền vào công trình. Trong ví dụ của mình, người mua ký hợp đồng rồi chuyển trước một phần tiền. Tài khoản chủ đầu tư tăng lên, còn căn hộ vẫn đang xây. Có tiền để làm tiếp là một thuận lợi. Đổi lại, chủ đầu tư còn phải hoàn thành và giao nhà. Tiền ứng trước đi cùng một lời hẹn chưa thực hiện.",
+  "text": "Bây giờ theo tiền vào công trình. Trong ví dụ của mình, người mua ký hợp đồng rồi chuyển trước một phần tiền. Tài khoản chủ đầu tư tăng lên, còn căn hộ vẫn đang xây. Có tiền để làm tiếp là một thuận lợi. Đổi lại, chủ đầu tư còn phải hoàn thành và giao nhà. Tiền ứng trước đi cùng một lời hẹn chưa thực hiện.",
+  "requestSHA256": "5f9ce6aef8ab0fefedf7b885df5de7f9c677d285c1efbd55e1079dff4a5e48d7",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.79,
+  "sha256": "791b0c3c2ef9d3b36c3c9d8722766271347a06c79545a81a6c0f705bb5007140",
+  "wallSeconds": 11.674890999915078,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

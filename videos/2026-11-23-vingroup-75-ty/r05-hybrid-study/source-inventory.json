@@ -1,0 +1,44 @@
+{
+  "files": {
+    "calendar-b.mp4": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\calendar-b.mp4",
+      "sha256": "1d50c5a3e2d32ad399c0285873ea5fde17cfa472692fbda3ee9308ed188672d6"
+    },
+    "build-b.mp4": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\build-b.mp4",
+      "sha256": "83249d3a99280747945057b45b94d6a76abec92142df9f625c32fd63a296a43e"
+    },
+    "build-c.mp4": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\build-c.mp4",
+      "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1"
+    },
+    "handover.mp4": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\handover.mp4",
+      "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1"
+    },
+    "times-city.jpg": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\times-city.jpg",
+      "sha256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e"
+    },
+    "expense.png": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\expense.png",
+      "sha256": "629c5a07f18b2e8b242d761b9a8874e5e06d79ff60e29bb0adf75f1e49ddeab0"
+    },
+    "paid.png": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\paid.png",
+      "sha256": "a987f96f3940c26b42fe7d8a74ec0c49c7cc7d6effe3aced744bb744341cd33d"
+    },
+    "owl.png": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\owl.png",
+      "sha256": "793ba11590796fa07805ed88a1448e9f1adc87e87a73f8b4f28e46bfa628033b"
+    },
+    "final-mix.wav": {
+      "source": "workflows\\reference-video\\cinematic\\public\\vingroup-real\\final-mix.wav",
+      "sha256": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8"
+    }
+  },
+  "rightsProvenance": "../r04/assets/manifest.json; ../r04/research/photo-sources.json and footage-sources.json; original docs in ../research/",
+  "sourceReferenceMediaInOutput": false,
+  "audioPolicy": "Same mix file; select three exact intervals; AAC export changes encoded bytes.",
+  "status": "study proof; not full Vingroup remake"
+}

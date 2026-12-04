@@ -1,0 +1,28 @@
+{
+  "days": 181,
+  "expenseAndIssuanceBnPerDay": 75.78208839779006,
+  "interestOnlyBnPerDay": 69.89170718232045,
+  "cashPaidBnPerDay": 66.76874033149171,
+  "netLoanCashInflowMillionVND": 52308961,
+  "cashBridgeExact": true,
+  "checkedSourceHashes": 4,
+  "matchedClaims": {
+    "interest_only": 12650399,
+    "issuance_costs": 1066159,
+    "interest_plus_issuance": 13716558,
+    "cash_interest": -12085142,
+    "capitalized_borrowing": 1153,
+    "profit_after_tax": 4539802,
+    "cfo": 70748727,
+    "cfi": -93033873,
+    "cff": 53903711,
+    "borrowing_proceeds": 130466811,
+    "principal_repayment": -78157850,
+    "cash_begin": 42582366,
+    "fx_cash": 558894,
+    "cash_end": 74759825,
+    "payables_change": 65255311,
+    "latest_borrowing_expense": 28830387
+  },
+  "scope": "Pinned values/unit/hash/arithmetic check, not a new independent audit."
+}

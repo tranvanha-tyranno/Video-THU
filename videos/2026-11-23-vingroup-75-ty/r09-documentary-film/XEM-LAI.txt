@@ -1,0 +1,11 @@
+Bản mới337,53giây (5:37,53),1920×1080/30fps. Chỉ bản ngang.
+Năm mốc để đối chiếu hình/tiếng/cơ chế trong file cuối:
+00:04 — Ô số gốc: chi phí lãi vay cộng phí phát hành,6T2025.
+01:52 — Người mua ứng trước: tiền trong tài khoản tăng, công trình và nghĩa vụ vẫn còn.
+02:28 — Bàn giao và khoản tiền khách chưa thanh toán.
+04:33 — Ô tài chính thuần53.903.711triệuVND và phần trả gốc đã tính.
+04:55 — Hai nhánh tiền về đúng hẹn/về chậm, cùng hạn vay nhưng số tiền khác nhau.
+
+Phạm vi kiểm: full decode,19cảnh sampled, các movingproof n01/n02/n05/n07/n08/n09/n10/n12/n16/n17/n19, nguồn scan và ASR/timing, loudness stereo/mono trênMP4.
+Giới hạn: trích frame theo thời gian không phải xem/ngheAVliên tục; ASR không chứng minh giống giọng hoặc phát âm mọi từ. Chất lượng thẩm mỹ chưa được người dùng duyệt.
+Tài liệu kèm: CREDITS.txt, nguồn số liệu và giấy phép. Không đăng lên nền tảng trong tác vụ này.

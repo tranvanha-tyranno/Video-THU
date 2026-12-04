@@ -1,0 +1,326 @@
+{
+  "created_utc": "2026-11-23T14:56:45.001809+00:00",
+  "scope": "Asset/branding preparation only for Vingroup r02; no thumbnails or film edits",
+  "originals": [
+    {
+      "path": "originals\\cu-den-canonical.png",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\cu-den-canonical.png",
+      "sha256": "3b82c047fb066ac2cbac35582f12dc273cd2ef241f0e9c197ff9526570fb432b"
+    },
+    {
+      "path": "originals\\facebook-square-reference.jpg",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\facebook-square-reference.jpg",
+      "sha256": "77a304060b828f9499a92e11094a21350f6fe8ef32516391a233d7fbf4803911"
+    },
+    {
+      "path": "originals\\operating-prompt-original.md",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\operating-prompt-original.md",
+      "sha256": "1026b203d89a651863537e01dfb6a508ff5806afab424e70dcef6cab1f597979"
+    },
+    {
+      "path": "originals\\pasted-original.txt",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\pasted-original.txt",
+      "sha256": "5b298d85f1955ba2702d37b680fe9cba12becbab146a21f4fefbbcdf10097b77"
+    },
+    {
+      "path": "originals\\receipts.json",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\receipts.json",
+      "sha256": "9d2c97e76b32f88b8cf612816cd3ae2c027c92b9bd67b45a6abada6a44749327"
+    },
+    {
+      "path": "originals\\scene-identity-reference.jpg",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\scene-identity-reference.jpg",
+      "sha256": "4353c0efc578615a5d8ab80577f71005b2eabbf532447d78e0e018b0bf7401d9"
+    },
+    {
+      "path": "originals\\thumbnail-nvidia.png",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\thumbnail-nvidia.png",
+      "sha256": "baa7b71e5a3bc9fc42134949097f8cb8b02d0ddff77ddbcba19538987bbfe043"
+    },
+    {
+      "path": "originals\\thumbnail-vietjet.png",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\thumbnail-vietjet.png",
+      "sha256": "427712ca99816c1e3d53d25ed9be14f45da000e2b63875df255c23a29bf2d84a"
+    },
+    {
+      "path": "originals\\thumbnail-vinamilk.png",
+      "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\references\\user-supplied\\thumbnail-vinamilk.png",
+      "sha256": "aa507cef97a560029ee386d22bcf7aac9237dd512b51143e01ddfa8b6973735c"
+    }
+  ],
+  "owl": {
+    "source": "originals/cu-den-canonical.png",
+    "source_size": [
+      900,
+      900
+    ],
+    "outputs": [
+      "cu-den-canonical-transparent.png",
+      "cu-den-canonical-transparent-tight.png"
+    ],
+    "tight_crop_xyxy": [
+      207,
+      145,
+      844,
+      805
+    ],
+    "background_rgb": [
+      11.0,
+      26.0,
+      48.0
+    ],
+    "method": "OpenCV 8-connected exterior mask, max RGB deviation <=3; exterior lantern glow matte-line tolerance 4 or warm R>G>B, x>=525/y>=365; protect source gold artwork palette within max-channel distance 6. Partial pixels unmatted against original navy using red-channel alpha. Internal eyes and gold rings opaque and source-identical.",
+    "protected_art_palette_rgb": [
+      [
+        217,
+        169,
+        58
+      ],
+      [
+        192,
+        142,
+        34
+      ],
+      [
+        255,
+        240,
+        184
+      ],
+      [
+        243,
+        169,
+        58
+      ]
+    ],
+    "glow_matte_rgb": [
+      255.0,
+      214.0,
+      96.0
+    ],
+    "opaque_pixels": 222905,
+    "partial_pixels": 66848,
+    "transparent_pixels": 520247
+  },
+  "ova_logo": {
+    "source": "originals/scene-identity-reference.jpg",
+    "source_size": [
+      1920,
+      1080
+    ],
+    "crop_xyxy_exclusive": [
+      1695,
+      790,
+      1850,
+      927
+    ],
+    "outputs": [
+      "ova-logo-source-crop.png",
+      "ova-logo-source-crop-transparent.png"
+    ],
+    "classification": "Source crop derivative of the supplied OVA cyan logo; not a registered original or trademark-verified asset",
+    "method": "Native-resolution untouched crop; dark RGB <[35,65,100] removed including enclosed counters; retained pixel RGB unchanged",
+    "boundary_connected_dark_pixels": 16115,
+    "license": "User-supplied reference; independent ownership, trademark status and redistribution rights not verified"
+  },
+  "fonts": [
+    {
+      "family": "Baloo 2",
+      "version": "Version 1.700",
+      "commit": "c13390277dfb1fcc7415d84ef7ef9cfc1e52f8c1",
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 400.0,
+          "default": 400.0,
+          "max": 800.0
+        }
+      ],
+      "license": "SIL Open Font License 1.1; see adjacent OFL.txt",
+      "downloads": [
+        {
+          "path": "fonts\\baloo2\\Baloo2[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/c13390277dfb1fcc7415d84ef7ef9cfc1e52f8c1/ofl/baloo2/Baloo2%5Bwght%5D.ttf",
+          "sha256": "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"
+        },
+        {
+          "path": "fonts\\baloo2\\OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/c13390277dfb1fcc7415d84ef7ef9cfc1e52f8c1/ofl/baloo2/OFL.txt",
+          "sha256": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860"
+        },
+        {
+          "path": "fonts\\baloo2\\METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/c13390277dfb1fcc7415d84ef7ef9cfc1e52f8c1/ofl/baloo2/METADATA.pb",
+          "sha256": "75ee7c6bd15a6981db588fa89f74eebe0c7fa292843e3f1263905118da2a0caf"
+        },
+        {
+          "path": "fonts\\baloo2\\upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/c13390277dfb1fcc7415d84ef7ef9cfc1e52f8c1/ofl/baloo2/upstream_info.md",
+          "sha256": "6c21a7767ec79649049232b4791351015f0b6c32c4532d93c7f8f76e4ade3b0d"
+        }
+      ],
+      "static_instances": [
+        {
+          "path": "fonts\\baloo2\\Baloo2-Bold.ttf",
+          "weight": 700,
+          "sha256": "932201eb21215f3be5ae575652bf969cc69b0d21918c02688fa79651d5edc2d7",
+          "kind": "local static instance from preserved official variable font"
+        },
+        {
+          "path": "fonts\\baloo2\\Baloo2-ExtraBold.ttf",
+          "weight": 800,
+          "sha256": "192aed51dbc4833fef312da2f63afe516e360ceb67fe21a28e9d717b5062bfdd",
+          "kind": "local static instance from preserved official variable font"
+        }
+      ],
+      "sample_missing_glyphs": []
+    },
+    {
+      "family": "Montserrat",
+      "version": "Version 9.000",
+      "commit": "26975696d3c3e450ebae6be2da3f2b86ad65500e",
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 100.0,
+          "max": 900.0
+        }
+      ],
+      "license": "SIL Open Font License 1.1; see adjacent OFL.txt",
+      "downloads": [
+        {
+          "path": "fonts\\montserrat\\Montserrat[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/26975696d3c3e450ebae6be2da3f2b86ad65500e/ofl/montserrat/Montserrat%5Bwght%5D.ttf",
+          "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+        },
+        {
+          "path": "fonts\\montserrat\\OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/26975696d3c3e450ebae6be2da3f2b86ad65500e/ofl/montserrat/OFL.txt",
+          "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+        },
+        {
+          "path": "fonts\\montserrat\\METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/26975696d3c3e450ebae6be2da3f2b86ad65500e/ofl/montserrat/METADATA.pb",
+          "sha256": "c48dbcaee013b8f6a33e7e6a79191adbf098a36839367d9750598594ff664e5f"
+        },
+        {
+          "path": "fonts\\montserrat\\upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/26975696d3c3e450ebae6be2da3f2b86ad65500e/ofl/montserrat/upstream_info.md",
+          "sha256": "24699796ec6ef572bcb0bff212c37ba1a41fca5f534b465b218b20747cd25292"
+        }
+      ],
+      "static_instances": [
+        {
+          "path": "fonts\\montserrat\\Montserrat-Black.ttf",
+          "weight": 900,
+          "sha256": "f6208fa3b7b8f5afc6be8aa95822c66f6058fdb7eb6f9b035f94f78eebdf62e3",
+          "kind": "local static instance from preserved official variable font"
+        }
+      ],
+      "sample_missing_glyphs": []
+    }
+  ],
+  "existing_font": "Be Vietnam Pro remains available in cinematic/src/economy-story/fonts; not modified",
+  "limits": [
+    "Original image/reference rights not independently verified; OFL applies to downloaded fonts only.",
+    "Raster JPEG logo retains source compression, limited native resolution and baked edge colors; no redrawing, invented mark, recoloring or vector reconstruction.",
+    "Owl glow alpha is estimated from source-space color mixing; not an original layered master.",
+    "Visual contact-sheet inspection and pixel checks do not constitute film or thumbnail approval.",
+    "No thumbnail options created; parent handles photography and later 1280x720 thumbnails."
+  ],
+  "outputs": [
+    {
+      "path": "cu-den-canonical-transparent-tight.png",
+      "sha256": "793ba11590796fa07805ed88a1448e9f1adc87e87a73f8b4f28e46bfa628033b"
+    },
+    {
+      "path": "cu-den-canonical-transparent.png",
+      "sha256": "862bf726b927c3de091a06bc134d9d3ef0c3ca12ad639f5aa0f07a9fdcfa7974"
+    },
+    {
+      "path": "fonts\\baloo2\\Baloo2-Bold.ttf",
+      "sha256": "932201eb21215f3be5ae575652bf969cc69b0d21918c02688fa79651d5edc2d7"
+    },
+    {
+      "path": "fonts\\baloo2\\Baloo2-ExtraBold.ttf",
+      "sha256": "192aed51dbc4833fef312da2f63afe516e360ceb67fe21a28e9d717b5062bfdd"
+    },
+    {
+      "path": "fonts\\baloo2\\Baloo2[wght].ttf",
+      "sha256": "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"
+    },
+    {
+      "path": "fonts\\baloo2\\METADATA.pb",
+      "sha256": "75ee7c6bd15a6981db588fa89f74eebe0c7fa292843e3f1263905118da2a0caf"
+    },
+    {
+      "path": "fonts\\baloo2\\OFL.txt",
+      "sha256": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860"
+    },
+    {
+      "path": "fonts\\baloo2\\upstream_info.md",
+      "sha256": "6c21a7767ec79649049232b4791351015f0b6c32c4532d93c7f8f76e4ade3b0d"
+    },
+    {
+      "path": "fonts\\montserrat\\METADATA.pb",
+      "sha256": "c48dbcaee013b8f6a33e7e6a79191adbf098a36839367d9750598594ff664e5f"
+    },
+    {
+      "path": "fonts\\montserrat\\Montserrat-Black.ttf",
+      "sha256": "f6208fa3b7b8f5afc6be8aa95822c66f6058fdb7eb6f9b035f94f78eebdf62e3"
+    },
+    {
+      "path": "fonts\\montserrat\\Montserrat[wght].ttf",
+      "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+    },
+    {
+      "path": "fonts\\montserrat\\OFL.txt",
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    },
+    {
+      "path": "fonts\\montserrat\\upstream_info.md",
+      "sha256": "24699796ec6ef572bcb0bff212c37ba1a41fca5f534b465b218b20747cd25292"
+    },
+    {
+      "path": "ova-logo-source-crop-transparent.png",
+      "sha256": "edbbe88f59430d909a3e7889db5d2d1f06f808375b7b6ce18923dec58aeb639f"
+    },
+    {
+      "path": "ova-logo-source-crop.png",
+      "sha256": "651f5fb732693e2874366ff3cd408488bf3eff1447c303e163d0536cd608a833"
+    },
+    {
+      "path": "prepare_assets.py",
+      "sha256": "962fc21448544a20d35d3072e7f69c34e9b3e7931de082b1c001d8033d8f2808"
+    },
+    {
+      "path": "qa\\contact-sheet-cream-navy.png",
+      "sha256": "9edc515333d6942fc23ac4c528ce2b562e4ea501ff253ed00c9749414e173f74"
+    },
+    {
+      "path": "qa\\cu-den-alpha.png",
+      "sha256": "3ed88e4c3f9d9db326a7c6cdad7321b58c60eb03876d72fcd10bc4d0d973d743"
+    },
+    {
+      "path": "qa\\logo-source-crop-4x.png",
+      "sha256": "592a6a6af4dff372f8f0a7f8093a47ae4cec0739de6250a2dfdd925f136dbb1d"
+    },
+    {
+      "path": "qa\\ova-logo-alpha.png",
+      "sha256": "4b9f15ef4db97135b47ffba3239d14d89527328ca98ebb25b7df2d3d5801195d"
+    },
+    {
+      "path": "qa\\owl-cream-full.png",
+      "sha256": "7cbd2c5017182271b6299e0c04881047c21fbbbc3016b46e2d7685d2eb02d328"
+    },
+    {
+      "path": "qa\\review.json",
+      "sha256": "67cef056df5dc274b2e507a2f532f8b134a83787ede691bb417b8f009d66b2f4"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3b8973d05f7c03826194ffd51de488507b4f317201f8cdd9828b64211c0e4555"
+    }
+  ],
+  "qa_review": "qa/review.json"
+}

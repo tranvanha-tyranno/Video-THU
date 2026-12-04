@@ -1,0 +1,15 @@
+{
+  "id": "s06",
+  "text": "Ở phía linh kiện, khách hàng có thể là doanh nghiệp làm thiết bị hoặc hệ thống máy tính. Họ cần bộ nhớ, màn hình hay các thành phần bán dẫn phù hợp. Sam-sung cũng có hoạt động thiết kế chip và gia công chip theo đơn hàng. Hãy hình dung quầy phía trước bán món hoàn chỉnh, còn phía sau cung cấp những bộ phận để nhiều món khác có thể hoạt động.",
+  "captionText": "Ở phía linh kiện, khách hàng có thể là doanh nghiệp làm thiết bị hoặc hệ thống máy tính. Họ cần bộ nhớ, màn hình hay các thành phần bán dẫn phù hợp. Samsung cũng có hoạt động thiết kế chip và gia công chip theo đơn hàng. Hãy hình dung quầy phía trước bán món hoàn chỉnh, còn phía sau cung cấp những bộ phận để nhiều món khác có thể hoạt động.",
+  "requestSHA256": "110da4b8683a9162e79f67fd313c7e0be9c6611eb5f95294ee4ee6d937684029",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.27,
+  "sha256": "156b0e44d33a65868f9150e71e1bec1a7d2a476263a98e6f2fa981e7224a04b5",
+  "wallSeconds": 10.484278399962932,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

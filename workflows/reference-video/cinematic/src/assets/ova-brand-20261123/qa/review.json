@@ -1,0 +1,20 @@
+{
+  "visual_review": "Inspected final cream/navy contact sheet and full-size cream owl composite. New gold rings and white eyes intact; lantern halo smooth after matte refinement. Cyan logo geometry and colors retained; raster/JPEG edges visible when enlarged.",
+  "eyes_gold_rings_region_xyxy": [
+    270,
+    275,
+    565,
+    420
+  ],
+  "eyes_gold_rings_pixel_identical_and_opaque": true,
+  "navy_reconstruction_mean_absolute_rgb_error": 0.0014,
+  "navy_reconstruction_max_channel_error": 3,
+  "font_weights_verified": {
+    "Baloo2-Bold.ttf": 700,
+    "Baloo2-ExtraBold.ttf": 800,
+    "Montserrat-Black.ttf": 900
+  },
+  "vietnamese_sample": "SỰ THẬT ẨN GIẤU • Cú Đèn • 75 TỶ / NGÀY",
+  "missing_sample_glyphs": [],
+  "limitations": "Source raster resolution, JPEG edge contamination and estimated glow alpha remain. No thumbnail/film or user aesthetic approval implied."
+}

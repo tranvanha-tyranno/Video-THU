@@ -1,0 +1,409 @@
+{
+  "status": "sample evidence generated; actual visual inspection recorded separately",
+  "files": [
+    {
+      "id": "factory-work",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        125
+      ],
+      "frames": 126,
+      "sha256": "8758c189b56a297a1f2d1bb4b6c55712af5839fdcc234701c585a563a0266ede"
+    },
+    {
+      "id": "build-a",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        179
+      ],
+      "frames": 180,
+      "sha256": "708648053cc4bb63066eabc4e88e8e4549ad26cefb5b672e6d64f675f3d9ccba"
+    },
+    {
+      "id": "build-b",
+      "samples": [
+        0,
+        30,
+        55
+      ],
+      "frames": 56,
+      "sha256": "83249d3a99280747945057b45b94d6a76abec92142df9f625c32fd63a296a43e"
+    },
+    {
+      "id": "build-c",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        149
+      ],
+      "frames": 150,
+      "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1"
+    },
+    {
+      "id": "contract-c",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        149
+      ],
+      "frames": 150,
+      "sha256": "a1f9ff1e575fb9d02196ed0a0e26a942e51eab674a4f207879019332d79dea2e"
+    },
+    {
+      "id": "contract-d",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        98
+      ],
+      "frames": 99,
+      "sha256": "c69346d8a9091bcedef77c3b4fc545d49e4189504ed2fe19d72a0194699434c8"
+    },
+    {
+      "id": "saigon-a",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        149
+      ],
+      "frames": 150,
+      "sha256": "74f477fa3a54c874f38f6c6670057e15bf5788319b9e65083604e5317139c8cd"
+    },
+    {
+      "id": "saigon-b",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        167
+      ],
+      "frames": 168,
+      "sha256": "c2044c7f264d01fc8f7014d692896105674255544b6c7871918cc292da6820db"
+    },
+    {
+      "id": "calc-a",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        137
+      ],
+      "frames": 138,
+      "sha256": "af359f287775d208e7216089f3e12102948a145be03e375a77ae4d9dee874e80"
+    },
+    {
+      "id": "calc-b",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        173
+      ],
+      "frames": 174,
+      "sha256": "806f8c6adff528cef3e7256120065edf7d763bf2589987429651703d6a4873d2"
+    },
+    {
+      "id": "calc-c",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        164
+      ],
+      "frames": 165,
+      "sha256": "9a6a7b0f136694099b5dcd7787a3bf3c8ad3562a4b3a044edbf18608acfd63dc"
+    },
+    {
+      "id": "calc-d",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        185
+      ],
+      "frames": 186,
+      "sha256": "071fe98a31ca955fa1ee1a4464b9f9186ddab122be78562dc4ee5b681f2df12e"
+    },
+    {
+      "id": "calc-e",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        170
+      ],
+      "frames": 171,
+      "sha256": "ecaba39a2dc13d7a6cefdb2e990a35d14d11392eb1f148d0fba17dd2f48b47de"
+    },
+    {
+      "id": "calc-f",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        197
+      ],
+      "frames": 198,
+      "sha256": "1a141c23fcad4455d6d702122cce5d69c58d7fae93c20e472545cfc04bc1c570"
+    },
+    {
+      "id": "read-a",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        149
+      ],
+      "frames": 150,
+      "sha256": "2b1957181efcd289a94f989ac2c1e68aaaa0eea601d27277fd5dd75ad8310325"
+    },
+    {
+      "id": "read-b",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        119
+      ],
+      "frames": 120,
+      "sha256": "83bc381eafeb33848ea692277ae9fe1a68bf763c076413ccaf7bb181783efd2c"
+    },
+    {
+      "id": "read-c",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "760b6d330b86a4fb466dd423c34846ef580be4cdf7704e67e9243dfb8f785852"
+    },
+    {
+      "id": "read-d",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "60268e1fd8a87f9c81dce8812ecf5d5a5aa68d3e4dd1f6e5c22e14f9f2362d86"
+    },
+    {
+      "id": "read-e",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "4bc39330b13c8da2e43d9e7192a05fc523e941b52d961bb809ea53a6db9e4de0"
+    },
+    {
+      "id": "read-f",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "c967dcdfefd450c17598d903c3a9be5be1d81d659c1a0ba6bd87e8df59309239"
+    },
+    {
+      "id": "read-g",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "f02f6e9845a5ffd61ac46559ed6e338589de441b430840fab15e49b09044af50"
+    },
+    {
+      "id": "read-h",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "c28ad5b50ecf651a02ec5821d2261e291e26c1e2c2cf52d817b28c9495fd8821"
+    },
+    {
+      "id": "keys-a",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        149
+      ],
+      "frames": 150,
+      "sha256": "ea96e77b2ab4339ac81663ea0b204438ce7f39705b08ef32f1223a3c0f51e70f"
+    },
+    {
+      "id": "keys-b",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        149
+      ],
+      "frames": 150,
+      "sha256": "fe96e3c6e48b2bc37ebef00e594983df2cdd612646daa59162fea836a5ffee16"
+    },
+    {
+      "id": "handover",
+      "samples": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        131
+      ],
+      "frames": 132,
+      "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1"
+    },
+    {
+      "id": "contract-a",
+      "samples": [
+        0,
+        30,
+        59
+      ],
+      "frames": 60,
+      "sha256": "b06cd28c393435e0b330ef845f9e45b6b8c13245cd1e04c9e5a2a76c5e28eb08"
+    },
+    {
+      "id": "contract-b",
+      "samples": [
+        0,
+        30,
+        60,
+        68
+      ],
+      "frames": 69,
+      "sha256": "33306080d44615619c21fcfb918db62d515a9605606bdb376486cd4557a9305b"
+    },
+    {
+      "id": "calendar-a",
+      "samples": [
+        0,
+        30,
+        60,
+        89
+      ],
+      "frames": 90,
+      "sha256": "f163f944b4f01685e2a87efa3f4f8f6d45448df687da298fbc5a78d59dd2e1ff"
+    },
+    {
+      "id": "calendar-b",
+      "samples": [
+        0,
+        30,
+        60,
+        77
+      ],
+      "frames": 78,
+      "sha256": "1d50c5a3e2d32ad399c0285873ea5fde17cfa472692fbda3ee9308ed188672d6"
+    },
+    {
+      "id": "calendar-c",
+      "samples": [
+        0,
+        30,
+        60,
+        86
+      ],
+      "frames": 87,
+      "sha256": "861208336e9eb9697ec5ed44114180b15fe6249dd191233e2cea2c4bf870aa15"
+    },
+    {
+      "id": "calendar-d",
+      "samples": [
+        0,
+        30,
+        60,
+        85
+      ],
+      "frames": 86,
+      "sha256": "5f6d02a23e35f2648da9d291327af78e424b0d93eb232186ebc00fab315adb4a"
+    },
+    {
+      "id": "phone-a",
+      "samples": [
+        0,
+        30,
+        59
+      ],
+      "frames": 60,
+      "sha256": "0360ffe25f0df4cc8e363c402e2f6f1f59dd24f2548c38e5c0bdda2703189544"
+    },
+    {
+      "id": "phone-c",
+      "samples": [
+        0,
+        30,
+        60,
+        65
+      ],
+      "frames": 66,
+      "sha256": "819274051a03267ad72efd2150594a5ec587ea9500eee6f1c3108d4228cf79f0"
+    }
+  ],
+  "scope": "Every1s plus final frame of each complete selected derivative, not continuous AV listening."
+}

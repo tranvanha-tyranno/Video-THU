@@ -1,0 +1,15 @@
+{
+  "id": "e04",
+  "text": "Và quý này, phía sau kéo rất mạnh. Trang sáu tài liệu kết quả quý một của Sam-sung ghi mảng bán dẫn lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. So với năm mươi bảy phẩy hai của toàn công ty, nó chiếm gần hết bức tranh. Muốn tìm động cơ, mình phải nhìn vào linh kiện.",
+  "captionText": "Và quý này, phía sau kéo rất mạnh. Trang sáu tài liệu kết quả quý một của Samsung ghi mảng bán dẫn lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. So với năm mươi bảy phẩy hai của toàn công ty, nó chiếm gần hết bức tranh. Muốn tìm động cơ, mình phải nhìn vào linh kiện.",
+  "requestSHA256": "5821cd4940d4f9af5b7ee9fb08e398fa5945871a0f11ecd7c530cd5cd5d4eb20",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.44,
+  "sha256": "a01166714eb26f70f9a39710ce417d68172dedc1c3c1daae877d09947e99e87f",
+  "wallSeconds": 28.53597600001376,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

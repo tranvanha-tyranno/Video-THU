@@ -1,0 +1,17 @@
+import React from 'react';
+import {AbsoluteFill,staticFile} from 'remotion';
+import {Defs,ink,cream,gold,word,Coil,Truck,Street} from '../hpg-ova-proof/world';
+import {Person,e,tr,Night,Owl} from '../hpg-motion/art';
+export {ink,cream,gold,word,Coil,Truck,Street,Person,e,tr,Night,Owl};
+export const mint='#88d0bb',red='#c8654f';
+export const ticks=(n:number,fn:(i:number)=>React.ReactNode)=>Array.from({length:n},(_,i)=><React.Fragment key={i}>{fn(i)}</React.Fragment>);
+export const box=(x:number,y:number,w:number,h:number,c:string,r=0,stroke=ink,sw=5)=><rect x={x} y={y} width={w} height={h} rx={r} fill={c} stroke={stroke} strokeWidth={sw}/>;
+export function Paper(){return <><rect width="1920" height="1080" fill="#f2e3c9"/><rect width="1920" height="1080" fill="url(#paper)"/></>}
+export function Blueprint(){return <><rect width="1920" height="1080" fill="#182f46"/><rect width="1920" height="1080" fill="url(#blueprint)"/></>}
+export function Page({x,y,a='',b='',tone=cream,rot=0,sc=1}:{x:number;y:number;a?:string;b?:string;tone?:string;rot?:number;sc?:number}){return <g transform={tr(x,y)+' rotate('+rot+') scale('+sc+')'}>{box(-194,-132,390,270,'#997f63',3,'none')}{box(-202,-140,390,267,tone,2)}<path d="M-159-87H125M-159 84H53" fill="none" stroke="#baa98f" strokeWidth="4"/>{word(-7,-28,a,39,ink)}{word(-7,52,b,56,ink)}</g>}
+export function Puck({x,y,label='1',r=41}:{x:number;y:number;label?:string;r?:number}){return <g transform={tr(x,y)}><circle cy="5" r={r} fill="#b88139" stroke="#70512f" strokeWidth="4"/><circle r={r} fill={gold} stroke="#70512f" strokeWidth="4"/><circle r={r*.77} fill="none" stroke="#b3853d" strokeWidth="3"/>{word(0,r*.35,label,r*.94,'#725129')}</g>}
+export function Set({children,pose='11-point-right',ow=194,ox=115,oy=1039}:{children:React.ReactNode;pose?:string;ow?:number;ox?:number;oy?:number}){return <AbsoluteFill style={{background:ink}}><style>{'@font-face{font-family:Be;src:url("'+staticFile('fonts/BeVietnamPro-Bold.ttf')+'");font-weight:100 900}@font-face{font-family:Baloo;src:url("'+staticFile('fonts/Baloo2-ExtraBold.ttf')+'");font-weight:100 900}'}</style><svg width="1920" height="1080"><Defs/>{children}</svg><Owl pose={pose} x={ox} y={oy} w={ow}/></AbsoluteFill>}
+export function Bay(){return <><rect width="1920" height="1080" fill="url(#sky)"/><path d="M0 418l221-93 200 62 296-125 162 65 274-81 195 101 255-48 317 98v436H0z" fill="#324a60"/><circle cx="1680" cy="117" r="45" fill="#f9db97"/><g stroke={ink} strokeWidth="7"><path d="M0 807V452l142-99v61l157-87v57l168-83v55l147-77v528z" fill="#6b9096"/><path d="M0 493h605v311H0z" fill="url(#ridge)"/>{ticks(5,i=><g>{box(15+i*117,476,87,81,'url(#pane)')}<path d={'M'+(59+i*117)+' 476v80'} strokeWidth="4"/></g>)}<path d="M604 810V472l526-119 792 128v328z" fill="#8ba0a1"/><path d="M610 473l527-111 783 122" stroke="#d9d1ad" strokeWidth="15" fill="none"/>{box(818,483,868,327,'#2a4353')}{ticks(4,i=><path d={'M'+(859+i*207)+' 528h124'} stroke="#f1d693" strokeWidth="7"/>)}</g><rect y="810" width="1920" height="270" fill="#708184"/><path d="M0 861h1920M0 1025h1920" stroke="#52656b" strokeWidth="4"/>{ticks(8,i=><path d={'M'+(i*244+55)+' 953h110l16-8h-111z'} fill="#e5c581"/>)}</>}
+export const tag=(v:string)=>word(960,204,v,81,cream);
+export function Hook({x,y}:{x:number;y:number}){return <g stroke={ink} strokeWidth="6"><path d="M550 805V320h1260v484" fill="none" stroke="#62716a" strokeWidth="16"/>{box(544,316,1272,25,'#d5ac67')}{box(x-27,328,54,36,'#c59853')}<path d={'M'+x+' 364V'+(y-103)+'m-58 79 58-79 54 77'} fill="none"/></g>}
+

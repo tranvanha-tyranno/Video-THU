@@ -1,0 +1,6 @@
+{
+  "observedRemotionStream": "yuvj420p(pc,bt470bg/unknown/unknown),30fps,90k tbn",
+  "normalization": "full-range BT601 matrix → limited-range BT709 matrix; all kept and patch segments alike;1080p/30fps/SAR1:1/timebase90000",
+  "downsampledRGBMeanAbsoluteDifferenceOnReferenceFrame": 4.007042407989502,
+  "scope": "Single reference-frame conversion check; final concatenated decode/seams still required."
+}

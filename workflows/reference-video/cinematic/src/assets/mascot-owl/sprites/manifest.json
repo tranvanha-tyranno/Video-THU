@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "source": "../mascot-owl-expression-sheet.png",
+  "source_size_px": [
+    1920,
+    1080
+  ],
+  "source_sha256": "d2d8fd70c82947990f7eb7e276e23e88e6fe93a9fbe24327e8df5000808688b3",
+  "original_copy": "ORIGINAL.png",
+  "original_copy_sha256": "d2d8fd70c82947990f7eb7e276e23e88e6fe93a9fbe24327e8df5000808688b3",
+  "background_rgb": [
+    233,
+    234,
+    229
+  ],
+  "coordinate_convention": "[left, top, right, bottom], right/bottom exclusive; zero-based",
+  "method": {
+    "libraries": [
+      "Pillow",
+      "OpenCV",
+      "NumPy",
+      "SciPy"
+    ],
+    "operation": "4-connected boundary background removal; enclosed light regions retained opaque",
+    "boundary_candidate_max_channel_distance": 90,
+    "exact_background_tolerance": 5,
+    "foreground_seed_erosion_px": 2,
+    "alpha": "least-squares color projection toward nearest eroded foreground seed",
+    "antialias_ring_dilation_px": 1,
+    "color": "straight RGBA; unmatte exterior where alpha >= 0.15, nearest foreground color below 0.15 to suppress noise",
+    "crop": "fixed label-free row ROIs, alpha bounding box plus up to 8px transparent padding",
+    "generation": "none; no AI or new artwork"
+  },
+  "contact_sheets": [
+    "contact-sheet-checker.png",
+    "contact-sheet-navy.png"
+  ],
+  "limitations": [
+    "Native sheet artwork is approximately 120–190px high; these are not vectors or new high-resolution drawings.",
+    "Soft lantern glow and edge alpha are estimated from a flattened background, not original authoring layers.",
+    "Source left/right labels are preserved as supplied, without reinterpretation.",
+    "Sprites have individual tight dimensions; use crop coordinates to align poses in a shared canvas."
+  ],
+  "sprites": [
+    {
+      "id": "normal",
+      "label_vi": "bình thường",
+      "file": "01-normal.png",
+      "row": 0,
+      "column": 0,
+      "source_roi_xyxy": [
+        0,
+        60,
+        221,
+        310
+      ],
+      "source_crop_xyxy": [
+        42,
+        104,
+        201,
+        280
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        151,
+        168
+      ],
+      "size_px": [
+        159,
+        176
+      ],
+      "protected_light_pixels": 608,
+      "transparent_pixels": 13252,
+      "partial_alpha_pixels": 3625,
+      "sha256": "f1c64e08f7372e22ee37701305080a6e8a14a5c9aab03fc53165ee65e3ce2a13"
+    },
+    {
+      "id": "happy",
+      "label_vi": "vui",
+      "file": "02-happy.png",
+      "row": 0,
+      "column": 1,
+      "source_roi_xyxy": [
+        213,
+        60,
+        435,
+        310
+      ],
+      "source_crop_xyxy": [
+        248,
+        104,
+        423,
+        281
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        167,
+        169
+      ],
+      "size_px": [
+        175,
+        177
+      ],
+      "protected_light_pixels": 1,
+      "transparent_pixels": 15441,
+      "partial_alpha_pixels": 4267,
+      "sha256": "7e24ca71a6c538c063f500f29bedf73f8623e00287aa40e331a565df78a33744"
+    },
+    {
+      "id": "laughing",
+      "label_vi": "cười lớn",
+      "file": "03-laughing.png",
+      "row": 0,
+      "column": 2,
+      "source_roi_xyxy": [
+        427,
+        60,
+        648,
+        310
+      ],
+      "source_crop_xyxy": [
+        441,
+        104,
+        636,
+        295
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        187,
+        183
+      ],
+      "size_px": [
+        195,
+        191
+      ],
+      "protected_light_pixels": 0,
+      "transparent_pixels": 20233,
+      "partial_alpha_pixels": 5387,
+      "sha256": "a813442700d2f9b81aecc4d5ab28290b381e92092b999ad1c18dd158459b3914"
+    },
+    {
+      "id": "surprised",
+      "label_vi": "ngạc nhiên",
+      "file": "04-surprised.png",
+      "row": 0,
+      "column": 3,
+      "source_roi_xyxy": [
+        640,
+        60,
+        861,
+        310
+      ],
+      "source_crop_xyxy": [
+        648,
+        88,
+        848,
+        293
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        192,
+        197
+      ],
+      "size_px": [
+        200,
+        205
+      ],
+      "protected_light_pixels": 774,
+      "transparent_pixels": 24003,
+      "partial_alpha_pixels": 5203,
+      "sha256": "92d10ed826bfc0f99f1b1b3ce16647628fb47a433459c0ac8a76141f1264d8ff"
+    },
+    {
+      "id": "questioning",
+      "label_vi": "thắc mắc",
+      "file": "05-questioning.png",
+      "row": 0,
+      "column": 4,
+      "source_roi_xyxy": [
+        853,
+        60,
+        1075,
+        310
+      ],
+      "source_crop_xyxy": [
+        896,
+        88,
+        1060,
+        293
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        156,
+        197
+      ],
+      "size_px": [
+        164,
+        205
+      ],
+      "protected_light_pixels": 588,
+      "transparent_pixels": 17614,
+      "partial_alpha_pixels": 4987,
+      "sha256": "9ea6842121473291034bc3b53978111d6e4c15dd8a348bf5fef22a4420c5b93f"
+    },
+    {
+      "id": "idea",
+      "label_vi": "nảy ý",
+      "file": "06-idea.png",
+      "row": 0,
+      "column": 5,
+      "source_roi_xyxy": [
+        1067,
+        60,
+        1288,
+        310
+      ],
+      "source_crop_xyxy": [
+        1112,
+        72,
+        1276,
+        295
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        156,
+        215
+      ],
+      "size_px": [
+        164,
+        223
+      ],
+      "protected_light_pixels": 616,
+      "transparent_pixels": 19455,
+      "partial_alpha_pixels": 5495,
+      "sha256": "f8438fae365fa683575e7b49673ab90353cf5ec9672cf7e54e89018ff2f22245"
+    },
+    {
+      "id": "worried",
+      "label_vi": "lo lắng",
+      "file": "07-worried.png",
+      "row": 0,
+      "column": 6,
+      "source_roi_xyxy": [
+        1280,
+        60,
+        1501,
+        310
+      ],
+      "source_crop_xyxy": [
+        1308,
+        104,
+        1486,
+        280
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        170,
+        168
+      ],
+      "size_px": [
+        178,
+        176
+      ],
+      "protected_light_pixels": 673,
+      "transparent_pixels": 15599,
+      "partial_alpha_pixels": 4270,
+      "sha256": "0508d38b9c335aa34a0f4864100969fe687f4d76866bf1f6f1335cfa1e4639b3"
+    },
+    {
+      "id": "sad",
+      "label_vi": "buồn",
+      "file": "08-sad.png",
+      "row": 0,
+      "column": 7,
+      "source_roi_xyxy": [
+        1493,
+        60,
+        1715,
+        310
+      ],
+      "source_crop_xyxy": [
+        1533,
+        104,
+        1695,
+        281
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        154,
+        169
+      ],
+      "size_px": [
+        162,
+        177
+      ],
+      "protected_light_pixels": 379,
+      "transparent_pixels": 13832,
+      "partial_alpha_pixels": 3728,
+      "sha256": "f1b6b9da4d1693b43dee49d85e5b0eaa1d6aef4e9cb233175288fc6b490ef4ee"
+    },
+    {
+      "id": "angry",
+      "label_vi": "giận",
+      "file": "09-angry.png",
+      "row": 0,
+      "column": 8,
+      "source_roi_xyxy": [
+        1707,
+        60,
+        1920,
+        310
+      ],
+      "source_crop_xyxy": [
+        1737,
+        105,
+        1912,
+        280
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        167,
+        167
+      ],
+      "size_px": [
+        175,
+        175
+      ],
+      "protected_light_pixels": 482,
+      "transparent_pixels": 15029,
+      "partial_alpha_pixels": 4235,
+      "sha256": "cd713c99a1a500d48dc72c9bbc7722e6b6084e93e377e4e09bc8518bf26e8fc6"
+    },
+    {
+      "id": "amazed",
+      "label_vi": "trầm trồ",
+      "file": "10-amazed.png",
+      "row": 1,
+      "column": 0,
+      "source_roi_xyxy": [
+        0,
+        600,
+        221,
+        850
+      ],
+      "source_crop_xyxy": [
+        16,
+        648,
+        208,
+        833
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        184,
+        177
+      ],
+      "size_px": [
+        192,
+        185
+      ],
+      "protected_light_pixels": 559,
+      "transparent_pixels": 18388,
+      "partial_alpha_pixels": 5480,
+      "sha256": "06de71bbc00ce6c3f6d96c1258919ab3325b7f0e67d8cbd1dbfdf733d8d24836"
+    },
+    {
+      "id": "point-right",
+      "label_vi": "chỉ phải",
+      "file": "11-point-right.png",
+      "row": 1,
+      "column": 1,
+      "source_roi_xyxy": [
+        213,
+        600,
+        435,
+        850
+      ],
+      "source_crop_xyxy": [
+        249,
+        648,
+        423,
+        839
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        166,
+        183
+      ],
+      "size_px": [
+        174,
+        191
+      ],
+      "protected_light_pixels": 606,
+      "transparent_pixels": 17157,
+      "partial_alpha_pixels": 4777,
+      "sha256": "712b7edad45994bb33cb8827487dca6a7975bdb767b371ff01b3062da406347e"
+    },
+    {
+      "id": "waving",
+      "label_vi": "vẫy chào",
+      "file": "12-waving.png",
+      "row": 1,
+      "column": 2,
+      "source_roi_xyxy": [
+        427,
+        600,
+        648,
+        850
+      ],
+      "source_crop_xyxy": [
+        472,
+        648,
+        640,
+        837
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        160,
+        181
+      ],
+      "size_px": [
+        168,
+        189
+      ],
+      "protected_light_pixels": 0,
+      "transparent_pixels": 15740,
+      "partial_alpha_pixels": 4808,
+      "sha256": "c9c9d14aa021f9fcd6cb20f33e878f123a5e2d545dd4e36bf732b88fa2852505"
+    },
+    {
+      "id": "point-left",
+      "label_vi": "chỉ trái",
+      "file": "13-point-left.png",
+      "row": 1,
+      "column": 3,
+      "source_roi_xyxy": [
+        640,
+        600,
+        861,
+        850
+      ],
+      "source_crop_xyxy": [
+        656,
+        648,
+        842,
+        825
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        178,
+        169
+      ],
+      "size_px": [
+        186,
+        177
+      ],
+      "protected_light_pixels": 626,
+      "transparent_pixels": 17663,
+      "partial_alpha_pixels": 3855,
+      "sha256": "c95385c932256bb05dde6548246b30c4e5c67e2e33ff11639e20d7af70983dd4"
+    },
+    {
+      "id": "point-up",
+      "label_vi": "chỉ lên",
+      "file": "14-point-up.png",
+      "row": 1,
+      "column": 4,
+      "source_roi_xyxy": [
+        853,
+        600,
+        1075,
+        850
+      ],
+      "source_crop_xyxy": [
+        888,
+        648,
+        1063,
+        839
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        167,
+        183
+      ],
+      "size_px": [
+        175,
+        191
+      ],
+      "protected_light_pixels": 609,
+      "transparent_pixels": 17501,
+      "partial_alpha_pixels": 4735,
+      "sha256": "c71bb6b4e2f41f588a763674e3fcfb04406d9be02bd4940183b8f6593e8aa35b"
+    },
+    {
+      "id": "shrugging",
+      "label_vi": "nhún vai",
+      "file": "15-shrugging.png",
+      "row": 1,
+      "column": 5,
+      "source_roi_xyxy": [
+        1067,
+        600,
+        1288,
+        850
+      ],
+      "source_crop_xyxy": [
+        1080,
+        648,
+        1280,
+        837
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        192,
+        181
+      ],
+      "size_px": [
+        200,
+        189
+      ],
+      "protected_light_pixels": 441,
+      "transparent_pixels": 21161,
+      "partial_alpha_pixels": 4974,
+      "sha256": "a9f110f72ad043a297b6a26bbee8efdf842c14bc6bcc05820b94959669659da0"
+    },
+    {
+      "id": "confident",
+      "label_vi": "tự tin",
+      "file": "16-confident.png",
+      "row": 1,
+      "column": 6,
+      "source_roi_xyxy": [
+        1280,
+        600,
+        1501,
+        850
+      ],
+      "source_crop_xyxy": [
+        1304,
+        648,
+        1488,
+        833
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        176,
+        177
+      ],
+      "size_px": [
+        184,
+        185
+      ],
+      "protected_light_pixels": 318,
+      "transparent_pixels": 17154,
+      "partial_alpha_pixels": 5479,
+      "sha256": "a5251db8ecec3293c9137ed09c9b82ee45c86d130edd719bdd96d32963700b1a"
+    },
+    {
+      "id": "facepalm",
+      "label_vi": "ôm mặt",
+      "file": "17-facepalm.png",
+      "row": 1,
+      "column": 7,
+      "source_roi_xyxy": [
+        1493,
+        600,
+        1715,
+        850
+      ],
+      "source_crop_xyxy": [
+        1528,
+        648,
+        1703,
+        839
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        167,
+        183
+      ],
+      "size_px": [
+        175,
+        191
+      ],
+      "protected_light_pixels": 155,
+      "transparent_pixels": 17685,
+      "partial_alpha_pixels": 4738,
+      "sha256": "72d60ffde98b64f4963277b402f58cbef624d76555c8394f8509dba96ca3efbe"
+    },
+    {
+      "id": "dizzy",
+      "label_vi": "choáng",
+      "file": "18-dizzy.png",
+      "row": 1,
+      "column": 8,
+      "source_roi_xyxy": [
+        1707,
+        600,
+        1920,
+        850
+      ],
+      "source_crop_xyxy": [
+        1736,
+        648,
+        1916,
+        825
+      ],
+      "content_bbox_in_sprite_xyxy": [
+        8,
+        8,
+        172,
+        169
+      ],
+      "size_px": [
+        180,
+        177
+      ],
+      "protected_light_pixels": 617,
+      "transparent_pixels": 15931,
+      "partial_alpha_pixels": 4386,
+      "sha256": "6749bde3e102f1b2f7603c3d41f41bce9100aaf513fdbc877eb71a1ee11bb3cf"
+    }
+  ]
+}

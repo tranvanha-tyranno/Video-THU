@@ -1,0 +1,15 @@
+{
+  "id": "s23",
+  "text": "Làm ra một tấm bán dẫn cũng chưa kết thúc công việc. Sản phẩm phải được kiểm tra và đi qua những công đoạn phù hợp trước khi dùng được. Trên mô hình, khay đạt yêu cầu đi tiếp, khay chưa đạt được tách riêng. Mình không gắn tỷ lệ lỗi tưởng tượng cho Sam-sung. Điều cần hiểu là năng lực danh nghĩa và số sản phẩm tốt giao được có thể là hai câu chuyện khác nhau.",
+  "captionText": "Làm ra một tấm bán dẫn cũng chưa kết thúc công việc. Sản phẩm phải được kiểm tra và đi qua những công đoạn phù hợp trước khi dùng được. Trên mô hình, khay đạt yêu cầu đi tiếp, khay chưa đạt được tách riêng. Mình không gắn tỷ lệ lỗi tưởng tượng cho Samsung. Điều cần hiểu là năng lực danh nghĩa và số sản phẩm tốt giao được có thể là hai câu chuyện khác nhau.",
+  "requestSHA256": "6329c4917f8a789431ddd12e716e9a61719b50413ef4fb7dbfaf304255445875",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.4,
+  "sha256": "2e8f645d18a382ddca78d54cb1a508542ad27ecfb98b90ce8e64dc9b3d98eda6",
+  "wallSeconds": 14.781581400078721,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

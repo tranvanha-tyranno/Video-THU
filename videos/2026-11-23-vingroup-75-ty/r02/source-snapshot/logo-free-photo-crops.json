@@ -1,0 +1,40 @@
+[
+  {
+    "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vinfast-vfe34-fit.jpg",
+    "sourceSHA256": "fd4ce8af4c0fffa9368d1d1657dba20a7cd526b6ffb7125301ba41c3bd9b62eb",
+    "derivative": "videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vinfast-vfe34-logo-free-detail.jpg",
+    "cropPixels": [
+      510,
+      360,
+      1040,
+      760
+    ],
+    "sha256": "48ec6b3a3de213dd46b7b37c83cf64fc8fd425b4e0c4207c8d875b768b558a14",
+    "purpose": "Latest user prohibition on any logo: choose headlight/bodywork detail excluding badges, wordmarks, wheel hubs and background signage. Original preserved."
+  },
+  {
+    "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vinfast-vf8-fit.jpg",
+    "sourceSHA256": "44e1cc55eb742cb954e58b802acf7e37d42abab5ca236ef656a425c752eab397",
+    "derivative": "videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vinfast-vf8-logo-free-detail.jpg",
+    "cropPixels": [
+      315,
+      425,
+      705,
+      675
+    ],
+    "sha256": "808b6e64e56b5bcaae6282f7f367492a1397f24c751363a4a11ab680dd2db3fe",
+    "purpose": "Latest user prohibition on any logo: choose headlight/bodywork detail excluding badges, wordmarks, wheel hubs and background signage. Original preserved."
+  },
+  {
+    "source": "videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vingroup-times-city-fit.jpg",
+    "derivative": "videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vingroup-times-city-logo-free-architecture.jpg",
+    "cropPixels": [
+      0,
+      0,
+      1440,
+      734
+    ],
+    "sha256": "e48ef3c9ff4d6dea3973c2cd7e8facf6cf4fb92c024f776c295b2968f507ffc2",
+    "purpose": "Architecture-only crop avoids entrance signage. Original retained."
+  }
+]

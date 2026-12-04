@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ident",
+    "pose": "12-waving",
+    "setting": "Phố đêm OVA",
+    "takes": [
+      {
+        "caption": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+        "spoken": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+        "action": "Đèn sáng theo nhạc hiệu",
+        "footage": null,
+        "file": "ab55371fc9562c09.wav",
+        "samples": 107520
+      },
+      {
+        "caption": "Ở đây, mình cùng bạn lần theo những con số.",
+        "spoken": "Ở đây, mình cùng bạn lần theo những con số.",
+        "action": "Ánh đèn mở ra câu chuyện",
+        "footage": null,
+        "file": "768b3771c099c918.wav",
+        "samples": 122880
+      }
+    ]
+  },
+  {
+    "id": "hook",
+    "pose": "05-questioning",
+    "setting": "Quầy điện thoại",
+    "takes": [
+      {
+        "caption": "Bạn trả 30 triệu cho một chiếc iPhone.",
+        "spoken": "Bạn trả ba mươi triệu cho một chiếc ai phôn.",
+        "action": "Điện thoại được cầm lên cùng thẻ giá",
+        "footage": "hook",
+        "file": "4f8fd9f5180422ec.wav",
+        "samples": 119040
+      },
+      {
+        "caption": "Vậy trong 30 triệu đó, Apple lời bao nhiêu?",
+        "spoken": "Vậy trong ba mươi triệu đó, áp pồ lời bao nhiêu?",
+        "action": "Cú Đèn chỉ vào thẻ giá và hỏi phần lãi",
+        "footage": null,
+        "file": "ca665a31a13e08fe.wav",
+        "samples": 130560
+      }
+    ]
+  },
+  {
+    "id": "vat",
+    "pose": "11-point-right",
+    "setting": "Máy in hóa đơn",
+    "takes": [
+      {
+        "caption": "Thử mua thẳng từ Apple. Giá 30 triệu đã có thuế giá trị gia tăng 8%.",
+        "spoken": "Thử mua thẳng từ áp pồ. Giá ba mươi triệu đã có thuế giá trị gia tăng tám phần trăm.",
+        "action": "Hóa đơn trượt khỏi máy",
+        "footage": null,
+        "file": "6ae9af6dea6f35bb.wav",
+        "samples": 222720
+      },
+      {
+        "caption": "Tách phần thuế ra, giá trước thuế còn khoảng 27,78 triệu đồng.",
+        "spoken": "Tách phần thuế ra, giá trước thuế còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+        "action": "Dải thuế tách khỏi cuộn hóa đơn",
+        "footage": null,
+        "file": "db496389d1f60a2f.wav",
+        "samples": 199680
+      }
+    ]
+  },
+  {
+    "id": "report",
+    "pose": "13-point-left",
+    "setting": "Bàn đọc báo cáo",
+    "takes": [
+      {
+        "caption": "Mở trang 27 báo cáo năm tài chính 2026 của Apple.",
+        "spoken": "Mở trang hai mươi bảy báo cáo năm tài chính hai nghìn không trăm hai mươi sáu của áp pồ.",
+        "action": "Trang gốc đặt trên bàn",
+        "footage": null,
+        "file": "0eb04455ca4ad543.wav",
+        "samples": 207360
+      },
+      {
+        "caption": "Dòng sản phẩm ghi biên lãi gộp 39,3%.",
+        "spoken": "Dòng sản phẩm ghi biên lãi gộp ba mươi chín phẩy ba phần trăm.",
+        "action": "Khung chữ nhật khóa đúng ô 39,3%",
+        "footage": null,
+        "file": "37a2058d789f7f76.wav",
+        "samples": 180480
+      },
+      {
+        "caption": "Con số này tính chung cả iPhone, máy Mac, iPad và các thiết bị khác.",
+        "spoken": "Con số này tính chung cả ai phôn, máy mác, ai pát và các thiết bị khác.",
+        "action": "Biểu tượng các thiết bị cùng gom vào nhóm sản phẩm",
+        "footage": null,
+        "file": "a2a95ea2d2ab4c13.wav",
+        "samples": 195840
+      }
+    ]
+  },
+  {
+    "id": "estimate",
+    "pose": "06-idea",
+    "setting": "Sổ tính giá vốn",
+    "takes": [
+      {
+        "caption": "Nếu chiếc iPhone này có cùng biên lãi gộp với cả nhóm thì sao?",
+        "spoken": "Nếu chiếc ai phôn này có cùng biên lãi gộp với cả nhóm thì sao?",
+        "action": "Thẻ 27,78 triệu chạy vào sổ",
+        "footage": null,
+        "file": "13f11ba600d79612.wav",
+        "samples": 172800
+      },
+      {
+        "caption": "Lấy giá trước thuế nhân 39,3%, mình được khoảng 10,9 triệu đồng lãi gộp.",
+        "spoken": "Lấy giá trước thuế nhân ba mươi chín phẩy ba phần trăm, mình được khoảng mười phẩy chín triệu đồng lãi gộp.",
+        "action": "Thanh giá trị chia ra phần lãi gộp và giá vốn",
+        "footage": null,
+        "file": "e4c228e29f6428c7.wav",
+        "samples": 234240
+      }
+    ]
+  },
+  {
+    "id": "retail",
+    "pose": "14-point-up",
+    "setting": "Quầy đại lý và khay giao hàng",
+    "takes": [
+      {
+        "caption": "Còn khi bạn chọn iPhone ở đại lý, thẻ giá cho biết số tiền bạn trả.",
+        "spoken": "Còn khi bạn chọn ai phôn ở đại lý, thẻ giá cho biết số tiền bạn trả.",
+        "action": "Tay thao tác với điện thoại và nhánh giá người mua xuất hiện",
+        "footage": "retail",
+        "file": "bf3a0424a0e3335a.wav",
+        "samples": 195840
+      },
+      {
+        "caption": "Để tính phần của Apple, mình còn cần giá hãng bán cho kênh phân phối.",
+        "spoken": "Để tính phần của áp pồ, mình còn cần giá hãng bán cho kênh phân phối.",
+        "action": "Điện thoại chuyển qua kênh phân phối, phiếu giá bán sỉ lật ra dấu hỏi",
+        "footage": null,
+        "file": "92b737fd239ddcca.wav",
+        "samples": 180480
+      }
+    ]
+  },
+  {
+    "id": "cost",
+    "pose": "07-worried",
+    "setting": "Bàn kỹ thuật và sổ chi phí",
+    "takes": [
+      {
+        "caption": "Nhìn chiếc máy trên tay, bạn dễ nghĩ ngay đến màn hình và linh kiện.",
+        "spoken": "Nhìn chiếc máy trên tay, bạn dễ nghĩ ngay đến màn hình và linh kiện.",
+        "action": "Điện thoại thật đổi góc, mô phỏng tách lớp màn hình và linh kiện",
+        "footage": "cost",
+        "file": "cc247a57e1eb23c0.wav",
+        "samples": 172800
+      },
+      {
+        "caption": "Sổ của Apple còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập.",
+        "spoken": "Sổ của áp pồ còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập.",
+        "action": "Hóa đơn vận hành đi vào sổ, cột lãi ròng giữ dấu hỏi",
+        "footage": null,
+        "file": "f872026c24e4133f.wav",
+        "samples": 299520
+      }
+    ]
+  },
+  {
+    "id": "answer",
+    "pose": "16-confident",
+    "setting": "Trở lại quầy",
+    "takes": [
+      {
+        "caption": "Mười triệu chín trăm nghìn đồng là lãi gộp minh họa, khi mua trực tiếp và dùng biên lãi bình quân.",
+        "spoken": "Mười triệu chín trăm nghìn đồng là lãi gộp minh họa, khi mua trực tiếp và dùng biên lãi bình quân.",
+        "action": "Thẻ ước tính đặt cạnh điện thoại",
+        "footage": "answer",
+        "file": "fbb44a94b56223d9.wav",
+        "samples": 238080
+      },
+      {
+        "caption": "Còn số lãi của từng chiếc iPhone, báo cáo công khai của Apple không có con số đó.",
+        "spoken": "Còn số lãi của từng chiếc ai phôn, báo cáo công khai của áp pồ không có con số đó.",
+        "action": "Cú Đèn mở sổ doanh thu, ô lãi từng chiếc chưa có số",
+        "footage": null,
+        "file": "c59b662a6cb6afed.wav",
+        "samples": 222720
+      }
+    ]
+  },
+  {
+    "id": "bye",
+    "pose": "12-waving",
+    "setting": "Phố đêm OVA",
+    "takes": [
+      {
+        "caption": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+        "spoken": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+        "action": "Cú Đèn vẫy tay, ánh vàng quay về phố",
+        "footage": null,
+        "file": "246607728331240a.wav",
+        "samples": 157440
+      }
+    ]
+  }
+]

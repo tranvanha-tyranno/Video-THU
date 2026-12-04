@@ -1,0 +1,13 @@
+{
+  "id": "34",
+  "text": "Đến lúc mình kiểm tra nguồn, đã có báo cáo quý ba năm hai nghìn không trăm hai mươi sáu. Đây là báo cáo quý, không có soát xét độc lập đi kèm. Lũy kế chín tháng, dòng chi phí đi vay ghi hơn hai mươi tám nghìn tám trăm ba mươi tỷ. Khác kỳ và cách trình bày, nên không so ngang máy móc, càng không áp số kỳ cũ cho hôm nay.",
+  "requestSHA256": "607feb35aabc64a35924a235e65807c698d696e9d2776817a185ebc0a9f10692",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.09,
+  "sha256": "6c40513315af144054851c609eb9e2d7459d096ab780d5368fe2bd57b2a707f7",
+  "wallSeconds": 20.592556899995543,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,30 @@
+Vingroup r09 · phối hợp cảnh thực, hoạt cảnh nhân vật, mô phỏng và báo cáo
+BCTC hợp nhất soát xét6T2025, Vingroup: https://vingroup.net/quan-he-co-dong/bao-cao-tai-chinh/2025
+Voices: local OVA6 reference preset, VieNeu3.8.5/v3turbo/ONNXfp32; native speed, not narrator endorsement.
+Cú Đèn: user-supplied18-expression family; original/reference receipt retained.
+Sound pass: Voxyz / sound-effects skill https://x.com/Voxyz_ai/status/2109358372873183564
+Kenney Interface Sounds and Impact Sounds, CC0, original pack OGG receipts retained: https://kenney.nl/assets/interface-sounds and https://kenney.nl/assets/impact-sounds . Checked24/11/2026.
+Mixkit music license checked24/11/2026: https://mixkit.co/license/modal/musicFree/ . Online educational/social/YouTube video; no standalone redistribution or Content ID.
+Music: Pilates and Yoga — Arulo — https://mixkit.co/free-stock-music/ambient/ — Mixkit Stock Music Free License
+Music: Your Breath — Eugenio Mininni — https://mixkit.co/free-stock-music/tag/corporate/ — Mixkit Stock Music Free License
+Music: Other World — Lily J — https://mixkit.co/free-stock-music/chillout/?page=2 — Mixkit Stock Music Free License
+Visual: build-c.mp4 — utopia 36 — https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/ — Pexels License
+Visual: central-river.jpg — Christine und Hagen Graf — https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg — CC BY 2.0
+Visual: concrete-detail-safe.mp4 — Nishant Aneja — https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/ — Pexels License - free to use/modify; no implied endorsement or standalone resale
+Visual: concrete-safe.mp4 — Nishant Aneja — https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/ — Pexels License - free to use/modify; no implied endorsement or standalone resale
+Visual: handover.mp4 — See retained Pexels source page — https://www.pexels.com/video/man-signing-a-document-7646276/ — Pexels License
+Visual: landmark-dusk.jpg — Lê Minh Phát — https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg — CC BY 2.0
+Visual: landmark-night.jpg — Toanvungtau — https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg — CC BY-SA 4.0
+Visual: materials-detail.jpg — CESAR A RAMIREZ VALLEJO TRAPHITHO — https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/ — Pexels License - free to use/modify; no implied endorsement or standalone resale
+Visual: materials.mp4 — CESAR A RAMIREZ VALLEJO TRAPHITHO — https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/ — Pexels License - free to use/modify; no implied endorsement or standalone resale
+Visual: royal-city.jpg — Ltn12345 — https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg — CC BY-SA 4.0
+Visual: royal-entrance.jpg — Ltn12345 — https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg — CC BY-SA 4.0
+Visual: site-detail-safe.jpg — Nishant Aneja — https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/ — Pexels License - free to use/modify; no implied endorsement or standalone resale
+Visual: slab.mp4 — CESAR A RAMIREZ VALLEJO TRAPHITHO — https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/ — Pexels License - free to use/modify; no implied endorsement or standalone resale
+Visual: times-city.jpg — Nguyen QuocTrung — https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg — CC BY-SA 4.0
+Visual: vf8-side-safe.jpg — Alexander Migl — https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg — CC BY-SA 4.0
+Full raw/derivative hashes, crops, intervals and license receipts: assets/media-manifest.json.
+Photo assets establish entity/context only; stock action depicts an illustrative project, not a particular Vingroup transaction.
+CC BY-SA derivatives remain under their recorded attribution/share-alike terms. No competitor reference footage or music used in this output.
+
+Corrected final source derivatives: slab-safe.mp4 (source1..13s), materials-safe.mp4 (14..28s), materials-detail-safe.jpg (24s), CESAR A RAMIREZ VALLEJO TRAPHITHO, Pexels License, https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/ . Normalize source1280×720 to1920×1080, then crop right960×540 at960,170 to exclude intrinsic ASLshirt mark. Old wide derivatives retained as rejected source history, not used in corrected final.

@@ -1,0 +1,15 @@
+{
+  "id": "e08",
+  "text": "Nhưng nhu cầu tăng không có nghĩa ngày mai đã có đủ hàng. Ba khay phù hợp, bốn người muốn mua. Ba khay giao hết, người thứ tư vẫn chờ. Khi khách cần mà hàng chưa tăng kịp, người bán có vị thế tốt hơn về giá. Sam-sung cũng nêu giá bán thuận lợi trong kết quả quý này.",
+  "captionText": "Nhưng nhu cầu tăng không có nghĩa ngày mai đã có đủ hàng. Ba khay phù hợp, bốn người muốn mua. Ba khay giao hết, người thứ tư vẫn chờ. Khi khách cần mà hàng chưa tăng kịp, người bán có vị thế tốt hơn về giá. Samsung cũng nêu giá bán thuận lợi trong kết quả quý này.",
+  "requestSHA256": "a4c81464e06b21444161773dc407c6f27a6ec88f90937d12d369906db99fab27",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.96,
+  "sha256": "7e7ec2788d1a89dfd76d570fe2f1a165ab59f824a3cc5893bc13e6b1e3f7f85c",
+  "wallSeconds": 17.893561500008218,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

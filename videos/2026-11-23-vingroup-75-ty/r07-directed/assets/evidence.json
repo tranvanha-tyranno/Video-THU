@@ -1,0 +1,361 @@
+{
+  "expense": {
+    "page": 13,
+    "printedPage": 10,
+    "src": "evidence/expense.png",
+    "ratio": 6.851063829787234,
+    "boxes": [
+      [
+        0.79193,
+        0.51064,
+        0.19876,
+        0.38298
+      ]
+    ],
+    "rawValues": [
+      "13.716.558"
+    ],
+    "value": "≈13.717 tỷ",
+    "label": "Lãi vay + phí phát hành",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      116,
+      377,
+      438,
+      424
+    ],
+    "sha256": "948a8f49e63b713a654654c8a9acc64dbd81a792da6fd6e46929cc1178b7cbb1",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "interest": {
+    "page": 83,
+    "printedPage": 80,
+    "src": "evidence/interest.png",
+    "ratio": 3.5652173913043477,
+    "boxes": [
+      [
+        0.80793,
+        0.57609,
+        0.17988,
+        0.18478
+      ]
+    ],
+    "rawValues": [
+      "12.650.399"
+    ],
+    "value": "≈12.650 tỷ",
+    "label": "Riêng chi phí lãi vay",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      146,
+      443,
+      238
+    ],
+    "sha256": "725df0c9f6931ac176b8d7be2d7557f59fdbb6796e3827403010f7c633891330",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "paid": {
+    "page": 15,
+    "printedPage": 12,
+    "src": "evidence/paid.png",
+    "ratio": 20.1875,
+    "boxes": [
+      [
+        0.79876,
+        0.0,
+        0.19195,
+        0.9375
+      ]
+    ],
+    "rawValues": [
+      "(12.085.142)"
+    ],
+    "value": "≈12.085 tỷ",
+    "label": "Tiền lãi vay đã trả",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      474,
+      438,
+      490
+    ],
+    "sha256": "397e15c7988e0613aa2200440315aa6c86ea8e794a65db8addb03980bfcbb15b",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "profit": {
+    "page": 13,
+    "printedPage": 10,
+    "src": "evidence/profit.png",
+    "ratio": 12.384615384615385,
+    "boxes": [
+      [
+        0.81366,
+        0.23077,
+        0.17702,
+        0.65385
+      ]
+    ],
+    "rawValues": [
+      "4.539.802"
+    ],
+    "value": "≈4.540 tỷ",
+    "label": "Lợi nhuận sau thuế",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      116,
+      671,
+      438,
+      697
+    ],
+    "sha256": "6eba27afa4a6cd1e13c365132715e6b3348caba5c4ff700cda7082b99dcb588a",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "results": {
+    "page": 13,
+    "printedPage": 10,
+    "src": "evidence/results.png",
+    "ratio": 3.2525252525252526,
+    "boxes": [
+      [
+        0.80435,
+        0.13131,
+        0.18634,
+        0.17172
+      ],
+      [
+        0.80435,
+        0.79798,
+        0.18634,
+        0.17172
+      ]
+    ],
+    "rawValues": [
+      "(9.005.567)",
+      "20.164.490"
+    ],
+    "value": "−9.006 / +20.164 tỷ",
+    "label": "Hoạt động thuần / lợi nhuận khác",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      116,
+      500,
+      438,
+      599
+    ],
+    "sha256": "05e4fab79be204d521d5aab0dcb193ba3227f7f1bcf2b1d0e33d572c3b490c79",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "support": {
+    "page": 84,
+    "printedPage": 81,
+    "src": "evidence/support.png",
+    "ratio": 2.352112676056338,
+    "boxes": [
+      [
+        0.81138,
+        0.12676,
+        0.17365,
+        0.10563
+      ]
+    ],
+    "rawValues": [
+      "23.011.492"
+    ],
+    "value": ">23.000 tỷ",
+    "label": "Thu nhập từ tài trợ",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      198,
+      449,
+      340
+    ],
+    "sha256": "1110ca2e48fae6404a50658ea10fd2f6457c1c753b4d9f20670e4d3750861623",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f",
+    "notes": {
+      "src": "evidence/support-note.png",
+      "ratio": 8.591836734693878,
+      "boxes": [
+        [
+          0.047505938242280284,
+          0.08163265306122448,
+          0.9429928741092637,
+          0.7959183673469388
+        ]
+      ],
+      "sha256": "9ddd677160ccc5a8eba0a3eac1235a943e04f58fa1c386efe72e7127dc7601c5",
+      "cropPDFPoints": [
+        115,
+        345,
+        536,
+        394
+      ]
+    }
+  },
+  "cfo": {
+    "page": 15,
+    "printedPage": 12,
+    "src": "evidence/cfo.png",
+    "ratio": 10.419354838709678,
+    "boxes": [
+      [
+        0.81424,
+        0.3871,
+        0.17647,
+        0.54839
+      ]
+    ],
+    "rawValues": [
+      "70.748.727"
+    ],
+    "value": "+70.749 tỷ",
+    "label": "Tiền kinh doanh thuần",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      503,
+      438,
+      534
+    ],
+    "sha256": "0e7cb64bf70b90a98ea54f6f98a1671d338e750d6f0e325a7674afb53d7e934c",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "payables": {
+    "page": 15,
+    "printedPage": 12,
+    "src": "evidence/payables.png",
+    "ratio": 9.228571428571428,
+    "boxes": [
+      [
+        0.81424,
+        0.57143,
+        0.17647,
+        0.45714
+      ]
+    ],
+    "rawValues": [
+      "65.255.311"
+    ],
+    "value": "+65.255 tỷ",
+    "label": "Tăng các khoản phải trả",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      421,
+      438,
+      456
+    ],
+    "sha256": "4af9e6c73f1e5602379df8aec20ccb6ae2c86cb102304959226c090a75c8bb67",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "investment": {
+    "page": 15,
+    "printedPage": 12,
+    "src": "evidence/investment.png",
+    "ratio": 10.419354838709678,
+    "boxes": [
+      [
+        0.79876,
+        0.32258,
+        0.19195,
+        0.58065
+      ]
+    ],
+    "rawValues": [
+      "(93.033.873)"
+    ],
+    "value": "−93.034 tỷ",
+    "label": "Tiền đầu tư thuần",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      742,
+      438,
+      773
+    ],
+    "sha256": "9ca9c893e377ce41cc7e2188472765a5c831975be1535e69c5de18ee50043d49",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "loans": {
+    "page": 16,
+    "printedPage": 13,
+    "src": "evidence/loans.png",
+    "ratio": 12.423076923076923,
+    "boxes": [
+      [
+        0.80186,
+        0.03846,
+        0.18885,
+        0.42308
+      ],
+      [
+        0.80186,
+        0.5,
+        0.18885,
+        0.46154
+      ]
+    ],
+    "rawValues": [
+      "130.466.811",
+      "(78.157.850)"
+    ],
+    "value": "+130.467 / −78.158 tỷ",
+    "label": "Vay mới / trả gốc",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      239,
+      438,
+      265
+    ],
+    "sha256": "7d0eb0df7ee3e848b1b99901885e96f7b4cd317bba43d95ab72eb234461f1614",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  },
+  "balances": {
+    "page": 16,
+    "printedPage": 13,
+    "src": "evidence/balances.png",
+    "ratio": 4.0886075949367084,
+    "boxes": [
+      [
+        0.81424,
+        0.03797,
+        0.17647,
+        0.21519
+      ],
+      [
+        0.81424,
+        0.73418,
+        0.17647,
+        0.22785
+      ]
+    ],
+    "rawValues": [
+      "42.582.366",
+      "74.759.825"
+    ],
+    "value": "42.582 →74.760 tỷ",
+    "label": "Tiền và tương đương tiền",
+    "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+    "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+    "cropPDFPoints": [
+      115,
+      354,
+      438,
+      433
+    ],
+    "sha256": "5bf081ef71651efacf3d2f52142076ec6ea16fa39ddbcb76b5c05044d7ae712f",
+    "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+  }
+}

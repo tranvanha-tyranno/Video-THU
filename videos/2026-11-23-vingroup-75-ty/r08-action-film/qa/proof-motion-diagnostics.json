@@ -1,0 +1,95 @@
+[
+  {
+    "proof": "proof-s01.mp4",
+    "frames": 480,
+    "duration": 16.0,
+    "meanActionRegionDiff": 4.438530473904119,
+    "nearFrozenCandidates": [
+      {
+        "start": 0.1,
+        "end": 2.9,
+        "duration": 2.8
+      }
+    ],
+    "scope": "MAD over main subject excludes owl/captions. No aesthetic acceptance inferred; inspect candidate spans and semantic changes in dense frames."
+  },
+  {
+    "proof": "proof-s07.mp4",
+    "frames": 421,
+    "duration": 14.033333333333333,
+    "meanActionRegionDiff": 3.1100075238078717,
+    "nearFrozenCandidates": [
+      {
+        "start": 9.4,
+        "end": 10.3,
+        "duration": 0.9000000000000004
+      }
+    ],
+    "scope": "MAD over main subject excludes owl/captions. No aesthetic acceptance inferred; inspect candidate spans and semantic changes in dense frames."
+  },
+  {
+    "proof": "proof-s15.mp4",
+    "frames": 543,
+    "duration": 18.1,
+    "meanActionRegionDiff": 2.9513954084428407,
+    "nearFrozenCandidates": [],
+    "scope": "MAD over main subject excludes owl/captions. No aesthetic acceptance inferred; inspect candidate spans and semantic changes in dense frames."
+  },
+  {
+    "proof": "proof-s20.mp4",
+    "frames": 479,
+    "duration": 15.966666666666667,
+    "meanActionRegionDiff": 1.0476590520756415,
+    "nearFrozenCandidates": [
+      {
+        "start": 10.3,
+        "end": 11.5,
+        "duration": 1.1999999999999993
+      }
+    ],
+    "scope": "MAD over main subject excludes owl/captions. No aesthetic acceptance inferred; inspect candidate spans and semantic changes in dense frames."
+  },
+  {
+    "proof": "proof-s23.mp4",
+    "frames": 665,
+    "duration": 22.166666666666668,
+    "meanActionRegionDiff": 2.706313632927008,
+    "nearFrozenCandidates": [
+      {
+        "start": 13.8,
+        "end": 14.6,
+        "duration": 0.7999999999999989
+      },
+      {
+        "start": 18.2,
+        "end": 19.1,
+        "duration": 0.9000000000000021
+      },
+      {
+        "start": 20.2,
+        "end": 22.1,
+        "duration": 1.9000000000000021
+      }
+    ],
+    "scope": "MAD over main subject excludes owl/captions. No aesthetic acceptance inferred; inspect candidate spans and semantic changes in dense frames."
+  },
+  {
+    "proof": "proof-s24.mp4",
+    "frames": 301,
+    "duration": 10.033333333333333,
+    "meanActionRegionDiff": 3.417510100490617,
+    "nearFrozenCandidates": [
+      {
+        "start": 1.4,
+        "end": 2.3,
+        "duration": 0.8999999999999999
+      },
+      {
+        "start": 9.0,
+        "end": 10.0,
+        "duration": 1.0
+      }
+    ],
+    "scope": "MAD over main subject excludes owl/captions. No aesthetic acceptance inferred; inspect candidate spans and semantic changes in dense frames."
+  }
+]

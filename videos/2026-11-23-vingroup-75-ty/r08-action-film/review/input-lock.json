@@ -1,0 +1,12 @@
+{
+  "previousMixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+  "newMixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+  "narrationRegenerated": false,
+  "timeStretch": false,
+  "durationFrames": 10539,
+  "aspect": "16:9",
+  "shots": 111,
+  "meanShotSeconds": 3.164864864864864,
+  "maxShotSeconds": 6.633333333333335,
+  "scope": "Shot count/duration is a planning check, NOT proof of anti-slide quality."
+}

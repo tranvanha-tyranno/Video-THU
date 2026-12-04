@@ -1,0 +1,146 @@
+[
+  {
+    "id": "s01",
+    "tokenSimilarity": 0.768,
+    "matched": 60,
+    "expected": 66
+  },
+  {
+    "id": "s02",
+    "tokenSimilarity": 0.8,
+    "matched": 47,
+    "expected": 52
+  },
+  {
+    "id": "s03",
+    "tokenSimilarity": 0.7708333333333334,
+    "matched": 44,
+    "expected": 50
+  },
+  {
+    "id": "s04",
+    "tokenSimilarity": 0.7722772277227723,
+    "matched": 49,
+    "expected": 54
+  },
+  {
+    "id": "s05",
+    "tokenSimilarity": 0.7592592592592593,
+    "matched": 53,
+    "expected": 58
+  },
+  {
+    "id": "s06",
+    "tokenSimilarity": 0.819047619047619,
+    "matched": 53,
+    "expected": 56
+  },
+  {
+    "id": "s07",
+    "tokenSimilarity": 0.8620689655172413,
+    "matched": 52,
+    "expected": 58
+  },
+  {
+    "id": "s08",
+    "tokenSimilarity": 0.8155339805825242,
+    "matched": 49,
+    "expected": 54
+  },
+  {
+    "id": "s09",
+    "tokenSimilarity": 0.8811188811188811,
+    "matched": 68,
+    "expected": 72
+  },
+  {
+    "id": "s10",
+    "tokenSimilarity": 0.7663551401869159,
+    "matched": 51,
+    "expected": 56
+  },
+  {
+    "id": "s11",
+    "tokenSimilarity": 0.9310344827586207,
+    "matched": 54,
+    "expected": 58
+  },
+  {
+    "id": "s12",
+    "tokenSimilarity": 0.9137931034482759,
+    "matched": 54,
+    "expected": 58
+  },
+  {
+    "id": "s13",
+    "tokenSimilarity": 0.7128712871287128,
+    "matched": 46,
+    "expected": 53
+  },
+  {
+    "id": "s14",
+    "tokenSimilarity": 0.8661417322834646,
+    "matched": 61,
+    "expected": 65
+  },
+  {
+    "id": "s15",
+    "tokenSimilarity": 0.9178082191780822,
+    "matched": 67,
+    "expected": 72
+  },
+  {
+    "id": "s16",
+    "tokenSimilarity": 0.8524590163934426,
+    "matched": 58,
+    "expected": 63
+  },
+  {
+    "id": "s17",
+    "tokenSimilarity": 0.66,
+    "matched": 54,
+    "expected": 58
+  },
+  {
+    "id": "s18",
+    "tokenSimilarity": 0.9411764705882353,
+    "matched": 64,
+    "expected": 68
+  },
+  {
+    "id": "s19",
+    "tokenSimilarity": 0.8396946564885496,
+    "matched": 69,
+    "expected": 70
+  },
+  {
+    "id": "s20",
+    "tokenSimilarity": 0.8484848484848485,
+    "matched": 56,
+    "expected": 66
+  },
+  {
+    "id": "s21",
+    "tokenSimilarity": 0.9411764705882353,
+    "matched": 64,
+    "expected": 68
+  },
+  {
+    "id": "s22",
+    "tokenSimilarity": 0.8867924528301887,
+    "matched": 54,
+    "expected": 56
+  },
+  {
+    "id": "s23",
+    "tokenSimilarity": 0.9060773480662984,
+    "matched": 88,
+    "expected": 92
+  },
+  {
+    "id": "s24",
+    "tokenSimilarity": 0.9767441860465116,
+    "matched": 42,
+    "expected": 43
+  }
+]

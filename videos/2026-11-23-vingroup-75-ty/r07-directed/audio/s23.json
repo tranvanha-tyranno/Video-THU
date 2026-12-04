@@ -1,0 +1,15 @@
+{
+  "id": "s23",
+  "captionText": "Vậy tiền ở đâu? Trong kỳ này, tiền kinh doanh dương và hoạt động tài chính bổ sung tiền; đồng thời, đầu tư và trả gốc lấy tiền ra. Báo cáo chưa cho biết từng đồng dùng trả khoản nợ nào. Còn bảy mươi lăm phẩy tám tỷ mỗi ngày là bình quân chi phí lãi vay và phí phát hành. Khi gặp một tiêu đề như vậy, bạn hỏi ba điều: đang nói chi phí hay tiền đã trả? Tiền đến từ đâu? Và có về kịp ngày phải trả không?",
+  "text": "Vậy tiền ở đâu? Trong kỳ này, tiền kinh doanh dương và hoạt động tài chính bổ sung tiền; đồng thời, đầu tư và trả gốc lấy tiền ra. Báo cáo chưa cho biết từng đồng dùng trả khoản nợ nào. Còn bảy mươi lăm phẩy tám tỷ mỗi ngày là bình quân chi phí lãi vay và phí phát hành. Khi gặp một tiêu đề như vậy, bạn hỏi ba điều: đang nói chi phí hay tiền đã trả? Tiền đến từ đâu? Và có về kịp ngày phải trả không?",
+  "requestSHA256": "65b910c3592cbaff4b210e500a180546e281eeef8afd4272d3c0753270b6741c",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 21.76,
+  "sha256": "b235d6af93b190cc1fd3ab5ce0b4bf18234a130748d48a498de912c0dbc1a6df",
+  "wallSeconds": 23.02751879999414,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

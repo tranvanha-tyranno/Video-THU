@@ -1,0 +1,15 @@
+{
+  "id": "n02",
+  "captionText": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Căn hộ trong câu chuyện là ví dụ minh họa, không phải giao dịch thực tế của Vingroup. Mỗi bên có một ngày hẹn; mình sẽ theo tiền và chi phí để hiểu những ngày hẹn ấy. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Mình bắt đầu nhé.",
+  "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Căn hộ trong câu chuyện là ví dụ minh họa, không phải giao dịch thực tế của Vin-grúp. Mỗi bên có một ngày hẹn; mình sẽ theo tiền và chi phí để hiểu những ngày hẹn ấy. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Mình bắt đầu nhé.",
+  "requestSHA256": "4ebda90b8f529da4afadb2af6fa21968d60cb3d361e71a9af0797155dc16a48a",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 21.19,
+  "sha256": "6b27d9629dd2b83519ce00ac6596fc3354df4460b9ccbee45b34133d0226b3aa",
+  "wallSeconds": 17.396052800002508,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

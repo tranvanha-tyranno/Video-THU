@@ -1,0 +1,15 @@
+{
+  "id": "u11",
+  "captionText": "Trước khi lần theo tiền, thử xem kết quả cuối bảng được tạo ra thế nào. Vingroup vẫn lãi sau thuế khoảng bốn nghìn năm trăm bốn mươi tỷ đồng trong kỳ. Chi phí lãi vay đã tham gia vào phép tính này rồi, nên mình không trừ thêm lần nữa. Điều cần tìm là khoản nào làm ra lợi nhuận ấy.",
+  "text": "Trước khi lần theo tiền, thử xem kết quả cuối bảng được tạo ra thế nào. Vin-grúp vẫn lãi sau thuế khoảng bốn nghìn năm trăm bốn mươi tỷ đồng trong kỳ. Chi phí lãi vay đã tham gia vào phép tính này rồi, nên mình không trừ thêm lần nữa. Điều cần tìm là khoản nào làm ra lợi nhuận ấy.",
+  "requestSHA256": "1479e73047f783bb92c6d77d9a239f341a450dad26711b6fcefef61a3c27602c",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.11,
+  "sha256": "1ef1840df84c6abd94cfd5a1d9a106d17c2db2a7187d4a4f336d1ca565e22190",
+  "wallSeconds": 18.302389799966477,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

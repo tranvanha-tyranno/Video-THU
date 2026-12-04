@@ -1,0 +1,74 @@
+[
+  {
+    "file": "Baloo2-ExtraBold.ttf",
+    "sha256": "192aed51dbc4833fef312da2f63afe516e360ceb67fe21a28e9d717b5062bfdd"
+  },
+  {
+    "file": "BeVietnamPro-Bold.ttf",
+    "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847"
+  },
+  {
+    "file": "BeVietnamPro-Regular.ttf",
+    "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3"
+  },
+  {
+    "file": "BeVietnamPro-SemiBold.ttf",
+    "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71"
+  },
+  {
+    "file": "capital-page.png",
+    "sha256": "5c0eaa8adf2ec902a72f41857d53dfc7c0932f944b05f54bd6efce85c2d3dc4a"
+  },
+  {
+    "file": "car-detail.jpg",
+    "sha256": "48ec6b3a3de213dd46b7b37c83cf64fc8fd425b4e0c4207c8d875b768b558a14"
+  },
+  {
+    "file": "cash-page.png",
+    "sha256": "ca7d76f08bdf7cf7bc087f38e7d6eac649b0554606b8c6fe49dd31fba970c335"
+  },
+  {
+    "file": "central-park.jpg",
+    "sha256": "2337c863fa9346913bceff6b5999575b347ead2103d0de0f1963034b12d5aff7"
+  },
+  {
+    "file": "cfo.png",
+    "sha256": "52adc6258c4b4fc9a4ab59d05623f1206eca1d9046edcb2f5aaa29a093298bc3"
+  },
+  {
+    "file": "expense.png",
+    "sha256": "629c5a07f18b2e8b242d761b9a8874e5e06d79ff60e29bb0adf75f1e49ddeab0"
+  },
+  {
+    "file": "final-mix.wav",
+    "sha256": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8"
+  },
+  {
+    "file": "interest-page.png",
+    "sha256": "ab1de4ed2e8174c5d9459e4a5529c595e7b56f72e69412f2c9342e7b7febff3c"
+  },
+  {
+    "file": "owl.png",
+    "sha256": "793ba11590796fa07805ed88a1448e9f1adc87e87a73f8b4f28e46bfa628033b"
+  },
+  {
+    "file": "paid.png",
+    "sha256": "a987f96f3940c26b42fe7d8a74ec0c49c7cc7d6effe3aced744bb744341cd33d"
+  },
+  {
+    "file": "results-page.png",
+    "sha256": "3259d0b27d340fe776d9b85e4fc2e03676351b0520de227fd559c37332c5921d"
+  },
+  {
+    "file": "support.png",
+    "sha256": "62446f960506d5d3e7e573fe97da43e8c2e1ec2f9ca4e32dad9c0e6b7b382670"
+  },
+  {
+    "file": "timeline.json",
+    "sha256": "6c225393f7c5acae7dbb410a75c8272fea3ca8838506930a916984407822ad63"
+  },
+  {
+    "file": "times-city.jpg",
+    "sha256": "e48ef3c9ff4d6dea3973c2cd7e8facf6cf4fb92c024f776c295b2968f507ffc2"
+  }
+]

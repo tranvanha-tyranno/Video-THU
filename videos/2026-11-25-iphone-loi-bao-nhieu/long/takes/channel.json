@@ -1,0 +1,27 @@
+{
+  "id": "channel",
+  "kind": "channel",
+  "label": "",
+  "value": "",
+  "pose": "14-point-up",
+  "beats": [
+    {
+      "caption": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai.",
+      "spoken": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai.",
+      "file": "44cb6534e77b2650.wav",
+      "samples": 234240
+    },
+    {
+      "caption": "Apple cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại.",
+      "spoken": "Áp pồ cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại.",
+      "file": "b1f2a5d5ede1661f.wav",
+      "samples": 280320
+    },
+    {
+      "caption": "Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của iPhone bán qua đại lý ở Việt Nam.",
+      "spoken": "Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của ai phôn bán qua đại lý ở Việt Nam.",
+      "file": "320824e461ecdfc6.wav",
+      "samples": 299520
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "n06",
+  "captionText": "Với Vingroup, trang mười hai của báo cáo lưu chuyển tiền tệ ghi tiền lãi vay đã trả khoảng mười hai nghìn không trăm tám mươi lăm tỷ đồng. Đây mới là dòng cho biết tiền lãi đã chi trong kỳ. Ví dụ vừa rồi chỉ giúp hiểu chuyện khác ngày; nó không giải thích toàn bộ chênh lệch với chi phí, vì dòng tổng chi phí còn gồm cả phí phát hành.",
+  "text": "Với Vin-grúp, trang mười hai của báo cáo lưu chuyển tiền tệ ghi tiền lãi vay đã trả khoảng mười hai nghìn không trăm tám mươi lăm tỷ đồng. Đây mới là dòng cho biết tiền lãi đã chi trong kỳ. Ví dụ vừa rồi chỉ giúp hiểu chuyện khác ngày; nó không giải thích toàn bộ chênh lệch với chi phí, vì dòng tổng chi phí còn gồm cả phí phát hành.",
+  "requestSHA256": "b7eccd9f97a24682871c38929c77a50f1972aa63c4aa49cf92904688b2a27219",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.43,
+  "sha256": "d05f78e14b23adc3363b051727cfb1be66fbbbb302743d02754c32192c21879a",
+  "wallSeconds": 17.52157400001306,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

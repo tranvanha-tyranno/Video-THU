@@ -1,0 +1,27 @@
+{
+  "id": "services",
+  "kind": "services",
+  "label": "",
+  "value": "",
+  "pose": "13-point-left",
+  "beats": [
+    {
+      "caption": "Ở cùng trang đó, bạn còn thấy dòng Services, tức dịch vụ. Biên lãi gộp FY hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm.",
+      "spoken": "Ở cùng trang đó, bạn còn thấy dòng sơ vịch, tức dịch vụ. Biên lãi gộp năm tài chính hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm.",
+      "file": "7595573f94a35692.wav",
+      "samples": 384000
+    },
+    {
+      "caption": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác.",
+      "spoken": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác.",
+      "file": "2231f1f24db6a706.wav",
+      "samples": 145920
+    },
+    {
+      "caption": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.",
+      "spoken": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.",
+      "file": "6273540c2101b125.wav",
+      "samples": 291840
+    }
+  ]
+}

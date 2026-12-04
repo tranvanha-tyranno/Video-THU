@@ -1,0 +1,78 @@
+{
+  "id": "pexels-14059249-s012-024",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+  "mediaURL": "https://videos.pexels.com/video-files/14059249/14059249-hd_1280_720_25fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "utopia 36",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+    "derivative": "706d969f5674e6eea568b4eea16a1d99a5dce0ce6930f8b79792a92afd2fbd75"
+  },
+  "rawPath": "raw/pexels-14059249.mp4",
+  "derivativePath": "derivatives/pexels-14059249-s012-024.mp4",
+  "actualSubject": "Camera continues moving past unfinished concrete apartment towers; perspective changes across full interval and crane structure remains visible.",
+  "intendedSubject": "construction-cranes",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 12,
+    "sourceEndSeconds": 24,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV 1Hz plus final frame across full selected interval",
+    "contactSheet": "derivatives/pexels-14059249-s012-024.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "sourceSampleTimesSeconds": [
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      23.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Camera continues moving past unfinished concrete apartment towers; perspective changes across full interval and crane structure remains visible. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+  },
+  "sourceReportedLocation": "Kyiv, Ukraine — Pexels description only; independent geolocation not performed.",
+  "parentAssetID": "pexels-14059249"
+}

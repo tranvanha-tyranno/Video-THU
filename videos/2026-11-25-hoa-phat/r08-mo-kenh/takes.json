@@ -1,0 +1,36 @@
+{
+  "open": [
+    {
+      "text": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+      "file": "1f832300a9fc8b41.wav",
+      "samples": 107520
+    },
+    {
+      "text": "Ở đây, mình cùng bạn lần theo những con số để hiểu chuyện tiền bạc hằng ngày.",
+      "file": "ed4a73ecab922a4d.wav",
+      "samples": 188160
+    },
+    {
+      "text": "Chín tháng đầu năm hai nghìn không trăm hai mươi sáu, lợi nhuận của Hòa Phát tăng hơn gấp đôi.",
+      "file": "6a53210ec7b34a86.wav",
+      "samples": 207360
+    },
+    {
+      "text": "Vậy sao nhìn lại ba tháng, người giữ cổ phiếu vẫn thấy một dấu trừ?",
+      "file": "aca9d7f2b6481fd9.wav",
+      "samples": 161280
+    },
+    {
+      "text": "Hai con số ấy đang kể hai câu chuyện khác nhau. Mình bắt đầu từ một cuộn thép nhé.",
+      "file": "fe35f008a917bd03.wav",
+      "samples": 207360
+    }
+  ],
+  "return": [
+    {
+      "text": "Vậy mình đối chiếu hai nguồn nhé.",
+      "file": "b515c2fbb7f3bca4.wav",
+      "samples": 84480
+    }
+  ]
+}

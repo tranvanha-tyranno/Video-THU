@@ -1,0 +1,698 @@
+[
+  {
+    "id": "u01",
+    "phase": 0.12,
+    "frame": 52,
+    "file": "qa\\draft\\u01-0.12.jpg"
+  },
+  {
+    "id": "u01",
+    "phase": 0.4,
+    "frame": 173,
+    "file": "qa\\draft\\u01-0.40.jpg"
+  },
+  {
+    "id": "u01",
+    "phase": 0.72,
+    "frame": 311,
+    "file": "qa\\draft\\u01-0.72.jpg"
+  },
+  {
+    "id": "u01",
+    "phase": 0.94,
+    "frame": 406,
+    "file": "qa\\draft\\u01-0.94.jpg"
+  },
+  {
+    "id": "u02",
+    "phase": 0.12,
+    "frame": 487,
+    "file": "qa\\draft\\u02-0.12.jpg"
+  },
+  {
+    "id": "u02",
+    "phase": 0.4,
+    "frame": 616,
+    "file": "qa\\draft\\u02-0.40.jpg"
+  },
+  {
+    "id": "u02",
+    "phase": 0.72,
+    "frame": 763,
+    "file": "qa\\draft\\u02-0.72.jpg"
+  },
+  {
+    "id": "u02",
+    "phase": 0.94,
+    "frame": 864,
+    "file": "qa\\draft\\u02-0.94.jpg"
+  },
+  {
+    "id": "u03",
+    "phase": 0.12,
+    "frame": 936,
+    "file": "qa\\draft\\u03-0.12.jpg"
+  },
+  {
+    "id": "u03",
+    "phase": 0.4,
+    "frame": 1038,
+    "file": "qa\\draft\\u03-0.40.jpg"
+  },
+  {
+    "id": "u03",
+    "phase": 0.72,
+    "frame": 1155,
+    "file": "qa\\draft\\u03-0.72.jpg"
+  },
+  {
+    "id": "u03",
+    "phase": 0.94,
+    "frame": 1235,
+    "file": "qa\\draft\\u03-0.94.jpg"
+  },
+  {
+    "id": "u04",
+    "phase": 0.12,
+    "frame": 1308,
+    "file": "qa\\draft\\u04-0.12.jpg"
+  },
+  {
+    "id": "u04",
+    "phase": 0.4,
+    "frame": 1428,
+    "file": "qa\\draft\\u04-0.40.jpg"
+  },
+  {
+    "id": "u04",
+    "phase": 0.72,
+    "frame": 1565,
+    "file": "qa\\draft\\u04-0.72.jpg"
+  },
+  {
+    "id": "u04",
+    "phase": 0.94,
+    "frame": 1659,
+    "file": "qa\\draft\\u04-0.94.jpg"
+  },
+  {
+    "id": "u05",
+    "phase": 0.12,
+    "frame": 1733,
+    "file": "qa\\draft\\u05-0.12.jpg"
+  },
+  {
+    "id": "u05",
+    "phase": 0.4,
+    "frame": 1846,
+    "file": "qa\\draft\\u05-0.40.jpg"
+  },
+  {
+    "id": "u05",
+    "phase": 0.72,
+    "frame": 1975,
+    "file": "qa\\draft\\u05-0.72.jpg"
+  },
+  {
+    "id": "u05",
+    "phase": 0.94,
+    "frame": 2064,
+    "file": "qa\\draft\\u05-0.94.jpg"
+  },
+  {
+    "id": "u06",
+    "phase": 0.12,
+    "frame": 2141,
+    "file": "qa\\draft\\u06-0.12.jpg"
+  },
+  {
+    "id": "u06",
+    "phase": 0.4,
+    "frame": 2266,
+    "file": "qa\\draft\\u06-0.40.jpg"
+  },
+  {
+    "id": "u06",
+    "phase": 0.72,
+    "frame": 2408,
+    "file": "qa\\draft\\u06-0.72.jpg"
+  },
+  {
+    "id": "u06",
+    "phase": 0.94,
+    "frame": 2505,
+    "file": "qa\\draft\\u06-0.94.jpg"
+  },
+  {
+    "id": "u07",
+    "phase": 0.12,
+    "frame": 2583,
+    "file": "qa\\draft\\u07-0.12.jpg"
+  },
+  {
+    "id": "u07",
+    "phase": 0.4,
+    "frame": 2704,
+    "file": "qa\\draft\\u07-0.40.jpg"
+  },
+  {
+    "id": "u07",
+    "phase": 0.72,
+    "frame": 2841,
+    "file": "qa\\draft\\u07-0.72.jpg"
+  },
+  {
+    "id": "u07",
+    "phase": 0.94,
+    "frame": 2935,
+    "file": "qa\\draft\\u07-0.94.jpg"
+  },
+  {
+    "id": "u08",
+    "phase": 0.12,
+    "frame": 3020,
+    "file": "qa\\draft\\u08-0.12.jpg"
+  },
+  {
+    "id": "u08",
+    "phase": 0.4,
+    "frame": 3159,
+    "file": "qa\\draft\\u08-0.40.jpg"
+  },
+  {
+    "id": "u08",
+    "phase": 0.72,
+    "frame": 3317,
+    "file": "qa\\draft\\u08-0.72.jpg"
+  },
+  {
+    "id": "u08",
+    "phase": 0.94,
+    "frame": 3425,
+    "file": "qa\\draft\\u08-0.94.jpg"
+  },
+  {
+    "id": "u09",
+    "phase": 0.12,
+    "frame": 3507,
+    "file": "qa\\draft\\u09-0.12.jpg"
+  },
+  {
+    "id": "u09",
+    "phase": 0.4,
+    "frame": 3630,
+    "file": "qa\\draft\\u09-0.40.jpg"
+  },
+  {
+    "id": "u09",
+    "phase": 0.72,
+    "frame": 3770,
+    "file": "qa\\draft\\u09-0.72.jpg"
+  },
+  {
+    "id": "u09",
+    "phase": 0.94,
+    "frame": 3866,
+    "file": "qa\\draft\\u09-0.94.jpg"
+  },
+  {
+    "id": "u10",
+    "phase": 0.12,
+    "frame": 3949,
+    "file": "qa\\draft\\u10-0.12.jpg"
+  },
+  {
+    "id": "u10",
+    "phase": 0.4,
+    "frame": 4082,
+    "file": "qa\\draft\\u10-0.40.jpg"
+  },
+  {
+    "id": "u10",
+    "phase": 0.72,
+    "frame": 4233,
+    "file": "qa\\draft\\u10-0.72.jpg"
+  },
+  {
+    "id": "u10",
+    "phase": 0.94,
+    "frame": 4338,
+    "file": "qa\\draft\\u10-0.94.jpg"
+  },
+  {
+    "id": "u11",
+    "phase": 0.12,
+    "frame": 4418,
+    "file": "qa\\draft\\u11-0.12.jpg"
+  },
+  {
+    "id": "u11",
+    "phase": 0.4,
+    "frame": 4540,
+    "file": "qa\\draft\\u11-0.40.jpg"
+  },
+  {
+    "id": "u11",
+    "phase": 0.72,
+    "frame": 4678,
+    "file": "qa\\draft\\u11-0.72.jpg"
+  },
+  {
+    "id": "u11",
+    "phase": 0.94,
+    "frame": 4774,
+    "file": "qa\\draft\\u11-0.94.jpg"
+  },
+  {
+    "id": "u12",
+    "phase": 0.12,
+    "frame": 4851,
+    "file": "qa\\draft\\u12-0.12.jpg"
+  },
+  {
+    "id": "u12",
+    "phase": 0.4,
+    "frame": 4969,
+    "file": "qa\\draft\\u12-0.40.jpg"
+  },
+  {
+    "id": "u12",
+    "phase": 0.72,
+    "frame": 5104,
+    "file": "qa\\draft\\u12-0.72.jpg"
+  },
+  {
+    "id": "u12",
+    "phase": 0.94,
+    "frame": 5197,
+    "file": "qa\\draft\\u12-0.94.jpg"
+  },
+  {
+    "id": "u13",
+    "phase": 0.12,
+    "frame": 5277,
+    "file": "qa\\draft\\u13-0.12.jpg"
+  },
+  {
+    "id": "u13",
+    "phase": 0.4,
+    "frame": 5404,
+    "file": "qa\\draft\\u13-0.40.jpg"
+  },
+  {
+    "id": "u13",
+    "phase": 0.72,
+    "frame": 5550,
+    "file": "qa\\draft\\u13-0.72.jpg"
+  },
+  {
+    "id": "u13",
+    "phase": 0.94,
+    "frame": 5651,
+    "file": "qa\\draft\\u13-0.94.jpg"
+  },
+  {
+    "id": "u14",
+    "phase": 0.12,
+    "frame": 5728,
+    "file": "qa\\draft\\u14-0.12.jpg"
+  },
+  {
+    "id": "u14",
+    "phase": 0.4,
+    "frame": 5843,
+    "file": "qa\\draft\\u14-0.40.jpg"
+  },
+  {
+    "id": "u14",
+    "phase": 0.72,
+    "frame": 5975,
+    "file": "qa\\draft\\u14-0.72.jpg"
+  },
+  {
+    "id": "u14",
+    "phase": 0.94,
+    "frame": 6066,
+    "file": "qa\\draft\\u14-0.94.jpg"
+  },
+  {
+    "id": "u16",
+    "phase": 0.12,
+    "frame": 6144,
+    "file": "qa\\draft\\u16-0.12.jpg"
+  },
+  {
+    "id": "u16",
+    "phase": 0.4,
+    "frame": 6268,
+    "file": "qa\\draft\\u16-0.40.jpg"
+  },
+  {
+    "id": "u16",
+    "phase": 0.72,
+    "frame": 6410,
+    "file": "qa\\draft\\u16-0.72.jpg"
+  },
+  {
+    "id": "u16",
+    "phase": 0.94,
+    "frame": 6507,
+    "file": "qa\\draft\\u16-0.94.jpg"
+  },
+  {
+    "id": "u17",
+    "phase": 0.12,
+    "frame": 6587,
+    "file": "qa\\draft\\u17-0.12.jpg"
+  },
+  {
+    "id": "u17",
+    "phase": 0.4,
+    "frame": 6710,
+    "file": "qa\\draft\\u17-0.40.jpg"
+  },
+  {
+    "id": "u17",
+    "phase": 0.72,
+    "frame": 6852,
+    "file": "qa\\draft\\u17-0.72.jpg"
+  },
+  {
+    "id": "u17",
+    "phase": 0.94,
+    "frame": 6949,
+    "file": "qa\\draft\\u17-0.94.jpg"
+  },
+  {
+    "id": "u18",
+    "phase": 0.12,
+    "frame": 7033,
+    "file": "qa\\draft\\u18-0.12.jpg"
+  },
+  {
+    "id": "u18",
+    "phase": 0.4,
+    "frame": 7169,
+    "file": "qa\\draft\\u18-0.40.jpg"
+  },
+  {
+    "id": "u18",
+    "phase": 0.72,
+    "frame": 7325,
+    "file": "qa\\draft\\u18-0.72.jpg"
+  },
+  {
+    "id": "u18",
+    "phase": 0.94,
+    "frame": 7432,
+    "file": "qa\\draft\\u18-0.94.jpg"
+  },
+  {
+    "id": "u19",
+    "phase": 0.12,
+    "frame": 7518,
+    "file": "qa\\draft\\u19-0.12.jpg"
+  },
+  {
+    "id": "u19",
+    "phase": 0.4,
+    "frame": 7651,
+    "file": "qa\\draft\\u19-0.40.jpg"
+  },
+  {
+    "id": "u19",
+    "phase": 0.72,
+    "frame": 7804,
+    "file": "qa\\draft\\u19-0.72.jpg"
+  },
+  {
+    "id": "u19",
+    "phase": 0.94,
+    "frame": 7908,
+    "file": "qa\\draft\\u19-0.94.jpg"
+  },
+  {
+    "id": "u20",
+    "phase": 0.12,
+    "frame": 7989,
+    "file": "qa\\draft\\u20-0.12.jpg"
+  },
+  {
+    "id": "u20",
+    "phase": 0.4,
+    "frame": 8110,
+    "file": "qa\\draft\\u20-0.40.jpg"
+  },
+  {
+    "id": "u20",
+    "phase": 0.72,
+    "frame": 8249,
+    "file": "qa\\draft\\u20-0.72.jpg"
+  },
+  {
+    "id": "u20",
+    "phase": 0.94,
+    "frame": 8344,
+    "file": "qa\\draft\\u20-0.94.jpg"
+  },
+  {
+    "id": "u21",
+    "phase": 0.12,
+    "frame": 8423,
+    "file": "qa\\draft\\u21-0.12.jpg"
+  },
+  {
+    "id": "u21",
+    "phase": 0.4,
+    "frame": 8548,
+    "file": "qa\\draft\\u21-0.40.jpg"
+  },
+  {
+    "id": "u21",
+    "phase": 0.72,
+    "frame": 8690,
+    "file": "qa\\draft\\u21-0.72.jpg"
+  },
+  {
+    "id": "u21",
+    "phase": 0.94,
+    "frame": 8787,
+    "file": "qa\\draft\\u21-0.94.jpg"
+  },
+  {
+    "id": "u22",
+    "phase": 0.12,
+    "frame": 8879,
+    "file": "qa\\draft\\u22-0.12.jpg"
+  },
+  {
+    "id": "u22",
+    "phase": 0.4,
+    "frame": 9030,
+    "file": "qa\\draft\\u22-0.40.jpg"
+  },
+  {
+    "id": "u22",
+    "phase": 0.72,
+    "frame": 9202,
+    "file": "qa\\draft\\u22-0.72.jpg"
+  },
+  {
+    "id": "u22",
+    "phase": 0.94,
+    "frame": 9321,
+    "file": "qa\\draft\\u22-0.94.jpg"
+  },
+  {
+    "id": "u23",
+    "phase": 0.12,
+    "frame": 9412,
+    "file": "qa\\draft\\u23-0.12.jpg"
+  },
+  {
+    "id": "u23",
+    "phase": 0.4,
+    "frame": 9551,
+    "file": "qa\\draft\\u23-0.40.jpg"
+  },
+  {
+    "id": "u23",
+    "phase": 0.72,
+    "frame": 9709,
+    "file": "qa\\draft\\u23-0.72.jpg"
+  },
+  {
+    "id": "u23",
+    "phase": 0.94,
+    "frame": 9817,
+    "file": "qa\\draft\\u23-0.94.jpg"
+  },
+  {
+    "id": "u24",
+    "phase": 0.12,
+    "frame": 9914,
+    "file": "qa\\draft\\u24-0.12.jpg"
+  },
+  {
+    "id": "u24",
+    "phase": 0.4,
+    "frame": 10070,
+    "file": "qa\\draft\\u24-0.40.jpg"
+  },
+  {
+    "id": "u24",
+    "phase": 0.72,
+    "frame": 10248,
+    "file": "qa\\draft\\u24-0.72.jpg"
+  },
+  {
+    "id": "u24",
+    "phase": 0.94,
+    "frame": 10371,
+    "file": "qa\\draft\\u24-0.94.jpg"
+  },
+  {
+    "id": "u25",
+    "phase": 0.12,
+    "frame": 10461,
+    "file": "qa\\draft\\u25-0.12.jpg"
+  },
+  {
+    "id": "u25",
+    "phase": 0.4,
+    "frame": 10595,
+    "file": "qa\\draft\\u25-0.40.jpg"
+  },
+  {
+    "id": "u25",
+    "phase": 0.72,
+    "frame": 10748,
+    "file": "qa\\draft\\u25-0.72.jpg"
+  },
+  {
+    "id": "u25",
+    "phase": 0.94,
+    "frame": 10853,
+    "file": "qa\\draft\\u25-0.94.jpg"
+  },
+  {
+    "id": "u26",
+    "phase": 0.12,
+    "frame": 10939,
+    "file": "qa\\draft\\u26-0.12.jpg"
+  },
+  {
+    "id": "u26",
+    "phase": 0.4,
+    "frame": 11074,
+    "file": "qa\\draft\\u26-0.40.jpg"
+  },
+  {
+    "id": "u26",
+    "phase": 0.72,
+    "frame": 11227,
+    "file": "qa\\draft\\u26-0.72.jpg"
+  },
+  {
+    "id": "u26",
+    "phase": 0.94,
+    "frame": 11332,
+    "file": "qa\\draft\\u26-0.94.jpg"
+  },
+  {
+    "id": "u28",
+    "phase": 0.12,
+    "frame": 11413,
+    "file": "qa\\draft\\u28-0.12.jpg"
+  },
+  {
+    "id": "u28",
+    "phase": 0.4,
+    "frame": 11533,
+    "file": "qa\\draft\\u28-0.40.jpg"
+  },
+  {
+    "id": "u28",
+    "phase": 0.72,
+    "frame": 11671,
+    "file": "qa\\draft\\u28-0.72.jpg"
+  },
+  {
+    "id": "u28",
+    "phase": 0.94,
+    "frame": 11766,
+    "file": "qa\\draft\\u28-0.94.jpg"
+  },
+  {
+    "id": "u29",
+    "phase": 0.12,
+    "frame": 11854,
+    "file": "qa\\draft\\u29-0.12.jpg"
+  },
+  {
+    "id": "u29",
+    "phase": 0.4,
+    "frame": 12000,
+    "file": "qa\\draft\\u29-0.40.jpg"
+  },
+  {
+    "id": "u29",
+    "phase": 0.72,
+    "frame": 12166,
+    "file": "qa\\draft\\u29-0.72.jpg"
+  },
+  {
+    "id": "u29",
+    "phase": 0.94,
+    "frame": 12281,
+    "file": "qa\\draft\\u29-0.94.jpg"
+  },
+  {
+    "id": "u30",
+    "phase": 0.12,
+    "frame": 12373,
+    "file": "qa\\draft\\u30-0.12.jpg"
+  },
+  {
+    "id": "u30",
+    "phase": 0.4,
+    "frame": 12515,
+    "file": "qa\\draft\\u30-0.40.jpg"
+  },
+  {
+    "id": "u30",
+    "phase": 0.72,
+    "frame": 12677,
+    "file": "qa\\draft\\u30-0.72.jpg"
+  },
+  {
+    "id": "u30",
+    "phase": 0.94,
+    "frame": 12789,
+    "file": "qa\\draft\\u30-0.94.jpg"
+  },
+  {
+    "id": "u31",
+    "phase": 0.12,
+    "frame": 12865,
+    "file": "qa\\draft\\u31-0.12.jpg"
+  },
+  {
+    "id": "u31",
+    "phase": 0.4,
+    "frame": 12974,
+    "file": "qa\\draft\\u31-0.40.jpg"
+  },
+  {
+    "id": "u31",
+    "phase": 0.72,
+    "frame": 13098,
+    "file": "qa\\draft\\u31-0.72.jpg"
+  },
+  {
+    "id": "u31",
+    "phase": 0.94,
+    "frame": 13183,
+    "file": "qa\\draft\\u31-0.94.jpg"
+  }
+]

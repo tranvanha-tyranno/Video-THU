@@ -1,0 +1,15 @@
+{
+  "id": "s10",
+  "text": "Có một chỗ rất dễ nhầm: đi ét là cả mảng bán dẫn, gồm bộ nhớ và các hoạt động khác. Con số của đi ét không phải lợi nhuận riêng của một loại chip. Sam-sung cho biết bộ nhớ lập kết quả kỷ lục, nhờ nhu cầu sản phẩm giá trị cao và giá bán thuận lợi. Đó là hướng giải thích mình sẽ theo, không biến một dòng lợi nhuận của cả mảng thành lợi nhuận riêng của hát bê em.",
+  "captionText": "Có một chỗ rất dễ nhầm: DS là cả mảng bán dẫn, gồm bộ nhớ và các hoạt động khác. Con số của DS không phải lợi nhuận riêng của một loại chip. Samsung cho biết bộ nhớ lập kết quả kỷ lục, nhờ nhu cầu sản phẩm giá trị cao và giá bán thuận lợi. Đó là hướng giải thích mình sẽ theo, không biến một dòng lợi nhuận của cả mảng thành lợi nhuận riêng của HBM.",
+  "requestSHA256": "241e35167bd8b6baeed4cc475c5c997a3ab62fc81978db9d02452405027b2330",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.36,
+  "sha256": "b9fa4c7ef6b4157436b082faf3890e6c223322c9e72542522d4112e7299206ff",
+  "wallSeconds": 21.281663400004618,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

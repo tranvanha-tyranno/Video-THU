@@ -1,0 +1,11 @@
+{
+  "durationSeconds": 440.2,
+  "frames": 13206,
+  "sceneCount": 29,
+  "exactCaptionTextCoverage": true,
+  "captionIntervalsInBounds": true,
+  "textTimingUnchangedByVisualPatch": true,
+  "forbiddenSourceAssetsExcluded": true,
+  "allFlaggedSelectedVideoSourcesUseCropDerivatives": true,
+  "scope": "Structural source/timeline checks, not every-frame logo detection or subjective AV review."
+}

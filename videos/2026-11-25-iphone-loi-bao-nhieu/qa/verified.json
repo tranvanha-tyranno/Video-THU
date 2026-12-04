@@ -1,0 +1,62 @@
+{
+  "duration": 82.33333333333333,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "codec": "h264",
+  "audio": "aac",
+  "totalFrames": 2470,
+  "footageFrames": 494,
+  "footagePercent": 20.0,
+  "LUFS": -17.0,
+  "truePeak": -5.0,
+  "completeDecode": true,
+  "subtitleCues": 20,
+  "footage": [
+    {
+      "scene": "hook",
+      "first": 181,
+      "frames": 112,
+      "meanError": 4.435353755950928,
+      "maxError": 11.435937881469727,
+      "url": "https://www.pexels.com/video/person-unboxing-a-red-iphone-2825517/",
+      "source": "pexels-2825517-hd_1920_1080_24fps.mp4",
+      "sourceAt": 0.68,
+      "sourceOut": 4.413333333333333
+    },
+    {
+      "scene": "retail",
+      "first": 1360,
+      "frames": 164,
+      "meanError": 1.6753817796707153,
+      "maxError": 1.7471354007720947,
+      "url": "https://www.pexels.com/video/video-of-iphone-853987/",
+      "source": "pexels-853987-hd_1920_1080_25fps.mp4",
+      "sourceAt": 1.4,
+      "sourceOut": 6.866666666666667
+    },
+    {
+      "scene": "cost",
+      "first": 1628,
+      "frames": 121,
+      "meanError": 2.7517011165618896,
+      "maxError": 15.455989837646484,
+      "url": "https://www.pexels.com/video/woman-using-and-iphone-16489012/",
+      "source": "pexels-16489012-uhd_3840_2160_24fps.mp4",
+      "sourceAt": 12.2,
+      "sourceOut": 16.233333333333334
+    },
+    {
+      "scene": "answer",
+      "first": 1986,
+      "frames": 97,
+      "meanError": 1.4720871448516846,
+      "maxError": 1.5958333015441895,
+      "url": "https://www.pexels.com/video/woman-using-and-iphone-16489012/",
+      "source": "pexels-16489012-uhd_3840_2160_24fps.mp4",
+      "sourceAt": 16.38,
+      "sourceOut": 19.613333333333333
+    }
+  ],
+  "sha256": "b3f552e0a2cc33d2e3ea665c0ea04fa6cb6ef3bde949684d80de55ecc73ca46b"
+}

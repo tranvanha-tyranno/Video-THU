@@ -1,0 +1,35 @@
+{
+  "finalSHA256": "4dd8a287ca3c51a8672274d91199db4b3a756d541646653ece181a6e3766630d",
+  "receiptsMatchCurrentMaster": true,
+  "pages": [
+    {
+      "key": "annual",
+      "sourceAndDisplayHashesVerified": true,
+      "unchangedOutsideDeclaredBrandAreas": true
+    },
+    {
+      "key": "quarter",
+      "sourceAndDisplayHashesVerified": true,
+      "unchangedOutsideDeclaredBrandAreas": true
+    },
+    {
+      "key": "ds",
+      "sourceAndDisplayHashesVerified": true,
+      "unchangedOutsideDeclaredBrandAreas": true
+    },
+    {
+      "key": "mx",
+      "sourceAndDisplayHashesVerified": true,
+      "unchangedOutsideDeclaredBrandAreas": true
+    },
+    {
+      "key": "latest",
+      "sourceAndDisplayHashesVerified": true,
+      "unchangedOutsideDeclaredBrandAreas": true
+    }
+  ],
+  "geometryFrames": 809,
+  "sourceCrop": false,
+  "originalFootageWindowsUnchanged": true,
+  "footageFrames": 1422
+}

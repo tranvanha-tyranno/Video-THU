@@ -1,0 +1,58 @@
+{
+  "id": "vingroup-times-city",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/VinGroup_Times_City.jpg/1920px-VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creator": "Nguyen QuocTrung",
+  "attribution": "Nguyen QuocTrung",
+  "title": "VinGroup Times City.jpg",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+    "derivative": "a5b3d8b63f004084d994a7c9caa421750bf059b981957ad133aa16e0ace75b1b"
+  },
+  "rawPath": "raw/vingroup-times-city.jpg",
+  "derivativePath": "derivatives/vingroup-times-city-fit.jpg",
+  "actualSubject": "Times City apartment towers, pedestrian courtyard, statues and fountains.",
+  "period": {
+    "value": "2018-04-26 12:52:54",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": null,
+    "basis": "Commons geolocation where supplied; otherwise description only",
+    "description": "Times City, Hanoi — file identification; independent capture location not verified.",
+    "independentlyVerified": false
+  },
+  "metadataPath": "raw/vingroup-times-city.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+  ],
+  "derivative": {
+    "width": 1440,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+    "observations": "Times City apartment towers, pedestrian courtyard, statues and fountains."
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+  "attributionText": "VinGroup Times City.jpg — Nguyen QuocTrung; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg; official Commons thumbnail resized/converted to JPEG.",
+  "selectionStatus": "selected",
+  "identityReview": {
+    "status": "source-identification-consistent-with-pixels",
+    "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+    "selectedFileConfirmed": true,
+    "licenseMetadataConfirmed": true,
+    "rawAndDerivativeHashesConfirmed": true
+  }
+}

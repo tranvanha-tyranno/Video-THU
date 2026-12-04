@@ -1,0 +1,13 @@
+{
+  "id": "08",
+  "text": "Bây giờ đổi trang. Ở báo cáo lưu chuyển tiền tệ, dòng tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ đồng. Nó nhỏ hơn tổng chi phí lãi vay và phát hành. Một dòng ghi nhận chi phí, một dòng theo tiền đã ra.",
+  "requestSHA256": "cf5d5b7abe1a895e05c6e30c090f2198d714c362db5c44b8e9b6764826f9eba5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 11.79,
+  "sha256": "977cab677c51f2ebd8c5faed956547ecc5cc762b9146f04682952b1f49367430",
+  "wallSeconds": 13.788860499975272,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

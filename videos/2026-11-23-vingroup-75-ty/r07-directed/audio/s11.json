@@ -1,0 +1,15 @@
+{
+  "id": "s11",
+  "captionText": "Khoản tài trợ giúp mình hiểu vì sao có lợi nhuận được ghi nhận. Nhưng chỉ dòng ấy chưa cho biết tiền đã nhận lúc nào, còn lại bao nhiêu, hay đã dùng vào việc gì. Đó là lý do phải đọc thêm trang dòng tiền. Lợi nhuận và tiền sẵn có không phải cùng một câu hỏi.",
+  "text": "Khoản tài trợ giúp mình hiểu vì sao có lợi nhuận được ghi nhận. Nhưng chỉ dòng ấy chưa cho biết tiền đã nhận lúc nào, còn lại bao nhiêu, hay đã dùng vào việc gì. Đó là lý do phải đọc thêm trang dòng tiền. Lợi nhuận và tiền sẵn có không phải cùng một câu hỏi.",
+  "requestSHA256": "d6e2a5b1f7d81aecbd2801f0f2dfcd352d392cc98f915fae1e0bf0bd6498a6c9",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.79,
+  "sha256": "86d4bc20ca13277f89506b19909eb418cb8120f1443c25c706c741ed524ada62",
+  "wallSeconds": 11.416065400000662,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

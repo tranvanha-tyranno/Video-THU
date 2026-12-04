@@ -1,0 +1,28 @@
+[
+  {
+    "scene": "s12",
+    "shot": "s12-01",
+    "file": "handover.mp4",
+    "sourceStartSeconds": 2.5,
+    "sourceEndSeconds": 4.3,
+    "timelineStart": 151.83333333333334,
+    "visibleDuration": 1.8,
+    "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1",
+    "role": "Actual handover/construction action; illustrative, not a Vingroup transaction",
+    "looped": false,
+    "timeStretched": false
+  },
+  {
+    "scene": "s15",
+    "shot": "s15-01",
+    "file": "build-c.mp4",
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1.7,
+    "timelineStart": 193.9,
+    "visibleDuration": 1.7,
+    "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1",
+    "role": "Actual handover/construction action; illustrative, not a Vingroup transaction",
+    "looped": false,
+    "timeStretched": false
+  }
+]

@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,500
+Giả sử xưởng bán một cuộn thép được mười đồng.
+
+2
+00:00:02,633 --> 00:00:04,167
+Làm ra nó hết tám đồng.
+
+3
+00:00:04,267 --> 00:00:06,533
+Khách nhận hàng, xưởng còn hai đồng lãi gộp.
+
+4
+00:00:06,667 --> 00:00:10,133
+Hãy xếp đúng mười thẻ trên bàn, lấy tám thẻ bù phần làm hàng.
+
+5
+00:00:10,233 --> 00:00:12,400
+Hai thẻ còn lại nằm ở chỗ người bán.
+
+6
+00:00:12,500 --> 00:00:17,800
+Mình gọi chúng là lãi gộp vì chưa trừ hết những khoản khác như chi phí quản lý hay tiền lãi vay.
+
+7
+00:00:17,900 --> 00:00:21,667
+Đây cũng không phải con số lợi nhuận sau thuế mình vừa đọc trên báo cáo.

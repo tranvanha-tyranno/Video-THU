@@ -1,0 +1,90 @@
+[
+  {
+    "frame": 77,
+    "kind": "metal",
+    "duration": 0.37,
+    "gain": 0.062,
+    "trigger": "Giả sử xưởng bán một cuộn thép được mười đồng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 80,
+    "kind": "hoist",
+    "duration": 2.55,
+    "gain": 0.038,
+    "trigger": "Làm ra nó hết tám đồng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 158,
+    "kind": "wood",
+    "duration": 0.34,
+    "gain": 0.085,
+    "trigger": "Khách nhận hàng, xưởng còn hai đồng lãi gộp.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 211,
+    "kind": "wood",
+    "duration": 0.25,
+    "gain": 0.042,
+    "trigger": "Hãy xếp đúng mười thẻ trên bàn, lấy tám thẻ bù phần làm hàng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 247,
+    "kind": "wood",
+    "duration": 0.2,
+    "gain": 0.045,
+    "trigger": "Hãy xếp đúng mười thẻ trên bàn, lấy tám thẻ bù phần làm hàng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 272,
+    "kind": "wood",
+    "duration": 0.21,
+    "gain": 0.047,
+    "trigger": "Hãy xếp đúng mười thẻ trên bàn, lấy tám thẻ bù phần làm hàng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 293,
+    "kind": "wood",
+    "duration": 0.29,
+    "gain": 0.05,
+    "trigger": "Hãy xếp đúng mười thẻ trên bàn, lấy tám thẻ bù phần làm hàng.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 311,
+    "kind": "wood",
+    "duration": 0.24,
+    "gain": 0.05,
+    "trigger": "Hai thẻ còn lại nằm ở chỗ người bán.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 375,
+    "kind": "paper",
+    "duration": 0.52,
+    "gain": 0.08,
+    "trigger": "Mình gọi chúng là lãi gộp vì chưa trừ hết những khoản khác như chi phí quản lý hay tiền lãi vay.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 426,
+    "kind": "paper",
+    "duration": 0.5,
+    "gain": 0.074,
+    "trigger": "Mình gọi chúng là lãi gộp vì chưa trừ hết những khoản khác như chi phí quản lý hay tiền lãi vay.",
+    "source": "original synthesized local"
+  },
+  {
+    "frame": 537,
+    "kind": "paper",
+    "duration": 0.61,
+    "gain": 0.071,
+    "trigger": "Đây cũng không phải con số lợi nhuận sau thuế mình vừa đọc trên báo cáo.",
+    "source": "original synthesized local"
+  }
+]

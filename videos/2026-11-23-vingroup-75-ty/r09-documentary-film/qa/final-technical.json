@@ -1,0 +1,28 @@
+{
+  "path": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r09-documentary-film\\exports\\Vingroup-r09-16x9.mp4",
+  "sha256": "c0dbcd8213491868f6e3e39029266100ba1ec07685cf7684d142052d7defcfa0",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "decodedFrames": 10126,
+  "duration": 337.53333333333336,
+  "decodeWallSeconds": 66.77413310005795,
+  "audio": [
+    {
+      "mono": false,
+      "integratedLUFS": -16.1,
+      "truePeakDBFS": -5.6
+    },
+    {
+      "mono": true,
+      "integratedLUFS": -16.1,
+      "truePeakDBFS": -5.6
+    }
+  ],
+  "sceneCount": 19,
+  "poseCount": 11,
+  "voice": "ova6-reference-local",
+  "fullContinuousAVReview": false,
+  "userApproval": "pending",
+  "note": "Decode, loudness, ASR and sampled-image checks do not establish aesthetic approval or continuous listening."
+}

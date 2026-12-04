@@ -1,0 +1,15 @@
+{
+  "id": "s05",
+  "text": "Anh Lương hỏi: vậy cứ bán thêm điện thoại là lãi sẽ tăng thật mạnh à? Mình đáp: cần xem cả chi phí và thứ được bán nữa bạn nhé. Một chiếc máy cao cấp có thể mang lại kết quả khác chiếc máy giá thấp. Và phía sau quầy điện thoại còn có một cửa hàng lớn khác, nơi khách mua những linh kiện mà chúng ta ít khi nhìn thấy.",
+  "captionText": "Anh Lương hỏi: vậy cứ bán thêm điện thoại là lãi sẽ tăng thật mạnh à? Mình đáp: cần xem cả chi phí và thứ được bán nữa bạn nhé. Một chiếc máy cao cấp có thể mang lại kết quả khác chiếc máy giá thấp. Và phía sau quầy điện thoại còn có một cửa hàng lớn khác, nơi khách mua những linh kiện mà chúng ta ít khi nhìn thấy.",
+  "requestSHA256": "408e4d45b55e80c271c3f19be5b6571f9f87c8b5a104c54c7810e3a1c1589a49",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.49,
+  "sha256": "3f4d1e612c216424a102b1f72c3f720893c959014f1ec81e6d336c63995a50db",
+  "wallSeconds": 9.694749499903992,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

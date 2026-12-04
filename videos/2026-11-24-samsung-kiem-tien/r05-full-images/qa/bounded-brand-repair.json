@@ -1,0 +1,47 @@
+{
+  "originalMaster": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\renders\\pre-brand-repair\\Samsung-r05-16x9.mp4",
+  "sourcePictureSHA256": "81d8ab01ba16e054c3d7d0a708c6430f1be99d0d941f022c74307ccedcfe5428",
+  "finalPictureSHA256": "19dd5fd1d4fd70ba2bec8cea0a8d517a64a581ae6cfc59f17bec9b5ed6fea88a",
+  "parts": [
+    {
+      "file": "part-0.mp4",
+      "fromFrame": 0,
+      "toFrame": 1633,
+      "frames": 1633,
+      "packetCopied": true,
+      "sha256": "7901b9135e61f4c15408967e410b0077b25a6d614c99dcb118fbce024b607dad",
+      "metadata": {
+        "time_base": "1/90000",
+        "duration": "54.433333",
+        "nb_frames": "1633"
+      }
+    },
+    {
+      "file": "part-1.mp4",
+      "fromFrame": 1633,
+      "toFrame": 1883,
+      "frames": 250,
+      "packetCopied": false,
+      "sha256": "f43fa494ebccc81ee97437ebd2031da763d8690030b15d4f9dd60eb50ca5eb99",
+      "metadata": {
+        "time_base": "1/90000",
+        "duration": "8.333333",
+        "nb_frames": "250"
+      }
+    },
+    {
+      "file": "part-2.mp4",
+      "fromFrame": 1883,
+      "toFrame": 7103,
+      "frames": 5220,
+      "packetCopied": true,
+      "sha256": "54acbc286302c77a9410dbceeb5c8747923445c1c5c2e5ef02f19a1cacab6fe9",
+      "metadata": {
+        "time_base": "1/90000",
+        "duration": "174.000000",
+        "nb_frames": "5220"
+      }
+    }
+  ],
+  "pageDataOutsideBrandMasksUnchanged": true
+}

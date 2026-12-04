@@ -1,0 +1,59 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\exports\Vingroup-75-ty-moi-ngay-1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : Vingroup: 75 tỷ tiền lãi mỗi ngày — mở báo cáo ra kiểm tra
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:08:31.60, start: 0.000000, bitrate: 468 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 255 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        ICC Profile
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 204 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : Vingroup: 75 tỷ tiền lãi mỗi ngày — mở báo cáo ra kiểm tra
+    comment         : Made with Remotion 4.0.542
+    encoder         : Lavf61.7.100
+  Stream #0:0(und): Video: wrapped_avframe, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 wrapped_avframe
+      Side data:
+        ICC Profile
+  Stream #0:1(und): Audio: pcm_s16le, 192000 Hz, mono, s16, 3072 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 pcm_s16le
+[Parsed_loudnorm_1 @ 000001ec04ab52c0] 
+{
+	"input_i" : "-19.05",
+	"input_tp" : "-5.34",
+	"input_lra" : "1.50",
+	"input_thresh" : "-29.32",
+	"output_i" : "-16.94",
+	"output_tp" : "-4.50",
+	"output_lra" : "1.50",
+	"output_thresh" : "-27.16",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.94"
+}
+[out#0/null @ 000001ec7f2408c0] video:6595KiB audio:191856KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=15348 fps=679 q=-0.0 Lsize=N/A time=00:08:31.60 bitrate=N/A speed=22.6x    

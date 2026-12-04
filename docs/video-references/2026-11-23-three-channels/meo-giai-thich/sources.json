@@ -1,0 +1,1290 @@
+{
+  "schema_version": 1,
+  "research_scope": "Mèo Giải Thích channel only; research/local derivatives; no production reuse or workflow/film edits",
+  "recorded_at_utc": "2026-11-23T15:00:46.536321+00:00",
+  "tools": {
+    "python": "C:\\Users\\tyranno\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "yt_dlp_version": "2026.10.26",
+    "opencv_version": "5.0.0",
+    "video_format": "396, video-only, <=360p",
+    "globalpython_command_available": false,
+    "ffmpeg_on_PATH": false
+  },
+  "channel": {
+    "name": "Mèo Giải Thích",
+    "playlist_title": "Mèo Giải Thích - Videos",
+    "id": "UCyIhe2wP5vbbFj6DFqdCbtg",
+    "canonical_url": "https://www.youtube.com/channel/UCyIhe2wP5vbbFj6DFqdCbtg",
+    "requested_url": "https://www.youtube.com/@meogiaithich/videos",
+    "uploader_handle_returned": "@MèoGiảiThích",
+    "description": "Một con mèo giải thích mọi thứ.\n\nLiên hệ tuyển dụng 98s Media tại: https://www.facebook.com/profile.php?id=61583771617738&sk=directory_links\n\n",
+    "flat_playlist_entries_received": 120,
+    "verification": "Same stable channel_id in channel response and all three directly extracted video responses. Not a verification-badge or legal-ownership check.",
+    "evidence": "evidence/channel.info.json"
+  },
+  "coverage": {
+    "full_Vietnamese_ASR_transcripts_read": 3,
+    "source_frame_samples_inspected": 60,
+    "thumbnails_inspected": 3,
+    "sheets_inspected": 6,
+    "continuous_video_watchthrough": false,
+    "audio_listening": false,
+    "view_counts_claimed": false,
+    "financial_claims_independently_verified_in_this_subtask": false
+  },
+  "access_failures": [
+    {
+      "tool": "web.run.open",
+      "urls": [
+        "https://www.youtube.com/@meogiaithich/about",
+        "https://www.youtube.com/watch?v=ufOUOsshn1M",
+        "https://www.youtube.com/watch?v=ajSgPQMVSiw"
+      ],
+      "error": "Online fetch throttled",
+      "fallback": "Direct yt-dlp channel and video extraction succeeded"
+    },
+    {
+      "tool": "yt-dlp first subtitle pass",
+      "error": "HTTP 429 on English subtitles after Vietnamese downloads succeeded; exit 1 before info/thumbnail",
+      "affected_ids": [
+        "ufOUOsshn1M",
+        "C88INzmoxik",
+        "ajSgPQMVSiw"
+      ],
+      "effect": "No loss of downloaded full Vietnamese captions; English incomplete/not used",
+      "logs": "evidence/<id>/metadata-download.log"
+    },
+    {
+      "tool": "yt-dlp video pass",
+      "error": "n challenge solving failed / challenge solver unavailable despite Node runtime",
+      "effect": "Selected format 396 successfully downloaded; do not claim all formats available",
+      "logs": "evidence/<id>/video-download.log"
+    },
+    {
+      "tool": "initial console metadata print",
+      "error": "cp1252 UnicodeEncodeError",
+      "effect": "Retried with python -X utf8; no source data lost"
+    }
+  ],
+  "online_discovery": [
+    {
+      "url": "https://www.youtube.com/watch?v=ufOUOsshn1M",
+      "indexed_title": "Tôi phân tích báo cáo tài chính của Vingroup để bạn không phải làm",
+      "indexed_publish_date": "2025-11-30",
+      "kind": "web search YouTube result; stale/indexed fields disagree with direct extraction"
+    },
+    {
+      "url": "https://lexirise.app/series/2455-meo-giai-thich",
+      "kind": "secondary discovery index also supplied by user; not authority for dates or full content"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ajSgPQMVSiw",
+      "indexed_title": "Giải thích về kinh tế cho người chưa biết gì trong 18 phút",
+      "indexed_publish_date": "2026-01-21",
+      "kind": "YouTube search description with chapters; full downloaded captions used beyond metadata"
+    }
+  ],
+  "videos": [
+    {
+      "id": "ufOUOsshn1M",
+      "url": "https://www.youtube.com/watch?v=ufOUOsshn1M",
+      "title_direct_youtube_current": "Tôi tìm hiểu công ty Vingroup để bạn không phải làm",
+      "channel_id": "UCyIhe2wP5vbbFj6DFqdCbtg",
+      "channel_url": "https://www.youtube.com/channel/UCyIhe2wP5vbbFj6DFqdCbtg",
+      "uploader_id": "@MèoGiảiThích",
+      "upload_date_utc": "2025-12-01",
+      "upload_timestamp_utc": "2025-12-01T04:00:57+00:00",
+      "duration_seconds_metadata": 1523,
+      "duration_hms_metadata": "0:25:23",
+      "video_decoded_fps": 24.0,
+      "video_container_frame_count": 36549.0,
+      "video_frames_over_fps_seconds": 1522.875,
+      "chapters_direct_metadata": [
+        {
+          "start_time": 0,
+          "title": "Mở đầu: VinGroup và những con số \"kỷ lục\"",
+          "end_time": 26
+        },
+        {
+          "start_time": 26,
+          "title": "Cấu trúc cơ bản của BCTC (Cân đối kế toán, P&L, Lưu chuyển tiền tệ)",
+          "end_time": 120
+        },
+        {
+          "start_time": 120,
+          "title": "Mô hình kinh doanh: Sống nhờ Bất động sản (Vinhomes) nuôi Sản xuất (VinFast)",
+          "end_time": 157
+        },
+        {
+          "start_time": 157,
+          "title": "Soi Báo cáo Kết quả kinh doanh: Doanh thu tăng 104% đến từ đâu?",
+          "end_time": 267
+        },
+        {
+          "start_time": 267,
+          "title": "Lợi nhuận gộp & Sự cải thiện biên lợi nhuận của VinFast",
+          "end_time": 327
+        },
+        {
+          "start_time": 327,
+          "title": "Doanh thu tài chính & Chiến lược bán vốn công ty con (Vincom Retail)",
+          "end_time": 441
+        },
+        {
+          "start_time": 441,
+          "title": "Chi phí bán hàng & Chi phí quản lý (R&D)",
+          "end_time": 488
+        },
+        {
+          "start_time": 488,
+          "title": "Biên lợi nhuận hoạt động kinh doanh cốt lõi",
+          "end_time": 557
+        },
+        {
+          "start_time": 557,
+          "title": "Thu nhập khác: Khoản tài trợ tỷ đô từ chủ tịch Phạm Nhật Vượng",
+          "end_time": 670
+        },
+        {
+          "start_time": 670,
+          "title": "Bảng Cân đối kế toán: Tiền mặt & Đầu tư ngắn hạn",
+          "end_time": 774
+        },
+        {
+          "start_time": 774,
+          "title": "Khoản phải thu khách hàng & Dấu hiệu cần lưu ý",
+          "end_time": 874
+        },
+        {
+          "start_time": 874,
+          "title": "\"Phải thu khác\": Tiền giải phóng mặt bằng các dự án",
+          "end_time": 903
+        },
+        {
+          "start_time": 903,
+          "title": "Hàng tồn kho: Bất động sản dở dang & Nguyên vật liệu",
+          "end_time": 981
+        },
+        {
+          "start_time": 981,
+          "title": "Tài sản dài hạn: Nhà máy & Mở rộng quy mô sản xuất",
+          "end_time": 1092
+        },
+        {
+          "start_time": 1092,
+          "title": "Nợ phải trả: Ý nghĩa của \"Người mua trả tiền trước\" (BĐS)",
+          "end_time": 1182
+        },
+        {
+          "start_time": 1182,
+          "title": "Phân tích Nợ vay & Đòn bẩy tài chính đặc thù ngành Bất động sản",
+          "end_time": 1261
+        },
+        {
+          "start_time": 1261,
+          "title": "Lý thuyết: Tại sao Dòng tiền (Cash Flow) quan trọng hơn Lợi nhuận?",
+          "end_time": 1343
+        },
+        {
+          "start_time": 1343,
+          "title": "Thực tế dòng tiền VinGroup: CFO dương, CFI âm nặng & CFF tăng",
+          "end_time": 1452
+        },
+        {
+          "start_time": 1452,
+          "title": "Câu hỏi sống còn: VinFast bao giờ có lãi & Giới hạn của đòn bẩy",
+          "end_time": 1480
+        },
+        {
+          "start_time": 1480,
+          "title": "Kết luận & Lưu ý khi đọc BCTC",
+          "end_time": 1523
+        }
+      ],
+      "transcript": {
+        "kind": "YouTube automatic captions, Vietnamese vi-orig",
+        "full_download": true,
+        "audited_against_audio": false,
+        "nonblank_segments": 867,
+        "first_start_seconds": 0.16,
+        "last_start_seconds": 1522.279,
+        "last_duration_seconds": 2.441,
+        "whitespace_tokens": 7788,
+        "whitespace_tokens_per_minute": 306.82,
+        "rate_caveat": "Vietnamese whitespace tokens are not lexical words or measured auditory delivery rate",
+        "raw": "evidence/ufOUOsshn1M/ufOUOsshn1M.vi-orig.json3",
+        "parsed": "evidence/ufOUOsshn1M/transcript.segments.json",
+        "read_in_full_blocks": "evidence/ufOUOsshn1M/transcript-30s.txt"
+      },
+      "frame_sampling": {
+        "method": "OpenCV seeks by CAP_PROP_POS_MSEC, isolated frames; timestamps are requested sample positions, not exact cuts",
+        "count": 20,
+        "requested_seconds": [
+          0,
+          5,
+          15,
+          25,
+          45,
+          90,
+          150,
+          381,
+          609,
+          762,
+          914,
+          1066,
+          1218,
+          1371,
+          1463,
+          1511,
+          345,
+          535,
+          825,
+          1350
+        ],
+        "manifest": "evidence/ufOUOsshn1M/frames.json",
+        "reviewed_sheets": [
+          "evidence/ufOUOsshn1M/sample-sheet.jpg",
+          "evidence/ufOUOsshn1M/detail-sheet.jpg"
+        ],
+        "all_frames_reviewed_via_view_image_sheets": true
+      },
+      "thumbnail": {
+        "file": "evidence/ufOUOsshn1M/ufOUOsshn1M.webp",
+        "url": "https://i.ytimg.com/vi_webp/ufOUOsshn1M/maxresdefault.webp",
+        "inspected": true
+      },
+      "observations": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 26,
+          "evidence_type": "transcript+frames",
+          "observation": "Positive headline juxtaposed with debt question; promises theory applied to actual statements."
+        },
+        {
+          "start_seconds": 60,
+          "end_seconds": 85,
+          "evidence_type": "transcript",
+          "observation": "Snapshot versus recording metaphor differentiates point-in-time and period reports."
+        },
+        {
+          "start_seconds": 157,
+          "end_seconds": 327,
+          "evidence_type": "transcript",
+          "observation": "Revenue comparison leads to segment notes, costs and margins; absolute loss versus margin improvement are distinguished."
+        },
+        {
+          "start_seconds": 345,
+          "end_seconds": 345,
+          "evidence_type": "source-frame",
+          "observation": "Financial-statement crop with marked finance/interest line. Does not itself validate narrator category labels."
+        },
+        {
+          "start_seconds": 381,
+          "end_seconds": 381,
+          "evidence_type": "source-frame",
+          "observation": "Several documentary report excerpts arranged by year; evidence collage rather than generic decoration."
+        },
+        {
+          "start_seconds": 670,
+          "end_seconds": 1182,
+          "evidence_type": "transcript",
+          "observation": "Balance-sheet traversal defines, contextualizes and qualifies line items; can become long checklist."
+        },
+        {
+          "start_seconds": 762,
+          "end_seconds": 762,
+          "evidence_type": "source-frame",
+          "observation": "Balance-sheet page with marked area; no footage claim from still alone."
+        },
+        {
+          "start_seconds": 1261,
+          "end_seconds": 1343,
+          "evidence_type": "transcript",
+          "observation": "Cash-versus-profit explanation uses receivables and introduces CFO/CFI/CFF."
+        },
+        {
+          "start_seconds": 1350,
+          "end_seconds": 1350,
+          "evidence_type": "source-frame",
+          "observation": "Historical net-cash-flow bar chart; period-comparability not independently audited."
+        },
+        {
+          "start_seconds": 1440,
+          "end_seconds": 1480,
+          "evidence_type": "transcript",
+          "observation": "Returns to funding, sales and profitability conditions rather than one debt verdict."
+        },
+        {
+          "start_seconds": 1463,
+          "end_seconds": 1463,
+          "evidence_type": "source-frame",
+          "observation": "Photographic portrait beside corporation logo and illustrated money; illustrative association only."
+        },
+        {
+          "start_seconds": 1480,
+          "end_seconds": 1523,
+          "evidence_type": "transcript",
+          "observation": "Limits future conclusions from past statements; invites corrections."
+        }
+      ],
+      "metadata_discrepancy": {
+        "indexed_title": "Tôi phân tích báo cáo tài chính của Vingroup để bạn không phải làm",
+        "indexed_date": "2025-11-30",
+        "direct_date": "2025-12-01",
+        "explanation": "Unresolved; preserve both. Could be title/localization/cache/date handling; not verified."
+      }
+    },
+    {
+      "id": "C88INzmoxik",
+      "url": "https://www.youtube.com/watch?v=C88INzmoxik",
+      "title_direct_youtube_current": "Kinh tế học của một phòng gym",
+      "channel_id": "UCyIhe2wP5vbbFj6DFqdCbtg",
+      "channel_url": "https://www.youtube.com/channel/UCyIhe2wP5vbbFj6DFqdCbtg",
+      "uploader_id": "@MèoGiảiThích",
+      "upload_date_utc": "2026-11-04",
+      "upload_timestamp_utc": "2026-11-04T12:00:06+00:00",
+      "duration_seconds_metadata": 1200,
+      "duration_hms_metadata": "0:20:00",
+      "video_decoded_fps": 29.97002997002997,
+      "video_container_frame_count": 35972.0,
+      "video_frames_over_fps_seconds": 1200.2657333333334,
+      "chapters_direct_metadata": null,
+      "transcript": {
+        "kind": "YouTube automatic captions, Vietnamese vi-orig",
+        "full_download": true,
+        "audited_against_audio": false,
+        "nonblank_segments": 714,
+        "first_start_seconds": 0.0,
+        "last_start_seconds": 1198.663,
+        "last_duration_seconds": 2.96,
+        "whitespace_tokens": 6350,
+        "whitespace_tokens_per_minute": 317.5,
+        "rate_caveat": "Vietnamese whitespace tokens are not lexical words or measured auditory delivery rate",
+        "raw": "evidence/C88INzmoxik/C88INzmoxik.vi-orig.json3",
+        "parsed": "evidence/C88INzmoxik/transcript.segments.json",
+        "read_in_full_blocks": "evidence/C88INzmoxik/transcript-30s.txt"
+      },
+      "frame_sampling": {
+        "method": "OpenCV seeks by CAP_PROP_POS_MSEC, isolated frames; timestamps are requested sample positions, not exact cuts",
+        "count": 20,
+        "requested_seconds": [
+          0,
+          5,
+          15,
+          25,
+          45,
+          90,
+          150,
+          300,
+          480,
+          600,
+          720,
+          840,
+          960,
+          1080,
+          1140,
+          1188,
+          795,
+          825,
+          885,
+          1005
+        ],
+        "manifest": "evidence/C88INzmoxik/frames.json",
+        "reviewed_sheets": [
+          "evidence/C88INzmoxik/sample-sheet.jpg",
+          "evidence/C88INzmoxik/detail-sheet.jpg"
+        ],
+        "all_frames_reviewed_via_view_image_sheets": true
+      },
+      "thumbnail": {
+        "file": "evidence/C88INzmoxik/C88INzmoxik.webp",
+        "url": "https://i.ytimg.com/vi_webp/C88INzmoxik/maxresdefault.webp",
+        "inspected": true
+      },
+      "observations": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 77,
+          "evidence_type": "transcript+frames",
+          "observation": "Customer consequence of closures leads to questions about gym revenue, prepaid contracts and viability."
+        },
+        {
+          "start_seconds": 0,
+          "end_seconds": 5,
+          "evidence_type": "source-frames",
+          "observation": "Two frames from branded California statement footage with visible source credit; no continuous listening."
+        },
+        {
+          "start_seconds": 150,
+          "end_seconds": 185,
+          "evidence_type": "transcript",
+          "observation": "Role-play opening a gym develops fixed costs before naming the concept."
+        },
+        {
+          "start_seconds": 185,
+          "end_seconds": 255,
+          "evidence_type": "transcript",
+          "observation": "Approximate sponsorship interval: Odoo operational/cash-management promotion; not core explanatory chapter."
+        },
+        {
+          "start_seconds": 255,
+          "end_seconds": 445,
+          "evidence_type": "transcript",
+          "observation": "Existing equipment, marginal cost and attendance patterns explain capacity versus membership count."
+        },
+        {
+          "start_seconds": 445,
+          "end_seconds": 670,
+          "evidence_type": "transcript",
+          "observation": "Reversal from non-attendance advantage to cancellation risk and acquisition/retention costs."
+        },
+        {
+          "start_seconds": 670,
+          "end_seconds": 790,
+          "evidence_type": "transcript",
+          "observation": "Monthly advertised price contrasted with required upfront multi-year cash payment."
+        },
+        {
+          "start_seconds": 790,
+          "end_seconds": 910,
+          "evidence_type": "transcript+frames",
+          "observation": "Cash collected early creates continuing service obligations; expansion adds fixed costs and demand for fresh receipts."
+        },
+        {
+          "start_seconds": 910,
+          "end_seconds": 1050,
+          "evidence_type": "transcript+frames",
+          "observation": "Personal-training upsell raises spend per member; revenue explicitly distinguished from profit."
+        },
+        {
+          "start_seconds": 1050,
+          "end_seconds": 1200,
+          "evidence_type": "transcript+frames",
+          "observation": "Returns to affected customers, unknown internal financial position, options/questions and model recap."
+        }
+      ],
+      "flat_playlist_duration_seconds": 1201
+    },
+    {
+      "id": "ajSgPQMVSiw",
+      "url": "https://www.youtube.com/watch?v=ajSgPQMVSiw",
+      "title_direct_youtube_current": "Giải thích về kinh tế cho người chưa biết gì trong 18 phút",
+      "channel_id": "UCyIhe2wP5vbbFj6DFqdCbtg",
+      "channel_url": "https://www.youtube.com/channel/UCyIhe2wP5vbbFj6DFqdCbtg",
+      "uploader_id": "@MèoGiảiThích",
+      "upload_date_utc": "2026-01-21",
+      "upload_timestamp_utc": "2026-01-21T12:00:07+00:00",
+      "duration_seconds_metadata": 1138,
+      "duration_hms_metadata": "0:18:58",
+      "video_decoded_fps": 24.0,
+      "video_container_frame_count": 27321.0,
+      "video_frames_over_fps_seconds": 1138.375,
+      "chapters_direct_metadata": [
+        {
+          "start_time": 0,
+          "title": "Dẫn nhập: Kinh tế học là quản trị tài nguyên hữu hạn",
+          "end_time": 52
+        },
+        {
+          "start_time": 52,
+          "title": "Sự khan hiếm và trao đổi",
+          "end_time": 77
+        },
+        {
+          "start_time": 77,
+          "title": "Chi phí cơ hội và Lợi thế so sánh",
+          "end_time": 127
+        },
+        {
+          "start_time": 127,
+          "title": "Thị trường và quy luật Cung - Cầu",
+          "end_time": 176
+        },
+        {
+          "start_time": 176,
+          "title": "Bàn tay vô hình của Adam Smith",
+          "end_time": 196
+        },
+        {
+          "start_time": 196,
+          "title": "Chuỗi cung ứng và Các yếu tố sản xuất",
+          "end_time": 262
+        },
+        {
+          "start_time": 262,
+          "title": "Năng suất: Yếu tố quyết định sự giàu có",
+          "end_time": 290
+        },
+        {
+          "start_time": 290,
+          "title": "GDP là gì và cách tính GDP chi tiêu",
+          "end_time": 403
+        },
+        {
+          "start_time": 403,
+          "title": "GDP đầu người và vấn đề bất bình đẳng",
+          "end_time": 497
+        },
+        {
+          "start_time": 497,
+          "title": "Bản chất của Tiền và Lạm phát",
+          "end_time": 558
+        },
+        {
+          "start_time": 558,
+          "title": "Chỉ số CPI và Rổ hàng hóa",
+          "end_time": 626
+        },
+        {
+          "start_time": 626,
+          "title": "Ngân hàng Trung ương và Chính sách tiền tệ",
+          "end_time": 700
+        },
+        {
+          "start_time": 700,
+          "title": "Thuế và Ngân sách nhà nước",
+          "end_time": 760
+        },
+        {
+          "start_time": 760,
+          "title": "Trái phiếu Chính phủ và Nợ công",
+          "end_time": 817
+        },
+        {
+          "start_time": 817,
+          "title": "Thương mại quốc tế và Toàn cầu hóa",
+          "end_time": 874
+        },
+        {
+          "start_time": 874,
+          "title": "Thuế quan và rào cản thương mại",
+          "end_time": 912
+        },
+        {
+          "start_time": 912,
+          "title": "Tỷ giá hối đoái và Cán cân thương mại",
+          "end_time": 950
+        },
+        {
+          "start_time": 950,
+          "title": "Thị trường lao động và tiền lương",
+          "end_time": 1014
+        },
+        {
+          "start_time": 1014,
+          "title": "Đầu tư tài chính: Rủi ro vs Lợi nhuận",
+          "end_time": 1048
+        },
+        {
+          "start_time": 1048,
+          "title": "Tại sao có nước giàu và nước nghèo?",
+          "end_time": 1105
+        },
+        {
+          "start_time": 1105,
+          "title": "Kết luận",
+          "end_time": 1138
+        }
+      ],
+      "transcript": {
+        "kind": "YouTube automatic captions, Vietnamese vi-orig",
+        "full_download": true,
+        "audited_against_audio": false,
+        "nonblank_segments": 615,
+        "first_start_seconds": 0.04,
+        "last_start_seconds": 1136.2,
+        "last_duration_seconds": 2.839,
+        "whitespace_tokens": 5622,
+        "whitespace_tokens_per_minute": 296.41,
+        "rate_caveat": "Vietnamese whitespace tokens are not lexical words or measured auditory delivery rate",
+        "raw": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.vi-orig.json3",
+        "parsed": "evidence/ajSgPQMVSiw/transcript.segments.json",
+        "read_in_full_blocks": "evidence/ajSgPQMVSiw/transcript-30s.txt"
+      },
+      "frame_sampling": {
+        "method": "OpenCV seeks by CAP_PROP_POS_MSEC, isolated frames; timestamps are requested sample positions, not exact cuts",
+        "count": 20,
+        "requested_seconds": [
+          0,
+          5,
+          15,
+          25,
+          45,
+          90,
+          150,
+          284,
+          455,
+          569,
+          683,
+          797,
+          910,
+          1024,
+          1078,
+          1126,
+          320,
+          660,
+          690,
+          1110
+        ],
+        "manifest": "evidence/ajSgPQMVSiw/frames.json",
+        "reviewed_sheets": [
+          "evidence/ajSgPQMVSiw/sample-sheet.jpg",
+          "evidence/ajSgPQMVSiw/detail-sheet.jpg"
+        ],
+        "all_frames_reviewed_via_view_image_sheets": true
+      },
+      "thumbnail": {
+        "file": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.webp",
+        "url": "https://i.ytimg.com/vi_webp/ajSgPQMVSiw/maxresdefault.webp",
+        "inspected": true
+      },
+      "observations": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 52,
+          "evidence_type": "transcript+frames",
+          "observation": "Finite personal daily time scales into finite social resources; image collage near 5 seconds is a gag, not biography evidence."
+        },
+        {
+          "start_seconds": 52,
+          "end_seconds": 127,
+          "evidence_type": "transcript",
+          "observation": "Scarcity motivates exchange, opportunity cost and specialization."
+        },
+        {
+          "start_seconds": 127,
+          "end_seconds": 290,
+          "evidence_type": "transcript",
+          "observation": "Price and supply/demand link to meal supply chain, production factors and productivity."
+        },
+        {
+          "start_seconds": 290,
+          "end_seconds": 497,
+          "evidence_type": "transcript",
+          "observation": "Production raises measurement question: GDP, final goods and limits of averages; sustainability callback near 480 seconds."
+        },
+        {
+          "start_seconds": 497,
+          "end_seconds": 626,
+          "evidence_type": "transcript+frames",
+          "observation": "Money and price changes lead to CPI basket, opposing single-item price as aggregate inflation measure."
+        },
+        {
+          "start_seconds": 626,
+          "end_seconds": 700,
+          "evidence_type": "transcript+frames",
+          "observation": "Monetary-policy and deposit/lending explanation; terminological simplification around velocity needs independent verification."
+        },
+        {
+          "start_seconds": 700,
+          "end_seconds": 817,
+          "evidence_type": "transcript",
+          "observation": "Public spending motivates taxes, deficits and borrowing."
+        },
+        {
+          "start_seconds": 817,
+          "end_seconds": 950,
+          "evidence_type": "transcript",
+          "observation": "Trade motives introduce unequal effects, barriers, FX and supply-chain vulnerability."
+        },
+        {
+          "start_seconds": 950,
+          "end_seconds": 1138,
+          "evidence_type": "transcript",
+          "observation": "Labour, investment, development and recap; scope broadens rapidly and remains introductory."
+        }
+      ],
+      "flat_playlist_duration_seconds": 1139
+    }
+  ],
+  "evidence_files": [
+    {
+      "file": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.info.json",
+      "bytes": 614906,
+      "sha256": "84da7fe9dc80a20ee62750e120d23e5a24620a4becf024605de6387606c37770",
+      "modified_utc": "2026-11-23T14:53:33.151839+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.mp4",
+      "bytes": 4878201,
+      "sha256": "8fbae2027c7e0a56503817d87f480b7da170bd48fb10472c65c6a95741b6c562",
+      "modified_utc": "2026-11-23T14:53:35.043037+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.vi-orig.json3",
+      "bytes": 560786,
+      "sha256": "a8741e4c996b2d151d7921d73dd54d885f5b4789bae8a7eebbbe1513ed3b74f5",
+      "modified_utc": "2026-11-23T14:52:41.998844+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.vi.json3",
+      "bytes": 560786,
+      "sha256": "a8741e4c996b2d151d7921d73dd54d885f5b4789bae8a7eebbbe1513ed3b74f5",
+      "modified_utc": "2026-11-23T14:52:42.302530+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/ajSgPQMVSiw.webp",
+      "bytes": 79606,
+      "sha256": "4d4a2bdb905e868eb82fba1d889ab8076fca054b3ac336df9e0fcf67f234a207",
+      "modified_utc": "2026-11-23T14:53:33.059313+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/detail-sheet.jpg",
+      "bytes": 79852,
+      "sha256": "1a2ad2e4e6c066f7b82e6f237568240f2700aea42aed7de351d10a90a9e6be4f",
+      "modified_utc": "2026-11-23T14:56:40.571187+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0000s.png",
+      "bytes": 38315,
+      "sha256": "7f7c316755566df832db0fc5004707b0a2c17ec7b552698241ccee7354105b8a",
+      "modified_utc": "2026-11-23T14:54:34.984921+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0005s.png",
+      "bytes": 359647,
+      "sha256": "0ceb7c4868f69bdc52098f1e28dd187d1500f073c5d56a8968a4781ffbc161ea",
+      "modified_utc": "2026-11-23T14:54:35.088590+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0015s.png",
+      "bytes": 22966,
+      "sha256": "b2ac8778ca2c68781c92ab8c442aa3d16b9b40f01e7eadbb5762fd2acb55191e",
+      "modified_utc": "2026-11-23T14:54:35.256552+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0025s.png",
+      "bytes": 95564,
+      "sha256": "eb4ef94a71403c4573a3b91b41fd40ec643ad1eb1200a13c9cb18aefc984d458",
+      "modified_utc": "2026-11-23T14:54:35.510177+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0045s.png",
+      "bytes": 62179,
+      "sha256": "2f8c6870894dbc5f45b63255a0081dc3ad0cedde2678bce2ddf575b94c0ab3f2",
+      "modified_utc": "2026-11-23T14:54:35.811992+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0090s.png",
+      "bytes": 38202,
+      "sha256": "c0eca3622a4b2a2f68d74b5abfdfffb25582ea1eff8c518cf8824fd7ff57f286",
+      "modified_utc": "2026-11-23T14:54:35.869230+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0150s.png",
+      "bytes": 17789,
+      "sha256": "4305fec199693a45a77c85feff3d298919cdeef4fa73b3c908ef08483211748e",
+      "modified_utc": "2026-11-23T14:54:35.990238+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0284s.png",
+      "bytes": 56273,
+      "sha256": "ad1f679fb656479c712456a53a3513022e97aff9f5be22230fbeee4193d11052",
+      "modified_utc": "2026-11-23T14:54:36.215169+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0320s.png",
+      "bytes": 20975,
+      "sha256": "200499b1b0a688e4cc175dafef41041623a5039792b7fb22a17eadfa36e877b8",
+      "modified_utc": "2026-11-23T14:56:40.194773+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0455s.png",
+      "bytes": 1745,
+      "sha256": "0ff170bae19eb509a3d6a6dc2318e227d279b53f9ac9a6484d7039b0881f615f",
+      "modified_utc": "2026-11-23T14:54:36.303610+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0569s.png",
+      "bytes": 27329,
+      "sha256": "36347ed80c83dcda048be75276c826e3359ddcf470838bdb4f0ce64dab51f159",
+      "modified_utc": "2026-11-23T14:54:36.420016+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0660s.png",
+      "bytes": 36344,
+      "sha256": "4744100ec05112f31229adbdb94ff6ee015851e49dd1869206d318283f5c2d82",
+      "modified_utc": "2026-11-23T14:56:40.278796+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0683s.png",
+      "bytes": 76223,
+      "sha256": "aa6be64b9b9e11e5ca1eba74fc6d01fe90b5c9bb7728f34a34a487ef94b7b995",
+      "modified_utc": "2026-11-23T14:54:36.780807+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0690s.png",
+      "bytes": 69360,
+      "sha256": "4e32c05f092279b85edff1e4223637ef94889d259c865c376e66d8594c5a22d6",
+      "modified_utc": "2026-11-23T14:56:40.347615+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0797s.png",
+      "bytes": 42440,
+      "sha256": "a2746a55bd6575fda005312a49c773f97e34a3d60910ffd2d2b37b9f9c12422c",
+      "modified_utc": "2026-11-23T14:54:36.863558+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/0910s.png",
+      "bytes": 52349,
+      "sha256": "6802db77b8709df74cf7f8d56d508bcaa852c6d442c52b956970c243f657e0ef",
+      "modified_utc": "2026-11-23T14:54:37.066693+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/1024s.png",
+      "bytes": 32216,
+      "sha256": "cfbac4a40e2e93d69c32733394c18044c241310f168248e78612f716e2697c3f",
+      "modified_utc": "2026-11-23T14:54:37.415133+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/1078s.png",
+      "bytes": 1745,
+      "sha256": "0ff170bae19eb509a3d6a6dc2318e227d279b53f9ac9a6484d7039b0881f615f",
+      "modified_utc": "2026-11-23T14:54:37.505026+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/1110s.png",
+      "bytes": 23916,
+      "sha256": "206c7e6c9659a6b581f1b8f9c4737c72742a9c8d3613f9609bc66e18e69172b8",
+      "modified_utc": "2026-11-23T14:56:40.551653+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames/1126s.png",
+      "bytes": 37750,
+      "sha256": "59c1a72d792cf8aa960066c09e819698a1e4dd9518da5d75c6e732b527678087",
+      "modified_utc": "2026-11-23T14:54:37.650299+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/frames.json",
+      "bytes": 1959,
+      "sha256": "b43e2a577b08c8af6f71f5377d07e846ad29824d6dca1f604d38abd7f16889ec",
+      "modified_utc": "2026-11-23T14:56:40.575686+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/metadata-download.log",
+      "bytes": 3469,
+      "sha256": "ec3ecd57740de792bb5916bed0cac1fc7d0e7d6be9e04837493288a424f0a267",
+      "modified_utc": "2026-11-23T14:52:42.809445+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/sample-sheet.jpg",
+      "bytes": 273216,
+      "sha256": "51e8af78c76ada391388d24a13afeba010d65ce816ac240cb3cbde0b00af83e1",
+      "modified_utc": "2026-11-23T14:54:37.777716+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/transcript-30s.txt",
+      "bytes": 32606,
+      "sha256": "146568ba29b7e6015c8e062e73ae77c482a13565c217cde36dd5440e78a36436",
+      "modified_utc": "2026-11-23T14:54:34.876917+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/transcript.segments.json",
+      "bytes": 76235,
+      "sha256": "3dee01513dc6c49810ef4ae6f0cd4cdeaa24017a7ae961c555d72ea2c06c52da",
+      "modified_utc": "2026-11-23T14:54:34.873917+00:00"
+    },
+    {
+      "file": "evidence/ajSgPQMVSiw/video-download.log",
+      "bytes": 1670,
+      "sha256": "717dbe417398e2ff89c816586df5826139b3400ba09c349496b7fe312e8cf131",
+      "modified_utc": "2026-11-23T14:53:35.046039+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/C88INzmoxik.en-orig.json3",
+      "bytes": 450077,
+      "sha256": "2cd32691157034f4e5101883e66c219f7652f0c758d37cad1b201fbfeca08839",
+      "modified_utc": "2026-11-23T14:52:42.681053+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/C88INzmoxik.info.json",
+      "bytes": 1133692,
+      "sha256": "69c3022efd478e9aa989d80a2124860686bd6d264e9f31ade261322667a79e7f",
+      "modified_utc": "2026-11-23T14:53:34.667001+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/C88INzmoxik.mp4",
+      "bytes": 8833644,
+      "sha256": "8d531d39f0e96cb068ce150a04190e6ff0b784f0c241dcb46f9b7ee36967ee6d",
+      "modified_utc": "2026-11-23T14:53:36.375098+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/C88INzmoxik.vi-orig.json3",
+      "bytes": 497478,
+      "sha256": "5f63fc4c10b6fb4b4d130caf62f70b62da121eb4ba88df694efe65d156631ced",
+      "modified_utc": "2026-11-23T14:52:42.518383+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/C88INzmoxik.vi.json3",
+      "bytes": 497478,
+      "sha256": "5f63fc4c10b6fb4b4d130caf62f70b62da121eb4ba88df694efe65d156631ced",
+      "modified_utc": "2026-11-23T14:52:42.295911+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/C88INzmoxik.webp",
+      "bytes": 56244,
+      "sha256": "c93282a5bf679fca08dbe891a4c4a7ecb334c0fb509b7a77070aef6630e5edaa",
+      "modified_utc": "2026-11-23T14:53:34.527149+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/detail-sheet.jpg",
+      "bytes": 87520,
+      "sha256": "bf8d392e4386f1a039405fe3e126d04e66bc2fe916ed3ef435459da7440e58c1",
+      "modified_utc": "2026-11-23T14:56:39.944770+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0000s.png",
+      "bytes": 330603,
+      "sha256": "c5fd445c0ea008bfd8f3faeec7c98426d7852e42e0c57dce192638c7bc7a08bb",
+      "modified_utc": "2026-11-23T14:54:37.949781+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0005s.png",
+      "bytes": 352195,
+      "sha256": "6aa1c978cd765dbe0d4f437ce62c0bda4cbde08d4e819f1f4a69dd15186ab9f5",
+      "modified_utc": "2026-11-23T14:54:38.474751+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0015s.png",
+      "bytes": 181701,
+      "sha256": "254810aa288aa9fc710a1e785b1dba89adb0f200f194d0c25c508eada05f971f",
+      "modified_utc": "2026-11-23T14:54:38.640577+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0025s.png",
+      "bytes": 206850,
+      "sha256": "4ee4429a8158163b673dbd64034ba77dcdd37108d248fb2f3e69143563e72092",
+      "modified_utc": "2026-11-23T14:54:38.808235+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0045s.png",
+      "bytes": 134275,
+      "sha256": "d990fdc3d84e53fe294acec642ea0234c83ed27764415730a7e2b8d1884e4c81",
+      "modified_utc": "2026-11-23T14:54:39.044842+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0090s.png",
+      "bytes": 438026,
+      "sha256": "1077652e1113c50277552cfc817b5dc501e368e6a673103c15274796ccb783d2",
+      "modified_utc": "2026-11-23T14:54:39.299506+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0150s.png",
+      "bytes": 493530,
+      "sha256": "d5f317a8178127f943dd1e3b96368f5599eb09e5be2aaede08600c2cfc2bec9f",
+      "modified_utc": "2026-11-23T14:54:39.432528+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0300s.png",
+      "bytes": 39036,
+      "sha256": "0cfa549b0882970b90011167abc3fc9b8a6f9f7c97fedab8b36a58c9d0f9e8ce",
+      "modified_utc": "2026-11-23T14:54:39.507729+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0480s.png",
+      "bytes": 42353,
+      "sha256": "735ce495f8a58caea1f120e22a7992185502080e8a592c77a152471f1aff52ef",
+      "modified_utc": "2026-11-23T14:54:39.809251+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0600s.png",
+      "bytes": 225372,
+      "sha256": "fd083b3b6e4526f10bf45bd28333956b605b40ef4f14d5cbc9227b0ee729e38b",
+      "modified_utc": "2026-11-23T14:54:40.064857+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0720s.png",
+      "bytes": 208541,
+      "sha256": "cb1bb6ec3168e6a90cae60d315eda7913bb31e26cdd8ffed82bf21f6010f5001",
+      "modified_utc": "2026-11-23T14:54:40.189786+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0795s.png",
+      "bytes": 49176,
+      "sha256": "4678ec0b66cdc3d93ae7e80e100678edf206e3cc469e85426eca0070bb30acb5",
+      "modified_utc": "2026-11-23T14:56:39.063171+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0825s.png",
+      "bytes": 12672,
+      "sha256": "4987bbf9458efc48781e0aa79a3d194cac59221856d68d9ae0b660889f470efc",
+      "modified_utc": "2026-11-23T14:56:39.209543+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0840s.png",
+      "bytes": 33595,
+      "sha256": "109c574475c8dd5c9f4c79d19595e5e20b2b804a4871a5db5856b961a7f955f8",
+      "modified_utc": "2026-11-23T14:54:40.235365+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0885s.png",
+      "bytes": 28719,
+      "sha256": "df33295a713955841a6b04f25b1c73a1a0add76610e79af9c435ffedb4963fe6",
+      "modified_utc": "2026-11-23T14:56:39.824691+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/0960s.png",
+      "bytes": 346564,
+      "sha256": "c62afea4bca967438248279d093902fad02b06f667cfd90598500da4eace6f13",
+      "modified_utc": "2026-11-23T14:54:40.383699+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/1005s.png",
+      "bytes": 46076,
+      "sha256": "413769093ea1e8b45bdc06c1440279dbd0f8bb57445eb27d7aee40c2e810731e",
+      "modified_utc": "2026-11-23T14:56:39.922321+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/1080s.png",
+      "bytes": 418078,
+      "sha256": "55b9de70da91fee59aa7e9558e2148bbd7f2a126475c0141e254b94774fdbfe1",
+      "modified_utc": "2026-11-23T14:54:40.632787+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/1140s.png",
+      "bytes": 69045,
+      "sha256": "84aa55f515d4b08c01e9dd11c4ca7c3ebe2235be96aa15813267aafe69fa60b5",
+      "modified_utc": "2026-11-23T14:54:40.799220+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames/1188s.png",
+      "bytes": 77036,
+      "sha256": "1fb702b743ff58a2984cf2b4bd174083a77fc453348094256da7243d9f9a827f",
+      "modified_utc": "2026-11-23T14:54:41.109386+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/frames.json",
+      "bytes": 1959,
+      "sha256": "5f2646a9ad1b3818beeacd0341947c4a79cb8e07c039a0eb26e2c2e6ec30f868",
+      "modified_utc": "2026-11-23T14:56:39.949673+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/metadata-download.log",
+      "bytes": 4422,
+      "sha256": "473ebe60208d9243da04612d24bb94327e5ac57c2a1c2bccfde084906517b726",
+      "modified_utc": "2026-11-23T14:52:43.093214+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/sample-sheet.jpg",
+      "bytes": 580971,
+      "sha256": "d314aa9d105b32107e15b885b8b4156180826891a3adebde7698e31e2a15cddb",
+      "modified_utc": "2026-11-23T14:54:41.141874+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/transcript-30s.txt",
+      "bytes": 37202,
+      "sha256": "24192ed26abdc633a3036c51f1a5dd4fcd1f35a548cbacf39e8ac99d86afcf62",
+      "modified_utc": "2026-11-23T14:54:37.842450+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/transcript.segments.json",
+      "bytes": 88107,
+      "sha256": "88b0cd816c1e65825de37a2cc4a7da35a8dc8af9d621d9171b3de964fe8f940b",
+      "modified_utc": "2026-11-23T14:54:37.835904+00:00"
+    },
+    {
+      "file": "evidence/C88INzmoxik/video-download.log",
+      "bytes": 1670,
+      "sha256": "57f8e0957d84de06de2a11b12ba1699b0c9e081f51765093b94bd72035c2f7bc",
+      "modified_utc": "2026-11-23T14:53:36.377723+00:00"
+    },
+    {
+      "file": "evidence/channel.info.json",
+      "bytes": 91680,
+      "sha256": "12c18dc206f6b46b8be2107f8e9a83f62bf899412f434a69f5ba222cf36e3ec0",
+      "modified_utc": "2026-11-23T14:51:38.522494+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/detail-sheet.jpg",
+      "bytes": 138978,
+      "sha256": "f7c04d88acf11fc05351edc6eef3a7f4c3898490e29727c5d4da6afdb55c2d09",
+      "modified_utc": "2026-11-23T14:56:38.695327+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0000s.png",
+      "bytes": 118248,
+      "sha256": "da59946292b73bd5c3880f156dfc7637e7957474eb2829a07282185f4749ed9d",
+      "modified_utc": "2026-11-23T14:54:41.319038+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0005s.png",
+      "bytes": 37972,
+      "sha256": "68b7c7d6cacf2f45b7136c5d0ed556f28a8bc96757bd86532f2cb6816a0d7188",
+      "modified_utc": "2026-11-23T14:54:41.388095+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0015s.png",
+      "bytes": 37219,
+      "sha256": "4c8a7c7d13192f1eb582669c6af825537b7a65335ccdf746ec3630cac0b182fa",
+      "modified_utc": "2026-11-23T14:54:41.437232+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0025s.png",
+      "bytes": 60526,
+      "sha256": "199190c7ab73b8c60f6a766c79e8d0c48a2c7909549c49460f84b8ad72451485",
+      "modified_utc": "2026-11-23T14:54:41.516845+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0045s.png",
+      "bytes": 66254,
+      "sha256": "513bc20d4d5d2d4dfb6d68ee938c13e6524d502f94cbf6c349628d7e095b26a0",
+      "modified_utc": "2026-11-23T14:54:41.633958+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0090s.png",
+      "bytes": 46596,
+      "sha256": "e3899f7087025701f46c3eb5c46afcdda9c1fee418c49f68712cf7bcb1ce46ef",
+      "modified_utc": "2026-11-23T14:54:41.677650+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0150s.png",
+      "bytes": 22105,
+      "sha256": "b1d7257aa2a4507cf9f960b691261fe9b63482f4621832cb7cf7df46a827c9f2",
+      "modified_utc": "2026-11-23T14:54:41.904451+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0345s.png",
+      "bytes": 138893,
+      "sha256": "3b324d51da65bb06a51bec90247a793d382aa9fcc75f991914e5e2b925d886b1",
+      "modified_utc": "2026-11-23T14:56:38.437305+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0381s.png",
+      "bytes": 162439,
+      "sha256": "0f3f22fde69478f63e4e252c21f6c69966857421f535c670ea5ea39546e7bc2d",
+      "modified_utc": "2026-11-23T14:54:42.183709+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0535s.png",
+      "bytes": 40251,
+      "sha256": "f8c1a8a38d30ae921f53f307f024984693779800c0d663787416418a424dd8c8",
+      "modified_utc": "2026-11-23T14:56:38.516548+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0609s.png",
+      "bytes": 37594,
+      "sha256": "1debfdeec7b02c8635a08ba46d91cc8800ff68f63d58e52d99e3d28dcbfd2714",
+      "modified_utc": "2026-11-23T14:54:42.297886+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0762s.png",
+      "bytes": 150600,
+      "sha256": "c65d268aa0f37547d275315c27f4ab4d2aa34a37672725304f8341395eb34210",
+      "modified_utc": "2026-11-23T14:54:42.528354+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0825s.png",
+      "bytes": 36569,
+      "sha256": "cc8341f716fca9baf70e6322b3aa54feaac3d52fcdf0dbecb2551fbaa72246ea",
+      "modified_utc": "2026-11-23T14:56:38.578147+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/0914s.png",
+      "bytes": 36169,
+      "sha256": "dded11641d65fd119cb6e43a12c84060cc036f0b3233bfda87ad3e4f2f4530e0",
+      "modified_utc": "2026-11-23T14:54:42.718106+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/1066s.png",
+      "bytes": 176784,
+      "sha256": "fa9fe215a36bda4659256ca1a792d1a5dba03a150081702c9661da6b1047dd23",
+      "modified_utc": "2026-11-23T14:54:42.911602+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/1218s.png",
+      "bytes": 36920,
+      "sha256": "f09e208c517efbb08319aeb6600c839d6e9a1a0d62b92d2a02a38f738698f37b",
+      "modified_utc": "2026-11-23T14:54:43.023673+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/1350s.png",
+      "bytes": 57132,
+      "sha256": "365027fba159261e7dc046ae8dacd7fa67bbd8be0e595e4d7cb6d485817f634d",
+      "modified_utc": "2026-11-23T14:56:38.625404+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/1371s.png",
+      "bytes": 38819,
+      "sha256": "28fedd54a6234e1e14f073f3e394814da47d00d066e51c0f8782df4bd3bef5d7",
+      "modified_utc": "2026-11-23T14:54:43.121610+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/1463s.png",
+      "bytes": 63650,
+      "sha256": "780bbe2c2bf24015d5834d01f108250c187a74d1f17d3f4989ff6251119d458e",
+      "modified_utc": "2026-11-23T14:54:43.242046+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames/1511s.png",
+      "bytes": 58571,
+      "sha256": "d2d7b49a6f7c0766a1c071e353c293636e7abb1db9636f4a58e1c592502f09df",
+      "modified_utc": "2026-11-23T14:54:43.420636+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/frames.json",
+      "bytes": 1961,
+      "sha256": "c755b498882b8d68f840c7719d6cb88e167252a114f846b4561de6712848b05d",
+      "modified_utc": "2026-11-23T14:56:38.696327+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/metadata-download.log",
+      "bytes": 3469,
+      "sha256": "eac0b32f1abc448c9b2457eddddb7cbde64613c13b45f2e7b3cfd56ca4c8fbe3",
+      "modified_utc": "2026-11-23T14:52:42.809445+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/sample-sheet.jpg",
+      "bytes": 326464,
+      "sha256": "f561321cd6db53c20175256a3c4e674284f9cc4ec3336f5f6c34192ae7bdc8ac",
+      "modified_utc": "2026-11-23T14:54:43.447893+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/transcript-30s.txt",
+      "bytes": 45147,
+      "sha256": "56453c755ce9890682a351fb16f865ec84b9ce3135d0186a78e6576e3892f641",
+      "modified_utc": "2026-11-23T14:54:41.202017+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/transcript.segments.json",
+      "bytes": 106859,
+      "sha256": "859dfb313247d1a6ab0c7736eae6dbe64b45e5ff47e51ec8a02433887ec0a400",
+      "modified_utc": "2026-11-23T14:54:41.194836+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/ufOUOsshn1M.info.json",
+      "bytes": 616204,
+      "sha256": "1f19f1a8d2ddabfcbc08a3bc3e6976cc6aad7859b219fc83977f2bdf5eb3a823",
+      "modified_utc": "2026-11-23T14:53:34.527149+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/ufOUOsshn1M.mp4",
+      "bytes": 7584893,
+      "sha256": "d040ef2a949885ab79854709602339097e08538ff3959f33722bce29f02f996d",
+      "modified_utc": "2026-11-23T14:53:35.803136+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/ufOUOsshn1M.vi-orig.json3",
+      "bytes": 779897,
+      "sha256": "3f4af63c399c9302037223674194495f60e05ed53c135f2aaf5f4c0a2454353d",
+      "modified_utc": "2026-11-23T14:52:42.103331+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/ufOUOsshn1M.vi.json3",
+      "bytes": 779897,
+      "sha256": "3f4af63c399c9302037223674194495f60e05ed53c135f2aaf5f4c0a2454353d",
+      "modified_utc": "2026-11-23T14:52:42.415604+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/ufOUOsshn1M.webp",
+      "bytes": 64136,
+      "sha256": "4fd579b9d27884a0149a1464c0ee71e5e25a0570276e9cc519005d139881811f",
+      "modified_utc": "2026-11-23T14:53:34.459689+00:00"
+    },
+    {
+      "file": "evidence/ufOUOsshn1M/video-download.log",
+      "bytes": 1670,
+      "sha256": "65d7d8c66de8c3ad565e08bd8fbc2f75531aa14ffe60e728a3301bec088d90f8",
+      "modified_utc": "2026-11-23T14:53:35.806959+00:00"
+    }
+  ]
+}

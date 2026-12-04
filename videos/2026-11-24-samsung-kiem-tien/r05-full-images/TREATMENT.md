@@ -1,0 +1,3 @@
+# r05 — ảnh đầy đủ thay crop hẹp
+
+User rejected the narrow annual chart and requests this full-image rule for all future videos. DECISION: show all5 original report pages, aspect-correct and entirely within the1920×1080 frame, with a smooth zoom-in then zoom-out on each same complete page. No source-region crop and no chopped axes/columns. The existing no-logo constraint is retained by a separately recorded brand-only display treatment outside all data; source PDF/page bytes remain intact. Keep exact r04AAC,7103frame clock,100Vietnamese captions, continuous owl and47.4s live footage. Scope809evidenceframes only; retain decoded r04 pixels elsewhere before encoding and hash the untouched span. Preserve all earlier versions.

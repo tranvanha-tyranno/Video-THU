@@ -1,0 +1,15 @@
+{
+  "id": "e02",
+  "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Mình bắt đầu nhé.",
+  "captionText": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Mình bắt đầu nhé.",
+  "requestSHA256": "7c913ab38dd23809f49c0b961a0d6fe3d3e0f180a17cc42cd098962bbc94c1ae",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 8.48,
+  "sha256": "ce26ae4cd88b2c4590f43f878cbd686cc3f51e2ed4bfd40f86edfa559451191d",
+  "wallSeconds": 28.70290589996148,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

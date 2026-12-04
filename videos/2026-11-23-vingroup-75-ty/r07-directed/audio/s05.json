@@ -1,0 +1,15 @@
+{
+  "id": "s05",
+  "captionText": "Còn một chi tiết dễ đọc lướt. Dòng vừa rồi gộp cả tiền lãi và phí phát hành. Ở thuyết minh ba mươi hai, trang tám mươi, riêng lãi vay là khoảng mười hai nghìn sáu trăm năm mươi tỷ. Vì vậy, gọi toàn bộ con số trên tiêu đề là tiền lãi thì chưa thật chính xác.",
+  "text": "Còn một chi tiết dễ đọc lướt. Dòng vừa rồi gộp cả tiền lãi và phí phát hành. Ở thuyết minh ba mươi hai, trang tám mươi, riêng lãi vay là khoảng mười hai nghìn sáu trăm năm mươi tỷ. Vì vậy, gọi toàn bộ con số trên tiêu đề là tiền lãi thì chưa thật chính xác.",
+  "requestSHA256": "6b571c38cb59e0072b1912e0540b65fe9a0e35f039815dd9376b3ca5d6f8454e",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.25,
+  "sha256": "5440c829e1e3d8376fce87f0db63242d25d288b85cfd6ae065dfe0a0be45ad88",
+  "wallSeconds": 14.341248800046742,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

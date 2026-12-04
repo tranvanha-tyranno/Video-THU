@@ -1,0 +1,290 @@
+{
+  "ident": [
+    {
+      "text": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+      "file": "1f832300a9fc8b41.wav",
+      "samples": 99840
+    },
+    {
+      "text": "Ở đây, một con số thường mới kể được nửa câu chuyện.",
+      "file": "86b7d711fd2ac454.wav",
+      "samples": 138240
+    }
+  ],
+  "hook": [
+    {
+      "text": "Anh Lương vừa đọc tin Hòa Phát lãi gấp đôi. Mở bảng giá, anh lại thấy cổ phiếu giảm.",
+      "file": "d6ab7c1dc96f251f.wav",
+      "samples": 215040
+    },
+    {
+      "text": "Khoan, hai con số này có nói về cùng một khoảng thời gian không?",
+      "file": "bb9636ea0d9d9af4.wav",
+      "samples": 168960
+    }
+  ],
+  "P01": [
+    {
+      "text": "Ở Dung Quất, thép rời dây chuyền cán rồi mới về kho.",
+      "file": "007d501d4269390a.wav",
+      "samples": 153600
+    },
+    {
+      "text": "Cuộn thép đã thành hình. Nhưng khách chưa nhận hàng thì chưa thể tính lãi từ việc bán cuộn đó.",
+      "file": "11cd419d5ec7d254.wav",
+      "samples": 211200
+    }
+  ],
+  "profit": [
+    {
+      "text": "Trang ba báo cáo tổng quan quý ba của Hòa Phát ghi một con số: hai mươi ba nghìn bảy trăm bốn mươi sáu tỷ đồng.",
+      "file": "5d0bd7767c5cefdd.wav",
+      "samples": 272640
+    },
+    {
+      "text": "Đó là lãi sau thuế của cả tập đoàn trong chín tháng đầu năm hai nghìn không trăm hai mươi sáu.",
+      "file": "ed51211fd2cf844a.wav",
+      "samples": 222720
+    }
+  ],
+  "base": [
+    {
+      "text": "Cùng chín tháng năm trước, Hòa Phát lãi mười một nghìn sáu trăm hai mươi bảy tỷ. Vậy nói gấp đôi thì đúng.",
+      "file": "37aa1a195acf4085.wav",
+      "samples": 261120
+    },
+    {
+      "text": "Còn gọi là kỷ lục? Hai cột số chỉ cho ta so hai năm, chứ đâu cho biết năm cao nhất là năm nào.",
+      "file": "c000f7b1721e4851.wav",
+      "samples": 272640
+    }
+  ],
+  "P02": [
+    {
+      "text": "Ở xưởng cán của Hòa Phát, phôi thép nóng đi qua từng cặp trục.",
+      "file": "5830a659e24966a3.wav",
+      "samples": 168960
+    },
+    {
+      "text": "Máy đã lắp thì dù chạy nhiều hay ít vẫn phải trích khấu hao. Chạy được nhiều tấn hơn, mỗi tấn gánh ít chi phí máy hơn.",
+      "file": "d1a2bf7b3a857fb8.wav",
+      "samples": 299520
+    }
+  ],
+  "scope": [
+    {
+      "text": "Nhưng một cuộn thép không đại diện cho cả tập đoàn.",
+      "file": "e38f0dc97238f09d.wav",
+      "samples": 122880
+    },
+    {
+      "text": "Cứ lấy tổng lợi nhuận Hòa Phát chia cho số cuộn trong kho, ta sẽ gán cả lãi từ hoạt động khác cho thép.",
+      "file": "a1005a9d933dc4da.wav",
+      "samples": 272640
+    }
+  ],
+  "P03": [
+    {
+      "text": "Theo Chứng khoán Á Châu, quý ba này Hòa Phát bán được nhiều thép cuộn cán nóng hơn.",
+      "file": "42242c92ee1ecb52.wav",
+      "samples": 199680
+    },
+    {
+      "text": "Sản lượng bán giúp giải thích một phần kết quả. Còn một nửa câu hỏi: bán xong, giữ được bao nhiêu?",
+      "file": "e72f9c6f13c2b68c.wav",
+      "samples": 234240
+    }
+  ],
+  "inventory": [
+    {
+      "text": "Thử thu nhỏ nhà máy thành một cuốn sổ. Bên trái ghi hàng trong kho, bên phải ghi hàng khách đã nhận.",
+      "file": "68517afe88a28330.wav",
+      "samples": 241920
+    },
+    {
+      "text": "Thợ vừa làm xong một cuộn, bên trái có thêm một vạch. Bên phải thì sao? Vẫn trắng.",
+      "file": "62862b396489dadf.wav",
+      "samples": 203520
+    }
+  ],
+  "sale": [
+    {
+      "text": "Giả sử khách nhận cuộn đó với giá mười đồng. Trên quầy lúc này có mười đồng thật.",
+      "file": "74a6341d5e36fefa.wav",
+      "samples": 199680
+    },
+    {
+      "text": "Tám đồng bù chi phí làm hàng. Đếm lại, xưởng còn hai đồng lãi gộp. Chưa trừ lương văn phòng, lãi vay hay thuế.",
+      "file": "910f23cf4e097da6.wav",
+      "samples": 284160
+    }
+  ],
+  "P06": [
+    {
+      "text": "Một phần chi phí đi từ lò luyện cốc vào giá thành thép.",
+      "file": "ed20920e3a07f506.wav",
+      "samples": 142080
+    },
+    {
+      "text": "Theo Chứng khoán Á Châu, nguyên liệu Hòa Phát mua trước ở giá thấp có thể giúp giá vốn chưa tăng ngay.",
+      "file": "5cfca4c5cc265511.wav",
+      "samples": 238080
+    }
+  ],
+  "cost": [
+    {
+      "text": "Nhưng kho nguyên liệu giá rẻ đâu dùng mãi được. Giả sử lô sau làm ra vẫn một cuộn, lần này hết chín đồng.",
+      "file": "9fd9ca8674b83e59.wav",
+      "samples": 264960
+    },
+    {
+      "text": "Khách vẫn trả mười. Cùng giá bán, chỉ cần vốn tăng một đồng là lãi gộp từ hai còn một.",
+      "file": "d84e6f125144bf5c.wav",
+      "samples": 211200
+    }
+  ],
+  "volume": [
+    {
+      "text": "Bây giờ giữ nguyên giá mười, vốn tám. Có hai khách tới lấy, xưởng lãi gộp bốn đồng.",
+      "file": "25a1c7ccf3a92cd9.wav",
+      "samples": 218880
+    },
+    {
+      "text": "Nếu một người dời lịch sang tháng sau thì kỳ này chỉ ghi hai. Cuộn thứ hai vẫn còn trên giá.",
+      "file": "c87bc437671038d7.wav",
+      "samples": 234240
+    }
+  ],
+  "P07": [
+    {
+      "text": "Ở lò luyện cốc, công nhân vẫn phải vận hành và theo dõi thiết bị.",
+      "file": "1dba05e09d9a5a25.wav",
+      "samples": 168960
+    },
+    {
+      "text": "Chi phí sản xuất không đợi đến ngày khách đặt bút nhận hàng mới bắt đầu phát sinh.",
+      "file": "3c8ac6b8a256e7c7.wav",
+      "samples": 211200
+    }
+  ],
+  "order": [
+    {
+      "text": "Một cuộc gọi hẹn mua nghe giống tin vui, nhưng nó chưa phải phiếu giao hàng.",
+      "file": "cef87b02e60dec16.wav",
+      "samples": 176640
+    },
+    {
+      "text": "Ghi cả đơn đang chờ vào tháng này, rồi tháng sau lại ghi khi giao, là một cuộn thép bỗng bị đếm hai lần.",
+      "file": "7c38ffa46cf49400.wav",
+      "samples": 245760
+    }
+  ],
+  "P09": [
+    {
+      "text": "Cuộn thép di chuyển qua xưởng là chuyện ta nhìn thấy được.",
+      "file": "8ce8de45109c47a8.wav",
+      "samples": 134400
+    },
+    {
+      "text": "Còn khách chốt giá nào ở lô kế tiếp? Điều đó chưa nằm trong khoản lãi vừa công bố.",
+      "file": "c9e8844bd690dd01.wav",
+      "samples": 211200
+    }
+  ],
+  "three": [
+    {
+      "text": "Giờ mở trang một báo cáo của Chứng khoán Á Châu, ngày mười tháng mười một năm hai nghìn không trăm hai mươi sáu.",
+      "file": "2389d1d9506aec5d.wav",
+      "samples": 241920
+    },
+    {
+      "text": "Trong ba tháng tính đến mốc báo cáo, giá cổ phiếu Hòa Phát giảm năm phẩy tám phần trăm.",
+      "file": "0e11ffe341885d0e.wav",
+      "samples": 211200
+    }
+  ],
+  "one": [
+    {
+      "text": "Cũng trang đó, cùng hàng đó, dịch sang cột một tháng: tăng sáu phần trăm.",
+      "file": "093f67923d84ad44.wav",
+      "samples": 188160
+    },
+    {
+      "text": "Chị Tằn chẳng cần đoán phiên nào ai bán. Chị chỉ đổi ngày bắt đầu. Cùng một điểm cuối mà dấu trừ thành dấu cộng.",
+      "file": "a5daca69398a1c72.wav",
+      "samples": 261120
+    }
+  ],
+  "path": [
+    {
+      "text": "Vậy người bảo giá giảm và người bảo giá hồi có thể đều nói đúng.",
+      "file": "a6f92ec355ef945a.wav",
+      "samples": 168960
+    },
+    {
+      "text": "Điều hai con số không kể là vì sao từng người đặt lệnh. Muốn kết luận chuyện đó phải có bằng chứng khác.",
+      "file": "e69c7e09e1b27a66.wav",
+      "samples": 253440
+    }
+  ],
+  "discount": [
+    {
+      "text": "Thử một bài mặc cả. Trong phong bì là một trăm mười đồng, nhưng phải đúng một năm nữa mới được mở.",
+      "file": "449d14f56f752d0e.wav",
+      "samples": 230400
+    },
+    {
+      "text": "Hôm nay bạn trả bao nhiêu? Nếu muốn lời mười phần trăm, giá vừa khít là một trăm đồng.",
+      "file": "55d5bcffbde6a5f5.wav",
+      "samples": 203520
+    }
+  ],
+  "rate": [
+    {
+      "text": "Ngồi phía đối diện, chị Tằn cũng thấy đúng từng ấy tiền. Nhưng chị đòi lời hai mươi phần trăm mới chịu chờ.",
+      "file": "1271c0e0fc5fbb84.wav",
+      "samples": 261120
+    },
+    {
+      "text": "Tính ngược lại, chị chỉ trả gần chín mươi hai đồng. Phong bì đâu có vơi đi.",
+      "file": "63164df2a1f30d26.wav",
+      "samples": 188160
+    }
+  ],
+  "analyst": [
+    {
+      "text": "Trang một báo cáo Á Châu cũng có một cặp thay đổi như vậy: họ nâng dự báo lãi và dùng lãi suất chiết khấu cao hơn.",
+      "file": "77ff7e0822e64887.wav",
+      "samples": 284160
+    },
+    {
+      "text": "Đó là giả định của nhóm phân tích, không phải lời hẹn của thị trường.",
+      "file": "a7352a9074bffd78.wav",
+      "samples": 168960
+    }
+  ],
+  "end": [
+    {
+      "text": "Trở lại màn hình của anh Lương. Chín tháng lãi tăng là chuyện đã xảy ra. Ba tháng giá giảm là chuyện của một khoảng khác.",
+      "file": "eef8e728981b76b3.wav",
+      "samples": 272640
+    },
+    {
+      "text": "Còn người sắp mua lại hỏi một câu ở thì tương lai: lô thép tiếp theo sẽ còn lời được bao nhiêu?",
+      "file": "61cca405b1d86f82.wav",
+      "samples": 241920
+    }
+  ],
+  "bye": [
+    {
+      "text": "Lần tới gặp tin doanh nghiệp lãi lớn, bạn thử nhìn kỳ báo cáo trước khi nhìn màu của bảng giá.",
+      "file": "6e10850eb62d5a78.wav",
+      "samples": 215040
+    },
+    {
+      "text": "Đây là góc nhìn phân tích, không phải khuyến nghị đầu tư. Hẹn gặp bạn ở Sự thật ẩn giấu.",
+      "file": "be4ce85b2c8c2c58.wav",
+      "samples": 207360
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "seconds": 82.33333333333333,
+  "frames": 2470,
+  "footage": [
+    {
+      "scene": "hook",
+      "start": 181,
+      "count": 112,
+      "maxRGBError": 1.38,
+      "source": "https://www.pexels.com/video/person-unboxing-a-red-iphone-2825517/"
+    },
+    {
+      "scene": "retail",
+      "start": 1360,
+      "count": 164,
+      "maxRGBError": 1.33,
+      "source": "https://www.pexels.com/video/video-of-iphone-853987/"
+    },
+    {
+      "scene": "cost",
+      "start": 1628,
+      "count": 121,
+      "maxRGBError": 1.46,
+      "source": "https://www.pexels.com/video/woman-using-and-iphone-16489012/"
+    },
+    {
+      "scene": "answer",
+      "start": 1986,
+      "count": 97,
+      "maxRGBError": 1.45,
+      "source": "https://www.pexels.com/video/woman-using-and-iphone-16489012/"
+    }
+  ],
+  "realFrames": 494,
+  "LUFS": -17.0,
+  "truePeak": -5.0,
+  "srtCues": 20,
+  "sha256": "e753174f30beefb07101e07282b4d63dbe0c2c8e2f3d7738040b060521f434b2",
+  "fullDecode": true,
+  "format": "1920x1080p30"
+}

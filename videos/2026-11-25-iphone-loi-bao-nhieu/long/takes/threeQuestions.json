@@ -1,0 +1,27 @@
+{
+  "id": "threeQuestions",
+  "kind": "transfer",
+  "label": "Ba dữ kiện cần kiểm",
+  "value": "",
+  "pose": "07-worried",
+  "beats": [
+    {
+      "caption": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ.",
+      "spoken": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ.",
+      "file": "214bf8ecb652d53c.wav",
+      "samples": 218880
+    },
+    {
+      "caption": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?",
+      "spoken": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?",
+      "file": "3fdd88e422ef69c5.wav",
+      "samples": 368640
+    },
+    {
+      "caption": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định.",
+      "spoken": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định.",
+      "file": "10e9d394b6d36f75.wav",
+      "samples": 253440
+    }
+  ]
+}

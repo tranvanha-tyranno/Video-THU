@@ -1,0 +1,242 @@
+{
+  "audioSHA256": "ce26ae4cd88b2c4590f43f878cbd686cc3f51e2ed4bfd40f86edfa559451191d",
+  "text": "Mình là cú đen của sự thật ẩn dấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhá. Mình bắt đầu nhá.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "text": " Mình",
+      "probability": 0.865182489156723
+    },
+    {
+      "start": 0.22,
+      "end": 0.36,
+      "text": " là",
+      "probability": 0.9985736608505249
+    },
+    {
+      "start": 0.36,
+      "end": 0.54,
+      "text": " cú",
+      "probability": 0.664126455783844
+    },
+    {
+      "start": 0.54,
+      "end": 0.78,
+      "text": " đen",
+      "probability": 0.9797703921794891
+    },
+    {
+      "start": 0.78,
+      "end": 0.9,
+      "text": " của",
+      "probability": 0.9927922487258911
+    },
+    {
+      "start": 0.9,
+      "end": 1.02,
+      "text": " sự",
+      "probability": 0.9985364675521851
+    },
+    {
+      "start": 1.02,
+      "end": 1.22,
+      "text": " thật",
+      "probability": 0.9949723482131958
+    },
+    {
+      "start": 1.22,
+      "end": 1.38,
+      "text": " ẩn",
+      "probability": 0.8749978542327881
+    },
+    {
+      "start": 1.38,
+      "end": 1.62,
+      "text": " dấu.",
+      "probability": 0.7964418232440948
+    },
+    {
+      "start": 2.04,
+      "end": 2.22,
+      "text": " Đây",
+      "probability": 0.9913404583930969
+    },
+    {
+      "start": 2.22,
+      "end": 2.36,
+      "text": " là",
+      "probability": 0.9950856566429138
+    },
+    {
+      "start": 2.36,
+      "end": 2.5,
+      "text": " thông",
+      "probability": 0.9917305409908295
+    },
+    {
+      "start": 2.5,
+      "end": 2.68,
+      "text": " tin",
+      "probability": 0.995606005191803
+    },
+    {
+      "start": 2.68,
+      "end": 2.86,
+      "text": " được",
+      "probability": 0.9848151206970215
+    },
+    {
+      "start": 2.86,
+      "end": 3.04,
+      "text": " chúng",
+      "probability": 0.9426915645599365
+    },
+    {
+      "start": 3.04,
+      "end": 3.24,
+      "text": " tôi",
+      "probability": 0.9983269572257996
+    },
+    {
+      "start": 3.24,
+      "end": 3.56,
+      "text": " tổng",
+      "probability": 0.9615461428960165
+    },
+    {
+      "start": 3.56,
+      "end": 3.78,
+      "text": " hợp",
+      "probability": 0.9953361948331197
+    },
+    {
+      "start": 3.78,
+      "end": 3.88,
+      "text": " từ",
+      "probability": 0.9912019968032837
+    },
+    {
+      "start": 3.88,
+      "end": 4.04,
+      "text": " nhiều",
+      "probability": 0.9759109020233154
+    },
+    {
+      "start": 4.04,
+      "end": 4.32,
+      "text": " nguồn,",
+      "probability": 0.9802117645740509
+    },
+    {
+      "start": 4.44,
+      "end": 4.62,
+      "text": " chỗ",
+      "probability": 0.9544292688369751
+    },
+    {
+      "start": 4.62,
+      "end": 4.78,
+      "text": " nào",
+      "probability": 0.9985532164573669
+    },
+    {
+      "start": 4.78,
+      "end": 4.94,
+      "text": " chưa",
+      "probability": 0.9708706736564636
+    },
+    {
+      "start": 4.94,
+      "end": 5.12,
+      "text": " đúng",
+      "probability": 0.9923303425312042
+    },
+    {
+      "start": 5.12,
+      "end": 5.3,
+      "text": " bạn",
+      "probability": 0.982781708240509
+    },
+    {
+      "start": 5.3,
+      "end": 5.54,
+      "text": " góp",
+      "probability": 0.9765426516532898
+    },
+    {
+      "start": 5.54,
+      "end": 5.72,
+      "text": " ý",
+      "probability": 0.9866885542869568
+    },
+    {
+      "start": 5.72,
+      "end": 5.94,
+      "text": " ở",
+      "probability": 0.9529718160629272
+    },
+    {
+      "start": 5.94,
+      "end": 6.12,
+      "text": " phần",
+      "probability": 0.9873059988021851
+    },
+    {
+      "start": 6.12,
+      "end": 6.28,
+      "text": " bình",
+      "probability": 0.9544737339019775
+    },
+    {
+      "start": 6.28,
+      "end": 6.48,
+      "text": " luận",
+      "probability": 0.9917478561401367
+    },
+    {
+      "start": 6.48,
+      "end": 6.68,
+      "text": " giúp",
+      "probability": 0.9662231206893921
+    },
+    {
+      "start": 6.68,
+      "end": 6.84,
+      "text": " mình",
+      "probability": 0.9821422100067139
+    },
+    {
+      "start": 6.84,
+      "end": 7.1,
+      "text": " nhá.",
+      "probability": 0.6730294227600098
+    },
+    {
+      "start": 7.46,
+      "end": 7.58,
+      "text": " Mình",
+      "probability": 0.9911196529865265
+    },
+    {
+      "start": 7.58,
+      "end": 7.74,
+      "text": " bắt",
+      "probability": 0.9965308010578156
+    },
+    {
+      "start": 7.74,
+      "end": 7.88,
+      "text": " đầu",
+      "probability": 0.9998249411582947
+    },
+    {
+      "start": 7.88,
+      "end": 8.12,
+      "text": " nhá.",
+      "probability": 0.8842378854751587
+    }
+  ],
+  "tokenSimilarity": 0.8974358974358975,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

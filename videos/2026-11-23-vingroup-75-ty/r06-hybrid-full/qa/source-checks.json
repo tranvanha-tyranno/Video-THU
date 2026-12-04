@@ -1,0 +1,142 @@
+[
+  {
+    "asset": "factory-work",
+    "decodedMetadataFrames": 126,
+    "fps": 30.0,
+    "sourceDuration": 4.2,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "build-a",
+    "decodedMetadataFrames": 180,
+    "fps": 30.0,
+    "sourceDuration": 6.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "build-b",
+    "decodedMetadataFrames": 56,
+    "fps": 30.0,
+    "sourceDuration": 1.8666666666666667,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "build-c",
+    "decodedMetadataFrames": 150,
+    "fps": 30.0,
+    "sourceDuration": 5.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "contract-c",
+    "decodedMetadataFrames": 150,
+    "fps": 30.0,
+    "sourceDuration": 5.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "saigon-a",
+    "decodedMetadataFrames": 150,
+    "fps": 30.0,
+    "sourceDuration": 5.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "calc-a",
+    "decodedMetadataFrames": 138,
+    "fps": 30.0,
+    "sourceDuration": 4.6,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "calc-d",
+    "decodedMetadataFrames": 186,
+    "fps": 30.0,
+    "sourceDuration": 6.2,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "read-a",
+    "decodedMetadataFrames": 150,
+    "fps": 30.0,
+    "sourceDuration": 5.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "read-d",
+    "decodedMetadataFrames": 90,
+    "fps": 30.0,
+    "sourceDuration": 3.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "read-e",
+    "decodedMetadataFrames": 90,
+    "fps": 30.0,
+    "sourceDuration": 3.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "read-f",
+    "decodedMetadataFrames": 90,
+    "fps": 30.0,
+    "sourceDuration": 3.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "read-g",
+    "decodedMetadataFrames": 90,
+    "fps": 30.0,
+    "sourceDuration": 3.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "read-h",
+    "decodedMetadataFrames": 90,
+    "fps": 30.0,
+    "sourceDuration": 3.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "handover",
+    "decodedMetadataFrames": 132,
+    "fps": 30.0,
+    "sourceDuration": 4.4,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "contract-a",
+    "decodedMetadataFrames": 60,
+    "fps": 30.0,
+    "sourceDuration": 2.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "contract-b",
+    "decodedMetadataFrames": 69,
+    "fps": 30.0,
+    "sourceDuration": 2.3,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "calendar-a",
+    "decodedMetadataFrames": 90,
+    "fps": 30.0,
+    "sourceDuration": 3.0,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "calendar-b",
+    "decodedMetadataFrames": 78,
+    "fps": 30.0,
+    "sourceDuration": 2.6,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  },
+  {
+    "asset": "calendar-c",
+    "decodedMetadataFrames": 87,
+    "fps": 30.0,
+    "sourceDuration": 2.9,
+    "scope": "Three actual frames inspected via sheets, not a continuous playback claim"
+  }
+]

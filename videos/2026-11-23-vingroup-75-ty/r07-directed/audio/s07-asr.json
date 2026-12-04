@@ -1,0 +1,356 @@
+{
+  "audioSHA256": "b2caf13d545de53fbec143d6345728ba8309d2428d7dce9fd21723be0cabfdfb",
+  "text": "Lấy một ví dụ cho dễ hình dùng nhé. Quay tháng 6, tiền lãi đã phát sinh nên được ghi vào chi phí đến tháng 7 mới tới hẹn chuyển tiền. Vậy chi phí có trước, tiền ra sau? Ví dụ này giải thích chuyện lịch ngày không phải lời giải cho toàn bộ tranh lịch của VNR.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "text": " Lấy",
+      "probability": 0.9819834232330322
+    },
+    {
+      "start": 0.22,
+      "end": 0.36,
+      "text": " một",
+      "probability": 0.7888854742050171
+    },
+    {
+      "start": 0.36,
+      "end": 0.54,
+      "text": " ví",
+      "probability": 0.8821429014205933
+    },
+    {
+      "start": 0.54,
+      "end": 0.72,
+      "text": " dụ",
+      "probability": 0.9869193434715271
+    },
+    {
+      "start": 0.72,
+      "end": 0.88,
+      "text": " cho",
+      "probability": 0.9955651164054871
+    },
+    {
+      "start": 0.88,
+      "end": 1.08,
+      "text": " dễ",
+      "probability": 0.7396309077739716
+    },
+    {
+      "start": 1.08,
+      "end": 1.2,
+      "text": " hình",
+      "probability": 0.9957797527313232
+    },
+    {
+      "start": 1.2,
+      "end": 1.36,
+      "text": " dùng",
+      "probability": 0.8915457427501678
+    },
+    {
+      "start": 1.36,
+      "end": 1.68,
+      "text": " nhé.",
+      "probability": 0.9583804607391357
+    },
+    {
+      "start": 1.94,
+      "end": 2.04,
+      "text": " Quay",
+      "probability": 0.6009734272956848
+    },
+    {
+      "start": 2.04,
+      "end": 2.16,
+      "text": " tháng",
+      "probability": 0.977828174829483
+    },
+    {
+      "start": 2.16,
+      "end": 2.42,
+      "text": " 6,",
+      "probability": 0.9785592555999756
+    },
+    {
+      "start": 2.68,
+      "end": 2.78,
+      "text": " tiền",
+      "probability": 0.9785111248493195
+    },
+    {
+      "start": 2.78,
+      "end": 3.02,
+      "text": " lãi",
+      "probability": 0.7644010285536448
+    },
+    {
+      "start": 3.02,
+      "end": 3.12,
+      "text": " đã",
+      "probability": 0.9941359758377075
+    },
+    {
+      "start": 3.12,
+      "end": 3.28,
+      "text": " phát",
+      "probability": 0.9573926031589508
+    },
+    {
+      "start": 3.28,
+      "end": 3.56,
+      "text": " sinh",
+      "probability": 0.941524088382721
+    },
+    {
+      "start": 3.56,
+      "end": 3.8,
+      "text": " nên",
+      "probability": 0.8722855448722839
+    },
+    {
+      "start": 3.8,
+      "end": 3.98,
+      "text": " được",
+      "probability": 0.9957655668258667
+    },
+    {
+      "start": 3.98,
+      "end": 4.18,
+      "text": " ghi",
+      "probability": 0.9661110937595367
+    },
+    {
+      "start": 4.18,
+      "end": 4.3,
+      "text": " vào",
+      "probability": 0.9935988187789917
+    },
+    {
+      "start": 4.3,
+      "end": 4.44,
+      "text": " chi",
+      "probability": 0.7989180684089661
+    },
+    {
+      "start": 4.44,
+      "end": 4.68,
+      "text": " phí",
+      "probability": 0.9304992854595184
+    },
+    {
+      "start": 4.68,
+      "end": 5.14,
+      "text": " đến",
+      "probability": 0.6556832194328308
+    },
+    {
+      "start": 5.14,
+      "end": 5.34,
+      "text": " tháng",
+      "probability": 0.9867633879184723
+    },
+    {
+      "start": 5.34,
+      "end": 5.56,
+      "text": " 7",
+      "probability": 0.9773603677749634
+    },
+    {
+      "start": 5.56,
+      "end": 5.76,
+      "text": " mới",
+      "probability": 0.9961472749710083
+    },
+    {
+      "start": 5.76,
+      "end": 5.92,
+      "text": " tới",
+      "probability": 0.9863881468772888
+    },
+    {
+      "start": 5.92,
+      "end": 6.14,
+      "text": " hẹn",
+      "probability": 0.9176576932271322
+    },
+    {
+      "start": 6.14,
+      "end": 6.28,
+      "text": " chuyển",
+      "probability": 0.9156316518783569
+    },
+    {
+      "start": 6.28,
+      "end": 6.5,
+      "text": " tiền.",
+      "probability": 0.978527307510376
+    },
+    {
+      "start": 6.98,
+      "end": 7.2,
+      "text": " Vậy",
+      "probability": 0.996172696352005
+    },
+    {
+      "start": 7.2,
+      "end": 7.36,
+      "text": " chi",
+      "probability": 0.7512338757514954
+    },
+    {
+      "start": 7.36,
+      "end": 7.58,
+      "text": " phí",
+      "probability": 0.991888701915741
+    },
+    {
+      "start": 7.58,
+      "end": 7.72,
+      "text": " có",
+      "probability": 0.9899777173995972
+    },
+    {
+      "start": 7.72,
+      "end": 7.94,
+      "text": " trước,",
+      "probability": 0.9434898495674133
+    },
+    {
+      "start": 8.26,
+      "end": 8.38,
+      "text": " tiền",
+      "probability": 0.9967206716537476
+    },
+    {
+      "start": 8.38,
+      "end": 8.52,
+      "text": " ra",
+      "probability": 0.9493935704231262
+    },
+    {
+      "start": 8.52,
+      "end": 8.74,
+      "text": " sau?",
+      "probability": 0.9682766795158386
+    },
+    {
+      "start": 9.22,
+      "end": 9.38,
+      "text": " Ví",
+      "probability": 0.9486902058124542
+    },
+    {
+      "start": 9.38,
+      "end": 9.5,
+      "text": " dụ",
+      "probability": 0.9990516901016235
+    },
+    {
+      "start": 9.5,
+      "end": 9.64,
+      "text": " này",
+      "probability": 0.998506486415863
+    },
+    {
+      "start": 9.64,
+      "end": 9.88,
+      "text": " giải",
+      "probability": 0.9678413271903992
+    },
+    {
+      "start": 9.88,
+      "end": 10.04,
+      "text": " thích",
+      "probability": 0.9953788220882416
+    },
+    {
+      "start": 10.04,
+      "end": 10.24,
+      "text": " chuyện",
+      "probability": 0.9670706689357758
+    },
+    {
+      "start": 10.24,
+      "end": 10.38,
+      "text": " lịch",
+      "probability": 0.8892490565776825
+    },
+    {
+      "start": 10.38,
+      "end": 10.6,
+      "text": " ngày",
+      "probability": 0.8047506213188171
+    },
+    {
+      "start": 10.6,
+      "end": 11.02,
+      "text": " không",
+      "probability": 0.7361226081848145
+    },
+    {
+      "start": 11.02,
+      "end": 11.2,
+      "text": " phải",
+      "probability": 0.9992443323135376
+    },
+    {
+      "start": 11.2,
+      "end": 11.36,
+      "text": " lời",
+      "probability": 0.9369418621063232
+    },
+    {
+      "start": 11.36,
+      "end": 11.6,
+      "text": " giải",
+      "probability": 0.9401268661022186
+    },
+    {
+      "start": 11.6,
+      "end": 11.7,
+      "text": " cho",
+      "probability": 0.9955244064331055
+    },
+    {
+      "start": 11.7,
+      "end": 11.98,
+      "text": " toàn",
+      "probability": 0.8657674491405487
+    },
+    {
+      "start": 11.98,
+      "end": 12.16,
+      "text": " bộ",
+      "probability": 0.9885265529155731
+    },
+    {
+      "start": 12.16,
+      "end": 12.4,
+      "text": " tranh",
+      "probability": 0.7355952113866806
+    },
+    {
+      "start": 12.4,
+      "end": 12.56,
+      "text": " lịch",
+      "probability": 0.9958948194980621
+    },
+    {
+      "start": 12.56,
+      "end": 12.74,
+      "text": " của",
+      "probability": 0.9974493384361267
+    },
+    {
+      "start": 12.74,
+      "end": 13.16,
+      "text": " VNR.",
+      "probability": 0.39133000870545703
+    }
+  ],
+  "tokenSimilarity": 0.8620689655172413,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

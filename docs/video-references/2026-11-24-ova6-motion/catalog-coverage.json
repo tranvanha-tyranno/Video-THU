@@ -1,0 +1,13 @@
+{
+  "states": 80,
+  "durationSeconds": 550.4333333333333,
+  "nominalStateSeconds": {
+    "data": 83,
+    "diagram": 201,
+    "host": 70.43333333333328,
+    "real": 90,
+    "real-held": 5,
+    "scene": 101
+  },
+  "warning": "Visual role taxonomy, approximate one-Hz boundaries. Real-world visual is not automatically verified live footage/source authenticity; host can overlay either real or coded imagery. No quota for future videos."
+}

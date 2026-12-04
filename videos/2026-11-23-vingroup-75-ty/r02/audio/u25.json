@@ -1,0 +1,15 @@
+{
+  "id": "u25",
+  "captionText": "Đến đây, câu chuyện giống một công trường có hai lịch. Một lịch hẹn khi nào bán, giao và thu được tiền. Lịch kia hẹn khi nào phải trả lãi, trả gốc. Một bên lùi mà bên kia không lùi, doanh nghiệp phải dùng tiền dự phòng, thu xếp vốn khác hoặc thương lượng lại kỳ hạn. Tài sản lớn không tự sửa được khoảng lệch ấy.",
+  "text": "Đến đây, câu chuyện giống một công trường có hai lịch. Một lịch hẹn khi nào bán, giao và thu được tiền. Lịch kia hẹn khi nào phải trả lãi, trả gốc. Một bên lùi mà bên kia không lùi, doanh nghiệp phải dùng tiền dự phòng, thu xếp vốn khác hoặc thương lượng lại kỳ hạn. Tài sản lớn không tự sửa được khoảng lệch ấy.",
+  "requestSHA256": "8b834aea26040c603a606692c7706c2e9711131ac37bcc8d694e2fa7b193420f",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.58,
+  "sha256": "02a8d82edf28e76f293bd35eb97c8d2d7348a2b6ef4b2c15102c5fd5ec1853a9",
+  "wallSeconds": 20.288404699997045,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

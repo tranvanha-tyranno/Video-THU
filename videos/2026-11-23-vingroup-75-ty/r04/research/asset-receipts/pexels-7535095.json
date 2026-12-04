@@ -1,0 +1,25 @@
+{
+  "pexelsID": 7535095,
+  "pageURL": "https://www.pexels.com/video/a-man-using-a-smartphone-while-holding-a-bank-card-7535095/",
+  "actualSubject": "using phone and card",
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "id": "pexels-7535095",
+  "file": "assets/raw/pexels-7535095.mp4",
+  "sha256": "3cc515ba1f7bd51b20737a08b1364d5f8254ac161b61292bda0f13c2ecb4c476",
+  "bytes": 3165222,
+  "durationSeconds": 9.44,
+  "downloadURL": "https://videos.pexels.com/video-files/7535095/7535095-hd_1280_720_25fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 1.811,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-7535095.jpg"
+  },
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

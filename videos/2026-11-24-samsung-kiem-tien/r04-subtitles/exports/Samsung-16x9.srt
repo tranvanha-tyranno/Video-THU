@@ -1,0 +1,399 @@
+1
+00:00:00,000 --> 00:00:02,860
+Samsung Electronics lãi hoạt động năm mươi bảy phẩy hai nghìn
+
+2
+00:00:02,860 --> 00:00:05,592
+tỷ won chỉ trong quý một năm hai nghìn không trăm
+
+3
+00:00:05,592 --> 00:00:07,771
+hai mươi sáu. Cả năm trước: bốn mươi ba phẩy sáu
+
+4
+00:00:07,771 --> 00:00:10,920
+nghìn tỷ. Hai báo cáo kết quả, cùng ở trang năm,
+
+5
+00:00:10,920 --> 00:00:13,180
+cho thấy sự chênh lệch ấy. Điện thoại bán chạy đến
+
+6
+00:00:13,180 --> 00:00:15,880
+thế sao? Cánh cửa dẫn đến khoản lãi lớn nhất lại
+
+7
+00:00:15,880 --> 00:00:17,500
+nằm phía sau quầy điện thoại.
+
+8
+00:00:17,600 --> 00:00:19,960
+Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là
+
+9
+00:00:19,960 --> 00:00:22,220
+thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ
+
+10
+00:00:22,220 --> 00:00:24,280
+nào chưa đúng bạn góp ý ở phần bình luận giúp
+
+11
+00:00:24,280 --> 00:00:26,167
+mình nhé. Mình bắt đầu nhé.
+
+12
+00:00:26,267 --> 00:00:28,887
+Anh Lương mua một chiếc máy, Samsung có tiền từ thiết
+
+13
+00:00:28,887 --> 00:00:31,407
+bị hoàn chỉnh. Ti vi, đồ gia dụng cũng đi theo
+
+14
+00:00:31,407 --> 00:00:33,847
+phía này. Nhưng một khách hàng khác chẳng cần chiếc điện
+
+15
+00:00:33,847 --> 00:00:36,367
+thoại nào. Họ đặt mua linh kiện để làm thiết bị
+
+16
+00:00:36,367 --> 00:00:38,867
+và hệ thống của chính họ. Cùng một hãng, hai phía
+
+17
+00:00:38,867 --> 00:00:39,700
+khách hàng.
+
+18
+00:00:39,800 --> 00:00:42,880
+Và quý này, phía sau kéo rất mạnh. Trang sáu tài
+
+19
+00:00:42,880 --> 00:00:45,620
+liệu kết quả quý một của Samsung ghi mảng bán dẫn
+
+20
+00:00:45,620 --> 00:00:48,040
+lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won.
+
+21
+00:00:48,040 --> 00:00:50,500
+So với năm mươi bảy phẩy hai của toàn công ty,
+
+22
+00:00:50,500 --> 00:00:53,140
+nó chiếm gần hết bức tranh. Muốn tìm động cơ, mình
+
+23
+00:00:53,140 --> 00:00:54,333
+phải nhìn vào linh kiện.
+
+24
+00:00:54,433 --> 00:00:56,853
+Trong khi đó, điện thoại và mạng viễn thông gộp lại
+
+25
+00:00:56,853 --> 00:00:59,263
+lãi hoạt động hai phẩy tám nghìn tỷ won, ở trang
+
+26
+00:00:59,263 --> 00:01:02,113
+mười cùng tài liệu. Quầy điện thoại vẫn làm ra tiền.
+
+27
+00:01:02,113 --> 00:01:04,353
+Nhưng nếu chỉ đếm máy bán được, mình sẽ tìm sai
+
+28
+00:01:04,353 --> 00:01:07,393
+chỗ tạo cú nhảy. Samsung cho biết bộ nhớ đạt kết
+
+29
+00:01:07,393 --> 00:01:09,033
+quả kỷ lục trong quý này.
+
+30
+00:01:09,133 --> 00:01:11,953
+Samsung nêu nhu cầu AI là một động lực. Phòng máy
+
+31
+00:01:11,953 --> 00:01:13,973
+cần bộ xử lý mạnh, nhưng bộ xử lý không làm
+
+32
+00:01:13,973 --> 00:01:17,053
+việc một mình. Dữ liệu phải được đưa đến liên tục.
+
+33
+00:01:17,053 --> 00:01:19,233
+Thử nhìn người thợ này: máy đã sẵn sàng mà nguyên
+
+34
+00:01:19,233 --> 00:01:21,573
+liệu cứ đến nhỏ giọt. Đứng chờ là phí cả cỗ
+
+35
+00:01:21,573 --> 00:01:24,793
+máy. Với hệ thống AI, bộ nhớ và đường truyền dữ
+
+36
+00:01:24,793 --> 00:01:26,233
+liệu cũng quan trọng như vậy.
+
+37
+00:01:26,333 --> 00:01:28,693
+Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều
+
+38
+00:01:28,693 --> 00:01:31,693
+dữ liệu thật nhanh. HBM xếp chồng các lớp bộ nhớ
+
+39
+00:01:31,693 --> 00:01:34,413
+và nối chúng với nhau. Dữ liệu đến kịp, bộ xử
+
+40
+00:01:34,413 --> 00:01:37,033
+lý bớt phải chờ. Samsung bán bộ nhớ cho nhu cầu
+
+41
+00:01:37,033 --> 00:01:39,373
+ấy, cùng những loại dùng trong máy chủ và thiết bị
+
+42
+00:01:39,373 --> 00:01:42,233
+khác. Không phải toàn bộ khoản lãi bán dẫn đều đến
+
+43
+00:01:42,233 --> 00:01:43,500
+từ riêng HBM.
+
+44
+00:01:43,600 --> 00:01:45,480
+Nhưng nhu cầu tăng không có nghĩa ngày mai đã có
+
+45
+00:01:45,480 --> 00:01:48,260
+đủ hàng. Ba khay phù hợp, bốn người muốn mua. Ba
+
+46
+00:01:48,260 --> 00:01:51,200
+khay giao hết, người thứ tư vẫn chờ. Khi khách cần
+
+47
+00:01:51,200 --> 00:01:53,460
+mà hàng chưa tăng kịp, người bán có vị thế tốt
+
+48
+00:01:53,460 --> 00:01:56,360
+hơn về giá. Samsung cũng nêu giá bán thuận lợi trong
+
+49
+00:01:56,360 --> 00:01:57,667
+kết quả quý này.
+
+50
+00:01:57,767 --> 00:02:00,067
+Giá nhích lên thì lãi nhích tương ứng thôi à? Chưa
+
+51
+00:02:00,067 --> 00:02:02,527
+chắc, bạn xem phép tính giả định này. Cùng một lô
+
+52
+00:02:02,527 --> 00:02:05,300
+hàng, bán được một trăm, chi phí tám mươi, còn hai
+
+53
+00:02:05,300 --> 00:02:07,887
+mươi. Giờ vẫn lô ấy, bán được một trăm hai mươi,
+
+54
+00:02:07,887 --> 00:02:10,487
+chi phí giữ tám mươi. Phần còn lại thành bốn mươi.
+
+55
+00:02:10,487 --> 00:02:12,607
+Doanh thu tăng hai mươi phần trăm, phần lãi tăng gấp
+
+56
+00:02:12,607 --> 00:02:13,300
+đôi.
+
+57
+00:02:13,400 --> 00:02:15,720
+Chị Tằn kéo hóa đơn lại: còn tiền điện, vật liệu
+
+58
+00:02:15,720 --> 00:02:18,780
+và sản xuất thì sao? Đúng, nếu chi phí cũng tăng,
+
+59
+00:02:18,780 --> 00:02:21,440
+phần lãi sẽ co lại. Samsung còn phải chọn bán loại
+
+60
+00:02:21,440 --> 00:02:24,020
+sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao
+
+61
+00:02:24,020 --> 00:02:26,740
+hơn có thể cải thiện kết quả, nhưng làm sản phẩm
+
+62
+00:02:26,740 --> 00:02:28,600
+khó hơn cũng tốn kém hơn.
+
+63
+00:02:28,700 --> 00:02:31,120
+Vậy cứ xây thêm xưởng là xong? Nút tăng sản lượng
+
+64
+00:02:31,120 --> 00:02:33,860
+không dễ bấm như thế. Cần nhà xưởng, thiết bị và
+
+65
+00:02:33,860 --> 00:02:36,180
+quy trình chạy ổn định. Làm ra rồi còn phải kiểm
+
+66
+00:02:36,180 --> 00:02:39,420
+tra. Khay đạt đi tiếp, khay chưa đạt phải xử lý.
+
+67
+00:02:39,420 --> 00:02:41,260
+Tiền đầu tư hôm nay chưa lập tức biến thành lô
+
+68
+00:02:41,260 --> 00:02:42,800
+hàng tốt giao được ngày mai.
+
+69
+00:02:42,900 --> 00:02:44,900
+Còn khách hàng cũng cần đúng loại phù hợp với hệ
+
+70
+00:02:44,900 --> 00:02:47,580
+thống của họ. Kỹ thuật viên lắp linh kiện, chạy kiểm
+
+71
+00:02:47,580 --> 00:02:50,400
+tra, khách xác nhận rồi mới nhận hàng. Có công nghệ
+
+72
+00:02:50,400 --> 00:02:52,740
+chưa có nghĩa giao được hàng ngay; sản phẩm còn phải
+
+73
+00:02:52,740 --> 00:02:53,800
+phù hợp với khách.
+
+74
+00:02:53,900 --> 00:02:56,560
+Nếu nguồn cung tăng hoặc khách mua chậm lại, cán cân
+
+75
+00:02:56,560 --> 00:02:59,080
+có thể đổi. Trong tình huống minh họa, cũng bốn người
+
+76
+00:02:59,080 --> 00:03:01,480
+mua lúc nãy, giờ hàng đầy hơn mà ba đơn bị
+
+77
+00:03:01,480 --> 00:03:04,560
+rút. Giá có thể chịu áp lực, phần lãi cũng vậy.
+
+78
+00:03:04,560 --> 00:03:06,680
+Một quý thắng lớn không phải lời hứa cho mọi quý
+
+79
+00:03:06,680 --> 00:03:07,367
+về sau.
+
+80
+00:03:07,467 --> 00:03:09,799
+Và câu chuyện đã đi tiếp. Công bố quý ba năm
+
+81
+00:03:09,799 --> 00:03:11,913
+hai nghìn không trăm hai mươi sáu ghi lãi hoạt động
+
+82
+00:03:11,913 --> 00:03:14,687
+một trăm lẻ bảy phẩy bốn nghìn tỷ won, tại trang
+
+83
+00:03:14,687 --> 00:03:17,227
+năm tài liệu kết quả. Đó là kết quả đã công
+
+84
+00:03:17,227 --> 00:03:20,107
+bố. Còn chuyện sau đó phải nhìn lại đơn hàng, giá
+
+85
+00:03:20,107 --> 00:03:22,547
+bán và khả năng giao hàng, chứ không kéo thẳng một
+
+86
+00:03:22,547 --> 00:03:23,433
+đường đi lên.
+
+87
+00:03:23,533 --> 00:03:26,033
+Vậy vì sao ba tháng vượt cả một năm? Điện thoại
+
+88
+00:03:26,033 --> 00:03:28,593
+là thứ mình thấy mỗi ngày, nhưng trong quý đang xét,
+
+89
+00:03:28,593 --> 00:03:30,953
+mảng bán dẫn mới kéo phần lãi lớn nhất. Nhu cầu
+
+90
+00:03:30,953 --> 00:03:33,673
+AI, nguồn cung chưa theo kịp, giá và sản phẩm giá
+
+91
+00:03:33,673 --> 00:03:36,213
+trị cao cùng tạo lực đẩy. Lần sau đọc tin một
+
+92
+00:03:36,213 --> 00:03:38,893
+hãng lãi lớn, bạn thử mở cánh cửa phía sau: họ
+
+93
+00:03:38,893 --> 00:03:40,533
+thực sự đang bán thứ gì?
+
+94
+00:03:40,633 --> 00:03:43,213
+Bạn từng nghĩ điện thoại hay bộ nhớ mới là động
+
+95
+00:03:43,213 --> 00:03:45,763
+cơ kiếm lãi của Samsung? Kể mình nghe ở bình luận
+
+96
+00:03:45,763 --> 00:03:47,993
+nhé. Nếu thích cùng Cú Đèn mở những cánh cửa như
+
+97
+00:03:47,993 --> 00:03:50,753
+vậy, bạn có thể đăng ký kênh. Nội dung mang tính
+
+98
+00:03:50,753 --> 00:03:53,613
+chia sẻ góc nhìn, không phải lời khuyên đầu tư. Đèn
+
+99
+00:03:53,613 --> 00:03:55,813
+mình vẫn để sáng ở đây. Hẹn bạn ở sự thật
+
+100
+00:03:55,813 --> 00:03:56,667
+tiếp theo.

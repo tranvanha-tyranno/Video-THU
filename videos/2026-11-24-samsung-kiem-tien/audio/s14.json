@@ -1,0 +1,15 @@
+{
+  "id": "s14",
+  "text": "Vì thế, thêm chỗ chứa chưa giải quyết mọi việc. Hệ thống còn cần đưa dữ liệu đến bộ xử lý đủ nhanh. Với một số ứng dụng hiệu năng cao, bộ nhớ băng thông cao, hay hát bê em, được thiết kế để phục vụ nhu cầu ấy. Mình giữ nguyên tác vụ, mở rộng đường dữ liệu trên hình để bạn thấy ý nghĩa của băng thông. Đường rộng hơn ở đây là cách diễn giải, không phải tỷ lệ kỹ thuật.",
+  "captionText": "Vì thế, thêm chỗ chứa chưa giải quyết mọi việc. Hệ thống còn cần đưa dữ liệu đến bộ xử lý đủ nhanh. Với một số ứng dụng hiệu năng cao, bộ nhớ băng thông cao, hay HBM, được thiết kế để phục vụ nhu cầu ấy. Mình giữ nguyên tác vụ, mở rộng đường dữ liệu trên hình để bạn thấy ý nghĩa của băng thông. Đường rộng hơn ở đây là cách diễn giải, không phải tỷ lệ kỹ thuật.",
+  "requestSHA256": "deb573ae25495ea68935e2e58a3f85d1bd4e60aa0bae309e85ef419a39ccaf79",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.9,
+  "sha256": "30097603699d5f8e48ba4dac00d4384d4aee5f1aa19376c20a1519564cde3598",
+  "wallSeconds": 15.646848500007764,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

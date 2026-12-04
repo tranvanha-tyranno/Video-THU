@@ -1,0 +1,159 @@
+{
+  "cues": [
+    {
+      "time": 34.96666666666667,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 40.74666666666667,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "04"
+    },
+    {
+      "time": 51.65,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "05"
+    },
+    {
+      "time": 79.32000000000001,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "06b"
+    },
+    {
+      "time": 91.4,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 95.14,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "08"
+    },
+    {
+      "time": 109.87333333333333,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "09"
+    },
+    {
+      "time": 167.06666666666666,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 227.83333333333334,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 231.03333333333333,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "17"
+    },
+    {
+      "time": 288.9266666666667,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "21"
+    },
+    {
+      "time": 304.66666666666663,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "22"
+    },
+    {
+      "time": 316.65999999999997,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "23"
+    },
+    {
+      "time": 327.06666666666666,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 395.53333333333336,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "28"
+    },
+    {
+      "time": 407.76,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "29"
+    },
+    {
+      "time": 420.8,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 457.3666666666667,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 463.68666666666667,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "33"
+    }
+  ],
+  "musicSelections": [
+    {
+      "asset": "mixkit-723",
+      "start": 0,
+      "duration": 96.0,
+      "fadeSeconds": 4.0
+    },
+    {
+      "asset": "mixkit-419",
+      "start": 92,
+      "duration": 96.02085416666667,
+      "fadeSeconds": 4.0
+    },
+    {
+      "asset": "mixkit-634",
+      "start": 182,
+      "duration": 236.07691666666668,
+      "fadeSeconds": 4.0
+    },
+    {
+      "asset": "mixkit-723",
+      "start": 408,
+      "duration": 96.0,
+      "fadeSeconds": 4.0
+    }
+  ],
+  "speechDuckDb": 8,
+  "speechSpeedChanged": false,
+  "note": "Edits follow narration phrases, not a forced music beat grid. Actual recorded CC0 sounds, not synthesized beeps. Preview derivatives retained with source receipts."
+}

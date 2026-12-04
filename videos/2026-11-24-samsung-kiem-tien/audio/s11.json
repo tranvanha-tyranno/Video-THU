@@ -1,0 +1,15 @@
+{
+  "id": "s11",
+  "text": "Hai số ở đầu bài cũng cần cùng một thước đo. Tài liệu kết quả cả năm hai nghìn không trăm hai mươi lăm, trang năm của tệp, ghi bốn mươi ba phẩy sáu nghìn tỷ won lãi hoạt động. Tài liệu quý một năm sau, trang năm, ghi năm mươi bảy phẩy hai. Mình đang so một quý với cả năm trước. Đây không phải mức tăng trưởng so với cùng quý năm trước.",
+  "captionText": "Hai số ở đầu bài cũng cần cùng một thước đo. Tài liệu kết quả cả năm hai nghìn không trăm hai mươi lăm, trang năm của tệp, ghi bốn mươi ba phẩy sáu nghìn tỷ won lãi hoạt động. Tài liệu quý một năm sau, trang năm, ghi năm mươi bảy phẩy hai. Mình đang so một quý với cả năm trước. Đây không phải mức tăng trưởng so với cùng quý năm trước.",
+  "requestSHA256": "8a6cf339ded86b65f6b7ecfaee9bcfdd456dbbfec656443b759c963484c105cf",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.12,
+  "sha256": "7cef625b850b84169283e43a04a01caaf8e1522298dad731ef7e917bf34cd249",
+  "wallSeconds": 16.236616800073534,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

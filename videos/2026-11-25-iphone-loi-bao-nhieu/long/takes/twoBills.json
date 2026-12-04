@@ -1,0 +1,27 @@
+{
+  "id": "twoBills",
+  "kind": "transfer",
+  "label": "Hai hóa đơn",
+  "value": "",
+  "pose": "13-point-left",
+  "beats": [
+    {
+      "caption": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn.",
+      "spoken": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn.",
+      "file": "b342dd33429845f6.wav",
+      "samples": 307200
+    },
+    {
+      "caption": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy.",
+      "spoken": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy.",
+      "file": "b4b52f6a22ab5bea.wav",
+      "samples": 238080
+    },
+    {
+      "caption": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Apple ghi qua kênh phân phối của chiếc máy này.",
+      "spoken": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Áp pồ ghi qua kênh phân phối của chiếc máy này.",
+      "file": "51cbec5f3d3a76e8.wav",
+      "samples": 241920
+    }
+  ]
+}

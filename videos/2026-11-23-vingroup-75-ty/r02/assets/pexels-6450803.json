@@ -1,0 +1,59 @@
+{
+  "id": "pexels-6450803",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/automated-car-factory-6450803/",
+  "mediaURL": "https://videos.pexels.com/video-files/6450803/6450803-hd_1280_720_25fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Engin Altundağ",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "6a399f3d0b8f4bcf91cfbe63d7294aee2add285d8356fd760412f289017b0f4f",
+    "derivative": "76ff8e54ed29680aec745abbbfaa989bc2b55169ecf65e819a2c126b6507bc1a"
+  },
+  "rawPath": "raw/pexels-6450803.mp4",
+  "derivativePath": "derivatives/auto-assembly-robots-6450803-12s.mp4",
+  "actualSubject": "Industrial robots operate around bare car body shells on an assembly line; silver body and welding machinery visible.",
+  "intendedSubject": "auto-assembly-robots",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale.",
+    "Not VinFast. These two factory clips depict substantially the same setup; prefer alternatives rather than counting them as distinct locations."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 8.4,
+    "derivativeDurationSeconds": 8.4
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 252,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/auto-assembly-robots-6450803-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      8.367
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Industrial robots operate around bare car body shells on an assembly line; silver body and welding machinery visible. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

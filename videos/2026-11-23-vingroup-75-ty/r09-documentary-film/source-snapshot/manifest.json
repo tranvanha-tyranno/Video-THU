@@ -1,0 +1,101 @@
+[
+  {
+    "file": "workflows/reference-video/vingroup_documentary.py",
+    "sha256": "5ba705a005337f48c02ddabfeb5495c9ad8816f016787e01026bc8c848bc3d35"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_documentary_assets.py",
+    "sha256": "cb48328b713cc2aab8cc6ee44cc54a79aa6bda05ef6581b9ab6af8a20daa7d17"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_documentary_content.py",
+    "sha256": "63aa306bd3e59e14e16361e2ee6d17bde78cb4694973dd8abb249c65eaf73086"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_documentary_qa.py",
+    "sha256": "b2d414f311c6571527ddfec5771929a141bba0f4fa9730cf802ea9ee5fb721ab"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/scripts/render-vingroup-documentary.mjs",
+    "sha256": "642e52c827bd18cad232287866038cd9ecc292899653edef21d1f3690eeae2bd"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-documentary-entry.tsx",
+    "sha256": "68fea43a76ea2b9bd982e805415c426ac52b8cd33c06027b31641ae3e614bebe"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-documentary-film/art.tsx",
+    "sha256": "adea4dc642cdef0285f1dcc4369768d1e0b469cbc3eebf13426c6de1d79bc06d"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-documentary-film/core.tsx",
+    "sha256": "a6e110f03668e849b8648b6fac3e87d94190e8e0254878b755aae859edc2af82"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-documentary-film/hybrid-mechanisms.tsx",
+    "sha256": "9e8f1ac25996ffdb3228280e58f2a225d83b1c6ff6767a3b5155de95d6d6e4b5"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-documentary-film/index.tsx",
+    "sha256": "b2b1b3c8bec85668d9588c19b05d75586b3a4188b977207d1ddc9f975cde72e8"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-documentary-film/scenes.tsx",
+    "sha256": "cc218b89dd061bdc668c79065abd2f4a3f8de2a28acccd5daca5229764b1d4bf"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/timeline.json",
+    "sha256": "1a270eec8f25ce05b4b9c04e3294ac41c62e5892f46984cc8d5caf4abafbf64c"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/editorial-map.json",
+    "sha256": "2584743b6615c58b8f615c214c4c06c8ec3f1064a0ad36ba6d654f102f2f26ea"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/assets/evidence.json",
+    "sha256": "4c1a7a5cd0b858f6ce2869f9990f324fe40d6a00c8bf4881fa59386ee196eed7"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/assets/media-manifest.json",
+    "sha256": "f0433846eb1db2a18c6744de3ddecbbaa523206643031af7e4927943248af1af"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r09-documentary-film/audio/final-mix.wav",
+    "sha256": "d4356ac3688acd2272ea928ced7185fa60f65171560f9f94cb5f1e78d9e7fdad"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_directed.py",
+    "sha256": "f9203c2e25a47b9e4c191dd3a757ea102c6006ec7cf915f9f93837f3ed743a3b",
+    "role": "shared orchestration/audio/alignment dependency; no old visual template imported"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_ova6.py",
+    "sha256": "c64bfb526d614fe9f0b8c4e1a7c310ac62e4b89e505e661543db4a46a28eb599",
+    "role": "shared orchestration/audio/alignment dependency; no old visual template imported"
+  },
+  {
+    "file": "workflows/reference-video/editorial_gate.py",
+    "sha256": "ec748da24e4dcbcec7b9ee5f1eaa88b02f411e3cf4faa1bdab75b6b0952d702d",
+    "role": "shared orchestration/audio/alignment dependency; no old visual template imported"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/public/vingroup-documentary-film/Baloo2-ExtraBold.ttf",
+    "sha256": "192aed51dbc4833fef312da2f63afe516e360ceb67fe21a28e9d717b5062bfdd",
+    "role": "local font"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/public/vingroup-documentary-film/BeVietnamPro-Bold.ttf",
+    "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847",
+    "role": "local font"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/public/vingroup-documentary-film/BeVietnamPro-Regular.ttf",
+    "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3",
+    "role": "local font"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/public/vingroup-documentary-film/BeVietnamPro-SemiBold.ttf",
+    "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71",
+    "role": "local font"
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "voice": [
+    [
+      0.13333333333333333,
+      2.3733333333333335,
+      "Sự thật ẩn giấu. Mình là Cú Đèn."
+    ],
+    [
+      2.7666666666666666,
+      6.6866666666666665,
+      "Ở đây, mình cùng bạn lần theo những con số để hiểu chuyện tiền bạc hằng ngày."
+    ],
+    [
+      7.166666666666667,
+      11.486666666666666,
+      "Chín tháng đầu năm 2026, lợi nhuận của Hòa Phát tăng hơn gấp đôi."
+    ],
+    [
+      11.7,
+      15.06,
+      "Vậy sao nhìn lại ba tháng, người giữ cổ phiếu vẫn thấy một dấu trừ?"
+    ],
+    [
+      15.333333333333334,
+      19.653333333333332,
+      "Hai con số ấy đang kể hai câu chuyện khác nhau. Mình bắt đầu từ một cuộn thép nhé."
+    ],
+    [
+      33.9,
+      35.66,
+      "Vậy mình đối chiếu hai nguồn nhé."
+    ]
+  ],
+  "effects": [
+    {
+      "frame": 0,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0337,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 14,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0267,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 32,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0287,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 82,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0168,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 110,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0139,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 166,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0139,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 214,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0119,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 296,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0099,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 364,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0129,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 443,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0119,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 506,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0119,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 578,
+      "durationSeconds": 1.65,
+      "sound": "felt strings",
+      "peak": 0.0119,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 89,
+      "durationSeconds": 0.49,
+      "sound": "receipt slides",
+      "peak": 0.0301,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 199,
+      "durationSeconds": 0.52,
+      "sound": "page turns",
+      "peak": 0.0523,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 266,
+      "durationSeconds": 0.57,
+      "sound": "pencil marks nine months",
+      "peak": 0.03,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 372,
+      "durationSeconds": 0.75,
+      "sound": "pencil marks three months",
+      "peak": 0.0273,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 528,
+      "durationSeconds": 1.35,
+      "sound": "coil rolls",
+      "peak": 0.0232,
+      "source": "original synthesis"
+    },
+    {
+      "frame": 1017,
+      "durationSeconds": 0.35,
+      "sound": "paper comes to rest",
+      "peak": 0.0202,
+      "source": "original synthesis"
+    }
+  ]
+}

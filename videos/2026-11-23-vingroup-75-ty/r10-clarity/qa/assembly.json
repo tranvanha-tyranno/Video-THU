@@ -1,0 +1,68 @@
+{
+  "parts": [
+    {
+      "scope": "retained",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r10-clarity\\renders\\picture-full.mp4",
+      "sourceSHA256": "0ab53e8b4d2229d54985be95bda9539a1c1094f522e4211d6101e3cbb1883d47",
+      "sourceFrames": [
+        0,
+        6333
+      ],
+      "frames": 6333,
+      "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 189 kb/s, 30 fps, 30 tbr, 90k tbn (default)",
+      "outputSHA256": "b11d953a4028801793be0e9474e395e1c8dc8a65008e8ae3f62e11138a7f1891"
+    },
+    {
+      "scope": "n13",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r10-clarity\\renders\\clarity-repair\\repair-n13.mp4",
+      "sourceSHA256": "7ad9b1d41a92ee89e9c56d8180dc860630f7c341145d41e4faa072412edafc5e",
+      "sourceFrames": [
+        0,
+        582
+      ],
+      "frames": 582,
+      "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 64 kb/s, 30 fps, 30 tbr, 90k tbn (default)",
+      "outputSHA256": "5ae730596a6d621f13389712d55eec0e3cfab5a571a13eaa006f1870ecad4595"
+    },
+    {
+      "scope": "n14",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r10-clarity\\renders\\clarity-repair\\repair-n14.mp4",
+      "sourceSHA256": "cc596f0e9891c37e302741d945447a7e9e9836d8a103964d3524f1643e8945d5",
+      "sourceFrames": [
+        0,
+        522
+      ],
+      "frames": 522,
+      "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 65 kb/s, 30 fps, 30 tbr, 90k tbn (default)",
+      "outputSHA256": "095e968cc91406d865b5857534fd15fb7c60e21ac04621ac05c701bd36b6b32e"
+    },
+    {
+      "scope": "retained",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r10-clarity\\renders\\picture-full.mp4",
+      "sourceSHA256": "0ab53e8b4d2229d54985be95bda9539a1c1094f522e4211d6101e3cbb1883d47",
+      "sourceFrames": [
+        7437,
+        9630
+      ],
+      "frames": 2193,
+      "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 189 kb/s, 30 fps, 30 tbr, 90k tbn (default)",
+      "outputSHA256": "bbbc702472bd2e0ef5b74b5a3aa22ef24e73bf6a979dc8b8a90f0dee0c4064bc"
+    },
+    {
+      "scope": "n19",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r10-clarity\\renders\\clarity-repair\\repair-n19.mp4",
+      "sourceSHA256": "ab582ed6a4080f9f3272c31f2287a33a4ffc0f9e39d2d1f947ee57a48622bf0b",
+      "sourceFrames": [
+        0,
+        496
+      ],
+      "frames": 496,
+      "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 221 kb/s, 30 fps, 30 tbr, 90k tbn (default)",
+      "outputSHA256": "c7b7219225d58a100cae0fcdc943d67b2fffcb2b77d73ba990ca2305b9789be8"
+    }
+  ],
+  "frames": 10126,
+  "outputSHA256": "c72f5447f3e674115a0f6c2483afc895dc2d70482b9daa982fbec95c05884bfb",
+  "audioSHA256": "d4356ac3688acd2272ea928ced7185fa60f65171560f9f94cb5f1e78d9e7fdad",
+  "captionPolicy": "optional external SRT, no burned full sentences"
+}

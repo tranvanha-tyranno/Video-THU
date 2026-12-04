@@ -1,0 +1,15 @@
+{
+  "id": "s04",
+  "captionText": "Nửa năm ấy có một trăm tám mươi mốt ngày. Lấy tổng chi phí chia cho số ngày, được khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Con số nghe rất lớn. Nhưng phép chia chỉ giúp hình dung quy mô. Nó không cho biết hôm nào chuyển tiền, hôm nào chưa chuyển.",
+  "text": "Nửa năm ấy có một trăm tám mươi mốt ngày. Lấy tổng chi phí chia cho số ngày, được khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Con số nghe rất lớn. Nhưng phép chia chỉ giúp hình dung quy mô. Nó không cho biết hôm nào chuyển tiền, hôm nào chưa chuyển.",
+  "requestSHA256": "ecef54331d421eef3cbf8d7d24d8cbfbba2e5d12cac401d54ddc3d6341e88653",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.55,
+  "sha256": "15ca5e4355b6e13aec7ddea1f1971527d781462f5db5aef960fa0373e01dea71",
+  "wallSeconds": 12.767848700052127,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-24",
+  "status": "exported-and-locally-verified; full-film user feedback pending",
+  "files": [
+    {
+      "master": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\exports\\Vingroup-hybrid-16x9.mp4",
+      "delivered": "C:\\Users\\tyranno\\Documents\\output\\Vingroup-hybrid-r06\\Vingroup-hybrid-16x9.mp4",
+      "sha256": "9890857220bf5650c51c9026661d33d2502ed7c9f7121d1d6ac69b1ca2267bef",
+      "bytes": 80960966
+    },
+    {
+      "master": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\exports\\Vingroup-hybrid-1x1.mp4",
+      "delivered": "C:\\Users\\tyranno\\Documents\\output\\Vingroup-hybrid-r06\\Vingroup-hybrid-1x1.mp4",
+      "sha256": "b5fe9eddd0cb38c2ccde8febc5aacd036dfe2d184b2589f6010805a861a26ad6",
+      "bytes": 45731395
+    }
+  ],
+  "sourceAndQAArchivedInBatch": true,
+  "published": false
+}

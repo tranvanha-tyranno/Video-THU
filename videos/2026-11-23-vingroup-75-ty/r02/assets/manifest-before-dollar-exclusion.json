@@ -1,0 +1,1380 @@
+{
+  "schema": "vingroup-r02-media-assets/1",
+  "status": "asset-preparation-complete; parent placement pending",
+  "createdDate": "2026-11-23",
+  "pathBase": "manifest directory",
+  "counts": {
+    "movingClips": 15,
+    "selectedPhotographs": 6
+  },
+  "selectedMovingSeconds": 168.1,
+  "coveragePlanning": {
+    "filmReferenceDurationSeconds": 450,
+    "minimumMovingSeconds": 135,
+    "grossSelectedMovingSeconds": 168.1,
+    "conservativeSelectedMovingSeconds": 159.7,
+    "conservativeMovingPercent": 35.49,
+    "movingAlonePercent": 37.36,
+    "excludedFromConservativeCount": [
+      "pexels-6450803"
+    ],
+    "exclusionReason": "Factory asset 6450803 depicts substantially the same setup as 4468754; no new factory footage was added.",
+    "meetsAvailableMovingMinimum": true,
+    "illustrativePlan": "Use 150–159.7s from the conservative pool for 33.3–35.5% moving coverage of approximately 450s, without counting photographs. Parent controls placement.",
+    "actualTimelineCoverage": "Not measured; prepared intervals are available files, not a claim that parent has already placed them.",
+    "limits": "Reused raws use strictly disjoint [start,end) intervals. Different time intervals can still depict the same subject/location. No repetition or synthetic extension was added."
+  },
+  "licenseVerification": {
+    "Pexels": "Official https://www.pexels.com/license/ read with web tool on 2026-11-23; free commercial/editorial integration and modification, attribution optional; restrictions retained per asset.",
+    "Commons": "Official per-file imageinfo/extmetadata receipts retained in raw/*.commons-metadata.json; per-file CC license, creator and license URL recorded. CC BY-SA requires applicable attribution and share-alike handling."
+  },
+  "inspectionScope": "Selected intervals reviewed through OpenCV timestamped contact sheets at 1Hz plus final frame; full derivative decode and hashes verified. No claim of continuous watching, listening, verified exact timing or aesthetic/user approval.",
+  "acquisition": "Existing project bread_film_assets public-Pexels-CDN downloader; imageio_ffmpeg transcoding; OpenCV contact sheets. No credentials, paid media, competitor video reuse, AI or diagrams.",
+  "assets": [
+    {
+      "id": "pexels-7735858",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/close-up-shot-of-a-woman-counting-bank-notes-7735858/",
+      "mediaURL": "https://videos.pexels.com/video-files/7735858/7735858-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Mikhail Nilov",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "7ffd1ebd2d32caceb12175a5dc779ec88cbdacc3d985051f209d7ea8a9517c41",
+        "derivative": "11ebc152c830b726dfb0aac4187aceafb6cebd7555b5232a287c786fe69e518c"
+      },
+      "rawPath": "raw/pexels-7735858.mp4",
+      "derivativePath": "derivatives/banknotes-counting-7735858-12s.mp4",
+      "actualSubject": "Hands place and count US dollar banknotes on a wooden table; not Vietnamese dong.",
+      "intendedSubject": "banknotes-counting",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/banknotes-counting-7735858-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Hands place and count US dollar banknotes on a wooden table; not Vietnamese dong. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-9991145",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+      "mediaURL": "https://videos.pexels.com/video-files/9991145/9991145-hd_1280_720_24fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "James Cheney",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+        "derivative": "75c76c11d1ae14da4839925f435737171f9bdcb6bb03acc0707a6f7136e728b9"
+      },
+      "rawPath": "raw/pexels-9991145.mp4",
+      "derivativePath": "derivatives/construction-workers-9991145-12s.mp4",
+      "actualSubject": "Silhouetted workers guide a suspended steel beam beside a crane and elevated boom lift; visible beam movement.",
+      "intendedSubject": "construction-workers",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/construction-workers-9991145-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Silhouetted workers guide a suspended steel beam beside a crane and elevated boom lift; visible beam movement. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-14059249",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+      "mediaURL": "https://videos.pexels.com/video-files/14059249/14059249-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "utopia 36",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+        "derivative": "7d84e033bf3aeb1a23aa2899ac026ad26137b4d17cfd85d5b8d82751123562ab"
+      },
+      "rawPath": "raw/pexels-14059249.mp4",
+      "derivativePath": "derivatives/construction-cranes-14059249-12s.mp4",
+      "actualSubject": "Moving low aerial view of unfinished high-rise apartment structures and tower cranes; no identifiable Vingroup branding.",
+      "intendedSubject": "construction-cranes",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/construction-cranes-14059249-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Moving low aerial view of unfinished high-rise apartment structures and tower cranes; no identifiable Vingroup branding. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      },
+      "sourceReportedLocation": "Kyiv, Ukraine — Pexels description only; independent geolocation not performed."
+    },
+    {
+      "id": "pexels-8731467",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/businessmen-reading-a-paperwork-8731467/",
+      "mediaURL": "https://videos.pexels.com/video-files/8731467/8731467-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Mikhail Nilov",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "389f849672090568fde2654d729305070cb135e38856c0d615deb9912330b1b3",
+        "derivative": "317c8208c927bc2731467c2c29e31e739a479206df64e98bdd6257728bc034a6"
+      },
+      "rawPath": "raw/pexels-8731467.mp4",
+      "derivativePath": "derivatives/office-report-8731467-12s.mp4",
+      "actualSubject": "Two suited men discuss and look down at paperwork; faces dominate and document contents are not readable.",
+      "intendedSubject": "office-report",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/office-report-8731467-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Two suited men discuss and look down at paperwork; faces dominate and document contents are not readable. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-5240899",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/salesperson-handing-over-the-product-to-customer-5240899/",
+      "mediaURL": "https://videos.pexels.com/video-files/5240899/5240899-hd_1280_720_50fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Kaboompics.com",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "c2788e1623b77d8d09ec871c63700fd945d2ae1ba70a1428b1bcdb264da0698c",
+        "derivative": "64cc6dd6ad062baedb59c2dd2bb115a538ef38c84957076cf8efa4ba612314e6"
+      },
+      "rawPath": "raw/pexels-5240899.mp4",
+      "derivativePath": "derivatives/customer-handover-5240899-12s.mp4",
+      "actualSubject": "Shop assistant offers a payment terminal, customer presents a card, assistant handles terminal then lifts a small shopping bag toward customer; complete handoff not visible before end.",
+      "intendedSubject": "customer-handover",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 8,
+        "sourceEndSeconds": 19.98,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/customer-handover-5240899-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Shop assistant offers a payment terminal, customer presents a card, assistant handles terminal then lifts a small shopping bag toward customer; complete handoff not visible before end. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-7646681",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/close-up-view-of-people-reading-a-document-7646681/",
+      "mediaURL": "https://videos.pexels.com/video-files/7646681/7646681-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Alena Darmel",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "a177ccd3fa2beb2129c759bb3b69d64d3f5d652d25443f2ad8f19cb09b157ed7",
+        "derivative": "067717967722b3a6d523b6fae21e1ee52307a691838570be92bae6571548547b"
+      },
+      "rawPath": "raw/pexels-7646681.mp4",
+      "derivativePath": "derivatives/document-closeup-7646681-12s.mp4",
+      "actualSubject": "Close view of people holding and pointing at clipboard papers and turning a page; text is not readable as a real financial report.",
+      "intendedSubject": "document-closeup",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 8.44,
+        "derivativeDurationSeconds": 8.433333333333334
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 253,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/document-closeup-7646681-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          8.4
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Close view of people holding and pointing at clipboard papers and turning a page; text is not readable as a real financial report. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-13761469",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/drone-footage-of-apartment-buildings-13761469/",
+      "mediaURL": "https://videos.pexels.com/video-files/13761469/13761469-hd_1280_720_30fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "So Kenobi",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "3e8f3b2745dd1bcd62009c2bd0859c0a05435e6984bb5fe067838a1eb959c442",
+        "derivative": "2f8c503bf17eb1af3a1b7e39aeb4abc9e29410f0e600edd3912ffaa9fde38a43"
+      },
+      "rawPath": "raw/pexels-13761469.mp4",
+      "derivativePath": "derivatives/apartments-sunset-13761469-12s.mp4",
+      "actualSubject": "Aerial moving view across modern apartment blocks in warm low-angle sunlight; cars, roads and courtyards visible.",
+      "intendedSubject": "apartments-sunset",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 11.478133333333334,
+        "derivativeDurationSeconds": 11.466666666666667
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 344,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/apartments-sunset-13761469-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.433
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Aerial moving view across modern apartment blocks in warm low-angle sunlight; cars, roads and courtyards visible. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-6450803",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/automated-car-factory-6450803/",
+      "mediaURL": "https://videos.pexels.com/video-files/6450803/6450803-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Engin Altundağ",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "6a399f3d0b8f4bcf91cfbe63d7294aee2add285d8356fd760412f289017b0f4f",
+        "derivative": "76ff8e54ed29680aec745abbbfaa989bc2b55169ecf65e819a2c126b6507bc1a"
+      },
+      "rawPath": "raw/pexels-6450803.mp4",
+      "derivativePath": "derivatives/auto-assembly-robots-6450803-12s.mp4",
+      "actualSubject": "Industrial robots operate around bare car body shells on an assembly line; silver body and welding machinery visible.",
+      "intendedSubject": "auto-assembly-robots",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale.",
+        "Not VinFast. These two factory clips depict substantially the same setup; prefer alternatives rather than counting them as distinct locations."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 8.4,
+        "derivativeDurationSeconds": 8.4
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 252,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/auto-assembly-robots-6450803-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          8.367
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Industrial robots operate around bare car body shells on an assembly line; silver body and welding machinery visible. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-4468754",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/pedestal-shot-of-a-car-manufacturing-facility-4468754/",
+      "mediaURL": "https://videos.pexels.com/video-files/4468754/4468754-hd_1280_720_24fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Engin Altundağ",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "f1398c988099588ddf4874f50bb8f34cc90a1821931abdf3ad22a8d122238274",
+        "derivative": "34fadcfb93d44b70382ca59f32922b713007c082070931037a593f0104ebee60"
+      },
+      "rawPath": "raw/pexels-4468754.mp4",
+      "derivativePath": "derivatives/auto-factory-wide-4468754-12s.mp4",
+      "actualSubject": "Industrial robots weld and move around bare car body shells; sparks at approximately 2 seconds. Same factory setup as pexels-6450803.",
+      "intendedSubject": "auto-factory-wide",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale.",
+        "Not VinFast. These two factory clips depict substantially the same setup; prefer alternatives rather than counting them as distinct locations."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 9.083333333333334,
+        "derivativeDurationSeconds": 9.1
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 273,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/auto-factory-wide-4468754-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          9.067
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Industrial robots weld and move around bare car body shells; sparks at approximately 2 seconds. Same factory setup as pexels-6450803. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      }
+    },
+    {
+      "id": "pexels-14335821",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/drone-footage-of-apartment-buildings-14335821/",
+      "mediaURL": "https://videos.pexels.com/video-files/14335821/14335821-hd_1280_720_30fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Grind 4K videos",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "943bc808ba48677cce84b3ae943607498728e26d696468db3368ebec60522ed8",
+        "derivative": "b479b1597f6f8d45787f1a5da53aefc40768f4a983cde6d4831f6ab265b0ea25"
+      },
+      "rawPath": "raw/pexels-14335821.mp4",
+      "derivativePath": "derivatives/residential-city-aerial-14335821-12s.mp4",
+      "actualSubject": "Aerial moving view over low-rise residential roofs and a tree-filled urban grid; distant city skyline. Not a close view of apartment towers.",
+      "intendedSubject": "residential-city-aerial",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/residential-city-aerial-14335821-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Aerial moving view over low-rise residential roofs and a tree-filled urban grid; distant city skyline. Not a close view of apartment towers. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+      },
+      "sourceReportedLocation": "Santa Monica, California — Pexels description only; independent geolocation not performed."
+    },
+    {
+      "id": "vinfast-vfe34",
+      "kind": "photograph",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VFe34.png",
+      "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/VinFast_VFe34.png/1920px-VinFast_VFe34.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Tttrung",
+      "attribution": "Tttrung",
+      "title": "VinFast VFe34.png",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "99692ce1f687e66e6672ac59ea8072500c69f49c096172f160477c7522f00895",
+        "derivative": "fd4ce8af4c0fffa9368d1d1657dba20a7cd526b6ffb7125301ba41c3bd9b62eb"
+      },
+      "rawPath": "raw/vinfast-vfe34.png",
+      "derivativePath": "derivatives/vinfast-vfe34-fit.jpg",
+      "actualSubject": "White VinFast VF e34 at an indoor public display, model badge visible.",
+      "period": {
+        "value": "2022-01-15",
+        "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+      },
+      "location": {
+        "value": null,
+        "basis": "Commons geolocation where supplied; otherwise description only",
+        "description": "Hanoi, Royal City mall — Commons uploader description; not independently geolocated.",
+        "independentlyVerified": false
+      },
+      "metadataPath": "raw/vinfast-vfe34.commons-metadata.json",
+      "limits": [
+        "Historical photograph; does not establish current operations, financial performance or funding.",
+        "Attribution and license link required where license specifies; indicate resize.",
+        "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+      ],
+      "derivative": {
+        "width": 1466,
+        "height": 1080,
+        "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+      },
+      "inspection": {
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+        "observations": "White VinFast VF e34 at an indoor public display, model badge visible."
+      },
+      "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/7/74/VinFast_VFe34.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+      "attributionText": "VinFast VFe34.png — Tttrung; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:VinFast_VFe34.png; official Commons thumbnail resized/converted to JPEG.",
+      "selectionStatus": "selected",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vinfast-vf8",
+      "kind": "photograph",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinfast_VF8.jpg",
+      "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Vinfast_VF8.jpg/1920px-Vinfast_VF8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Mliu92",
+      "attribution": "Mliu92",
+      "title": "Vinfast VF8.jpg",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "233ec01aa4b445e1f2c29d538a8eb5926ee2472d033a0315e8c0a83e7dc0a4dc",
+        "derivative": "44e1cc55eb742cb954e58b802acf7e37d42abab5ca236ef656a425c752eab397"
+      },
+      "rawPath": "raw/vinfast-vf8.jpg",
+      "derivativePath": "derivatives/vinfast-vf8-fit.jpg",
+      "actualSubject": "Silver VinFast VF 8 viewed through dealership glass, rear and side visible.",
+      "period": {
+        "value": "26 December 2022 (according to Exif data)",
+        "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+      },
+      "location": {
+        "value": "37.538578,-122.301914",
+        "basis": "Commons geolocation where supplied; otherwise description only",
+        "description": "Hillsdale Shopping Center dealership, San Mateo, California — per-file description and coordinates.",
+        "independentlyVerified": false
+      },
+      "metadataPath": "raw/vinfast-vf8.commons-metadata.json",
+      "limits": [
+        "Historical photograph; does not establish current operations, financial performance or funding.",
+        "Attribution and license link required where license specifies; indicate resize.",
+        "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+      ],
+      "derivative": {
+        "width": 1434,
+        "height": 1080,
+        "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+      },
+      "inspection": {
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+        "observations": "Silver VinFast VF 8 viewed through dealership glass, rear and side visible."
+      },
+      "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Vinfast_VF8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+      "attributionText": "Vinfast VF8.jpg — Mliu92; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Vinfast_VF8.jpg; official Commons thumbnail resized/converted to JPEG.",
+      "selectionStatus": "selected",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vingroup-times-city",
+      "kind": "photograph",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+      "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/VinGroup_Times_City.jpg/1920px-VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Nguyen QuocTrung",
+      "attribution": "Nguyen QuocTrung",
+      "title": "VinGroup Times City.jpg",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+        "derivative": "a5b3d8b63f004084d994a7c9caa421750bf059b981957ad133aa16e0ace75b1b"
+      },
+      "rawPath": "raw/vingroup-times-city.jpg",
+      "derivativePath": "derivatives/vingroup-times-city-fit.jpg",
+      "actualSubject": "Times City apartment towers, pedestrian courtyard, statues and fountains.",
+      "period": {
+        "value": "2018-04-26 12:52:54",
+        "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+      },
+      "location": {
+        "value": null,
+        "basis": "Commons geolocation where supplied; otherwise description only",
+        "description": "Times City, Hanoi — file identification; independent capture location not verified.",
+        "independentlyVerified": false
+      },
+      "metadataPath": "raw/vingroup-times-city.commons-metadata.json",
+      "limits": [
+        "Historical photograph; does not establish current operations, financial performance or funding.",
+        "Attribution and license link required where license specifies; indicate resize.",
+        "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+      ],
+      "derivative": {
+        "width": 1440,
+        "height": 1080,
+        "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+      },
+      "inspection": {
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+        "observations": "Times City apartment towers, pedestrian courtyard, statues and fountains."
+      },
+      "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+      "attributionText": "VinGroup Times City.jpg — Nguyen QuocTrung; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg; official Commons thumbnail resized/converted to JPEG.",
+      "selectionStatus": "selected",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vinhomes-central-park",
+      "kind": "photograph",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg",
+      "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg/1920px-C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Xuanphuocle",
+      "attribution": "Xuanphuocle",
+      "title": "Công viên Vinhomes Central Park, Bình Thạnh, Thành phố Hồ Chí Minh 25-05-2024 13.jpg",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "6ea9f94140f423bc6ccf166650339ffb614b1ee03ac05aedd4ac7a2f6cffc5de",
+        "derivative": "2337c863fa9346913bceff6b5999575b347ead2103d0de0f1963034b12d5aff7"
+      },
+      "rawPath": "raw/vinhomes-central-park.jpg",
+      "derivativePath": "derivatives/vinhomes-central-park-fit.jpg",
+      "actualSubject": "Vinhomes Central Park apartment towers at night, park and bright ground lights in foreground.",
+      "period": {
+        "value": "2024-05-25 20:25:40",
+        "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+      },
+      "location": {
+        "value": "10.793372,106.725447",
+        "basis": "Commons geolocation where supplied; otherwise description only",
+        "description": "Binh Thanh, Ho Chi Minh City — per-file description and coordinates.",
+        "independentlyVerified": false
+      },
+      "metadataPath": "raw/vinhomes-central-park.commons-metadata.json",
+      "limits": [
+        "Historical photograph; does not establish current operations, financial performance or funding.",
+        "Attribution and license link required where license specifies; indicate resize.",
+        "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+      ],
+      "derivative": {
+        "width": 1440,
+        "height": 1080,
+        "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+      },
+      "inspection": {
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+        "observations": "Vinhomes Central Park apartment towers at night, park and bright ground lights in foreground."
+      },
+      "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/9/9e/C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+      "attributionText": "Công viên Vinhomes Central Park, Bình Thạnh, Thành phố Hồ Chí Minh 25-05-2024 13.jpg — Xuanphuocle; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg; official Commons thumbnail resized/converted to JPEG.",
+      "selectionStatus": "selected",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vinhomes-hai-van",
+      "kind": "photograph",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg",
+      "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg/1920px-Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "creator": "Bánhmỳchảo",
+      "attribution": "Bánhmỳchảo",
+      "title": "Vinhomes Hải Vân Bay.jpg",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "1661ca991047bd7d444d8944d3cc16e24cf8d14315790779de0b7e36ec3218f1",
+        "derivative": "267cdf991d5eb6cbc2441241fa3647e48bffa0d5e5563d037822a4b34576b968"
+      },
+      "rawPath": "raw/vinhomes-hai-van.jpg",
+      "derivativePath": "derivatives/vinhomes-hai-van-fit.jpg",
+      "actualSubject": "Distant coastal earthworks and road below Hai Van mountains, viewed through foreground foliage.",
+      "period": {
+        "value": "2026-08-20 17:55:05",
+        "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+      },
+      "location": {
+        "value": "16.155144,108.133683",
+        "basis": "Commons geolocation where supplied; otherwise description only",
+        "description": "Hai Van Bay, Da Nang — uploader description and coordinates; project identity source-reported, not proved by visible signage.",
+        "independentlyVerified": false
+      },
+      "metadataPath": "raw/vinhomes-hai-van.commons-metadata.json",
+      "limits": [
+        "Historical photograph; does not establish current operations, financial performance or funding.",
+        "Attribution and license link required where license specifies; indicate resize.",
+        "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+      ],
+      "derivative": {
+        "width": 810,
+        "height": 1080,
+        "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+      },
+      "inspection": {
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+        "observations": "Distant coastal earthworks and road below Hai Van mountains, viewed through foreground foliage."
+      },
+      "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+      "attributionText": "Vinhomes Hải Vân Bay.jpg — Bánhmỳchảo; CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en); source: https://commons.wikimedia.org/wiki/File:Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg; official Commons thumbnail resized/converted to JPEG.",
+      "selectionStatus": "selected",
+      "identityReview": {
+        "status": "source-attributed-project; visual-project-identity-unverified",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true,
+        "limitation": "Photo shows coastal earthworks without identifiable project signage. Hai Van Bay attribution comes from Commons uploader metadata, not independently proven by pixels."
+      }
+    },
+    {
+      "id": "vinfast-vf6-hanoi",
+      "kind": "photograph",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:NewOne_-_red_electric_Suv_VinFast_VF_6.jpg",
+      "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NewOne_-_red_electric_Suv_VinFast_VF_6.jpg/1920px-NewOne_-_red_electric_Suv_VinFast_VF_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Newone",
+      "attribution": "Newone",
+      "title": "NewOne - red electric Suv VinFast VF 6.jpg",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "4ee6bd793925751f1583f4fac7667ffc003946956eacb52fbb50a2fcef914307",
+        "derivative": "b79819c155b92e7ba5e0ad6edf36e987d59ea74d80159362c08655a59cad1706"
+      },
+      "rawPath": "raw/vinfast-vf6-hanoi.jpg",
+      "derivativePath": "derivatives/vinfast-vf6-hanoi-fit.jpg",
+      "actualSubject": "Red VinFast VF 6 parked on a Hanoi street; intrinsic photographer/date/website marking at bottom left.",
+      "period": {
+        "value": "Taken on 23 June 2024, 17:49:08",
+        "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+      },
+      "location": {
+        "value": "21.024664,105.849533",
+        "basis": "Commons geolocation where supplied; otherwise description only",
+        "description": "Hoan Kiem, Hanoi — per-file description and coordinates.",
+        "independentlyVerified": false
+      },
+      "metadataPath": "raw/vinfast-vf6-hanoi.commons-metadata.json",
+      "limits": [
+        "Historical photograph; does not establish current operations, financial performance or funding.",
+        "Attribution and license link required where license specifies; indicate resize.",
+        "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license.",
+        "Existing photographer/date/website marking is intrinsic to source and retained; no watermark added by this preparation."
+      ],
+      "derivative": {
+        "width": 1440,
+        "height": 1080,
+        "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+      },
+      "inspection": {
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+        "observations": "Red VinFast VF 6 parked on a Hanoi street; intrinsic photographer/date/website marking at bottom left."
+      },
+      "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/6/65/NewOne_-_red_electric_Suv_VinFast_VF_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+      "attributionText": "NewOne - red electric Suv VinFast VF 6.jpg — Newone; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:NewOne_-_red_electric_Suv_VinFast_VF_6.jpg; official Commons thumbnail resized/converted to JPEG.",
+      "selectionStatus": "selected",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "pexels-7735858-s012-024",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/close-up-shot-of-a-woman-counting-bank-notes-7735858/",
+      "mediaURL": "https://videos.pexels.com/video-files/7735858/7735858-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Mikhail Nilov",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "7ffd1ebd2d32caceb12175a5dc779ec88cbdacc3d985051f209d7ea8a9517c41",
+        "derivative": "d3906f5fe4dd716e6f2fb0434818726b8478e531351888e58bca1192a1cfd100"
+      },
+      "rawPath": "raw/pexels-7735858.mp4",
+      "derivativePath": "derivatives/pexels-7735858-s012-024.mp4",
+      "actualSubject": "Hand adds and sorts US-dollar notes at source 16–23s; same table as earlier selection, disjoint source time. Not VND.",
+      "intendedSubject": "banknotes-counting",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 12,
+        "sourceEndSeconds": 24,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV 1Hz plus final frame across full selected interval",
+        "contactSheet": "derivatives/pexels-7735858-s012-024.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "sourceSampleTimesSeconds": [
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          23.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Hand adds and sorts US-dollar notes at source 16–23s; same table as earlier selection, disjoint source time. Not VND. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+      },
+      "parentAssetID": "pexels-7735858"
+    },
+    {
+      "id": "pexels-8731467-s012-024",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/businessmen-reading-a-paperwork-8731467/",
+      "mediaURL": "https://videos.pexels.com/video-files/8731467/8731467-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Mikhail Nilov",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "389f849672090568fde2654d729305070cb135e38856c0d615deb9912330b1b3",
+        "derivative": "d494e568db172ae1642594df9f10f8207f1b8ff56ed4b191fd702da33cc35093"
+      },
+      "rawPath": "raw/pexels-8731467.mp4",
+      "derivativePath": "derivatives/pexels-8731467-s012-024.mp4",
+      "actualSubject": "Two men continue reviewing a spiral-bound report; later framing reveals hands, page gestures and notebook more clearly. Text not readable.",
+      "intendedSubject": "office-report",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 12,
+        "sourceEndSeconds": 24,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV 1Hz plus final frame across full selected interval",
+        "contactSheet": "derivatives/pexels-8731467-s012-024.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "sourceSampleTimesSeconds": [
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          23.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Two men continue reviewing a spiral-bound report; later framing reveals hands, page gestures and notebook more clearly. Text not readable. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+      },
+      "parentAssetID": "pexels-8731467"
+    },
+    {
+      "id": "pexels-14059249-s012-024",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+      "mediaURL": "https://videos.pexels.com/video-files/14059249/14059249-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "utopia 36",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+        "derivative": "706d969f5674e6eea568b4eea16a1d99a5dce0ce6930f8b79792a92afd2fbd75"
+      },
+      "rawPath": "raw/pexels-14059249.mp4",
+      "derivativePath": "derivatives/pexels-14059249-s012-024.mp4",
+      "actualSubject": "Camera continues moving past unfinished concrete apartment towers; perspective changes across full interval and crane structure remains visible.",
+      "intendedSubject": "construction-cranes",
+      "period": null,
+      "location": null,
+      "limits": [
+        "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 12,
+        "sourceEndSeconds": 24,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV 1Hz plus final frame across full selected interval",
+        "contactSheet": "derivatives/pexels-14059249-s012-024.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "sourceSampleTimesSeconds": [
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          23.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Camera continues moving past unfinished concrete apartment towers; perspective changes across full interval and crane structure remains visible. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+      },
+      "sourceReportedLocation": "Kyiv, Ukraine — Pexels description only; independent geolocation not performed.",
+      "parentAssetID": "pexels-14059249"
+    },
+    {
+      "id": "pexels-4388349",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/a-drone-video-over-a-coastal-city-4388349/",
+      "mediaURL": "https://videos.pexels.com/video-files/4388349/4388349-hd_1280_720_50fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Đình Luật",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "f31e3b78e4922d25e0ea4d4e790a2c9506ac32787a210efac12f1b1731b905b7",
+        "derivative": "008607cd40d2d2cd7419ae1ab4518f50321ce02ab88af79d13d7db90678ab770"
+      },
+      "rawPath": "raw/pexels-4388349.mp4",
+      "derivativePath": "derivatives/vietnam-coastal-city-4388349-12s.mp4",
+      "actualSubject": "Drone approaches coastal beachfront high-rises, surf and rows of beach umbrellas; buildings enlarge across selected interval. Pexels identifies Vietnam; exact coastal city not independently established.",
+      "intendedSubject": "vietnam-coastal-city",
+      "period": null,
+      "location": {
+        "value": "Vietnam; coastal city unspecified",
+        "basis": "Official Pexels page description, consistent with inspected imagery; exact camera location not independently geolocated.",
+        "independentlyVerified": false
+      },
+      "limits": [
+        "Illustrative location footage; does not establish Vingroup operations, funding or current conditions. Any exact property identity requires separate attribution.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 360,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/vietnam-coastal-city-4388349-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          11.967
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Drone approaches coastal beachfront high-rises, surf and rows of beach umbrellas; buildings enlarge across selected interval. Pexels identifies Vietnam; exact coastal city not independently established. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+      },
+      "sourceReportedLocation": "Vietnam; coastal city unspecified"
+    },
+    {
+      "id": "pexels-3450024",
+      "kind": "video",
+      "sourceURL": "https://www.pexels.com/video/view-of-a-city-in-vietnam-3450024/",
+      "mediaURL": "https://videos.pexels.com/video-files/3450024/3450024-hd_1280_720_30fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "Quang Thịnh",
+      "hash": {
+        "algorithm": "sha256",
+        "raw": "f7d275ae4e2d603385c66679074c91f9afbfe48dcf6538e656a02dd869e9fde8",
+        "derivative": "0f77cfb74a4e6aa4a1925cae0ff895eb9ef1622b1d02bf7db8d0ca5addf50deb"
+      },
+      "rawPath": "raw/pexels-3450024.mp4",
+      "derivativePath": "derivatives/vietnam-saigon-twilight-3450024-12s.mp4",
+      "actualSubject": "Real timelapse over river, moving clouds and boats at twilight, with distinctive stepped tower resembling Landmark 81 and surrounding apartment cluster. Pexels identifies Saigon; no current-project or funding inference.",
+      "intendedSubject": "vietnam-saigon-twilight",
+      "period": null,
+      "location": {
+        "value": "Saigon / Ho Chi Minh City, Vietnam",
+        "basis": "Official Pexels page description, consistent with inspected imagery; exact camera location not independently geolocated.",
+        "independentlyVerified": false
+      },
+      "limits": [
+        "Illustrative location footage; does not establish Vingroup operations, funding or current conditions. Any exact property identity requires separate attribution.",
+        "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+        "Pexels restrictions include no implied endorsement and no standalone resale."
+      ],
+      "selectedInterval": {
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 10.710700000000001,
+        "derivativeDurationSeconds": 10.7
+      },
+      "derivative": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 321,
+        "audio": "removed; original bytes retained",
+        "transform": "fit and pad; no crop, no watermark added"
+      },
+      "inspection": {
+        "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+        "contactSheet": "derivatives/vietnam-saigon-twilight-3450024-12s.contact.jpg",
+        "sampleTimesSeconds": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          10.667
+        ],
+        "reviewed": true,
+        "continuousWatching": false,
+        "listened": false,
+        "observations": "Real timelapse over river, moving clouds and boats at twilight, with distinctive stepped tower resembling Landmark 81 and surrounding apartment cluster. Pexels identifies Saigon; no current-project or funding inference. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+      },
+      "sourceReportedLocation": "Saigon / Ho Chi Minh City, Vietnam"
+    }
+  ],
+  "supplementalRetained": {
+    "id": "vinfast-factory-vines",
+    "selected": false,
+    "reason": "Additional licensed source retained; image is VinES sign, not a factory assembly view; intrinsic camera watermark present. See separate receipt."
+  },
+  "failedCandidates": [
+    {
+      "sourceURL": "https://www.pexels.com/video/apartment-buildings-in-an-urban-city-4770824/",
+      "reason": "No available public CDN candidate among probed dimensions/fps; replaced with other actual apartment/city footage."
+    }
+  ],
+  "expansion": {
+    "additionalMovingSeconds": 58.7,
+    "newAssetIDs": [
+      "pexels-7735858-s012-024",
+      "pexels-8731467-s012-024",
+      "pexels-14059249-s012-024",
+      "pexels-4388349",
+      "pexels-3450024"
+    ],
+    "newSourceCount": 2,
+    "disjointExistingSourceCount": 3,
+    "photoIdentityStatusFile": "photo-status.json",
+    "sourceIntervalLedger": "source-interval-ledger.json",
+    "originalIDsAndKindsPreserved": true
+  }
+}

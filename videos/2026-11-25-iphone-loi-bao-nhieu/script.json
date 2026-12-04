@@ -1,0 +1,159 @@
+[
+  {
+    "id": "ident",
+    "pose": "12-waving",
+    "setting": "Phố đêm OVA",
+    "beats": [
+      [
+        "Sự thật ẩn giấu. Mình là Cú Đèn.",
+        "Sự thật ẩn giấu. Mình là Cú Đèn.",
+        "Đèn sáng theo nhạc hiệu"
+      ],
+      [
+        "Ở đây, mình cùng bạn lần theo những con số.",
+        "Ở đây, mình cùng bạn lần theo những con số.",
+        "Ánh đèn mở ra câu chuyện"
+      ]
+    ]
+  },
+  {
+    "id": "hook",
+    "pose": "05-questioning",
+    "setting": "Quầy điện thoại",
+    "beats": [
+      [
+        "Bạn trả 30 triệu cho một chiếc iPhone.",
+        "Bạn trả ba mươi triệu cho một chiếc ai phôn.",
+        "Điện thoại được cầm lên cùng thẻ giá",
+        "hook"
+      ],
+      [
+        "Vậy trong 30 triệu đó, Apple lời bao nhiêu?",
+        "Vậy trong ba mươi triệu đó, áp pồ lời bao nhiêu?",
+        "Cú Đèn chỉ vào thẻ giá và hỏi phần lãi"
+      ]
+    ]
+  },
+  {
+    "id": "vat",
+    "pose": "11-point-right",
+    "setting": "Máy in hóa đơn",
+    "beats": [
+      [
+        "Thử mua thẳng từ Apple. Giá 30 triệu đã có thuế giá trị gia tăng 8%.",
+        "Thử mua thẳng từ áp pồ. Giá ba mươi triệu đã có thuế giá trị gia tăng tám phần trăm.",
+        "Hóa đơn trượt khỏi máy"
+      ],
+      [
+        "Tách phần thuế ra, giá trước thuế còn khoảng 27,78 triệu đồng.",
+        "Tách phần thuế ra, giá trước thuế còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+        "Dải thuế tách khỏi cuộn hóa đơn"
+      ]
+    ]
+  },
+  {
+    "id": "report",
+    "pose": "13-point-left",
+    "setting": "Bàn đọc báo cáo",
+    "beats": [
+      [
+        "Mở trang 27 báo cáo năm tài chính 2026 của Apple.",
+        "Mở trang hai mươi bảy báo cáo năm tài chính hai nghìn không trăm hai mươi sáu của áp pồ.",
+        "Trang gốc đặt trên bàn"
+      ],
+      [
+        "Dòng sản phẩm ghi biên lãi gộp 39,3%.",
+        "Dòng sản phẩm ghi biên lãi gộp ba mươi chín phẩy ba phần trăm.",
+        "Khung chữ nhật khóa đúng ô 39,3%"
+      ],
+      [
+        "Con số này tính chung cả iPhone, máy Mac, iPad và các thiết bị khác.",
+        "Con số này tính chung cả ai phôn, máy mác, ai pát và các thiết bị khác.",
+        "Biểu tượng các thiết bị cùng gom vào nhóm sản phẩm"
+      ]
+    ]
+  },
+  {
+    "id": "estimate",
+    "pose": "06-idea",
+    "setting": "Sổ tính giá vốn",
+    "beats": [
+      [
+        "Nếu chiếc iPhone này có cùng biên lãi gộp với cả nhóm thì sao?",
+        "Nếu chiếc ai phôn này có cùng biên lãi gộp với cả nhóm thì sao?",
+        "Thẻ 27,78 triệu chạy vào sổ"
+      ],
+      [
+        "Lấy giá trước thuế nhân 39,3%, mình được khoảng 10,9 triệu đồng lãi gộp.",
+        "Lấy giá trước thuế nhân ba mươi chín phẩy ba phần trăm, mình được khoảng mười phẩy chín triệu đồng lãi gộp.",
+        "Thanh giá trị chia ra phần lãi gộp và giá vốn"
+      ]
+    ]
+  },
+  {
+    "id": "retail",
+    "pose": "14-point-up",
+    "setting": "Quầy đại lý và khay giao hàng",
+    "beats": [
+      [
+        "Còn khi bạn chọn iPhone ở đại lý, thẻ giá cho biết số tiền bạn trả.",
+        "Còn khi bạn chọn ai phôn ở đại lý, thẻ giá cho biết số tiền bạn trả.",
+        "Tay thao tác với điện thoại và nhánh giá người mua xuất hiện",
+        "retail"
+      ],
+      [
+        "Để tính phần của Apple, mình còn cần giá hãng bán cho kênh phân phối.",
+        "Để tính phần của áp pồ, mình còn cần giá hãng bán cho kênh phân phối.",
+        "Điện thoại chuyển qua kênh phân phối, phiếu giá bán sỉ lật ra dấu hỏi"
+      ]
+    ]
+  },
+  {
+    "id": "cost",
+    "pose": "07-worried",
+    "setting": "Bàn kỹ thuật và sổ chi phí",
+    "beats": [
+      [
+        "Nhìn chiếc máy trên tay, bạn dễ nghĩ ngay đến màn hình và linh kiện.",
+        "Nhìn chiếc máy trên tay, bạn dễ nghĩ ngay đến màn hình và linh kiện.",
+        "Điện thoại thật đổi góc, mô phỏng tách lớp màn hình và linh kiện",
+        "cost"
+      ],
+      [
+        "Sổ của Apple còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập.",
+        "Sổ của áp pồ còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập.",
+        "Hóa đơn vận hành đi vào sổ, cột lãi ròng giữ dấu hỏi"
+      ]
+    ]
+  },
+  {
+    "id": "answer",
+    "pose": "16-confident",
+    "setting": "Trở lại quầy",
+    "beats": [
+      [
+        "Mười triệu chín trăm nghìn đồng là lãi gộp minh họa, khi mua trực tiếp và dùng biên lãi bình quân.",
+        "Mười triệu chín trăm nghìn đồng là lãi gộp minh họa, khi mua trực tiếp và dùng biên lãi bình quân.",
+        "Thẻ ước tính đặt cạnh điện thoại",
+        "answer"
+      ],
+      [
+        "Còn số lãi của từng chiếc iPhone, báo cáo công khai của Apple không có con số đó.",
+        "Còn số lãi của từng chiếc ai phôn, báo cáo công khai của áp pồ không có con số đó.",
+        "Cú Đèn mở sổ doanh thu, ô lãi từng chiếc chưa có số"
+      ]
+    ]
+  },
+  {
+    "id": "bye",
+    "pose": "12-waving",
+    "setting": "Phố đêm OVA",
+    "beats": [
+      [
+        "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+        "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+        "Cú Đèn vẫy tay, ánh vàng quay về phố"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "u06",
+  "captionText": "Muốn biết riêng tiền lãi, mình phải tách phần phí ra. Trong thuyết minh, riêng lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ, còn phí phát hành hơn một nghìn tỷ. Chỉ lấy lãi vay thì bình quân khoảng sáu mươi chín phẩy chín tỷ mỗi ngày. Nói gọn thành tiền lãi đã bỏ mất một phần ý nghĩa.",
+  "text": "Muốn biết riêng tiền lãi, mình phải tách phần phí ra. Trong thuyết minh, riêng lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ, còn phí phát hành hơn một nghìn tỷ. Chỉ lấy lãi vay thì bình quân khoảng sáu mươi chín phẩy chín tỷ mỗi ngày. Nói gọn thành tiền lãi đã bỏ mất một phần ý nghĩa.",
+  "requestSHA256": "3e17f249755bdb071ed892d0438f514377a88b59b1fc2da5efbc1a5119a87c1e",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.43,
+  "sha256": "42f78e6c98d02d90dd665c83975782f1c2b6e6784c445d5572ed64039d001238",
+  "wallSeconds": 14.424114600056782,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "36",
+  "text": "Lần tới gặp một tiêu đề hàng chục tỷ mỗi ngày, bạn hãy hỏi: dòng nào, kỳ nào, và đó là tiền hay chi phí? Mình đã để báo cáo và phép tính trong hồ sơ nguồn. Bạn muốn mình mở báo cáo doanh nghiệp nào tiếp theo? Hãy để lại bình luận, và đăng ký nếu muốn cùng đọc những con số theo cách này.",
+  "requestSHA256": "07064d519e5321fadafe121677195956bf70efdd2cf765923ebc069ba4f5e6b2",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.01,
+  "sha256": "fff602b3a34aa7c647d3456d38e537d9941002de626d8b7601fedbdc0af55f4c",
+  "wallSeconds": 17.751466099987738,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

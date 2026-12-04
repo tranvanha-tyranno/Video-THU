@@ -1,0 +1,28 @@
+{
+  "frames": 7103,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "duration": "236.766667",
+  "audio": "aac",
+  "loudness": "-16.11",
+  "peak": "-5.02",
+  "maxCadenceError": 6.666666915108865e-07,
+  "fullDecode": true,
+  "sha256": "f62261049adbead03b765c167a5a947b5e0ae1775ed366109c0efd3267ffec9b",
+  "liveFrames": 1422,
+  "photo": {
+    "original": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\assets\\originals\\samsung-phone-2.jpg",
+    "srcSHA256": "1b441976bdec9c3659c7e1d6db9c756e5b28bed5fa6f73ece502c4a4ec7d0b08",
+    "crop": null,
+    "wordmarkOnly": [
+      2487,
+      3687,
+      2908,
+      3861
+    ],
+    "displaySHA256": "c14040f579101e9c9f922e0618fc930f3a6dfa37e3d89a352592ea1923da8fdd"
+  },
+  "captionCount": 100,
+  "voiceSourceSHA256": "1b47941a0ba138cf21de0f6b89ee17905ed05ed472dc34564ae01c5b5e34624e"
+}

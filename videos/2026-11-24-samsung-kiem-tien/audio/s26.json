@@ -1,0 +1,15 @@
+{
+  "id": "s26",
+  "text": "Đến đây, câu hỏi hay hơn là điều kiện nào có thể thay đổi. Nếu năng lực cung ứng tăng, nhu cầu chậm lại hoặc cạnh tranh mạnh hơn, giá và phần lãi có thể chịu áp lực. Trên mô hình quen thuộc, mình cho thêm hàng xuất hiện trong khi đơn mua ít đi. Lợi thế khan cung giảm. Một quý rất tốt cho biết chuyện đã xảy ra; nó không tự bảo đảm những quý sau giống hệt.",
+  "captionText": "Đến đây, câu hỏi hay hơn là điều kiện nào có thể thay đổi. Nếu năng lực cung ứng tăng, nhu cầu chậm lại hoặc cạnh tranh mạnh hơn, giá và phần lãi có thể chịu áp lực. Trên mô hình quen thuộc, mình cho thêm hàng xuất hiện trong khi đơn mua ít đi. Lợi thế khan cung giảm. Một quý rất tốt cho biết chuyện đã xảy ra; nó không tự bảo đảm những quý sau giống hệt.",
+  "requestSHA256": "665091cad2bf80a744b59a871c483a695ce3de162e678625b2af80c153bf491f",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.01,
+  "sha256": "e733305d8e6b92043f08f666b4469d187aba1944b57c5c05500b23bf5468dc2d",
+  "wallSeconds": 14.238392200088128,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

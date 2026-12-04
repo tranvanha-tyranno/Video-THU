@@ -1,0 +1,59 @@
+{
+  "id": "vinhomes-hai-van",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg/1920px-Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "creator": "Bánhmỳchảo",
+  "attribution": "Bánhmỳchảo",
+  "title": "Vinhomes Hải Vân Bay.jpg",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "1661ca991047bd7d444d8944d3cc16e24cf8d14315790779de0b7e36ec3218f1",
+    "derivative": "267cdf991d5eb6cbc2441241fa3647e48bffa0d5e5563d037822a4b34576b968"
+  },
+  "rawPath": "raw/vinhomes-hai-van.jpg",
+  "derivativePath": "derivatives/vinhomes-hai-van-fit.jpg",
+  "actualSubject": "Distant coastal earthworks and road below Hai Van mountains, viewed through foreground foliage.",
+  "period": {
+    "value": "2026-08-20 17:55:05",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": "16.155144,108.133683",
+    "basis": "Commons geolocation where supplied; otherwise description only",
+    "description": "Hai Van Bay, Da Nang — uploader description and coordinates; project identity source-reported, not proved by visible signage.",
+    "independentlyVerified": false
+  },
+  "metadataPath": "raw/vinhomes-hai-van.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+  ],
+  "derivative": {
+    "width": 810,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+    "observations": "Distant coastal earthworks and road below Hai Van mountains, viewed through foreground foliage."
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+  "attributionText": "Vinhomes Hải Vân Bay.jpg — Bánhmỳchảo; CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en); source: https://commons.wikimedia.org/wiki/File:Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg; official Commons thumbnail resized/converted to JPEG.",
+  "selectionStatus": "selected",
+  "identityReview": {
+    "status": "source-attributed-project; visual-project-identity-unverified",
+    "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+    "selectedFileConfirmed": true,
+    "licenseMetadataConfirmed": true,
+    "rawAndDerivativeHashesConfirmed": true,
+    "limitation": "Photo shows coastal earthworks without identifiable project signage. Hai Van Bay attribution comes from Commons uploader metadata, not independently proven by pixels."
+  }
+}

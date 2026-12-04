@@ -1,0 +1,110 @@
+[
+  {
+    "scene": "ident",
+    "frame": 8,
+    "action": "lamp",
+    "gain": 0.05,
+    "seconds": 0.68,
+    "trigger": "Sự thật ẩn giấu.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "host",
+    "frame": 308,
+    "action": "paper",
+    "gain": 0.045,
+    "seconds": 0.43,
+    "trigger": "Mình là Cú Đèn của Sự Thật Ẩn Giấu.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "profit",
+    "frame": 607,
+    "action": "paper",
+    "gain": 0.049,
+    "seconds": 0.33,
+    "trigger": "Chín tháng năm 2026, tập đoàn lãi sau thuế 23.746 tỷ đồng.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "three",
+    "frame": 1077,
+    "action": "paper",
+    "gain": 0.04,
+    "seconds": 0.3,
+    "trigger": "Trang một báo cáo ngày mười tháng mười một của Chứng khoán Á Châu ghi: trong ba tháng, cổ phiếu HPG giảm 5,8%.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "sale",
+    "frame": 1796,
+    "action": "contact",
+    "gain": 0.08,
+    "seconds": 0.24,
+    "trigger": "Giả sử xưởng bán một cuộn thép được mười đồng.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "sale",
+    "frame": 1820,
+    "action": "rail",
+    "gain": 0.035,
+    "seconds": 2.1,
+    "trigger": "Giả sử xưởng bán một cuộn thép được mười đồng.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "sale",
+    "frame": 1908,
+    "action": "contact",
+    "gain": 0.11,
+    "seconds": 0.38,
+    "trigger": "Khách nhận hàng, xưởng còn hai đồng lãi gộp.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "cost",
+    "frame": 1997,
+    "action": "contact",
+    "gain": 0.07,
+    "seconds": 0.22,
+    "trigger": "Đến cuộn kế tiếp, khách vẫn chỉ trả mười đồng.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "cost",
+    "frame": 2021,
+    "action": "rail",
+    "gain": 0.035,
+    "seconds": 2.1,
+    "trigger": "Đến cuộn kế tiếp, khách vẫn chỉ trả mười đồng.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "cost",
+    "frame": 2109,
+    "action": "contact",
+    "gain": 0.1,
+    "seconds": 0.34,
+    "trigger": "Cũng bán được một cuộn, phần còn lại chỉ bằng một nửa.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "rate",
+    "frame": 2481,
+    "action": "paper",
+    "gain": 0.046,
+    "seconds": 0.3,
+    "trigger": "Nếu đòi hai mươi phần trăm, bạn chỉ trả gần chín mươi hai đồng.",
+    "source": "original synthesis"
+  },
+  {
+    "scene": "bye",
+    "frame": 3313,
+    "action": "lamp",
+    "gain": 0.043,
+    "seconds": 0.7,
+    "trigger": "Đèn mình vẫn để sáng ở đây.",
+    "source": "original synthesis"
+  }
+]

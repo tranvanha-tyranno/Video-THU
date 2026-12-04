@@ -1,0 +1,59 @@
+{
+  "id": "vinfast-vf6-hanoi",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:NewOne_-_red_electric_Suv_VinFast_VF_6.jpg",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NewOne_-_red_electric_Suv_VinFast_VF_6.jpg/1920px-NewOne_-_red_electric_Suv_VinFast_VF_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creator": "Newone",
+  "attribution": "Newone",
+  "title": "NewOne - red electric Suv VinFast VF 6.jpg",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "4ee6bd793925751f1583f4fac7667ffc003946956eacb52fbb50a2fcef914307",
+    "derivative": "b79819c155b92e7ba5e0ad6edf36e987d59ea74d80159362c08655a59cad1706"
+  },
+  "rawPath": "raw/vinfast-vf6-hanoi.jpg",
+  "derivativePath": "derivatives/vinfast-vf6-hanoi-fit.jpg",
+  "actualSubject": "Red VinFast VF 6 parked on a Hanoi street; intrinsic photographer/date/website marking at bottom left.",
+  "period": {
+    "value": "Taken on 23 June 2024, 17:49:08",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": "21.024664,105.849533",
+    "basis": "Commons geolocation where supplied; otherwise description only",
+    "description": "Hoan Kiem, Hanoi — per-file description and coordinates.",
+    "independentlyVerified": false
+  },
+  "metadataPath": "raw/vinfast-vf6-hanoi.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license.",
+    "Existing photographer/date/website marking is intrinsic to source and retained; no watermark added by this preparation."
+  ],
+  "derivative": {
+    "width": 1440,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+    "observations": "Red VinFast VF 6 parked on a Hanoi street; intrinsic photographer/date/website marking at bottom left."
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/6/65/NewOne_-_red_electric_Suv_VinFast_VF_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+  "attributionText": "NewOne - red electric Suv VinFast VF 6.jpg — Newone; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:NewOne_-_red_electric_Suv_VinFast_VF_6.jpg; official Commons thumbnail resized/converted to JPEG.",
+  "selectionStatus": "selected",
+  "identityReview": {
+    "status": "source-identification-consistent-with-pixels",
+    "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+    "selectedFileConfirmed": true,
+    "licenseMetadataConfirmed": true,
+    "rawAndDerivativeHashesConfirmed": true
+  }
+}

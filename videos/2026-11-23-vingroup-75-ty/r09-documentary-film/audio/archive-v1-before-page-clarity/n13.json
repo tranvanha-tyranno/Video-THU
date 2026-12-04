@@ -1,0 +1,15 @@
+{
+  "id": "n13",
+  "captionText": "Muốn theo tiền, mình mở lại trang mười hai, báo cáo lưu chuyển tiền tệ. Dòng tiền kinh doanh thuần dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng. Tổng này đã trừ tiền lãi thực trả và thuế đã nộp. Phía trên có điều chỉnh tăng các khoản phải trả. Như ở công trình minh họa, thời điểm thanh toán ảnh hưởng tiền trong kỳ; không thể coi cả tổng này là tiền lời bán hàng.",
+  "text": "Muốn theo tiền, mình mở lại trang mười hai, báo cáo lưu chuyển tiền tệ. Dòng tiền kinh doanh thuần dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng. Tổng này đã trừ tiền lãi thực trả và thuế đã nộp. Phía trên có điều chỉnh tăng các khoản phải trả. Như ở công trình minh họa, thời điểm thanh toán ảnh hưởng tiền trong kỳ; không thể coi cả tổng này là tiền lời bán hàng.",
+  "requestSHA256": "fe3636b82ba9c3cdb5fb263a464633c02d03df64dc2598103c2eceae6874b97d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.88,
+  "sha256": "a34e8a6d9571a11a3dbdafd1a556f2cbbe83b3aee3f126a2b4723594a5c275b5",
+  "wallSeconds": 14.242984100012109,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

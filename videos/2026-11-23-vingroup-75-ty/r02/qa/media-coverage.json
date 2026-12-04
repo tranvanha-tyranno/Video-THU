@@ -1,0 +1,128 @@
+{
+  "durationSeconds": 440.2,
+  "movingSeconds": 114.5999999999,
+  "movingPercent": 26.033621081303956,
+  "photographSeconds": 24,
+  "photographPercent": 5.452067242162653,
+  "uniqueVideoIntervals": [
+    {
+      "id": "pexels-14059249",
+      "start": 0,
+      "end": 6,
+      "unit": "u01",
+      "timelineStart": 3.0,
+      "duration": 6
+    },
+    {
+      "id": "pexels-8731467",
+      "start": 0,
+      "end": 8,
+      "unit": "u07",
+      "timelineStart": 84.4,
+      "duration": 8
+    },
+    {
+      "id": "pexels-7646681",
+      "start": 0,
+      "end": 8.4333333333,
+      "unit": "u08",
+      "timelineStart": 98.7,
+      "duration": 8.4333333333
+    },
+    {
+      "id": "pexels-8731467",
+      "start": 8,
+      "end": 12,
+      "unit": "u09",
+      "timelineStart": 115.16666666666667,
+      "duration": 4
+    },
+    {
+      "id": "pexels-14059249",
+      "start": 6,
+      "end": 12,
+      "unit": "u10",
+      "timelineStart": 129.73333333333332,
+      "duration": 6
+    },
+    {
+      "id": "pexels-9991145",
+      "start": 0,
+      "end": 6,
+      "unit": "u10",
+      "timelineStart": 135.73333333333332,
+      "duration": 6
+    },
+    {
+      "id": "pexels-8731467-s012-024",
+      "start": 0,
+      "end": 6,
+      "unit": "u16",
+      "timelineStart": 203.03333333333333,
+      "duration": 6
+    },
+    {
+      "id": "pexels-9991145",
+      "start": 6,
+      "end": 12,
+      "unit": "u18",
+      "timelineStart": 232.5,
+      "duration": 6
+    },
+    {
+      "id": "pexels-14059249-s012-024",
+      "start": 0,
+      "end": 12,
+      "unit": "u20",
+      "timelineStart": 264.56666666666666,
+      "duration": 12
+    },
+    {
+      "id": "pexels-8731467-s012-024",
+      "start": 6,
+      "end": 12,
+      "unit": "u21",
+      "timelineStart": 279.0,
+      "duration": 6
+    },
+    {
+      "id": "pexels-13761469",
+      "start": 0,
+      "end": 11.4666666666,
+      "unit": "u25",
+      "timelineStart": 346.8,
+      "duration": 11.4666666666
+    },
+    {
+      "id": "pexels-3450024",
+      "start": 0,
+      "end": 10.7,
+      "unit": "u29",
+      "timelineStart": 393.06666666666666,
+      "duration": 10.7
+    },
+    {
+      "id": "construction-process-disjoint-12s",
+      "start": 0,
+      "end": 12,
+      "unit": "u30",
+      "timelineStart": 410.4,
+      "duration": 12
+    },
+    {
+      "id": "pexels-14335821",
+      "start": 0,
+      "end": 12,
+      "unit": "u31",
+      "timelineStart": 427.3,
+      "duration": 12
+    }
+  ],
+  "excluded": [
+    "USD banknote stock: incorrect currency context",
+    "6450803 duplicate factory setup",
+    "HaiVan ambiguous distant earthworks",
+    "VF6 intrinsic photographer watermark"
+  ],
+  "continuousViewing": false
+}

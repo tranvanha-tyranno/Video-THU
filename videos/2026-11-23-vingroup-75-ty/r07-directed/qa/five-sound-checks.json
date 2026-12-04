@@ -1,0 +1,67 @@
+[
+  {
+    "id": 10,
+    "scene": "s01",
+    "phrase": "Nhưng khoan",
+    "time": 4.933,
+    "kind": "whoosh",
+    "description": "Ngắt giả định ngày nào cũng chuyển tiền",
+    "asset": "assets\\sfx\\whoosh.ogg",
+    "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+    "license": "CC0 1.0",
+    "peak": 0.12,
+    "duration": 0.42352083333333335
+  },
+  {
+    "id": 12,
+    "scene": "s07",
+    "phrase": "Đến tháng Bảy",
+    "time": 85.247,
+    "kind": "move",
+    "description": "Lật từ kỳ ghi sổ sang ngày trả",
+    "asset": "assets\\sfx\\move.ogg",
+    "sha256": "7bb0ccc4d3da18df270c40bd7b659a0501397a126eb531f4700af6b0d84a2835",
+    "license": "CC0 1.0",
+    "peak": 0.09,
+    "duration": 0.5003958333333334
+  },
+  {
+    "id": 17,
+    "scene": "s15",
+    "phrase": "Vật tư đã tới",
+    "time": 197.24,
+    "kind": "impact",
+    "description": "Vật tư tới công trình",
+    "asset": "assets\\sfx\\impact.ogg",
+    "sha256": "0e29a484700c0eab6223cf7ff3e22fbd430f9efc521516bf7a9be0b592df0379",
+    "license": "CC0 1.0",
+    "peak": 0.075,
+    "duration": 0.548
+  },
+  {
+    "id": 21,
+    "scene": "s20",
+    "phrase": "về chậm",
+    "time": 279.553,
+    "kind": "move",
+    "description": "Ngày thu trượt, hạn trả không đổi",
+    "asset": "assets\\sfx\\move.ogg",
+    "sha256": "7bb0ccc4d3da18df270c40bd7b659a0501397a126eb531f4700af6b0d84a2835",
+    "license": "CC0 1.0",
+    "peak": 0.095,
+    "duration": 0.5003958333333334
+  },
+  {
+    "id": 25,
+    "scene": "s23",
+    "phrase": "ba điều",
+    "time": 335.373,
+    "kind": "whoosh",
+    "description": "Chốt ba câu hỏi",
+    "asset": "assets\\sfx\\whoosh.ogg",
+    "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+    "license": "CC0 1.0",
+    "peak": 0.08,
+    "duration": 0.42352083333333335
+  }
+]

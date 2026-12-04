@@ -1,0 +1,1 @@
+Only16:9 horizontal. The master will be exports/Vingroup-r08-16x9.mp4. No1:1/vertical render belongs to this batch. R07 remains rejected and preserved. Exact351.3s narration/mix kept; new source and action-shot plan in source-snapshot/, assets/ and shot-manifest.json. Technical checks and independent bounded review do not mean user accepted the style.

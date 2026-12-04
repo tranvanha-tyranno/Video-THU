@@ -1,0 +1,238 @@
+[
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\BeVietnamPro-Bold.ttf",
+    "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847",
+    "bytes": 140300
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\BeVietnamPro-Regular.ttf",
+    "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3",
+    "bytes": 132948
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\BeVietnamPro-SemiBold.ttf",
+    "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71",
+    "bytes": 136736
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\cfo-page.png",
+    "sha256": "1304732865b028f549b3c087f47c69c2d52364f12833da780dd8d166ae08ba2c",
+    "bytes": 206622,
+    "dimensions": [
+      715,
+      1011
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\cfo.png",
+    "sha256": "52adc6258c4b4fc9a4ab59d05623f1206eca1d9046edcb2f5aaa29a093298bc3",
+    "bytes": 10408,
+    "dimensions": [
+      544,
+      40
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\expense-page.png",
+    "sha256": "93fc87dba43141357cdde34ba7e950853d46def3e07ba6a1772f8a9c48b82870",
+    "bytes": 231054,
+    "dimensions": [
+      952,
+      1345
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\expense.png",
+    "sha256": "629c5a07f18b2e8b242d761b9a8874e5e06d79ff60e29bb0adf75f1e49ddeab0",
+    "bytes": 29853,
+    "dimensions": [
+      724,
+      108
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\paid-page.png",
+    "sha256": "1304732865b028f549b3c087f47c69c2d52364f12833da780dd8d166ae08ba2c",
+    "bytes": 206622,
+    "dimensions": [
+      715,
+      1011
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\paid.png",
+    "sha256": "a987f96f3940c26b42fe7d8a74ec0c49c7cc7d6effe3aced744bb744341cd33d",
+    "bytes": 18247,
+    "dimensions": [
+      544,
+      51
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\plan.json",
+    "sha256": "43b547381642e897cfa1b050c4bd39d45fbff7063dc7983598a8075ff54436ec",
+    "bytes": 65706
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\01-normal.png",
+    "sha256": "f1c64e08f7372e22ee37701305080a6e8a14a5c9aab03fc53165ee65e3ce2a13",
+    "bytes": 34942,
+    "dimensions": [
+      159,
+      176
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\02-happy.png",
+    "sha256": "7e24ca71a6c538c063f500f29bedf73f8623e00287aa40e331a565df78a33744",
+    "bytes": 38733,
+    "dimensions": [
+      175,
+      177
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\03-laughing.png",
+    "sha256": "a813442700d2f9b81aecc4d5ab28290b381e92092b999ad1c18dd158459b3914",
+    "bytes": 43141,
+    "dimensions": [
+      195,
+      191
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\04-surprised.png",
+    "sha256": "92d10ed826bfc0f99f1b1b3ce16647628fb47a433459c0ac8a76141f1264d8ff",
+    "bytes": 40463,
+    "dimensions": [
+      200,
+      205
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\05-questioning.png",
+    "sha256": "9ea6842121473291034bc3b53978111d6e4c15dd8a348bf5fef22a4420c5b93f",
+    "bytes": 38898,
+    "dimensions": [
+      164,
+      205
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\06-idea.png",
+    "sha256": "f8438fae365fa683575e7b49673ab90353cf5ec9672cf7e54e89018ff2f22245",
+    "bytes": 42826,
+    "dimensions": [
+      164,
+      223
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\07-worried.png",
+    "sha256": "0508d38b9c335aa34a0f4864100969fe687f4d76866bf1f6f1335cfa1e4639b3",
+    "bytes": 38732,
+    "dimensions": [
+      178,
+      176
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\08-sad.png",
+    "sha256": "f1b6b9da4d1693b43dee49d85e5b0eaa1d6aef4e9cb233175288fc6b490ef4ee",
+    "bytes": 35472,
+    "dimensions": [
+      162,
+      177
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\09-angry.png",
+    "sha256": "cd713c99a1a500d48dc72c9bbc7722e6b6084e93e377e4e09bc8518bf26e8fc6",
+    "bytes": 38488,
+    "dimensions": [
+      175,
+      175
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\10-amazed.png",
+    "sha256": "06de71bbc00ce6c3f6d96c1258919ab3325b7f0e67d8cbd1dbfdf733d8d24836",
+    "bytes": 42891,
+    "dimensions": [
+      192,
+      185
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\11-point-right.png",
+    "sha256": "712b7edad45994bb33cb8827487dca6a7975bdb767b371ff01b3062da406347e",
+    "bytes": 37388,
+    "dimensions": [
+      174,
+      191
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\12-waving.png",
+    "sha256": "c9c9d14aa021f9fcd6cb20f33e878f123a5e2d545dd4e36bf732b88fa2852505",
+    "bytes": 38449,
+    "dimensions": [
+      168,
+      189
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\13-point-left.png",
+    "sha256": "c95385c932256bb05dde6548246b30c4e5c67e2e33ff11639e20d7af70983dd4",
+    "bytes": 36917,
+    "dimensions": [
+      186,
+      177
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\14-point-up.png",
+    "sha256": "c71bb6b4e2f41f588a763674e3fcfb04406d9be02bd4940183b8f6593e8aa35b",
+    "bytes": 37176,
+    "dimensions": [
+      175,
+      191
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\15-shrugging.png",
+    "sha256": "a9f110f72ad043a297b6a26bbee8efdf842c14bc6bcc05820b94959669659da0",
+    "bytes": 39746,
+    "dimensions": [
+      200,
+      189
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\16-confident.png",
+    "sha256": "a5251db8ecec3293c9137ed09c9b82ee45c86d130edd719bdd96d32963700b1a",
+    "bytes": 41668,
+    "dimensions": [
+      184,
+      185
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\17-facepalm.png",
+    "sha256": "72d60ffde98b64f4963277b402f58cbef624d76555c8394f8509dba96ca3efbe",
+    "bytes": 36082,
+    "dimensions": [
+      175,
+      191
+    ]
+  },
+  {
+    "file": "workflows\\reference-video\\cinematic\\public\\vingroup-20261123\\owl\\18-dizzy.png",
+    "sha256": "6749bde3e102f1b2f7603c3d41f41bce9100aaf513fdbc877eb71a1ee11bb3cf",
+    "bytes": 39100,
+    "dimensions": [
+      180,
+      177
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# Main agent visual review — bounded scope
+
+Inspected all111shot late-state working stills in overview sheets, and selected native actual source/read crops. Stills by themselves did not establish motion; dense complete-interval samples from proofs s01/s07/s12/s15/s20/s23/s24 and targeted seam windows were also inspected. Independent critic found real causal failures, then separately verified their corrections in actual updated proofs. See independent-critic.md, critic-recheck.md, invoice-final-recheck.md. No continuous AV playback/listening or user acceptance claimed.
+
+Specific fixes observed: no money leaves the account during recording-only June shot; July payment does transfer and reduce it; materials invoice retains its later deadline; building floors do not reverse through the identified seams; delayed ordinary receipt remains later than debt deadline when reserves are used, then paid slip turns green; component labels never overlap; whole support note remains present; chosen source cells correspond to current column and original units. Relevant handover uses actual key/handshake interval, construction uses construction. Images establish context only, never a named entity transaction.
+
+Remaining designed holds: opening3s focuses the entity/figure/period/measure before the explanatory turn; short actual-report holds give original cells time to read; completed question/closing states hold after their action. Motion deltas are diagnostics, not an aesthetic pass. No extra ratio variants allowed.
+
+One late conservative continuity correction keeps an already-filled account full when revisited during s15 and s18. It is not another narration/mix change. Isolated full-size scene patches are retained; master will be spliced, decoded and sampled again. Old pre-patch picture retained, no pixel-identical encoded-output claim. Final technical results live in qa/verification.json after the final splice.

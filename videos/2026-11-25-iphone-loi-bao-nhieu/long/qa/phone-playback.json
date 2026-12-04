@@ -1,0 +1,223 @@
+[
+  {
+    "scene": "hook",
+    "file": "01-hook.mp4",
+    "planned": 135,
+    "presented": 135,
+    "first": 7.266667,
+    "last": 11.733333,
+    "stills": [
+      "play-01-hook-0.jpg",
+      "play-01-hook-1.jpg",
+      "play-01-hook-2.jpg"
+    ]
+  },
+  {
+    "scene": "receipt",
+    "file": "02-receipt.mp4",
+    "planned": 159,
+    "presented": 159,
+    "first": 49.966667,
+    "last": 55.233333,
+    "stills": [
+      "play-02-receipt-0.jpg",
+      "play-02-receipt-1.jpg",
+      "play-02-receipt-2.jpg"
+    ]
+  },
+  {
+    "scene": "direct",
+    "file": "03-direct.mp4",
+    "planned": 197,
+    "presented": 197,
+    "first": 83.233333,
+    "last": 89.766667,
+    "stills": [
+      "play-03-direct-0.jpg",
+      "play-03-direct-1.jpg",
+      "play-03-direct-2.jpg"
+    ]
+  },
+  {
+    "scene": "supply",
+    "file": "04-supply.mp4",
+    "planned": 216,
+    "presented": 216,
+    "first": 99.666667,
+    "last": 106.833333,
+    "stills": [
+      "play-04-supply-0.jpg",
+      "play-04-supply-1.jpg",
+      "play-04-supply-2.jpg"
+    ]
+  },
+  {
+    "scene": "assembly",
+    "file": "05-assembly.mp4",
+    "planned": 230,
+    "presented": 230,
+    "first": 114.133333,
+    "last": 121.766667,
+    "stills": [
+      "play-05-assembly-0.jpg",
+      "play-05-assembly-1.jpg",
+      "play-05-assembly-2.jpg"
+    ]
+  },
+  {
+    "scene": "logistics",
+    "file": "06-logistics.mp4",
+    "planned": 125,
+    "presented": 125,
+    "first": 133.2,
+    "last": 137.333333,
+    "stills": [
+      "play-06-logistics-0.jpg",
+      "play-06-logistics-1.jpg",
+      "play-06-logistics-2.jpg"
+    ]
+  },
+  {
+    "scene": "logistics",
+    "file": "07-logistics.mp4",
+    "planned": 182,
+    "presented": 182,
+    "first": 137.366667,
+    "last": 143.4,
+    "stills": [
+      "play-07-logistics-0.jpg",
+      "play-07-logistics-1.jpg",
+      "play-07-logistics-2.jpg"
+    ]
+  },
+  {
+    "scene": "retail",
+    "file": "08-retail.mp4",
+    "planned": 206,
+    "presented": 206,
+    "first": 300.566667,
+    "last": 307.4,
+    "stills": [
+      "play-08-retail-0.jpg",
+      "play-08-retail-1.jpg",
+      "play-08-retail-2.jpg"
+    ]
+  },
+  {
+    "scene": "twoBills",
+    "file": "09-twoBills.mp4",
+    "planned": 171,
+    "presented": 171,
+    "first": 317.666667,
+    "last": 323.333333,
+    "stills": [
+      "play-09-twoBills-0.jpg",
+      "play-09-twoBills-1.jpg",
+      "play-09-twoBills-2.jpg"
+    ]
+  },
+  {
+    "scene": "twoBills",
+    "file": "10-twoBills.mp4",
+    "planned": 153,
+    "presented": 153,
+    "first": 324.333333,
+    "last": 329.4,
+    "stills": [
+      "play-10-twoBills-0.jpg",
+      "play-10-twoBills-1.jpg",
+      "play-10-twoBills-2.jpg"
+    ]
+  },
+  {
+    "scene": "markdown",
+    "file": "11-markdown.mp4",
+    "planned": 213,
+    "presented": 213,
+    "first": 353.866667,
+    "last": 360.933333,
+    "stills": [
+      "play-11-markdown-0.jpg",
+      "play-11-markdown-1.jpg",
+      "play-11-markdown-2.jpg"
+    ]
+  },
+  {
+    "scene": "risk",
+    "file": "12-risk.mp4",
+    "planned": 211,
+    "presented": 211,
+    "first": 372.133333,
+    "last": 379.133333,
+    "stills": [
+      "play-12-risk-0.jpg",
+      "play-12-risk-1.jpg",
+      "play-12-risk-2.jpg"
+    ]
+  },
+  {
+    "scene": "risk",
+    "file": "13-risk.mp4",
+    "planned": 193,
+    "presented": 193,
+    "first": 379.166667,
+    "last": 385.566667,
+    "stills": [
+      "play-13-risk-0.jpg",
+      "play-13-risk-1.jpg",
+      "play-13-risk-2.jpg"
+    ]
+  },
+  {
+    "scene": "rd",
+    "file": "14-rd.mp4",
+    "planned": 190,
+    "presented": 190,
+    "first": 410.066667,
+    "last": 416.366667,
+    "stills": [
+      "play-14-rd-0.jpg",
+      "play-14-rd-1.jpg",
+      "play-14-rd-2.jpg"
+    ]
+  },
+  {
+    "scene": "services",
+    "file": "15-services.mp4",
+    "planned": 177,
+    "presented": 177,
+    "first": 459.6,
+    "last": 465.466667,
+    "stills": [
+      "play-15-services-0.jpg",
+      "play-15-services-1.jpg",
+      "play-15-services-2.jpg"
+    ]
+  },
+  {
+    "scene": "calendar",
+    "file": "16-calendar.mp4",
+    "planned": 198,
+    "presented": 198,
+    "first": 466.533333,
+    "last": 473.1,
+    "stills": [
+      "play-16-calendar-0.jpg",
+      "play-16-calendar-1.jpg",
+      "play-16-calendar-2.jpg"
+    ]
+  },
+  {
+    "scene": "recap",
+    "file": "17-recap.mp4",
+    "planned": 224,
+    "presented": 224,
+    "first": 504.6,
+    "last": 512.033333,
+    "stills": [
+      "play-17-recap-0.jpg",
+      "play-17-recap-1.jpg",
+      "play-17-recap-2.jpg"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "vinhomes-central-park",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg/1920px-C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creator": "Xuanphuocle",
+  "attribution": "Xuanphuocle",
+  "title": "Công viên Vinhomes Central Park, Bình Thạnh, Thành phố Hồ Chí Minh 25-05-2024 13.jpg",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "6ea9f94140f423bc6ccf166650339ffb614b1ee03ac05aedd4ac7a2f6cffc5de",
+    "derivative": "2337c863fa9346913bceff6b5999575b347ead2103d0de0f1963034b12d5aff7"
+  },
+  "rawPath": "raw/vinhomes-central-park.jpg",
+  "derivativePath": "derivatives/vinhomes-central-park-fit.jpg",
+  "actualSubject": "Vinhomes Central Park apartment towers at night, park and bright ground lights in foreground.",
+  "period": {
+    "value": "2024-05-25 20:25:40",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": "10.793372,106.725447",
+    "basis": "Commons geolocation where supplied; otherwise description only",
+    "description": "Binh Thanh, Ho Chi Minh City — per-file description and coordinates.",
+    "independentlyVerified": false
+  },
+  "metadataPath": "raw/vinhomes-central-park.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+  ],
+  "derivative": {
+    "width": 1440,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+    "observations": "Vinhomes Central Park apartment towers at night, park and bright ground lights in foreground."
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/9/9e/C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+  "attributionText": "Công viên Vinhomes Central Park, Bình Thạnh, Thành phố Hồ Chí Minh 25-05-2024 13.jpg — Xuanphuocle; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_Vinhomes_Central_Park%2C_B%C3%ACnh_Th%E1%BA%A1nh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_25-05-2024_13.jpg; official Commons thumbnail resized/converted to JPEG.",
+  "selectionStatus": "selected",
+  "identityReview": {
+    "status": "source-identification-consistent-with-pixels",
+    "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+    "selectedFileConfirmed": true,
+    "licenseMetadataConfirmed": true,
+    "rawAndDerivativeHashesConfirmed": true
+  }
+}

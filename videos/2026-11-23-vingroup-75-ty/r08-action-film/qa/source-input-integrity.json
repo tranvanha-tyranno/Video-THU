@@ -1,0 +1,12 @@
+{
+  "mediaHashChecks": 7,
+  "evidenceHashChecks": 11,
+  "supportNoteHash": "9ddd677160ccc5a8eba0a3eac1235a943e04f58fa1c386efe72e7127dc7601c5",
+  "exactMixRetained": true,
+  "sourceReportSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f",
+  "paidApiCalls": 0,
+  "narrationRegenerated": false,
+  "newAspectVariants": false,
+  "onlyExportAspect": "16:9 horizontal",
+  "scope": "Byte integrity and metadata; not an aesthetic pass or proof of continuous listening."
+}

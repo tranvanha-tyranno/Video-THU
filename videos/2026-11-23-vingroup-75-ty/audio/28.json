@@ -1,0 +1,13 @@
+{
+  "id": "28",
+  "text": "Thử một mô hình hoàn toàn giả định, không phải số liệu Vingroup. Tạm bỏ qua các chi phí khác. Dự án vay và đầu tư một trăm, trả mười tiền lãi mỗi năm; gốc trả cuối năm hai, khi thu về một trăm hai mươi. Tổng thu vừa đủ gốc và lãi. Nhưng năm đầu chưa bán được gì thì lấy đâu ra mười để trả?",
+  "requestSHA256": "4dcc0ca3361f5bc8c5050d525eab7de602bfd1b409075af63a96fe916b555989",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.04,
+  "sha256": "6a9c5e0e0f0121129b123411bdd4e998fbedd0f91e3bf1c8291f3f668e497d62",
+  "wallSeconds": 19.12081919994671,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,27 @@
+{
+  "id": "revenue",
+  "kind": "revenue",
+  "label": "",
+  "value": "",
+  "pose": "16-confident",
+  "beats": [
+    {
+      "caption": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng iPhone, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu.",
+      "spoken": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng ai phôn, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu.",
+      "file": "69ff37220d5c7a71.wav",
+      "samples": 318720
+    },
+    {
+      "caption": "Apple ghi doanh thu iPhone khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la.",
+      "spoken": "Áp pồ ghi doanh thu ai phôn khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la.",
+      "file": "41529ae4c0e0e7c0.wav",
+      "samples": 245760
+    },
+    {
+      "caption": "Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.",
+      "spoken": "Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.",
+      "file": "0a03a2a0f6765753.wav",
+      "samples": 264960
+    }
+  ]
+}

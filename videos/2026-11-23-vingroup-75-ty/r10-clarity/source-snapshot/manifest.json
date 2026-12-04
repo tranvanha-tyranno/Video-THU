@@ -1,0 +1,50 @@
+[
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/core.tsx",
+    "sha256": "c31881eb70246056dfd37c2a2c548dffac384d2003e372b6fbb166f75d72fe76"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/editorial.tsx",
+    "sha256": "e12fcbbab804252057364429aca44c01334de0f732dad3048bb84b8383d29ea3"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/index.tsx",
+    "sha256": "4849c5b8831573efc39236635438e29145e251abacfb0517d0568e4c31d95bb9"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/mechanisms.tsx",
+    "sha256": "1ad8c3a232e866fc86961a6cfd2475fd8d3075928b09e8d57ba9bc2383ea5b72"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/model-proof.tsx",
+    "sha256": "6a22b83bb2f22881fd6ddee2420905138aaab543e6b63f8793568d70b1d11f62"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/objects.tsx",
+    "sha256": "2b9b5c59bd58d253fcd0719830ba47641d2370d90cf99e52ee1dbf8d7d7d1f0a"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-clarity-entry.tsx",
+    "sha256": "1ec7dcc88af9070b65b9f893343deb5b62fd14546c182cfe57ac04cdc7c5926e"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/scripts/render-vingroup-clarity-film.mjs",
+    "sha256": "eb0dfc1a74d3dfaf5cfdf648830450323851c925d490f46770fa24428c92fc7c"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_clarity_qa.py",
+    "sha256": "6f15463aa878af8c6210171f4c0de193c539244e28d537b25db0fe4cb1ecfc19"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r10-clarity/timeline.json",
+    "sha256": "e471e6e7d52418ecfcc6b834c7f72848d79b1216616ab827a9d492d958aa554b"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r10-clarity/assets/media-manifest.json",
+    "sha256": "cf59f329c4654a533b5fc8a534fd4745c1e317c8718fe70d3ba3c3b8aba1324a"
+  },
+  {
+    "file": "videos/2026-11-23-vingroup-75-ty/r10-clarity/audio/final-mix.wav",
+    "sha256": "d4356ac3688acd2272ea928ced7185fa60f65171560f9f94cb5f1e78d9e7fdad"
+  }
+]

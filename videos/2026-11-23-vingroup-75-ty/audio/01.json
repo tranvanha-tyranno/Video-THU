@@ -1,0 +1,13 @@
+{
+  "id": "01",
+  "text": "Bảy mươi lăm tỷ đồng tiền lãi mỗi ngày. Nghe như một chiếc đồng hồ cứ chạy là tiền lại biến mất. Nhưng nếu lấy ngay con số đó để kết luận Vingroup sắp hết tiền, chúng ta có thể đọc sai cả báo cáo.",
+  "requestSHA256": "826feb83b2963ae7b333cb4f69d624979a0340cd343d747b0b8bb0716f0f1865",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 10.26,
+  "sha256": "50f08ee2fd4564d8c682b1a2d2df488516c3c8e8b5bcb47daa62f7087768f4a7",
+  "wallSeconds": 14.812665199977346,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "33",
+  "text": "Vậy con số mở đầu nói gì? Trong sáu tháng đầu năm hai nghìn không trăm hai mươi lăm, chi phí lãi vay và phát hành bình quân khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Còn tiền lãi thực trả bình quân khoảng sáu mươi sáu phẩy tám tỷ. Cả hai đều lớn. Nhưng không thể dùng thay cho nhau.",
+  "requestSHA256": "579ac682ca9341b8456617f4117f99662b2a72a0e9af89e1988d18bdda3d69af",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.16,
+  "sha256": "53690c255214d3e8bd2bbc5314fc6b641c904f58d4cf1e364bd6e55e88e98afc",
+  "wallSeconds": 16.430595900048502,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

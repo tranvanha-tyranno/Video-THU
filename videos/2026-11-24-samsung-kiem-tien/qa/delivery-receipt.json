@@ -1,0 +1,46 @@
+{
+  "output": "C:\\Users\\tyranno\\Documents\\output\\Samsung-kiem-tien-r01",
+  "files": [
+    {
+      "file": "Kich-ban.txt",
+      "bytes": 14423,
+      "sha256": "e43322af92fe5beba6b8f298a316bd227bb0a5a7a191607f6e4c159d25e294ce"
+    },
+    {
+      "file": "NGUON.md",
+      "bytes": 1988,
+      "sha256": "8450d76cff84046fdcc3951e6b8e0cc1542c7ac27db9f8083efb44cc1146a557"
+    },
+    {
+      "file": "Samsung-16x9.srt",
+      "bytes": 21590,
+      "sha256": "6e308340361b2b018d9de9b50e2f76eb1b75d7738705fbec077422d8b6e7070e"
+    },
+    {
+      "file": "Samsung-kiem-tien-16x9.mp4",
+      "bytes": 92866597,
+      "sha256": "f867ad6422f86c47d118c58fd42c6ed8dee4573f8bb47a784c0a89f5c59e9470"
+    },
+    {
+      "file": "SEO.txt",
+      "bytes": 3525,
+      "sha256": "1418d1cb0f25300ef6960312b2ddda9eb1823f6d466890cff96237e5014cd72b"
+    },
+    {
+      "file": "thumbnail-1.jpg",
+      "bytes": 131464,
+      "sha256": "6c85c9a69cf9f0339b208c56edee5c473c74666bbb9a81254d77b8a2e3b5da1b"
+    },
+    {
+      "file": "thumbnail-2.jpg",
+      "bytes": 134172,
+      "sha256": "d21b5ca5d281ab4b774883e557b9a9a4d41ca9370e23d87ce4a11d0d6c55f5ea"
+    },
+    {
+      "file": "thumbnail-options.jpg",
+      "bytes": 228760,
+      "sha256": "dc17e6ca80603d0af82a923bfaab1f89dbd74461b643f555d1cff07bb1b7a6c7"
+    }
+  ],
+  "status": "Delivered for user review; no publication or aesthetic approval."
+}

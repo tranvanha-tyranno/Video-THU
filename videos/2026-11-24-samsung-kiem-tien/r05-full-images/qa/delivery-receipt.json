@@ -1,0 +1,81 @@
+{
+  "output": "C:\\Users\\tyranno\\Documents\\output\\Samsung-kiem-tien-r05",
+  "files": [
+    {
+      "file": "FINAL-QA.md",
+      "sha256": "828662919dea3fd4e15b76a27c312f6c579f522c4b700c7619f207f698fcf1d7",
+      "bytes": 2930
+    },
+    {
+      "file": "footage-assets.json",
+      "sha256": "12da44c96700894b2145523ac43e8f193bc52ca3e5d8866bdbc93c363802f968",
+      "bytes": 9132
+    },
+    {
+      "file": "footage-caption-coverage.json",
+      "sha256": "23c3209497fe8fa9467a01884e554649ed089e2f9ecc664aeb0e8f30fc431f85",
+      "bytes": 390
+    },
+    {
+      "file": "footage-windows.json",
+      "sha256": "4a58d0e7dd83fc7a44c10aa2077e18c2ac1216ce9fb3026000dbc9b197765fb9",
+      "bytes": 10273
+    },
+    {
+      "file": "full-image-manifest.json",
+      "sha256": "822f5dd004350b921207a925c1ae06b4d6860c135eeb89cee4bc69ecf851fc28",
+      "bytes": 7784
+    },
+    {
+      "file": "image-change-scope.json",
+      "sha256": "29892b50425beb0d7f3e038bac45211cac2d4cc94773c315d9f64b70c2db4ae5",
+      "bytes": 614
+    },
+    {
+      "file": "Kich-ban.txt",
+      "sha256": "e9b981d33eca5fb7650c35385f5357c05538b7a713d8f0b9b7d0808b6e2e5fd2",
+      "bytes": 6569
+    },
+    {
+      "file": "NGUON.md",
+      "sha256": "4fda303bf1fe8c66eeea4c3b4fd15021756bb7c10a39cbe77fc21da88249de80",
+      "bytes": 4558
+    },
+    {
+      "file": "REVIEW.md",
+      "sha256": "160183aabc6980d4f9c881d73a9a778e5ac4b061f8f866e0b52afdf9c9784d06",
+      "bytes": 12980
+    },
+    {
+      "file": "Samsung-16x9.srt",
+      "sha256": "828270f2319dd52d35538f3f87da34f48e469ddaeae98dbdfe6736d4fe53fc5b",
+      "bytes": 9714
+    },
+    {
+      "file": "Samsung-r05-16x9.mp4",
+      "sha256": "4dd8a287ca3c51a8672274d91199db4b3a756d541646653ece181a6e3766630d",
+      "bytes": 49817576
+    },
+    {
+      "file": "SEO.txt",
+      "sha256": "b3c959349562644668cd8c77cf78c77f2f0bd594cb650f0d49182fbcfa5ed3e7",
+      "bytes": 3408
+    },
+    {
+      "file": "thumbnail-1.jpg",
+      "sha256": "6c85c9a69cf9f0339b208c56edee5c473c74666bbb9a81254d77b8a2e3b5da1b",
+      "bytes": 131464
+    },
+    {
+      "file": "thumbnail-2.jpg",
+      "sha256": "d21b5ca5d281ab4b774883e557b9a9a4d41ca9370e23d87ce4a11d0d6c55f5ea",
+      "bytes": 134172
+    },
+    {
+      "file": "thumbnail-options.jpg",
+      "sha256": "dc17e6ca80603d0af82a923bfaab1f89dbd74461b643f555d1cff07bb1b7a6c7",
+      "bytes": 228760
+    }
+  ],
+  "status": "For user review, not aesthetic approval or publication"
+}

@@ -1,0 +1,325 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\exports\\Samsung-r06-16x9.mp4",
+  "sha256": "13bdf7908d960dd82705606da6fc16300b5fc8aec81615bde6e18881a9a36826",
+  "sourceSHA256": "5f8a6d6953afc028c178985a601f3cadec9d3192bb1d4c8b69a9992d889f31e7",
+  "metadata": {
+    "frames": 7103,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080
+  },
+  "decodedFrames": 325,
+  "visualSelectedFrames": 117,
+  "sampling": "Every fourth frame across center +/-12, plus center +/-1; no continuous playback/listening.",
+  "targets": [
+    {
+      "name": "camera",
+      "center": 94,
+      "decodedRange": [
+        82,
+        106
+      ],
+      "selectedFrames": [
+        82,
+        86,
+        90,
+        93,
+        94,
+        95,
+        98,
+        102,
+        106
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-000094-camera.jpg",
+      "roi": [
+        392,
+        141,
+        1848,
+        960
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0
+    },
+    {
+      "name": "shop",
+      "center": 833,
+      "decodedRange": [
+        821,
+        845
+      ],
+      "selectedFrames": [
+        821,
+        825,
+        829,
+        832,
+        833,
+        834,
+        837,
+        841,
+        845
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-000833-shop.jpg"
+    },
+    {
+      "name": "order",
+      "center": 994,
+      "decodedRange": [
+        982,
+        1006
+      ],
+      "selectedFrames": [
+        982,
+        986,
+        990,
+        993,
+        994,
+        995,
+        998,
+        1002,
+        1006
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-000994-order.jpg"
+    },
+    {
+      "name": "delivery1",
+      "center": 2895,
+      "decodedRange": [
+        2883,
+        2907
+      ],
+      "selectedFrames": [
+        2883,
+        2887,
+        2891,
+        2894,
+        2895,
+        2896,
+        2899,
+        2903,
+        2907
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-002895-delivery1.jpg"
+    },
+    {
+      "name": "order2",
+      "center": 3135,
+      "decodedRange": [
+        3123,
+        3147
+      ],
+      "selectedFrames": [
+        3123,
+        3127,
+        3131,
+        3134,
+        3135,
+        3136,
+        3139,
+        3143,
+        3147
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-003135-order2.jpg"
+    },
+    {
+      "name": "delivery2",
+      "center": 4298,
+      "decodedRange": [
+        4286,
+        4310
+      ],
+      "selectedFrames": [
+        4286,
+        4290,
+        4294,
+        4297,
+        4298,
+        4299,
+        4302,
+        4306,
+        4310
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-004298-delivery2.jpg"
+    },
+    {
+      "name": "factory",
+      "center": 4574,
+      "decodedRange": [
+        4562,
+        4586
+      ],
+      "selectedFrames": [
+        4562,
+        4566,
+        4570,
+        4573,
+        4574,
+        4575,
+        4578,
+        4582,
+        4586
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-004574-factory.jpg",
+      "roi": [
+        570,
+        260,
+        1700,
+        640
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0
+    },
+    {
+      "name": "accept",
+      "center": 5071,
+      "decodedRange": [
+        5059,
+        5083
+      ],
+      "selectedFrames": [
+        5059,
+        5063,
+        5067,
+        5070,
+        5071,
+        5072,
+        5075,
+        5079,
+        5083
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-005071-accept.jpg"
+    },
+    {
+      "name": "report",
+      "center": 5884,
+      "decodedRange": [
+        5872,
+        5896
+      ],
+      "selectedFrames": [
+        5872,
+        5876,
+        5880,
+        5883,
+        5884,
+        5885,
+        5888,
+        5892,
+        5896
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-005884-report.jpg",
+      "roi": [
+        392,
+        141,
+        1848,
+        960
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0
+    },
+    {
+      "name": "bar",
+      "center": 6318,
+      "decodedRange": [
+        6306,
+        6330
+      ],
+      "selectedFrames": [
+        6306,
+        6310,
+        6314,
+        6317,
+        6318,
+        6319,
+        6322,
+        6326,
+        6330
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-006318-bar.jpg",
+      "roi": [
+        450,
+        700,
+        1770,
+        860
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0
+    },
+    {
+      "name": "city1",
+      "center": 6785,
+      "decodedRange": [
+        6773,
+        6797
+      ],
+      "selectedFrames": [
+        6773,
+        6777,
+        6781,
+        6784,
+        6785,
+        6786,
+        6789,
+        6793,
+        6797
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-006785-city1.jpg",
+      "roi": [
+        350,
+        380,
+        1850,
+        920
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0004374485596707819
+    },
+    {
+      "name": "city2",
+      "center": 6902,
+      "decodedRange": [
+        6890,
+        6914
+      ],
+      "selectedFrames": [
+        6890,
+        6894,
+        6898,
+        6901,
+        6902,
+        6903,
+        6906,
+        6910,
+        6914
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-006902-city2.jpg",
+      "roi": [
+        350,
+        380,
+        1850,
+        920
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0006189300411522634
+    },
+    {
+      "name": "city3",
+      "center": 7002,
+      "decodedRange": [
+        6990,
+        7014
+      ],
+      "selectedFrames": [
+        6990,
+        6994,
+        6998,
+        7001,
+        7002,
+        7003,
+        7006,
+        7010,
+        7014
+      ],
+      "sheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\qa\\independent-motion\\final\\sequence-007002-city3.jpg",
+      "roi": [
+        350,
+        380,
+        1850,
+        920
+      ],
+      "adjacentMeanAbsoluteChannelDifference": 0.0009835390946502057
+    }
+  ]
+}

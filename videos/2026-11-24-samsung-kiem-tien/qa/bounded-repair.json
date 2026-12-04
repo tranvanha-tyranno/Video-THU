@@ -1,0 +1,111 @@
+{
+  "original": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\renders\\Samsung-picture-16x9.mp4",
+  "originalSHA256": "5df61bd53f5b0264254b56df9c8c5cfd2a12dcaaf767738b473037e436087d85",
+  "final": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\renders\\Samsung-picture-repaired-16x9.mp4",
+  "metadata": {
+    "r_frame_rate": "30/1",
+    "time_base": "1/90000",
+    "duration": "528.466667",
+    "nb_frames": "15854",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "parts": [
+    {
+      "part": "part-00.mp4",
+      "fromFrame": 0,
+      "toFrameExclusive": 500,
+      "sceneRepair": null,
+      "frames": 500,
+      "timeBase": "1/90000",
+      "sha256": "dec2ea8f35bea45e6b0cc7044e54d39ddef7c3a3c48e9e799f3a5ec4d5a42fd9"
+    },
+    {
+      "part": "part-01.mp4",
+      "fromFrame": 500,
+      "toFrameExclusive": 1193,
+      "sceneRepair": "s02",
+      "frames": 693,
+      "timeBase": "1/90000",
+      "sha256": "fd360253f66a7f3e5de6fd52b71c5ecde7ced12000acf71795ea9b76f35ea819"
+    },
+    {
+      "part": "part-02.mp4",
+      "fromFrame": 1193,
+      "toFrameExclusive": 8025,
+      "sceneRepair": null,
+      "frames": 6832,
+      "timeBase": "1/90000",
+      "sha256": "849cdba4aaad7a108cd19b2bc8febe8276692d16d07739b33ba5500c88a5e6c9"
+    },
+    {
+      "part": "part-03.mp4",
+      "fromFrame": 8025,
+      "toFrameExclusive": 8705,
+      "sceneRepair": "s17",
+      "frames": 680,
+      "timeBase": "1/90000",
+      "sha256": "1111d25f22bf04ae051aef0251147c5bbfe79c5ec8b013f87021ea33aaeed99c"
+    },
+    {
+      "part": "part-04.mp4",
+      "fromFrame": 8705,
+      "toFrameExclusive": 10242,
+      "sceneRepair": null,
+      "frames": 1537,
+      "timeBase": "1/90000",
+      "sha256": "4bd5abf4ee7fae1a8e92e718683f98f48ba8d135103fd8e71035f1188ce96f17"
+    },
+    {
+      "part": "part-05.mp4",
+      "fromFrame": 10242,
+      "toFrameExclusive": 10992,
+      "sceneRepair": "s21",
+      "frames": 750,
+      "timeBase": "1/90000",
+      "sha256": "8715fc58b036c4505e1f836ab829808528c1e4e5e240eca071429e9b23591bbd"
+    },
+    {
+      "part": "part-06.mp4",
+      "fromFrame": 10992,
+      "toFrameExclusive": 13043,
+      "sceneRepair": null,
+      "frames": 2051,
+      "timeBase": "1/90000",
+      "sha256": "51399e84f6c7274878cb3b7ab0295fd904daa663e486ffab837600c03a69c766"
+    },
+    {
+      "part": "part-07.mp4",
+      "fromFrame": 13043,
+      "toFrameExclusive": 13918,
+      "sceneRepair": "s26",
+      "frames": 875,
+      "timeBase": "1/90000",
+      "sha256": "11fc3c2458849e95ca475a62db30f4b0c6d25279c51ba9d029ac3dc18ec11a8b"
+    },
+    {
+      "part": "part-08.mp4",
+      "fromFrame": 13918,
+      "toFrameExclusive": 15286,
+      "sceneRepair": null,
+      "frames": 1368,
+      "timeBase": "1/90000",
+      "sha256": "91c446ab038987e6dbaa743c3318852acf20b34e620d15637ca9a75625a87191"
+    },
+    {
+      "part": "part-09.mp4",
+      "fromFrame": 15286,
+      "toFrameExclusive": 15854,
+      "sceneRepair": "s31",
+      "frames": 568,
+      "timeBase": "1/90000",
+      "sha256": "af08e8dffc104f129216b6cff835ba12009b869d8632020f54c6f5d73cb92161"
+    }
+  ],
+  "changes": [
+    "s02/s31 moon moved away from title",
+    "s17 deliveries after full-screen media; slips clear faces"
+  ],
+  "scope": "Scene rendering changes; untouched intervals copied where frame-safe, each part normalized to 90000 timebase. Prior full picture retained."
+}

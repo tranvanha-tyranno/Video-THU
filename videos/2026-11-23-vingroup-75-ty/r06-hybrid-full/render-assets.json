@@ -1,0 +1,138 @@
+[
+  {
+    "file": "Baloo2-ExtraBold.ttf",
+    "sha256": "192aed51dbc4833fef312da2f63afe516e360ceb67fe21a28e9d717b5062bfdd"
+  },
+  {
+    "file": "BeVietnamPro-Bold.ttf",
+    "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847"
+  },
+  {
+    "file": "build-a.mp4",
+    "sha256": "708648053cc4bb63066eabc4e88e8e4549ad26cefb5b672e6d64f675f3d9ccba"
+  },
+  {
+    "file": "build-b.mp4",
+    "sha256": "83249d3a99280747945057b45b94d6a76abec92142df9f625c32fd63a296a43e"
+  },
+  {
+    "file": "build-c.mp4",
+    "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1"
+  },
+  {
+    "file": "calc-a.mp4",
+    "sha256": "af359f287775d208e7216089f3e12102948a145be03e375a77ae4d9dee874e80"
+  },
+  {
+    "file": "calc-d.mp4",
+    "sha256": "071fe98a31ca955fa1ee1a4464b9f9186ddab122be78562dc4ee5b681f2df12e"
+  },
+  {
+    "file": "calendar-a.mp4",
+    "sha256": "f163f944b4f01685e2a87efa3f4f8f6d45448df687da298fbc5a78d59dd2e1ff"
+  },
+  {
+    "file": "calendar-b.mp4",
+    "sha256": "1d50c5a3e2d32ad399c0285873ea5fde17cfa472692fbda3ee9308ed188672d6"
+  },
+  {
+    "file": "calendar-c.mp4",
+    "sha256": "861208336e9eb9697ec5ed44114180b15fe6249dd191233e2cea2c4bf870aa15"
+  },
+  {
+    "file": "cash-page.png",
+    "sha256": "ca7d76f08bdf7cf7bc087f38e7d6eac649b0554606b8c6fe49dd31fba970c335"
+  },
+  {
+    "file": "central-river.jpg",
+    "sha256": "91ee4782182dfe45f92c68574075b840e3dd2c9752741815010ac13aad27a7cd"
+  },
+  {
+    "file": "contract-a.mp4",
+    "sha256": "b06cd28c393435e0b330ef845f9e45b6b8c13245cd1e04c9e5a2a76c5e28eb08"
+  },
+  {
+    "file": "contract-b.mp4",
+    "sha256": "33306080d44615619c21fcfb918db62d515a9605606bdb376486cd4557a9305b"
+  },
+  {
+    "file": "contract-c.mp4",
+    "sha256": "a1f9ff1e575fb9d02196ed0a0e26a942e51eab674a4f207879019332d79dea2e"
+  },
+  {
+    "file": "expense.png",
+    "sha256": "629c5a07f18b2e8b242d761b9a8874e5e06d79ff60e29bb0adf75f1e49ddeab0"
+  },
+  {
+    "file": "factory-work.mp4",
+    "sha256": "8758c189b56a297a1f2d1bb4b6c55712af5839fdcc234701c585a563a0266ede"
+  },
+  {
+    "file": "final-mix.wav",
+    "sha256": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8"
+  },
+  {
+    "file": "handover.mp4",
+    "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1"
+  },
+  {
+    "file": "landmark-dusk.jpg",
+    "sha256": "38d5ca09acb2737a8577ae2cabbe914d0fefbcaf94c13e1e0b065af7fa717e43"
+  },
+  {
+    "file": "ocean-water.jpg",
+    "sha256": "4235d446d69332441a85989498dc1779f503f979a241e5300058774d4522dce2"
+  },
+  {
+    "file": "owl.png",
+    "sha256": "793ba11590796fa07805ed88a1448e9f1adc87e87a73f8b4f28e46bfa628033b"
+  },
+  {
+    "file": "paid.png",
+    "sha256": "a987f96f3940c26b42fe7d8a74ec0c49c7cc7d6effe3aced744bb744341cd33d"
+  },
+  {
+    "file": "payables-row.png",
+    "sha256": "9b3e60460f2518df72f3b144d300dbf5b1350039c6639f89dfe27b348177cfc2"
+  },
+  {
+    "file": "read-a.mp4",
+    "sha256": "2b1957181efcd289a94f989ac2c1e68aaaa0eea601d27277fd5dd75ad8310325"
+  },
+  {
+    "file": "read-d.mp4",
+    "sha256": "60268e1fd8a87f9c81dce8812ecf5d5a5aa68d3e4dd1f6e5c22e14f9f2362d86"
+  },
+  {
+    "file": "read-e.mp4",
+    "sha256": "4bc39330b13c8da2e43d9e7192a05fc523e941b52d961bb809ea53a6db9e4de0"
+  },
+  {
+    "file": "read-f.mp4",
+    "sha256": "c967dcdfefd450c17598d903c3a9be5be1d81d659c1a0ba6bd87e8df59309239"
+  },
+  {
+    "file": "read-g.mp4",
+    "sha256": "f02f6e9845a5ffd61ac46559ed6e338589de441b430840fab15e49b09044af50"
+  },
+  {
+    "file": "read-h.mp4",
+    "sha256": "c28ad5b50ecf651a02ec5821d2261e291e26c1e2c2cf52d817b28c9495fd8821"
+  },
+  {
+    "file": "saigon-a.mp4",
+    "sha256": "74f477fa3a54c874f38f6c6670057e15bf5788319b9e65083604e5317139c8cd"
+  },
+  {
+    "file": "support.png",
+    "sha256": "62446f960506d5d3e7e573fe97da43e8c2e1ec2f9ca4e32dad9c0e6b7b382670"
+  },
+  {
+    "file": "times-city.jpg",
+    "sha256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e"
+  },
+  {
+    "file": "vf8-side-safe.jpg",
+    "sha256": "3b3b953bdd5f2decff2e6048f8ab8b0ed4def4196105021855e4ceab19a18544"
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "duration": 337.53333333333336,
+  "coverage": "19/19 exact captions, literal cues,18-family pose files; no phoneme/aesthetic approval",
+  "scenes": [
+    {
+      "id": "n01",
+      "start": 0.0,
+      "duration": 16.666666666666668,
+      "asset": "times-city.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 10
+    },
+    {
+      "id": "n02",
+      "start": 16.666666666666668,
+      "duration": 21.6,
+      "asset": "site-detail.jpg",
+      "secondary": "concrete.mp4",
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n03",
+      "start": 38.266666666666666,
+      "duration": 16.6,
+      "asset": "royal-city.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 10
+    },
+    {
+      "id": "n04",
+      "start": 54.86666666666667,
+      "duration": 16.833333333333332,
+      "asset": "royal-entrance.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 80
+    },
+    {
+      "id": "n05",
+      "start": 71.7,
+      "duration": 16.666666666666668,
+      "asset": "site-detail.jpg",
+      "secondary": "concrete-detail.mp4",
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n06",
+      "start": 88.36666666666666,
+      "duration": 17.833333333333332,
+      "asset": "site-detail.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 12
+    },
+    {
+      "id": "n07",
+      "start": 106.2,
+      "duration": 16.2,
+      "asset": "site-detail.jpg",
+      "secondary": "slab.mp4",
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n08",
+      "start": 122.4,
+      "duration": 17.733333333333334,
+      "asset": "materials-detail.jpg",
+      "secondary": "materials.mp4",
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n09",
+      "start": 140.13333333333333,
+      "duration": 17.033333333333335,
+      "asset": "royal-entrance.jpg",
+      "secondary": "handover.mp4",
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n10",
+      "start": 157.16666666666666,
+      "duration": 19.066666666666666,
+      "asset": "royal-entrance.jpg",
+      "secondary": null,
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n11",
+      "start": 176.23333333333332,
+      "duration": 17.666666666666668,
+      "asset": "central-river.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 10
+    },
+    {
+      "id": "n12",
+      "start": 193.9,
+      "duration": 17.2,
+      "asset": "vf8-side-safe.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 81
+    },
+    {
+      "id": "n13",
+      "start": 211.1,
+      "duration": 19.4,
+      "asset": "royal-city.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 12
+    },
+    {
+      "id": "n14",
+      "start": 230.5,
+      "duration": 17.4,
+      "asset": "materials-detail.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 12
+    },
+    {
+      "id": "n15",
+      "start": 247.9,
+      "duration": 16.466666666666665,
+      "asset": "landmark-dusk.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 12
+    },
+    {
+      "id": "n16",
+      "start": 264.3666666666667,
+      "duration": 18.733333333333334,
+      "asset": "royal-city.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": 13
+    },
+    {
+      "id": "n17",
+      "start": 283.1,
+      "duration": 19.6,
+      "asset": "site-detail.jpg",
+      "secondary": "build-c.mp4",
+      "mode": "hybrid-character-mechanism",
+      "evidencePage": null
+    },
+    {
+      "id": "n18",
+      "start": 302.7,
+      "duration": 18.3,
+      "asset": "times-city.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": null
+    },
+    {
+      "id": "n19",
+      "start": 321.0,
+      "duration": 16.533333333333335,
+      "asset": "landmark-night.jpg",
+      "secondary": null,
+      "mode": "source-data-entity-editorial",
+      "evidencePage": null
+    }
+  ]
+}

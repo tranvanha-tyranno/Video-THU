@@ -1,0 +1,578 @@
+[
+  {
+    "frame": 369,
+    "time": 12.3,
+    "bodyMAD": 76.4277,
+    "bodyChangedFraction": 0.96886,
+    "histogramDistance": 0.99635,
+    "meanLuma": 29.943,
+    "sheet": "transitions\\001-00369.jpg"
+  },
+  {
+    "frame": 602,
+    "time": 20.06667,
+    "bodyMAD": 90.126,
+    "bodyChangedFraction": 0.98352,
+    "histogramDistance": 0.89366,
+    "meanLuma": 115.797,
+    "sheet": "transitions\\002-00602.jpg"
+  },
+  {
+    "frame": 742,
+    "time": 24.73333,
+    "bodyMAD": 102.5996,
+    "bodyChangedFraction": 0.97823,
+    "histogramDistance": 0.98416,
+    "meanLuma": 235.001,
+    "sheet": "transitions\\003-00742.jpg"
+  },
+  {
+    "frame": 949,
+    "time": 31.63333,
+    "bodyMAD": 167.4912,
+    "bodyChangedFraction": 0.99648,
+    "histogramDistance": 0.99433,
+    "meanLuma": 38.676,
+    "sheet": "transitions\\004-00949.jpg"
+  },
+  {
+    "frame": 1308,
+    "time": 43.6,
+    "bodyMAD": 96.4855,
+    "bodyChangedFraction": 0.9726,
+    "histogramDistance": 0.93419,
+    "meanLuma": 145.141,
+    "sheet": "transitions\\005-01308.jpg"
+  },
+  {
+    "frame": 1441,
+    "time": 48.03333,
+    "bodyMAD": 97.5252,
+    "bodyChangedFraction": 0.99641,
+    "histogramDistance": 0.98581,
+    "meanLuma": 38.691,
+    "sheet": "transitions\\006-01441.jpg"
+  },
+  {
+    "frame": 1621,
+    "time": 54.03333,
+    "bodyMAD": 116.4045,
+    "bodyChangedFraction": 0.9478,
+    "histogramDistance": 0.97678,
+    "meanLuma": 234.987,
+    "sheet": "transitions\\007-01621.jpg"
+  },
+  {
+    "frame": 2209,
+    "time": 73.63333,
+    "bodyMAD": 103.8599,
+    "bodyChangedFraction": 0.95971,
+    "histogramDistance": 0.83768,
+    "meanLuma": 120.19,
+    "sheet": "transitions\\008-02209.jpg"
+  },
+  {
+    "frame": 2423,
+    "time": 80.76667,
+    "bodyMAD": 71.2513,
+    "bodyChangedFraction": 0.79297,
+    "histogramDistance": 0.83412,
+    "meanLuma": 38.688,
+    "sheet": "transitions\\009-02423.jpg"
+  },
+  {
+    "frame": 2514,
+    "time": 83.8,
+    "bodyMAD": 97.0847,
+    "bodyChangedFraction": 0.75451,
+    "histogramDistance": 0.93168,
+    "meanLuma": 234.982,
+    "sheet": "transitions\\010-02514.jpg"
+  },
+  {
+    "frame": 3044,
+    "time": 101.46667,
+    "bodyMAD": 179.5517,
+    "bodyChangedFraction": 0.98373,
+    "histogramDistance": 0.99545,
+    "meanLuma": 29.937,
+    "sheet": "transitions\\011-03044.jpg"
+  },
+  {
+    "frame": 3236,
+    "time": 107.86667,
+    "bodyMAD": 187.6399,
+    "bodyChangedFraction": 0.99901,
+    "histogramDistance": 0.97622,
+    "meanLuma": 235.0,
+    "sheet": "transitions\\012-03236.jpg"
+  },
+  {
+    "frame": 4095,
+    "time": 136.5,
+    "bodyMAD": 180.4482,
+    "bodyChangedFraction": 0.96851,
+    "histogramDistance": 0.97219,
+    "meanLuma": 29.934,
+    "sheet": "transitions\\013-04095.jpg"
+  },
+  {
+    "frame": 4584,
+    "time": 152.8,
+    "bodyMAD": 67.7419,
+    "bodyChangedFraction": 0.9085,
+    "histogramDistance": 0.69449,
+    "meanLuma": 87.273,
+    "sheet": "transitions\\014-04584.jpg"
+  },
+  {
+    "frame": 4720,
+    "time": 157.33333,
+    "bodyMAD": 33.4415,
+    "bodyChangedFraction": 0.54769,
+    "histogramDistance": 0.4943,
+    "meanLuma": 60.791,
+    "sheet": "transitions\\015-04720.jpg"
+  },
+  {
+    "frame": 4913,
+    "time": 163.76667,
+    "bodyMAD": 33.1632,
+    "bodyChangedFraction": 0.60024,
+    "histogramDistance": 0.85155,
+    "meanLuma": 38.694,
+    "sheet": "transitions\\016-04913.jpg"
+  },
+  {
+    "frame": 5238,
+    "time": 174.6,
+    "bodyMAD": 121.3344,
+    "bodyChangedFraction": 0.95597,
+    "histogramDistance": 0.87755,
+    "meanLuma": 38.687,
+    "sheet": "transitions\\017-05238.jpg"
+  },
+  {
+    "frame": 5300,
+    "time": 176.66667,
+    "bodyMAD": 64.2445,
+    "bodyChangedFraction": 0.91751,
+    "histogramDistance": 0.7504,
+    "meanLuma": 112.074,
+    "sheet": "transitions\\018-05300.jpg"
+  },
+  {
+    "frame": 5516,
+    "time": 183.86667,
+    "bodyMAD": 49.3656,
+    "bodyChangedFraction": 0.7512,
+    "histogramDistance": 0.6172,
+    "meanLuma": 73.043,
+    "sheet": "transitions\\019-05516.jpg"
+  },
+  {
+    "frame": 5652,
+    "time": 188.4,
+    "bodyMAD": 43.5918,
+    "bodyChangedFraction": 0.85108,
+    "histogramDistance": 0.91098,
+    "meanLuma": 97.953,
+    "sheet": "transitions\\020-05652.jpg"
+  },
+  {
+    "frame": 5779,
+    "time": 192.63333,
+    "bodyMAD": 51.9182,
+    "bodyChangedFraction": 0.84017,
+    "histogramDistance": 0.56952,
+    "meanLuma": 101.339,
+    "sheet": "transitions\\021-05779.jpg"
+  },
+  {
+    "frame": 5936,
+    "time": 197.86667,
+    "bodyMAD": 61.7681,
+    "bodyChangedFraction": 0.90399,
+    "histogramDistance": 0.98057,
+    "meanLuma": 29.94,
+    "sheet": "transitions\\022-05936.jpg"
+  },
+  {
+    "frame": 6103,
+    "time": 203.43333,
+    "bodyMAD": 105.9294,
+    "bodyChangedFraction": 0.84031,
+    "histogramDistance": 0.88091,
+    "meanLuma": 139.186,
+    "sheet": "transitions\\023-06103.jpg"
+  },
+  {
+    "frame": 6221,
+    "time": 207.36667,
+    "bodyMAD": 104.9568,
+    "bodyChangedFraction": 0.81812,
+    "histogramDistance": 0.88864,
+    "meanLuma": 235.005,
+    "sheet": "transitions\\024-06221.jpg"
+  },
+  {
+    "frame": 6341,
+    "time": 211.36667,
+    "bodyMAD": 121.7859,
+    "bodyChangedFraction": 0.89039,
+    "histogramDistance": 0.80507,
+    "meanLuma": 106.413,
+    "sheet": "transitions\\025-06341.jpg"
+  },
+  {
+    "frame": 6500,
+    "time": 216.66667,
+    "bodyMAD": 73.5926,
+    "bodyChangedFraction": 0.90004,
+    "histogramDistance": 0.97821,
+    "meanLuma": 38.693,
+    "sheet": "transitions\\026-06500.jpg"
+  },
+  {
+    "frame": 6617,
+    "time": 220.56667,
+    "bodyMAD": 111.2209,
+    "bodyChangedFraction": 0.92822,
+    "histogramDistance": 0.94344,
+    "meanLuma": 234.999,
+    "sheet": "transitions\\027-06617.jpg"
+  },
+  {
+    "frame": 6955,
+    "time": 231.83333,
+    "bodyMAD": 124.1983,
+    "bodyChangedFraction": 0.97422,
+    "histogramDistance": 0.86608,
+    "meanLuma": 89.472,
+    "sheet": "transitions\\028-06955.jpg"
+  },
+  {
+    "frame": 7094,
+    "time": 236.46667,
+    "bodyMAD": 142.6857,
+    "bodyChangedFraction": 0.99979,
+    "histogramDistance": 0.8464,
+    "meanLuma": 234.998,
+    "sheet": "transitions\\029-07094.jpg"
+  },
+  {
+    "frame": 7524,
+    "time": 250.8,
+    "bodyMAD": 71.9439,
+    "bodyChangedFraction": 0.94076,
+    "histogramDistance": 0.84977,
+    "meanLuma": 141.088,
+    "sheet": "transitions\\030-07524.jpg"
+  },
+  {
+    "frame": 7678,
+    "time": 255.93333,
+    "bodyMAD": 74.9805,
+    "bodyChangedFraction": 0.95957,
+    "histogramDistance": 0.77991,
+    "meanLuma": 103.952,
+    "sheet": "transitions\\031-07678.jpg"
+  },
+  {
+    "frame": 7844,
+    "time": 261.46667,
+    "bodyMAD": 143.9304,
+    "bodyChangedFraction": 0.94759,
+    "histogramDistance": 0.94123,
+    "meanLuma": 234.998,
+    "sheet": "transitions\\032-07844.jpg"
+  },
+  {
+    "frame": 8105,
+    "time": 270.16667,
+    "bodyMAD": 172.8249,
+    "bodyChangedFraction": 0.99049,
+    "histogramDistance": 0.94244,
+    "meanLuma": 29.933,
+    "sheet": "transitions\\033-08105.jpg"
+  },
+  {
+    "frame": 9010,
+    "time": 300.33333,
+    "bodyMAD": 164.5125,
+    "bodyChangedFraction": 0.9926,
+    "histogramDistance": 0.99098,
+    "meanLuma": 235.01,
+    "sheet": "transitions\\034-09010.jpg"
+  },
+  {
+    "frame": 9332,
+    "time": 311.06667,
+    "bodyMAD": 177.8307,
+    "bodyChangedFraction": 0.97274,
+    "histogramDistance": 0.99402,
+    "meanLuma": 30.376,
+    "sheet": "transitions\\035-09332.jpg"
+  },
+  {
+    "frame": 9928,
+    "time": 330.93333,
+    "bodyMAD": 185.35,
+    "bodyChangedFraction": 0.99768,
+    "histogramDistance": 0.98912,
+    "meanLuma": 234.978,
+    "sheet": "transitions\\036-09928.jpg"
+  },
+  {
+    "frame": 10136,
+    "time": 337.86667,
+    "bodyMAD": 174.6046,
+    "bodyChangedFraction": 0.99549,
+    "histogramDistance": 0.9957,
+    "meanLuma": 38.689,
+    "sheet": "transitions\\037-10136.jpg"
+  },
+  {
+    "frame": 10592,
+    "time": 353.06667,
+    "bodyMAD": 83.6709,
+    "bodyChangedFraction": 0.92258,
+    "histogramDistance": 0.89309,
+    "meanLuma": 29.94,
+    "sheet": "transitions\\038-10592.jpg"
+  },
+  {
+    "frame": 10980,
+    "time": 366.0,
+    "bodyMAD": 111.6169,
+    "bodyChangedFraction": 0.9695,
+    "histogramDistance": 0.93805,
+    "meanLuma": 235.004,
+    "sheet": "transitions\\039-10980.jpg"
+  },
+  {
+    "frame": 11375,
+    "time": 379.16667,
+    "bodyMAD": 179.919,
+    "bodyChangedFraction": 0.99105,
+    "histogramDistance": 0.998,
+    "meanLuma": 29.922,
+    "sheet": "transitions\\040-11375.jpg"
+  },
+  {
+    "frame": 11616,
+    "time": 387.2,
+    "bodyMAD": 46.6554,
+    "bodyChangedFraction": 0.81269,
+    "histogramDistance": 0.92764,
+    "meanLuma": 53.776,
+    "sheet": "transitions\\041-11616.jpg"
+  },
+  {
+    "frame": 11878,
+    "time": 395.93333,
+    "bodyMAD": 47.6428,
+    "bodyChangedFraction": 0.8327,
+    "histogramDistance": 0.97605,
+    "meanLuma": 38.699,
+    "sheet": "transitions\\042-11878.jpg"
+  },
+  {
+    "frame": 12025,
+    "time": 400.83333,
+    "bodyMAD": 111.9469,
+    "bodyChangedFraction": 0.85714,
+    "histogramDistance": 0.88818,
+    "meanLuma": 235.003,
+    "sheet": "transitions\\043-12025.jpg"
+  },
+  {
+    "frame": 12392,
+    "time": 413.06667,
+    "bodyMAD": 113.3684,
+    "bodyChangedFraction": 0.98485,
+    "histogramDistance": 0.89821,
+    "meanLuma": 111.988,
+    "sheet": "transitions\\044-12392.jpg"
+  },
+  {
+    "frame": 12503,
+    "time": 416.76667,
+    "bodyMAD": 125.3241,
+    "bodyChangedFraction": 0.99979,
+    "histogramDistance": 0.95235,
+    "meanLuma": 235.008,
+    "sheet": "transitions\\045-12503.jpg"
+  },
+  {
+    "frame": 12670,
+    "time": 422.33333,
+    "bodyMAD": 117.9498,
+    "bodyChangedFraction": 0.83129,
+    "histogramDistance": 0.72387,
+    "meanLuma": 109.231,
+    "sheet": "transitions\\046-12670.jpg"
+  },
+  {
+    "frame": 12826,
+    "time": 427.53333,
+    "bodyMAD": 46.0521,
+    "bodyChangedFraction": 0.5062,
+    "histogramDistance": 0.28197,
+    "meanLuma": 92.51,
+    "sheet": "transitions\\047-12826.jpg"
+  },
+  {
+    "frame": 12851,
+    "time": 428.36667,
+    "bodyMAD": 72.071,
+    "bodyChangedFraction": 0.86341,
+    "histogramDistance": 0.65815,
+    "meanLuma": 85.621,
+    "sheet": "transitions\\048-12851.jpg"
+  },
+  {
+    "frame": 12868,
+    "time": 428.93333,
+    "bodyMAD": 28.1802,
+    "bodyChangedFraction": 0.37229,
+    "histogramDistance": 0.30774,
+    "meanLuma": 108.692,
+    "sheet": "transitions\\049-12868.jpg"
+  },
+  {
+    "frame": 12881,
+    "time": 429.36667,
+    "bodyMAD": 22.4022,
+    "bodyChangedFraction": 0.32115,
+    "histogramDistance": 0.29589,
+    "meanLuma": 104.242,
+    "sheet": "transitions\\050-12881.jpg"
+  },
+  {
+    "frame": 12897,
+    "time": 429.9,
+    "bodyMAD": 25.5634,
+    "bodyChangedFraction": 0.36482,
+    "histogramDistance": 0.31817,
+    "meanLuma": 101.884,
+    "sheet": "transitions\\051-12897.jpg"
+  },
+  {
+    "frame": 12910,
+    "time": 430.33333,
+    "bodyMAD": 34.5074,
+    "bodyChangedFraction": 0.45893,
+    "histogramDistance": 0.3214,
+    "meanLuma": 102.514,
+    "sheet": "transitions\\052-12910.jpg"
+  },
+  {
+    "frame": 13347,
+    "time": 444.9,
+    "bodyMAD": 39.1597,
+    "bodyChangedFraction": 0.72295,
+    "histogramDistance": 0.9709,
+    "meanLuma": 52.231,
+    "sheet": "transitions\\053-13347.jpg"
+  },
+  {
+    "frame": 13543,
+    "time": 451.43333,
+    "bodyMAD": 28.1165,
+    "bodyChangedFraction": 0.75162,
+    "histogramDistance": 0.98813,
+    "meanLuma": 38.699,
+    "sheet": "transitions\\054-13543.jpg"
+  },
+  {
+    "frame": 13692,
+    "time": 456.4,
+    "bodyMAD": 143.2327,
+    "bodyChangedFraction": 0.99894,
+    "histogramDistance": 0.90943,
+    "meanLuma": 234.993,
+    "sheet": "transitions\\055-13692.jpg"
+  },
+  {
+    "frame": 13907,
+    "time": 463.56667,
+    "bodyMAD": 175.302,
+    "bodyChangedFraction": 0.99366,
+    "histogramDistance": 0.95451,
+    "meanLuma": 38.689,
+    "sheet": "transitions\\056-13907.jpg"
+  },
+  {
+    "frame": 14012,
+    "time": 467.06667,
+    "bodyMAD": 74.9412,
+    "bodyChangedFraction": 0.95013,
+    "histogramDistance": 0.71569,
+    "meanLuma": 117.383,
+    "sheet": "transitions\\057-14012.jpg"
+  },
+  {
+    "frame": 14169,
+    "time": 472.3,
+    "bodyMAD": 68.4254,
+    "bodyChangedFraction": 0.93611,
+    "histogramDistance": 0.75724,
+    "meanLuma": 133.84,
+    "sheet": "transitions\\058-14169.jpg"
+  },
+  {
+    "frame": 14327,
+    "time": 477.56667,
+    "bodyMAD": 41.9103,
+    "bodyChangedFraction": 0.74289,
+    "histogramDistance": 0.69764,
+    "meanLuma": 83.766,
+    "sheet": "transitions\\059-14327.jpg"
+  },
+  {
+    "frame": 14494,
+    "time": 483.13333,
+    "bodyMAD": 56.087,
+    "bodyChangedFraction": 0.91181,
+    "histogramDistance": 0.90917,
+    "meanLuma": 38.703,
+    "sheet": "transitions\\060-14494.jpg"
+  },
+  {
+    "frame": 14829,
+    "time": 494.3,
+    "bodyMAD": 97.7199,
+    "bodyChangedFraction": 0.88934,
+    "histogramDistance": 0.83246,
+    "meanLuma": 38.668,
+    "sheet": "transitions\\061-14829.jpg"
+  },
+  {
+    "frame": 14975,
+    "time": 499.16667,
+    "bodyMAD": 175.0678,
+    "bodyChangedFraction": 0.99289,
+    "histogramDistance": 0.97598,
+    "meanLuma": 234.998,
+    "sheet": "transitions\\062-14975.jpg"
+  },
+  {
+    "frame": 15708,
+    "time": 523.6,
+    "bodyMAD": 181.7779,
+    "bodyChangedFraction": 0.98788,
+    "histogramDistance": 0.99749,
+    "meanLuma": 29.931,
+    "sheet": "transitions\\063-15708.jpg"
+  },
+  {
+    "frame": 16166,
+    "time": 538.86667,
+    "bodyMAD": 67.6121,
+    "bodyChangedFraction": 0.96668,
+    "histogramDistance": 0.91172,
+    "meanLuma": 38.667,
+    "sheet": "transitions\\064-16166.jpg"
+  }
+]

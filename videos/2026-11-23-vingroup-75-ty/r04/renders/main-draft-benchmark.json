@@ -1,0 +1,9 @@
+{
+  "wallSeconds": 566.768,
+  "scale": 0.5,
+  "concurrency": 4,
+  "frameRange": [
+    0,
+    13205
+  ]
+}

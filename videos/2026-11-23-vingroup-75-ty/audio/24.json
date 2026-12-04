@@ -1,0 +1,13 @@
+{
+  "id": "24",
+  "text": "Một lỗi dễ gặp nữa là lấy tổng nợ phải trả, rồi xem tất cả đều đang chịu cùng một mức lãi suất. Nợ phải trả rộng hơn nợ vay: còn có khoản với nhà cung cấp, người mua trả trước và các nghĩa vụ khác. Muốn đo gánh lãi, phải đi vào thuyết minh vay và từng điều khoản, không nhân một tỷ lệ lên cả bảng.",
+  "requestSHA256": "412df98b99ea24033d4c96646bf70660b6d38a6f701a719396611858dad613dd",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.68,
+  "sha256": "05cf4649d4c0af19efb6c61687ce0b4fe4defc2f7c7db84e3486dcd7951b7aea",
+  "wallSeconds": 22.813119600061327,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

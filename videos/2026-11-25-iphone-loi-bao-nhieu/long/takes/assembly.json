@@ -1,0 +1,27 @@
+{
+  "id": "assembly",
+  "kind": "bench",
+  "label": "Từ linh kiện đến máy",
+  "value": "",
+  "pose": "11-point-right",
+  "beats": [
+    {
+      "caption": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được.",
+      "spoken": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được.",
+      "file": "a63d3e207e033ffe.wav",
+      "samples": 372480
+    },
+    {
+      "caption": "Apple mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện.",
+      "spoken": "Áp pồ mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện.",
+      "file": "a01ed90a8ef941b7.wav",
+      "samples": 226560
+    },
+    {
+      "caption": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp.",
+      "spoken": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp.",
+      "file": "066899244e60fec6.wav",
+      "samples": 249600
+    }
+  ]
+}

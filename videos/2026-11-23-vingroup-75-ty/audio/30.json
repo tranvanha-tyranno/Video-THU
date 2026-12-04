@@ -1,0 +1,13 @@
+{
+  "id": "30",
+  "text": "Quay lại báo cáo thật, mình giữ ba câu hỏi. Thứ nhất: đang đo cái gì? Chi phí hay tiền đã trả? Cùng kỳ hay khác kỳ? Báo cáo riêng hay hợp nhất? Chỉ cần đổi một trong những thứ đó, phép so sánh có thể không còn cùng nền tảng nữa.",
+  "requestSHA256": "b82e837470ac4ed3e23ae9f4a9f799b6d191363ef14d2b0e449288978ea732e7",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.59,
+  "sha256": "e1574cb6d975c6848d8fdd5c0b44e491c1734ab719677c3541b984490de89e3b",
+  "wallSeconds": 15.995404100045562,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

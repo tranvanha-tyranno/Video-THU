@@ -1,0 +1,9 @@
+{
+  "decodedFrames": 15348,
+  "thresholdColorDistance": 55,
+  "medianTemplateFraction": 0.94,
+  "minTemplateFraction": 0.8666666666666667,
+  "worstFrame": 7184,
+  "framesBelowHalfTemplateAgreement": 0,
+  "scope": "Approximate opaque-pixel source-template agreement in the fixed mascot region on every frame. Supports visibility continuity, does not prove aesthetic quality or identity independently of the source assets."
+}

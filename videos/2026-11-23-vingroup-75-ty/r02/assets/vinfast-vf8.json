@@ -1,0 +1,58 @@
+{
+  "id": "vinfast-vf8",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinfast_VF8.jpg",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Vinfast_VF8.jpg/1920px-Vinfast_VF8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "creator": "Mliu92",
+  "attribution": "Mliu92",
+  "title": "Vinfast VF8.jpg",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "233ec01aa4b445e1f2c29d538a8eb5926ee2472d033a0315e8c0a83e7dc0a4dc",
+    "derivative": "44e1cc55eb742cb954e58b802acf7e37d42abab5ca236ef656a425c752eab397"
+  },
+  "rawPath": "raw/vinfast-vf8.jpg",
+  "derivativePath": "derivatives/vinfast-vf8-fit.jpg",
+  "actualSubject": "Silver VinFast VF 8 viewed through dealership glass, rear and side visible.",
+  "period": {
+    "value": "26 December 2022 (according to Exif data)",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": "37.538578,-122.301914",
+    "basis": "Commons geolocation where supplied; otherwise description only",
+    "description": "Hillsdale Shopping Center dealership, San Mateo, California — per-file description and coordinates.",
+    "independentlyVerified": false
+  },
+  "metadataPath": "raw/vinfast-vf8.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+  ],
+  "derivative": {
+    "width": 1434,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+    "observations": "Silver VinFast VF 8 viewed through dealership glass, rear and side visible."
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Vinfast_VF8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+  "attributionText": "Vinfast VF8.jpg — Mliu92; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Vinfast_VF8.jpg; official Commons thumbnail resized/converted to JPEG.",
+  "selectionStatus": "selected",
+  "identityReview": {
+    "status": "source-identification-consistent-with-pixels",
+    "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+    "selectedFileConfirmed": true,
+    "licenseMetadataConfirmed": true,
+    "rawAndDerivativeHashesConfirmed": true
+  }
+}

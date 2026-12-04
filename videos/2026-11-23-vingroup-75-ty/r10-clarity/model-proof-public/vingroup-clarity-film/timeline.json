@@ -1,0 +1,3859 @@
+{
+  "title": "Vingroup: 75,8 tỷ/ngày trong 6T2025 — tiền trả nợ từ đâu?",
+  "fps": 30,
+  "durationFrames": 10126,
+  "scenes": [
+    {
+      "id": "n01",
+      "chapter": 0,
+      "title": "75,8 tỷ: đang nói khoản gì?",
+      "kind": "hero",
+      "text": "Vingroup, bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Đây là bình quân chi phí lãi vay cộng phí phát hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm, tính từ báo cáo hợp nhất đã soát xét, trang mười. Vậy ngày nào cũng phải chuyển từng ấy tiền sao? Muốn hiểu, hãy theo một căn hộ từ lúc xây đến lúc giao chìa khóa.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "times-city.jpg",
+      "cues": [
+        {
+          "text": "bảy mươi lăm phẩy tám",
+          "time": 0.62
+        },
+        {
+          "text": "chi phí lãi vay cộng phí phát hành",
+          "time": 3.52
+        },
+        {
+          "text": "giao chìa khóa",
+          "time": 15.26
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "04-surprised"
+        },
+        {
+          "time": 10.44,
+          "pose": "05-questioning"
+        }
+      ],
+      "start": 0.0,
+      "duration": 16.666666666666668,
+      "captions": [
+        {
+          "start": 0.62,
+          "end": 2.88,
+          "text": "Vingroup, bảy mươi lăm phẩy tám tỷ đồng mỗi ngày.",
+          "squareLines": [
+            "Vingroup, bảy mươi lăm phẩy tám tỷ đồng mỗi ngày."
+          ]
+        },
+        {
+          "start": 2.88,
+          "end": 5.38,
+          "text": "Đây là bình quân chi phí lãi vay cộng phí phát hành trong",
+          "squareLines": [
+            "Đây là bình quân chi phí lãi",
+            "vay cộng phí phát hành trong"
+          ]
+        },
+        {
+          "start": 5.38,
+          "end": 8.0,
+          "text": "nửa đầu năm hai nghìn không trăm hai mươi lăm, tính từ báo",
+          "squareLines": [
+            "nửa đầu năm hai nghìn không",
+            "trăm hai mươi lăm, tính từ báo"
+          ]
+        },
+        {
+          "start": 8.0,
+          "end": 10.44,
+          "text": "cáo hợp nhất đã soát xét, trang mười.",
+          "squareLines": [
+            "cáo hợp nhất đã soát xét, trang mười."
+          ]
+        },
+        {
+          "start": 10.44,
+          "end": 12.84,
+          "text": "Vậy ngày nào cũng phải chuyển từng ấy tiền sao?",
+          "squareLines": [
+            "Vậy ngày nào cũng phải chuyển từng ấy tiền sao?"
+          ]
+        },
+        {
+          "start": 12.84,
+          "end": 16.24,
+          "text": "Muốn hiểu, hãy theo một căn hộ từ lúc xây đến lúc giao chìa khóa.",
+          "squareLines": [
+            "Muốn hiểu, hãy theo một căn",
+            "hộ từ lúc xây đến lúc giao chìa"
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.62,
+        0.62,
+        0.8440000000000001,
+        1.068,
+        1.292,
+        1.516,
+        1.74,
+        1.9,
+        2.04,
+        2.18,
+        2.88,
+        3.06,
+        3.2,
+        3.34,
+        3.52,
+        3.68,
+        3.8866666666666667,
+        4.093333333333334,
+        4.3,
+        4.54,
+        4.74,
+        4.94,
+        5.14,
+        5.38,
+        5.62,
+        5.74,
+        5.94,
+        6.062857142857143,
+        6.185714285714286,
+        6.308571428571429,
+        6.4314285714285715,
+        6.554285714285714,
+        6.677142857142857,
+        6.8,
+        7.68,
+        7.82,
+        8.0,
+        8.26,
+        8.42,
+        8.52,
+        8.78,
+        9.04,
+        9.36,
+        9.68,
+        10.44,
+        10.7,
+        10.84,
+        11.08,
+        11.24,
+        11.46,
+        11.68,
+        11.84,
+        11.94,
+        12.16,
+        12.84,
+        12.96,
+        13.54,
+        13.66,
+        13.84,
+        14.0,
+        14.2,
+        14.4,
+        14.56,
+        14.76,
+        14.96,
+        15.08,
+        15.26,
+        15.43,
+        15.6
+      ],
+      "evidence": {
+        "page": 13,
+        "printedPage": 10,
+        "src": "evidence/expense.png",
+        "ratio": 6.851063829787234,
+        "boxes": [
+          [
+            0.79193,
+            0.51064,
+            0.19876,
+            0.38298
+          ]
+        ],
+        "rawValues": [
+          "13.716.558"
+        ],
+        "value": "≈13.717 tỷ",
+        "label": "Lãi vay + phí phát hành",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          116,
+          377,
+          438,
+          424
+        ],
+        "sha256": "948a8f49e63b713a654654c8a9acc64dbd81a792da6fd6e46929cc1178b7cbb1",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n02",
+      "chapter": 0,
+      "title": "Theo một căn hộ, nhìn hai lịch hẹn",
+      "kind": "context",
+      "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Căn hộ trong câu chuyện là ví dụ minh họa, không phải giao dịch thực tế của Vingroup. Mỗi bên có một ngày hẹn; mình sẽ theo tiền và chi phí để hiểu những ngày hẹn ấy. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Mình bắt đầu nhé.",
+      "source": null,
+      "asset": "royal-entrance.jpg",
+      "cues": [
+        {
+          "text": "ví dụ minh họa",
+          "time": 9.0
+        },
+        {
+          "text": "Mỗi bên có một ngày hẹn",
+          "time": 12.68
+        },
+        {
+          "text": "chi phí",
+          "time": 15.08
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "12-waving"
+        },
+        {
+          "time": 12.68,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 16.666666666666668,
+      "duration": 21.6,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.12,
+          "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu.",
+          "squareLines": [
+            "Mình là Cú Đèn của Sự Thật Ẩn Giấu."
+          ]
+        },
+        {
+          "start": 2.12,
+          "end": 4.66,
+          "text": "Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ",
+          "squareLines": [
+            "Đây là thông tin được chúng tôi",
+            "tổng hợp từ nhiều nguồn, chỗ"
+          ]
+        },
+        {
+          "start": 4.66,
+          "end": 7.76,
+          "text": "nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé.",
+          "squareLines": [
+            "nào chưa đúng bạn góp ý ở",
+            "phần bình luận giúp mình nhé."
+          ]
+        },
+        {
+          "start": 7.76,
+          "end": 10.7,
+          "text": "Căn hộ trong câu chuyện là ví dụ minh họa, không phải giao",
+          "squareLines": [
+            "Căn hộ trong câu chuyện là ví",
+            "dụ minh họa, không phải giao"
+          ]
+        },
+        {
+          "start": 10.7,
+          "end": 12.68,
+          "text": "dịch thực tế của Vingroup.",
+          "squareLines": [
+            "dịch thực tế của Vingroup."
+          ]
+        },
+        {
+          "start": 12.68,
+          "end": 13.94,
+          "text": "Mỗi bên có một ngày hẹn;",
+          "squareLines": [
+            "Mỗi bên có một ngày hẹn;"
+          ]
+        },
+        {
+          "start": 13.94,
+          "end": 16.98,
+          "text": "mình sẽ theo tiền và chi phí để hiểu những ngày hẹn ấy.",
+          "squareLines": [
+            "mình sẽ theo tiền và chi phí để hiểu những ngày hẹn ấy."
+          ]
+        },
+        {
+          "start": 16.98,
+          "end": 19.56,
+          "text": "Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên",
+          "squareLines": [
+            "Nội dung mang tính chia sẻ",
+            "góc nhìn, không phải lời khuyên"
+          ]
+        },
+        {
+          "start": 19.56,
+          "end": 21.19,
+          "text": "đầu tư. Mình bắt đầu nhé.",
+          "squareLines": [
+            "đầu tư. Mình bắt đầu nhé."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.2,
+        0.34,
+        0.5700000000000001,
+        0.8,
+        0.9,
+        1.02,
+        1.22,
+        1.67,
+        2.12,
+        2.2,
+        2.34,
+        2.5,
+        2.68,
+        2.84,
+        2.98,
+        3.16,
+        3.44,
+        3.68,
+        3.78,
+        4.0,
+        4.3,
+        4.66,
+        4.8,
+        5.02,
+        5.2,
+        5.38,
+        5.58,
+        5.78,
+        6.02,
+        6.2,
+        6.34,
+        6.56,
+        6.84,
+        6.98,
+        7.76,
+        7.93,
+        8.1,
+        8.22,
+        8.46,
+        8.66,
+        9.0,
+        9.18,
+        9.36,
+        9.58,
+        10.2,
+        10.28,
+        10.52,
+        10.7,
+        10.88,
+        11.04,
+        11.4,
+        12.04,
+        12.68,
+        12.82,
+        13.0,
+        13.18,
+        13.28,
+        13.42,
+        13.94,
+        14.02,
+        14.22,
+        14.4,
+        14.7,
+        15.08,
+        15.24,
+        15.48,
+        15.64,
+        15.86,
+        15.96,
+        16.14,
+        16.36,
+        16.98,
+        17.15,
+        17.32,
+        17.48,
+        17.72,
+        17.88,
+        18.09,
+        18.3,
+        18.58,
+        19.0,
+        19.22,
+        19.38,
+        19.56,
+        19.88,
+        20.2,
+        20.32,
+        20.48,
+        20.48
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n03",
+      "chapter": 1,
+      "title": "Một tổng chi phí, chia cho cả kỳ",
+      "kind": "average",
+      "text": "Ở trang mười của báo cáo, chi phí lãi vay và phí phát hành cả kỳ khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng. Chia cho một trăm tám mươi mốt ngày, được khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Phép chia làm con số lớn dễ hình dung hơn. Nhưng nó chưa nói ngày nào ngân hàng thu tiền, hay khoản nào đến hạn trước.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "royal-city.jpg",
+      "cues": [
+        {
+          "text": "mười ba nghìn bảy trăm mười bảy",
+          "time": 4.1
+        },
+        {
+          "text": "một trăm tám mươi mốt ngày",
+          "time": 6.56
+        },
+        {
+          "text": "bảy mươi lăm phẩy tám",
+          "time": 8.36
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 12.36,
+          "pose": "05-questioning"
+        }
+      ],
+      "start": 38.266666666666666,
+      "duration": 16.6,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.3,
+          "text": "Ở trang mười của báo cáo, chi phí lãi vay và phí phát hành",
+          "squareLines": [
+            "Ở trang mười của báo cáo, chi",
+            "phí lãi vay và phí phát hành"
+          ]
+        },
+        {
+          "start": 3.3,
+          "end": 6.26,
+          "text": "cả kỳ khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng.",
+          "squareLines": [
+            "cả kỳ khoảng mười ba nghìn",
+            "bảy trăm mười bảy tỷ đồng."
+          ]
+        },
+        {
+          "start": 6.26,
+          "end": 8.687999999999999,
+          "text": "Chia cho một trăm tám mươi mốt ngày, được khoảng bảy mươi",
+          "squareLines": [
+            "Chia cho một trăm tám mươi mốt",
+            "ngày, được khoảng bảy mươi"
+          ]
+        },
+        {
+          "start": 8.687999999999999,
+          "end": 10.14,
+          "text": "lăm phẩy tám tỷ mỗi ngày.",
+          "squareLines": [
+            "lăm phẩy tám tỷ mỗi ngày."
+          ]
+        },
+        {
+          "start": 10.14,
+          "end": 12.36,
+          "text": "Phép chia làm con số lớn dễ hình dung hơn.",
+          "squareLines": [
+            "Phép chia làm con số lớn dễ hình dung hơn."
+          ]
+        },
+        {
+          "start": 12.36,
+          "end": 16.19,
+          "text": "Nhưng nó chưa nói ngày nào ngân hàng thu tiền, hay khoản nào đến hạn trước.",
+          "squareLines": [
+            "Nhưng nó chưa nói ngày nào ngân",
+            "hàng thu tiền, hay khoản nào"
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.18,
+        0.32,
+        0.5,
+        0.66,
+        0.82,
+        1.38,
+        1.44,
+        1.64,
+        1.84,
+        2.04,
+        2.52,
+        2.76,
+        2.92,
+        3.3,
+        3.68,
+        3.8,
+        4.1,
+        4.291428571428571,
+        4.482857142857143,
+        4.674285714285714,
+        4.865714285714286,
+        5.057142857142857,
+        5.248571428571429,
+        5.44,
+        5.56,
+        6.26,
+        6.42,
+        6.56,
+        6.715999999999999,
+        6.872,
+        7.028,
+        7.184,
+        7.34,
+        7.92,
+        8.08,
+        8.36,
+        8.524,
+        8.687999999999999,
+        8.852,
+        9.016,
+        9.18,
+        9.38,
+        9.54,
+        10.14,
+        10.32,
+        10.46,
+        10.620000000000001,
+        10.78,
+        10.98,
+        11.28,
+        11.5,
+        11.65,
+        11.8,
+        12.36,
+        12.68,
+        12.78,
+        12.94,
+        13.16,
+        13.32,
+        13.58,
+        13.82,
+        14.0,
+        14.16,
+        14.4,
+        14.78,
+        15.08,
+        15.28,
+        15.42,
+        15.6
+      ],
+      "evidence": {
+        "page": 13,
+        "printedPage": 10,
+        "src": "evidence/expense.png",
+        "ratio": 6.851063829787234,
+        "boxes": [
+          [
+            0.79193,
+            0.51064,
+            0.19876,
+            0.38298
+          ]
+        ],
+        "rawValues": [
+          "13.716.558"
+        ],
+        "value": "≈13.717 tỷ",
+        "label": "Lãi vay + phí phát hành",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          116,
+          377,
+          438,
+          424
+        ],
+        "sha256": "948a8f49e63b713a654654c8a9acc64dbd81a792da6fd6e46929cc1178b7cbb1",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n04",
+      "chapter": 1,
+      "title": "Trong tổng đó còn có phí",
+      "kind": "interest-fees",
+      "text": "Cũng cần gọi đúng tên khoản chi. Thuyết minh ba mươi hai, trang tám mươi, tách riêng chi phí lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ đồng; ngoài ra còn có phí phát hành. Vậy tiêu đề rút gọn thành tiền lãi đã bỏ mất một phần nội dung. Mình giữ cả hai tên để không đem hai khoản khác nhau so như cùng một thứ.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "royal-entrance.jpg",
+      "cues": [
+        {
+          "text": "mười hai nghìn sáu trăm năm mươi",
+          "time": 5.24
+        },
+        {
+          "text": "phí phát hành",
+          "time": 8.02
+        },
+        {
+          "text": "cả hai tên",
+          "time": 12.88
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "13-point-left"
+        },
+        {
+          "time": 12.88,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 54.86666666666667,
+      "duration": 16.833333333333332,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.88,
+          "text": "Cũng cần gọi đúng tên khoản chi.",
+          "squareLines": [
+            "Cũng cần gọi đúng tên khoản chi."
+          ]
+        },
+        {
+          "start": 1.88,
+          "end": 4.52,
+          "text": "Thuyết minh ba mươi hai, trang tám mươi, tách riêng chi phí",
+          "squareLines": [
+            "Thuyết minh ba mươi hai, trang",
+            "tám mươi, tách riêng chi phí"
+          ]
+        },
+        {
+          "start": 4.52,
+          "end": 7.18,
+          "text": "lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ đồng;",
+          "squareLines": [
+            "lãi vay khoảng mười hai nghìn",
+            "sáu trăm năm mươi tỷ đồng;"
+          ]
+        },
+        {
+          "start": 7.18,
+          "end": 9.06,
+          "text": "ngoài ra còn có phí phát hành.",
+          "squareLines": [
+            "ngoài ra còn có phí phát hành."
+          ]
+        },
+        {
+          "start": 9.06,
+          "end": 12.120000000000001,
+          "text": "Vậy tiêu đề rút gọn thành tiền lãi đã bỏ mất một phần nội",
+          "squareLines": [
+            "Vậy tiêu đề rút gọn thành tiền",
+            "lãi đã bỏ mất một phần nội"
+          ]
+        },
+        {
+          "start": 12.120000000000001,
+          "end": 15.12,
+          "text": "dung. Mình giữ cả hai tên để không đem hai khoản khác nhau",
+          "squareLines": [
+            "dung. Mình giữ cả hai tên để",
+            "không đem hai khoản khác nhau"
+          ]
+        },
+        {
+          "start": 15.12,
+          "end": 16.41,
+          "text": "so như cùng một thứ.",
+          "squareLines": [
+            "so như cùng một thứ."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.14,
+        0.34,
+        0.54,
+        0.72,
+        0.94,
+        1.2,
+        1.88,
+        2.04,
+        2.2,
+        2.3266666666666667,
+        2.4533333333333336,
+        3.02,
+        3.2,
+        3.34,
+        3.63,
+        3.92,
+        4.18,
+        4.32,
+        4.52,
+        4.6899999999999995,
+        4.86,
+        5.24,
+        5.402857142857143,
+        5.565714285714286,
+        5.728571428571429,
+        5.8914285714285715,
+        6.054285714285714,
+        6.217142857142857,
+        6.38,
+        6.58,
+        7.18,
+        7.34,
+        7.56,
+        7.82,
+        8.02,
+        8.22,
+        8.36,
+        9.06,
+        9.22,
+        9.42,
+        9.64,
+        9.78,
+        10.02,
+        10.14,
+        10.36,
+        10.64,
+        11.08,
+        11.28,
+        11.42,
+        11.6,
+        11.78,
+        12.120000000000001,
+        12.46,
+        12.68,
+        12.88,
+        13.06,
+        13.22,
+        13.5,
+        13.9,
+        14.12,
+        14.28,
+        14.46,
+        14.7,
+        14.84,
+        15.12,
+        15.52,
+        15.66,
+        15.82,
+        15.96
+      ],
+      "evidence": {
+        "page": 83,
+        "printedPage": 80,
+        "src": "evidence/interest.png",
+        "ratio": 3.5652173913043477,
+        "boxes": [
+          [
+            0.80793,
+            0.57609,
+            0.17988,
+            0.18478
+          ]
+        ],
+        "rawValues": [
+          "12.650.399"
+        ],
+        "value": "≈12.650 tỷ",
+        "label": "Riêng chi phí lãi vay",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          146,
+          443,
+          238
+        ],
+        "sha256": "725df0c9f6931ac176b8d7be2d7557f59fdbb6796e3827403010f7c633891330",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n05",
+      "chapter": 1,
+      "title": "Lãi phát sinh trước ngày chuyển tiền",
+      "kind": "expense-vs-payment",
+      "text": "Trở lại công trình minh họa. Chủ đầu tư vay tiền xây nhà. Cuối tháng, lãi đã phát sinh, dù hợp đồng hẹn sang tháng mới thanh toán. Người làm sổ ghi chi phí; nhân viên ngân hàng chưa nhận lệnh chuyển tiền. Hai việc ấy có thể diễn ra khác ngày. Đến hạn, tiền mới rời tài khoản và khoản lãi phải trả được thanh toán.",
+      "source": null,
+      "asset": "royal-city.jpg",
+      "cues": [
+        {
+          "text": "lãi đã phát sinh",
+          "time": 3.4
+        },
+        {
+          "text": "ghi chi phí",
+          "time": 7.34
+        },
+        {
+          "text": "tiền mới rời tài khoản",
+          "time": 13.06
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "06-idea"
+        },
+        {
+          "time": 12.4,
+          "pose": "11-point-right"
+        }
+      ],
+      "start": 71.7,
+      "duration": 16.666666666666668,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.3,
+          "text": "Trở lại công trình minh họa.",
+          "squareLines": [
+            "Trở lại công trình minh họa."
+          ]
+        },
+        {
+          "start": 1.3,
+          "end": 2.62,
+          "text": "Chủ đầu tư vay tiền xây nhà.",
+          "squareLines": [
+            "Chủ đầu tư vay tiền xây nhà."
+          ]
+        },
+        {
+          "start": 2.62,
+          "end": 5.8,
+          "text": "Cuối tháng, lãi đã phát sinh, dù hợp đồng hẹn sang tháng mới",
+          "squareLines": [
+            "Cuối tháng, lãi đã phát sinh, dù",
+            "hợp đồng hẹn sang tháng mới"
+          ]
+        },
+        {
+          "start": 5.8,
+          "end": 8.26,
+          "text": "thanh toán. Người làm sổ ghi chi phí;",
+          "squareLines": [
+            "thanh toán. Người làm sổ ghi chi phí;"
+          ]
+        },
+        {
+          "start": 8.26,
+          "end": 10.34,
+          "text": "nhân viên ngân hàng chưa nhận lệnh chuyển tiền.",
+          "squareLines": [
+            "nhân viên ngân hàng chưa nhận lệnh chuyển tiền."
+          ]
+        },
+        {
+          "start": 10.34,
+          "end": 12.4,
+          "text": "Hai việc ấy có thể diễn ra khác ngày.",
+          "squareLines": [
+            "Hai việc ấy có thể diễn ra khác ngày."
+          ]
+        },
+        {
+          "start": 12.4,
+          "end": 16.26,
+          "text": "Đến hạn, tiền mới rời tài khoản và khoản lãi phải trả được thanh toán.",
+          "squareLines": [
+            "Đến hạn, tiền mới rời tài khoản",
+            "và khoản lãi phải trả được"
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.14,
+        0.28,
+        0.4,
+        0.6,
+        0.78,
+        1.3,
+        1.4500000000000002,
+        1.6,
+        1.78,
+        1.96,
+        2.22,
+        2.42,
+        2.62,
+        3.06,
+        3.4000000000000004,
+        3.74,
+        3.92,
+        4.04,
+        4.37,
+        4.7,
+        4.86,
+        5.02,
+        5.34,
+        5.42,
+        5.62,
+        5.8,
+        6.08,
+        6.88,
+        6.98,
+        7.16,
+        7.34,
+        7.56,
+        7.68,
+        8.26,
+        8.34,
+        8.52,
+        8.7,
+        8.88,
+        9.1,
+        9.28,
+        9.48,
+        9.66,
+        10.34,
+        10.42,
+        10.56,
+        10.74,
+        10.9,
+        11.06,
+        11.32,
+        11.46,
+        11.64,
+        12.4,
+        12.58,
+        13.06,
+        13.22,
+        13.4,
+        13.620000000000001,
+        13.84,
+        14.14,
+        14.52,
+        14.76,
+        15.0,
+        15.14,
+        15.38,
+        15.48,
+        15.68
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n06",
+      "chapter": 1,
+      "title": "Muốn biết đã trả, mở dòng tiền",
+      "kind": "evidence",
+      "text": "Với Vingroup, trang mười hai của báo cáo lưu chuyển tiền tệ ghi tiền lãi vay đã trả khoảng mười hai nghìn không trăm tám mươi lăm tỷ đồng. Đây mới là dòng cho biết tiền lãi đã chi trong kỳ. Ví dụ vừa rồi chỉ giúp hiểu chuyện khác ngày; nó không giải thích toàn bộ chênh lệch với chi phí, vì dòng tổng chi phí còn gồm cả phí phát hành.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "times-city.jpg",
+      "cues": [
+        {
+          "text": "tiền lãi vay đã trả",
+          "time": 3.36
+        },
+        {
+          "text": "mười hai nghìn không trăm tám mươi lăm",
+          "time": 4.88
+        },
+        {
+          "text": "không giải thích toàn bộ",
+          "time": 12.24
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 12.24,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 88.36666666666666,
+      "duration": 17.833333333333332,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.14,
+          "text": "Với Vingroup, trang mười hai của báo cáo lưu chuyển tiền tệ",
+          "squareLines": [
+            "Với Vingroup, trang mười hai",
+            "của báo cáo lưu chuyển tiền tệ"
+          ]
+        },
+        {
+          "start": 3.14,
+          "end": 5.78,
+          "text": "ghi tiền lãi vay đã trả khoảng mười hai nghìn không trăm tám",
+          "squareLines": [
+            "ghi tiền lãi vay đã trả khoảng",
+            "mười hai nghìn không trăm tám"
+          ]
+        },
+        {
+          "start": 5.78,
+          "end": 6.92,
+          "text": "mươi lăm tỷ đồng.",
+          "squareLines": [
+            "mươi lăm tỷ đồng."
+          ]
+        },
+        {
+          "start": 6.92,
+          "end": 9.76,
+          "text": "Đây mới là dòng cho biết tiền lãi đã chi trong kỳ.",
+          "squareLines": [
+            "Đây mới là dòng cho biết tiền lãi đã chi trong kỳ."
+          ]
+        },
+        {
+          "start": 9.76,
+          "end": 12.04,
+          "text": "Ví dụ vừa rồi chỉ giúp hiểu chuyện khác ngày;",
+          "squareLines": [
+            "Ví dụ vừa rồi chỉ giúp hiểu chuyện khác ngày;"
+          ]
+        },
+        {
+          "start": 12.04,
+          "end": 15.04,
+          "text": "nó không giải thích toàn bộ chênh lệch với chi phí, vì dòng",
+          "squareLines": [
+            "nó không giải thích toàn bộ",
+            "chênh lệch với chi phí, vì dòng"
+          ]
+        },
+        {
+          "start": 15.04,
+          "end": 17.43,
+          "text": "tổng chi phí còn gồm cả phí phát hành.",
+          "squareLines": [
+            "tổng chi phí còn gồm cả phí phát hành."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.56,
+        1.12,
+        1.24,
+        1.4100000000000001,
+        1.58,
+        1.84,
+        2.0,
+        2.26,
+        2.46,
+        2.68,
+        2.9,
+        3.14,
+        3.36,
+        3.52,
+        3.75,
+        3.98,
+        4.36,
+        4.64,
+        4.88,
+        5.03,
+        5.18,
+        5.33,
+        5.48,
+        5.63,
+        5.78,
+        5.93,
+        6.08,
+        6.24,
+        6.92,
+        7.12,
+        7.3,
+        7.44,
+        7.62,
+        7.7,
+        7.88,
+        8.38,
+        8.62,
+        8.72,
+        8.9,
+        9.33,
+        9.76,
+        9.92,
+        10.08,
+        10.28,
+        10.486666666666666,
+        10.693333333333333,
+        10.9,
+        11.1,
+        11.3,
+        11.44,
+        12.04,
+        12.24,
+        12.48,
+        12.66,
+        12.82,
+        13.06,
+        13.25,
+        13.44,
+        13.7,
+        13.88,
+        14.08,
+        14.4,
+        14.84,
+        15.04,
+        15.26,
+        15.4,
+        15.74,
+        15.92,
+        16.26,
+        16.4,
+        16.68,
+        16.84
+      ],
+      "evidence": {
+        "page": 15,
+        "printedPage": 12,
+        "src": "evidence/paid.png",
+        "ratio": 20.1875,
+        "boxes": [
+          [
+            0.79876,
+            0.0,
+            0.19195,
+            0.9375
+          ]
+        ],
+        "rawValues": [
+          "(12.085.142)"
+        ],
+        "value": "≈12.085 tỷ",
+        "label": "Tiền lãi vay đã trả",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          474,
+          438,
+          490
+        ],
+        "sha256": "397e15c7988e0613aa2200440315aa6c86ea8e794a65db8addb03980bfcbb15b",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n07",
+      "chapter": 2,
+      "title": "Tiền đến trước, căn hộ chưa xong",
+      "kind": "advance",
+      "text": "Bây giờ theo tiền vào công trình. Trong ví dụ của mình, người mua ký hợp đồng rồi chuyển trước một phần tiền. Tài khoản chủ đầu tư tăng lên, còn căn hộ vẫn đang xây. Có tiền để làm tiếp là một thuận lợi. Đổi lại, chủ đầu tư còn phải hoàn thành và giao nhà. Tiền ứng trước đi cùng một lời hẹn chưa thực hiện.",
+      "source": null,
+      "asset": "royal-city.jpg",
+      "cues": [
+        {
+          "text": "chuyển trước một phần tiền",
+          "time": 3.88
+        },
+        {
+          "text": "Tài khoản chủ đầu tư tăng lên",
+          "time": 5.4
+        },
+        {
+          "text": "còn phải hoàn thành và giao nhà",
+          "time": 11.7
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "06-idea"
+        },
+        {
+          "time": 10.56,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 106.2,
+      "duration": 16.2,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.78,
+          "text": "Bây giờ theo tiền vào công trình.",
+          "squareLines": [
+            "Bây giờ theo tiền vào công trình."
+          ]
+        },
+        {
+          "start": 1.78,
+          "end": 4.32,
+          "text": "Trong ví dụ của mình, người mua ký hợp đồng rồi chuyển trước",
+          "squareLines": [
+            "Trong ví dụ của mình, người mua",
+            "ký hợp đồng rồi chuyển trước"
+          ]
+        },
+        {
+          "start": 4.32,
+          "end": 7.78,
+          "text": "một phần tiền. Tài khoản chủ đầu tư tăng lên, còn căn hộ vẫn",
+          "squareLines": [
+            "một phần tiền. Tài khoản chủ",
+            "đầu tư tăng lên, còn căn hộ vẫn"
+          ]
+        },
+        {
+          "start": 7.78,
+          "end": 10.56,
+          "text": "đang xây. Có tiền để làm tiếp là một thuận lợi.",
+          "squareLines": [
+            "đang xây. Có tiền để làm tiếp là một thuận lợi."
+          ]
+        },
+        {
+          "start": 10.56,
+          "end": 13.6,
+          "text": "Đổi lại, chủ đầu tư còn phải hoàn thành và giao nhà.",
+          "squareLines": [
+            "Đổi lại, chủ đầu tư còn phải hoàn thành và giao nhà."
+          ]
+        },
+        {
+          "start": 13.6,
+          "end": 15.79,
+          "text": "Tiền ứng trước đi cùng một lời hẹn chưa thực hiện.",
+          "squareLines": [
+            "Tiền ứng trước đi cùng một lời hẹn chưa thực hiện."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.2,
+        0.38,
+        0.56,
+        0.82,
+        0.94,
+        1.12,
+        1.78,
+        1.9,
+        2.1,
+        2.26,
+        2.38,
+        2.92,
+        2.98,
+        3.22,
+        3.38,
+        3.54,
+        3.74,
+        3.88,
+        4.14,
+        4.32,
+        4.48,
+        4.66,
+        5.4,
+        5.54,
+        5.74,
+        5.9,
+        6.04,
+        6.26,
+        6.48,
+        7.04,
+        7.14,
+        7.4,
+        7.62,
+        7.78,
+        7.96,
+        8.6,
+        8.7,
+        8.98,
+        9.12,
+        9.3,
+        9.54,
+        9.8,
+        9.92,
+        10.06,
+        10.56,
+        10.68,
+        11.18,
+        11.32,
+        11.44,
+        11.7,
+        11.88,
+        12.04,
+        12.24,
+        12.42,
+        12.66,
+        12.86,
+        13.6,
+        13.76,
+        13.88,
+        14.04,
+        14.26,
+        14.44,
+        14.58,
+        14.74,
+        15.04,
+        15.14,
+        15.26
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n08",
+      "chapter": 2,
+      "title": "Vật tư tới, hóa đơn hẹn kỳ sau",
+      "kind": "payables",
+      "text": "Vật tư đã tới công trường. Công trình có thêm vật liệu, nhà thầu gửi hóa đơn, nhưng hai bên đã hẹn kỳ sau mới thanh toán. Tiền chưa rời tài khoản ngay hôm nay. Song khoản phải trả đã ở đó, bên cạnh nghĩa vụ giao nhà cho khách. Nhìn riêng số dư lúc này rất dễ thấy yên tâm quá sớm: tiền còn, việc phải làm và tiền phải trả cũng còn.",
+      "source": null,
+      "asset": "royal-entrance.jpg",
+      "cues": [
+        {
+          "text": "Vật tư đã tới công trường",
+          "time": 0.0
+        },
+        {
+          "text": "kỳ sau mới thanh toán",
+          "time": 4.9
+        },
+        {
+          "text": "khoản phải trả đã ở đó",
+          "time": 8.28
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 13.28,
+          "pose": "07-worried"
+        }
+      ],
+      "start": 122.4,
+      "duration": 17.733333333333334,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.62,
+          "text": "Vật tư đã tới công trường.",
+          "squareLines": [
+            "Vật tư đã tới công trường."
+          ]
+        },
+        {
+          "start": 1.62,
+          "end": 4.36,
+          "text": "Công trình có thêm vật liệu, nhà thầu gửi hóa đơn, nhưng hai",
+          "squareLines": [
+            "Công trình có thêm vật liệu,",
+            "nhà thầu gửi hóa đơn, nhưng hai"
+          ]
+        },
+        {
+          "start": 4.36,
+          "end": 6.24,
+          "text": "bên đã hẹn kỳ sau mới thanh toán.",
+          "squareLines": [
+            "bên đã hẹn kỳ sau mới thanh toán."
+          ]
+        },
+        {
+          "start": 6.24,
+          "end": 7.84,
+          "text": "Tiền chưa rời tài khoản ngay hôm nay.",
+          "squareLines": [
+            "Tiền chưa rời tài khoản ngay hôm nay."
+          ]
+        },
+        {
+          "start": 7.84,
+          "end": 11.0,
+          "text": "Song khoản phải trả đã ở đó, bên cạnh nghĩa vụ giao nhà cho",
+          "squareLines": [
+            "Song khoản phải trả đã ở đó,",
+            "bên cạnh nghĩa vụ giao nhà cho"
+          ]
+        },
+        {
+          "start": 11.0,
+          "end": 14.54,
+          "text": "khách. Nhìn riêng số dư lúc này rất dễ thấy yên tâm quá sớm:",
+          "squareLines": [
+            "khách. Nhìn riêng số dư lúc này",
+            "rất dễ thấy yên tâm quá sớm:"
+          ]
+        },
+        {
+          "start": 14.54,
+          "end": 17.31,
+          "text": "tiền còn, việc phải làm và tiền phải trả cũng còn.",
+          "squareLines": [
+            "tiền còn, việc phải làm và tiền phải trả cũng còn."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.26,
+        0.42,
+        0.58,
+        0.74,
+        0.88,
+        1.62,
+        1.7,
+        1.88,
+        2.02,
+        2.18,
+        2.32,
+        2.82,
+        3.0,
+        3.18,
+        3.4,
+        3.56,
+        4.14,
+        4.22,
+        4.36,
+        4.54,
+        4.7,
+        4.9,
+        5.1,
+        5.28,
+        5.44,
+        5.62,
+        6.24,
+        6.34,
+        6.52,
+        6.72,
+        6.88,
+        7.07,
+        7.26,
+        7.4,
+        7.84,
+        8.28,
+        8.54,
+        8.68,
+        8.88,
+        9.02,
+        9.12,
+        9.7,
+        9.8,
+        10.0,
+        10.26,
+        10.42,
+        10.64,
+        10.82,
+        11.0,
+        11.72,
+        11.88,
+        12.1,
+        12.24,
+        12.4,
+        12.52,
+        12.7,
+        12.88,
+        13.12,
+        13.28,
+        13.54,
+        13.72,
+        13.9,
+        14.54,
+        14.7,
+        15.28,
+        15.34,
+        15.52,
+        15.74,
+        16.08,
+        16.32,
+        16.48,
+        16.74,
+        16.86
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n09",
+      "chapter": 2,
+      "title": "Giao chìa khóa vẫn còn khoản phải thu",
+      "kind": "receivable",
+      "text": "Rồi đến ngày bàn giao. Căn hộ đã xong, khách nhận chìa khóa, nhưng còn một phần tiền hẹn trả sau theo hợp đồng. Trong tình huống minh họa này, bán nhà có thể tạo lợi nhuận mà chưa thu đủ tiền. Cùng lúc, hóa đơn nhà thầu đến hạn. Mọi người đều làm theo thỏa thuận, chủ đầu tư vẫn có thể thiếu tiền để thanh toán ngay.",
+      "source": null,
+      "asset": "royal-entrance.jpg",
+      "cues": [
+        {
+          "text": "khách nhận chìa khóa",
+          "time": 2.34
+        },
+        {
+          "text": "một phần tiền hẹn trả sau",
+          "time": 3.62
+        },
+        {
+          "text": "hóa đơn nhà thầu đến hạn",
+          "time": 10.42
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "02-happy"
+        },
+        {
+          "time": 10.06,
+          "pose": "07-worried"
+        }
+      ],
+      "start": 140.13333333333333,
+      "duration": 17.033333333333335,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.3,
+          "text": "Rồi đến ngày bàn giao.",
+          "squareLines": [
+            "Rồi đến ngày bàn giao."
+          ]
+        },
+        {
+          "start": 1.3,
+          "end": 4.24,
+          "text": "Căn hộ đã xong, khách nhận chìa khóa, nhưng còn một phần tiền",
+          "squareLines": [
+            "Căn hộ đã xong, khách nhận chìa",
+            "khóa, nhưng còn một phần tiền"
+          ]
+        },
+        {
+          "start": 4.24,
+          "end": 5.94,
+          "text": "hẹn trả sau theo hợp đồng.",
+          "squareLines": [
+            "hẹn trả sau theo hợp đồng."
+          ]
+        },
+        {
+          "start": 5.94,
+          "end": 8.48,
+          "text": "Trong tình huống minh họa này, bán nhà có thể tạo lợi nhuận",
+          "squareLines": [
+            "Trong tình huống minh họa này,",
+            "bán nhà có thể tạo lợi nhuận"
+          ]
+        },
+        {
+          "start": 8.48,
+          "end": 10.06,
+          "text": "mà chưa thu đủ tiền.",
+          "squareLines": [
+            "mà chưa thu đủ tiền."
+          ]
+        },
+        {
+          "start": 10.06,
+          "end": 12.02,
+          "text": "Cùng lúc, hóa đơn nhà thầu đến hạn.",
+          "squareLines": [
+            "Cùng lúc, hóa đơn nhà thầu đến hạn."
+          ]
+        },
+        {
+          "start": 12.02,
+          "end": 14.94,
+          "text": "Mọi người đều làm theo thỏa thuận, chủ đầu tư vẫn có thể thiếu",
+          "squareLines": [
+            "Mọi người đều làm theo thỏa",
+            "thuận, chủ đầu tư vẫn có thể thiếu"
+          ]
+        },
+        {
+          "start": 14.94,
+          "end": 16.61,
+          "text": "tiền để thanh toán ngay.",
+          "squareLines": [
+            "tiền để thanh toán ngay."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.2,
+        0.36,
+        0.48,
+        0.68,
+        1.3,
+        1.44,
+        1.6,
+        1.76,
+        2.34,
+        2.4,
+        2.59,
+        2.78,
+        3.32,
+        3.46,
+        3.62,
+        3.82,
+        4.02,
+        4.24,
+        4.54,
+        4.72,
+        4.94,
+        5.08,
+        5.22,
+        5.94,
+        6.08,
+        6.22,
+        6.44,
+        6.6,
+        6.78,
+        7.2,
+        7.32,
+        7.48,
+        7.64,
+        7.76,
+        8.04,
+        8.26,
+        8.48,
+        8.8,
+        8.98,
+        9.18,
+        9.38,
+        10.06,
+        10.18,
+        10.42,
+        10.78,
+        10.92,
+        11.06,
+        11.26,
+        11.64,
+        12.02,
+        12.26,
+        12.42,
+        12.64,
+        12.8,
+        12.98,
+        13.24,
+        13.66,
+        13.76,
+        13.88,
+        14.1,
+        14.32,
+        14.52,
+        14.7,
+        14.94,
+        15.22,
+        15.6,
+        15.88,
+        16.06
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n10",
+      "chapter": 2,
+      "title": "Thứ phải khớp là ngày thu và ngày trả",
+      "kind": "timing",
+      "text": "Đó là chỗ cần nhìn kỹ. Căn hộ có giá trị, giao dịch có thể có lãi, nhưng nhà thầu cần tiền đúng ngày hẹn. Nếu khách trả muộn hơn dự tính, chủ đầu tư phải dùng tiền dự trữ, tìm nguồn khác hoặc thương lượng lại hạn trả. Giá trị của căn nhà không tự biến thành tiền trong tài khoản. Câu chuyện này giải thích sức ép thời gian, chưa kết luận gì về Vingroup.",
+      "source": null,
+      "asset": "royal-city.jpg",
+      "cues": [
+        {
+          "text": "tiền đúng ngày hẹn",
+          "time": 4.82
+        },
+        {
+          "text": "khách trả muộn hơn",
+          "time": 6.26
+        },
+        {
+          "text": "dùng tiền dự trữ",
+          "time": 8.32
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 12.78,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 157.16666666666666,
+      "duration": 19.066666666666666,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "text": "Đó là chỗ cần nhìn kỹ.",
+          "squareLines": [
+            "Đó là chỗ cần nhìn kỹ."
+          ]
+        },
+        {
+          "start": 1.6,
+          "end": 4.64,
+          "text": "Căn hộ có giá trị, giao dịch có thể có lãi, nhưng nhà thầu",
+          "squareLines": [
+            "Căn hộ có giá trị, giao dịch",
+            "có thể có lãi, nhưng nhà thầu"
+          ]
+        },
+        {
+          "start": 4.64,
+          "end": 6.06,
+          "text": "cần tiền đúng ngày hẹn.",
+          "squareLines": [
+            "cần tiền đúng ngày hẹn."
+          ]
+        },
+        {
+          "start": 6.06,
+          "end": 8.74,
+          "text": "Nếu khách trả muộn hơn dự tính, chủ đầu tư phải dùng tiền",
+          "squareLines": [
+            "Nếu khách trả muộn hơn dự",
+            "tính, chủ đầu tư phải dùng tiền"
+          ]
+        },
+        {
+          "start": 8.74,
+          "end": 11.78,
+          "text": "dự trữ, tìm nguồn khác hoặc thương lượng lại hạn trả.",
+          "squareLines": [
+            "dự trữ, tìm nguồn khác hoặc thương lượng lại hạn trả."
+          ]
+        },
+        {
+          "start": 11.78,
+          "end": 14.98,
+          "text": "Giá trị của căn nhà không tự biến thành tiền trong tài khoản.",
+          "squareLines": [
+            "Giá trị của căn nhà không tự",
+            "biến thành tiền trong tài khoản."
+          ]
+        },
+        {
+          "start": 14.98,
+          "end": 18.64,
+          "text": "Câu chuyện này giải thích sức ép thời gian, chưa kết luận gì về Vingroup.",
+          "squareLines": [
+            "Câu chuyện này giải thích sức",
+            "ép thời gian, chưa kết luận"
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.24,
+        0.38,
+        0.6,
+        0.72,
+        1.1600000000000001,
+        1.6,
+        1.76,
+        1.96,
+        2.1,
+        2.3,
+        2.84,
+        2.94,
+        3.12,
+        3.3,
+        3.42,
+        3.6,
+        4.12,
+        4.18,
+        4.41,
+        4.64,
+        4.82,
+        5.08,
+        5.28,
+        5.44,
+        6.06,
+        6.26,
+        6.42,
+        6.6,
+        6.84,
+        6.94,
+        7.08,
+        7.68,
+        7.78,
+        7.9,
+        8.14,
+        8.32,
+        8.5,
+        8.74,
+        9.02,
+        9.3,
+        9.58,
+        9.78,
+        9.98,
+        10.32,
+        10.48,
+        10.7,
+        10.84,
+        11.0,
+        11.78,
+        12.0,
+        12.22,
+        12.38,
+        12.56,
+        12.78,
+        13.02,
+        13.2,
+        13.42,
+        13.56,
+        13.88,
+        14.1,
+        14.26,
+        14.98,
+        15.12,
+        15.32,
+        15.46,
+        15.74,
+        15.86,
+        16.02,
+        16.16,
+        16.32,
+        16.68,
+        17.04,
+        17.16,
+        17.36,
+        17.56,
+        17.56
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n11",
+      "chapter": 3,
+      "title": "Có lợi nhuận, còn phải hỏi từ đâu",
+      "kind": "profit",
+      "text": "Quay lại báo cáo thật, trang mười: lợi nhuận sau thuế hợp nhất của Vingroup trong kỳ vẫn dương. Nhưng câu chuyện căn hộ nhắc mình rằng có lãi chưa trả lời được tiền đang ở đâu. Còn một câu nữa: lợi nhuận đến từ hoạt động nào? Một tập đoàn có nhiều nguồn thu; nhìn mỗi dòng cuối sẽ bỏ qua những phần rất khác nhau bên trong kết quả ấy.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "central-river.jpg",
+      "cues": [
+        {
+          "text": "lợi nhuận sau thuế hợp nhất",
+          "time": 2.06
+        },
+        {
+          "text": "vẫn dương",
+          "time": 4.12
+        },
+        {
+          "text": "lợi nhuận đến từ hoạt động nào",
+          "time": 9.78
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 9.78,
+          "pose": "05-questioning"
+        }
+      ],
+      "start": 176.23333333333332,
+      "duration": 17.666666666666668,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.06,
+          "text": "Quay lại báo cáo thật, trang mười:",
+          "squareLines": [
+            "Quay lại báo cáo thật, trang mười:"
+          ]
+        },
+        {
+          "start": 2.06,
+          "end": 4.8933333333333335,
+          "text": "lợi nhuận sau thuế hợp nhất của Vingroup trong kỳ vẫn dương.",
+          "squareLines": [
+            "lợi nhuận sau thuế hợp nhất của",
+            "Vingroup trong kỳ vẫn dương."
+          ]
+        },
+        {
+          "start": 4.8933333333333335,
+          "end": 7.88,
+          "text": "Nhưng câu chuyện căn hộ nhắc mình rằng có lãi chưa trả lời",
+          "squareLines": [
+            "Nhưng câu chuyện căn hộ nhắc",
+            "mình rằng có lãi chưa trả lời"
+          ]
+        },
+        {
+          "start": 7.88,
+          "end": 9.16,
+          "text": "được tiền đang ở đâu.",
+          "squareLines": [
+            "được tiền đang ở đâu."
+          ]
+        },
+        {
+          "start": 9.16,
+          "end": 9.78,
+          "text": "Còn một câu nữa:",
+          "squareLines": [
+            "Còn một câu nữa:"
+          ]
+        },
+        {
+          "start": 9.78,
+          "end": 11.92,
+          "text": "lợi nhuận đến từ hoạt động nào?",
+          "squareLines": [
+            "lợi nhuận đến từ hoạt động nào?"
+          ]
+        },
+        {
+          "start": 11.92,
+          "end": 13.2,
+          "text": "Một tập đoàn có nhiều nguồn thu;",
+          "squareLines": [
+            "Một tập đoàn có nhiều nguồn thu;"
+          ]
+        },
+        {
+          "start": 13.2,
+          "end": 16.26,
+          "text": "nhìn mỗi dòng cuối sẽ bỏ qua những phần rất khác nhau bên",
+          "squareLines": [
+            "nhìn mỗi dòng cuối sẽ bỏ qua",
+            "những phần rất khác nhau bên"
+          ]
+        },
+        {
+          "start": 16.26,
+          "end": 17.25,
+          "text": "trong kết quả ấy.",
+          "squareLines": [
+            "trong kết quả ấy."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.16,
+        0.3,
+        0.48,
+        0.68,
+        1.02,
+        1.36,
+        2.06,
+        2.2,
+        2.34,
+        2.5,
+        2.7,
+        2.86,
+        2.98,
+        3.37,
+        3.76,
+        3.9,
+        4.12,
+        4.506666666666667,
+        4.8933333333333335,
+        5.28,
+        5.48,
+        5.62,
+        5.8,
+        5.94,
+        6.14,
+        6.3,
+        6.52,
+        6.91,
+        7.3,
+        7.5,
+        7.72,
+        7.88,
+        8.04,
+        8.24,
+        8.42,
+        8.52,
+        9.16,
+        9.24,
+        9.42,
+        9.64,
+        9.78,
+        10.32,
+        10.48,
+        10.66,
+        10.84,
+        11.0,
+        11.14,
+        11.92,
+        12.1,
+        12.2,
+        12.46,
+        12.62,
+        12.8,
+        13.04,
+        13.2,
+        13.74,
+        13.94,
+        14.1,
+        14.38,
+        14.54,
+        14.72,
+        14.94,
+        15.1,
+        15.34,
+        15.52,
+        15.68,
+        15.98,
+        16.26,
+        16.4,
+        16.56,
+        16.76
+      ],
+      "evidence": {
+        "page": 13,
+        "printedPage": 10,
+        "src": "evidence/profit.png",
+        "ratio": 12.384615384615385,
+        "boxes": [
+          [
+            0.81366,
+            0.23077,
+            0.17702,
+            0.65385
+          ]
+        ],
+        "rawValues": [
+          "4.539.802"
+        ],
+        "value": "≈4.540 tỷ",
+        "label": "Lợi nhuận sau thuế",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          116,
+          671,
+          438,
+          697
+        ],
+        "sha256": "6eba27afa4a6cd1e13c365132715e6b3348caba5c4ff700cda7082b99dcb588a",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n12",
+      "chapter": 3,
+      "title": "Tài trợ được ghi nhận, chưa biết tiền còn",
+      "kind": "profit-source",
+      "text": "Thuyết minh ba mươi bốn, trang tám mươi mốt, ghi thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Chú thích nói chủ yếu là tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho VinFast. Đây là một thành phần của kết quả được ghi nhận. Riêng dòng này chưa cho biết tiền nhận khi nào, còn bao nhiêu, hay đã dùng để trả khoản nào.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "vf8-side-safe.jpg",
+      "cues": [
+        {
+          "text": "hơn hai mươi ba nghìn",
+          "time": 3.12
+        },
+        {
+          "text": "Chú thích nói",
+          "time": 4.76
+        },
+        {
+          "text": "chủ yếu",
+          "time": 5.2
+        },
+        {
+          "text": "chưa cho biết",
+          "time": 12.68
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 12.68,
+          "pose": "15-shrugging"
+        }
+      ],
+      "start": 193.9,
+      "duration": 17.2,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.52,
+          "text": "Thuyết minh ba mươi bốn, trang tám mươi mốt, ghi thu nhập",
+          "squareLines": [
+            "Thuyết minh ba mươi bốn, trang",
+            "tám mươi mốt, ghi thu nhập"
+          ]
+        },
+        {
+          "start": 2.52,
+          "end": 4.76,
+          "text": "từ tài trợ hơn hai mươi ba nghìn tỷ đồng.",
+          "squareLines": [
+            "từ tài trợ hơn hai mươi ba nghìn tỷ đồng."
+          ]
+        },
+        {
+          "start": 4.76,
+          "end": 7.58,
+          "text": "Chú thích nói chủ yếu là tài trợ không hoàn lại từ Chủ tịch",
+          "squareLines": [
+            "Chú thích nói chủ yếu là tài",
+            "trợ không hoàn lại từ Chủ tịch"
+          ]
+        },
+        {
+          "start": 7.58,
+          "end": 9.68,
+          "text": "Hội đồng Quản trị cho VinFast.",
+          "squareLines": [
+            "Hội đồng Quản trị cho VinFast."
+          ]
+        },
+        {
+          "start": 9.68,
+          "end": 11.89,
+          "text": "Đây là một thành phần của kết quả được ghi nhận.",
+          "squareLines": [
+            "Đây là một thành phần của kết quả được ghi nhận."
+          ]
+        },
+        {
+          "start": 11.89,
+          "end": 15.02,
+          "text": "Riêng dòng này chưa cho biết tiền nhận khi nào, còn bao nhiêu,",
+          "squareLines": [
+            "Riêng dòng này chưa cho biết",
+            "tiền nhận khi nào, còn bao nhiêu,"
+          ]
+        },
+        {
+          "start": 15.02,
+          "end": 16.8,
+          "text": "hay đã dùng để trả khoản nào.",
+          "squareLines": [
+            "hay đã dùng để trả khoản nào."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.22,
+        0.42,
+        0.5533333333333333,
+        0.6866666666666666,
+        1.0233333333333334,
+        1.36,
+        1.48,
+        1.6,
+        1.72,
+        2.22,
+        2.32,
+        2.52,
+        2.7,
+        2.9,
+        3.12,
+        3.3,
+        3.455,
+        3.61,
+        3.7649999999999997,
+        3.92,
+        4.06,
+        4.76,
+        4.92,
+        5.02,
+        5.2,
+        5.4,
+        5.56,
+        5.68,
+        5.88,
+        6.18,
+        6.6,
+        6.88,
+        7.12,
+        7.3,
+        7.46,
+        7.58,
+        7.68,
+        7.88,
+        8.1,
+        8.38,
+        9.030000000000001,
+        9.68,
+        9.84,
+        9.98,
+        10.1,
+        10.26,
+        10.54,
+        10.7,
+        10.9,
+        11.18,
+        11.34,
+        11.46,
+        11.89,
+        12.32,
+        12.52,
+        12.68,
+        12.86,
+        12.98,
+        13.18,
+        13.64,
+        13.84,
+        13.96,
+        14.16,
+        14.48,
+        14.66,
+        15.02,
+        15.32,
+        15.5,
+        15.74,
+        15.9,
+        16.08,
+        16.24
+      ],
+      "evidence": {
+        "page": 84,
+        "printedPage": 81,
+        "src": "evidence/support.png",
+        "ratio": 2.352112676056338,
+        "boxes": [
+          [
+            0.81138,
+            0.12676,
+            0.17365,
+            0.10563
+          ]
+        ],
+        "rawValues": [
+          "23.011.492"
+        ],
+        "value": ">23.000 tỷ",
+        "label": "Thu nhập từ tài trợ",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          198,
+          449,
+          340
+        ],
+        "sha256": "1110ca2e48fae6404a50658ea10fd2f6457c1c753b4d9f20670e4d3750861623",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f",
+        "notes": {
+          "src": "evidence/support-note.png",
+          "ratio": 8.591836734693878,
+          "boxes": [
+            [
+              0.047505938242280284,
+              0.08163265306122448,
+              0.9429928741092637,
+              0.7959183673469388
+            ]
+          ],
+          "sha256": "9ddd677160ccc5a8eba0a3eac1235a943e04f58fa1c386efe72e7127dc7601c5",
+          "cropPDFPoints": [
+            115,
+            345,
+            536,
+            394
+          ]
+        }
+      },
+      "secondary": null
+    },
+    {
+      "id": "n13",
+      "chapter": 3,
+      "title": "Tiền kinh doanh có bổ sung",
+      "kind": "operating-cash",
+      "text": "Muốn theo tiền, mình mở lại trang số mười hai, báo cáo lưu chuyển tiền tệ. Dòng tiền kinh doanh thuần dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng. Tổng này đã trừ tiền lãi thực trả và thuế đã nộp. Phía trên có điều chỉnh tăng các khoản phải trả. Như ở công trình minh họa, thời điểm thanh toán ảnh hưởng tiền trong kỳ; không thể coi cả tổng này là tiền lời bán hàng.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "royal-city.jpg",
+      "cues": [
+        {
+          "text": "bảy mươi nghìn bảy trăm bốn mươi chín",
+          "time": 5.44
+        },
+        {
+          "text": "đã trừ tiền lãi thực trả",
+          "time": 8.28
+        },
+        {
+          "text": "tăng các khoản phải trả",
+          "time": 11.76
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 16.38,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 211.1,
+      "duration": 19.4,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "Muốn theo tiền, mình mở lại trang số mười hai, báo cáo lưu",
+          "squareLines": [
+            "Muốn theo tiền, mình mở lại",
+            "trang số mười hai, báo cáo lưu"
+          ]
+        },
+        {
+          "start": 2.88,
+          "end": 5.640000000000001,
+          "text": "chuyển tiền tệ. Dòng tiền kinh doanh thuần dương khoảng bảy",
+          "squareLines": [
+            "chuyển tiền tệ. Dòng tiền kinh",
+            "doanh thuần dương khoảng bảy"
+          ]
+        },
+        {
+          "start": 5.640000000000001,
+          "end": 7.96,
+          "text": "mươi nghìn bảy trăm bốn mươi chín tỷ đồng.",
+          "squareLines": [
+            "mươi nghìn bảy trăm bốn mươi chín tỷ đồng."
+          ]
+        },
+        {
+          "start": 7.96,
+          "end": 10.78,
+          "text": "Tổng này đã trừ tiền lãi thực trả và thuế đã nộp.",
+          "squareLines": [
+            "Tổng này đã trừ tiền lãi thực trả và thuế đã nộp."
+          ]
+        },
+        {
+          "start": 10.78,
+          "end": 13.28,
+          "text": "Phía trên có điều chỉnh tăng các khoản phải trả.",
+          "squareLines": [
+            "Phía trên có điều chỉnh tăng các khoản phải trả."
+          ]
+        },
+        {
+          "start": 13.28,
+          "end": 15.68,
+          "text": "Như ở công trình minh họa, thời điểm thanh toán ảnh hưởng",
+          "squareLines": [
+            "Như ở công trình minh họa, thời",
+            "điểm thanh toán ảnh hưởng"
+          ]
+        },
+        {
+          "start": 15.68,
+          "end": 18.97,
+          "text": "tiền trong kỳ; không thể coi cả tổng này là tiền lời bán hàng.",
+          "squareLines": [
+            "tiền trong kỳ; không thể coi cả",
+            "tổng này là tiền lời bán hàng."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.16,
+        0.32,
+        0.6,
+        0.88,
+        1.14,
+        1.28,
+        1.48,
+        1.62,
+        1.79,
+        2.32,
+        2.44,
+        2.68,
+        2.88,
+        3.06,
+        3.2,
+        3.62,
+        4.04,
+        4.22,
+        4.38,
+        4.62,
+        4.8,
+        5.06,
+        5.44,
+        5.640000000000001,
+        5.84,
+        6.04,
+        6.24,
+        6.44,
+        6.640000000000001,
+        6.84,
+        7.04,
+        7.24,
+        7.96,
+        8.14,
+        8.28,
+        8.5,
+        8.72,
+        8.906666666666666,
+        9.093333333333334,
+        9.28,
+        9.54,
+        9.739999999999998,
+        9.94,
+        10.08,
+        10.78,
+        10.86,
+        11.06,
+        11.3,
+        11.44,
+        11.76,
+        12.08,
+        12.24,
+        12.5,
+        12.6,
+        13.28,
+        13.5,
+        13.64,
+        13.82,
+        14.02,
+        14.2,
+        14.68,
+        14.72,
+        14.92,
+        15.12,
+        15.34,
+        15.52,
+        15.68,
+        15.96,
+        16.12,
+        16.38,
+        16.74,
+        16.9,
+        17.18,
+        17.34,
+        17.62,
+        17.74,
+        17.88,
+        18.08,
+        18.24,
+        18.4
+      ],
+      "evidence": {
+        "page": 15,
+        "printedPage": 12,
+        "src": "evidence/cfo.png",
+        "ratio": 10.419354838709678,
+        "boxes": [
+          [
+            0.81424,
+            0.3871,
+            0.17647,
+            0.54839
+          ]
+        ],
+        "rawValues": [
+          "70.748.727"
+        ],
+        "value": "+70.749 tỷ",
+        "label": "Tiền kinh doanh thuần",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          503,
+          438,
+          534
+        ],
+        "sha256": "0e7cb64bf70b90a98ea54f6f98a1671d338e750d6f0e325a7674afb53d7e934c",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n14",
+      "chapter": 3,
+      "title": "Khoản phải trả đã nằm trong tổng",
+      "kind": "payables",
+      "text": "Dừng ở dòng tăng các khoản phải trả trên trang mười hai một chút. Điều chỉnh này đã nằm trong tổng tiền kinh doanh vừa đọc, không có thêm một khoản thu mới để cộng lần nữa. Nó cũng chưa chứng minh nhà thầu nào bị trả chậm. Ví dụ công trình chỉ làm rõ một cơ chế: giữ tiền lâu hơn hôm nay vẫn đi cùng nghĩa vụ thanh toán về sau.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "royal-entrance.jpg",
+      "cues": [
+        {
+          "text": "tăng các khoản phải trả",
+          "time": 0.58
+        },
+        {
+          "text": "đã nằm trong tổng",
+          "time": 3.88
+        },
+        {
+          "text": "nghĩa vụ thanh toán về sau",
+          "time": 15.32
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "14-point-up"
+        },
+        {
+          "time": 12.6,
+          "pose": "06-idea"
+        }
+      ],
+      "start": 230.5,
+      "duration": 17.4,
+      "captions": [
+        {
+          "start": 0.28,
+          "end": 2.72,
+          "text": "Dừng ở dòng tăng các khoản phải trả trên trang mười hai một",
+          "squareLines": [
+            "Dừng ở dòng tăng các khoản",
+            "phải trả trên trang mười hai một"
+          ]
+        },
+        {
+          "start": 2.72,
+          "end": 5.36,
+          "text": "chút. Điều chỉnh này đã nằm trong tổng tiền kinh doanh vừa",
+          "squareLines": [
+            "chút. Điều chỉnh này đã nằm",
+            "trong tổng tiền kinh doanh vừa"
+          ]
+        },
+        {
+          "start": 5.36,
+          "end": 8.76,
+          "text": "đọc, không có thêm một khoản thu mới để cộng lần nữa.",
+          "squareLines": [
+            "đọc, không có thêm một",
+            "khoản thu mới để cộng lần nữa."
+          ]
+        },
+        {
+          "start": 8.76,
+          "end": 11.32,
+          "text": "Nó cũng chưa chứng minh nhà thầu nào bị trả chậm.",
+          "squareLines": [
+            "Nó cũng chưa chứng minh nhà thầu nào bị trả chậm."
+          ]
+        },
+        {
+          "start": 11.32,
+          "end": 13.54,
+          "text": "Ví dụ công trình chỉ làm rõ một cơ chế:",
+          "squareLines": [
+            "Ví dụ công trình chỉ làm rõ một cơ chế:"
+          ]
+        },
+        {
+          "start": 13.54,
+          "end": 16.99,
+          "text": "giữ tiền lâu hơn hôm nay vẫn đi cùng nghĩa vụ thanh toán về sau.",
+          "squareLines": [
+            "giữ tiền lâu hơn hôm nay vẫn",
+            "đi cùng nghĩa vụ thanh toán về"
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.28,
+        0.28,
+        0.38,
+        0.58,
+        0.82,
+        0.92,
+        1.2,
+        1.56,
+        1.84,
+        2.07,
+        2.3,
+        2.3899999999999997,
+        2.5549999999999997,
+        2.72,
+        3.46,
+        3.6,
+        3.74,
+        3.88,
+        4.04,
+        4.28,
+        4.38,
+        4.62,
+        4.8,
+        4.96,
+        5.18,
+        5.36,
+        5.9,
+        6.0,
+        6.18,
+        6.38,
+        6.5,
+        6.78,
+        6.9,
+        7.16,
+        7.58,
+        7.86,
+        8.0,
+        8.76,
+        9.0,
+        9.14,
+        9.36,
+        9.56,
+        9.82,
+        9.98,
+        10.14,
+        10.32,
+        10.5,
+        10.91,
+        11.32,
+        11.52,
+        11.62,
+        11.76,
+        12.02,
+        12.22,
+        12.36,
+        12.6,
+        12.7,
+        12.86,
+        13.54,
+        13.66,
+        13.88,
+        14.06,
+        14.2,
+        14.36,
+        14.52,
+        14.92,
+        15.14,
+        15.32,
+        15.56,
+        15.74,
+        16.06,
+        16.24,
+        16.36
+      ],
+      "evidence": {
+        "page": 15,
+        "printedPage": 12,
+        "src": "evidence/payables.png",
+        "ratio": 9.228571428571428,
+        "boxes": [
+          [
+            0.81424,
+            0.57143,
+            0.17647,
+            0.45714
+          ]
+        ],
+        "rawValues": [
+          "65.255.311"
+        ],
+        "value": "+65.255 tỷ",
+        "label": "Tăng các khoản phải trả",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          421,
+          438,
+          456
+        ],
+        "sha256": "4af9e6c73f1e5602379df8aec20ccb6ae2c86cb102304959226c090a75c8bb67",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n15",
+      "chapter": 4,
+      "title": "Tiền đầu tư lấy ra nhiều hơn",
+      "kind": "investing",
+      "text": "Cũng tại trang mười hai, dòng tiền đầu tư thuần âm khoảng chín mươi ba nghìn tỷ đồng. Mức tiền ra này lớn hơn phần kinh doanh bổ sung trong kỳ. Đầu tư ở đây gồm nhiều hoạt động, không chỉ xây nhà trong ví dụ. Vậy để hiểu tiền thay đổi thế nào, còn phải xem một cửa nữa: huy động vốn, đồng thời trả các khoản vốn đã vay.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "landmark-dusk.jpg",
+      "cues": [
+        {
+          "text": "chín mươi ba nghìn",
+          "time": 2.58
+        },
+        {
+          "text": "lớn hơn phần kinh doanh bổ sung",
+          "time": 4.68
+        },
+        {
+          "text": "huy động vốn",
+          "time": 13.34
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "13-point-left"
+        },
+        {
+          "time": 12.46,
+          "pose": "05-questioning"
+        }
+      ],
+      "start": 247.9,
+      "duration": 16.466666666666665,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.58,
+          "text": "Cũng tại trang mười hai, dòng tiền đầu tư thuần âm khoảng",
+          "squareLines": [
+            "Cũng tại trang mười hai, dòng",
+            "tiền đầu tư thuần âm khoảng"
+          ]
+        },
+        {
+          "start": 2.58,
+          "end": 4.0,
+          "text": "chín mươi ba nghìn tỷ đồng.",
+          "squareLines": [
+            "chín mươi ba nghìn tỷ đồng."
+          ]
+        },
+        {
+          "start": 4.0,
+          "end": 7.0,
+          "text": "Mức tiền ra này lớn hơn phần kinh doanh bổ sung trong kỳ.",
+          "squareLines": [
+            "Mức tiền ra này lớn hơn phần",
+            "kinh doanh bổ sung trong kỳ."
+          ]
+        },
+        {
+          "start": 7.0,
+          "end": 9.6,
+          "text": "Đầu tư ở đây gồm nhiều hoạt động, không chỉ xây nhà trong",
+          "squareLines": [
+            "Đầu tư ở đây gồm nhiều hoạt",
+            "động, không chỉ xây nhà trong"
+          ]
+        },
+        {
+          "start": 9.6,
+          "end": 12.58,
+          "text": "ví dụ. Vậy để hiểu tiền thay đổi thế nào, còn phải xem một",
+          "squareLines": [
+            "ví dụ. Vậy để hiểu tiền thay",
+            "đổi thế nào, còn phải xem một"
+          ]
+        },
+        {
+          "start": 12.58,
+          "end": 16.05,
+          "text": "cửa nữa: huy động vốn, đồng thời trả các khoản vốn đã vay.",
+          "squareLines": [
+            "cửa nữa: huy động vốn, đồng",
+            "thời trả các khoản vốn đã vay."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.14,
+        0.32,
+        0.54,
+        0.72,
+        1.0899999999999999,
+        1.46,
+        1.58,
+        1.76,
+        1.9500000000000002,
+        2.14,
+        2.34,
+        2.58,
+        2.725,
+        2.87,
+        3.015,
+        3.16,
+        3.3,
+        4.0,
+        4.1,
+        4.34,
+        4.5,
+        4.68,
+        5.0,
+        5.14,
+        5.36,
+        5.54,
+        5.76,
+        5.96,
+        6.1,
+        6.24,
+        7.0,
+        7.14,
+        7.3,
+        7.42,
+        7.58,
+        7.88,
+        8.02,
+        8.2,
+        8.64,
+        8.78,
+        9.0,
+        9.22,
+        9.4,
+        9.6,
+        9.74,
+        10.18,
+        10.56,
+        10.68,
+        10.9,
+        11.1,
+        11.24,
+        11.38,
+        11.5,
+        11.94,
+        12.04,
+        12.25,
+        12.46,
+        12.58,
+        12.8,
+        13.34,
+        13.44,
+        13.58,
+        14.2,
+        14.34,
+        14.57,
+        14.8,
+        14.96,
+        15.12,
+        15.36,
+        15.36
+      ],
+      "evidence": {
+        "page": 15,
+        "printedPage": 12,
+        "src": "evidence/investment.png",
+        "ratio": 10.419354838709678,
+        "boxes": [
+          [
+            0.79876,
+            0.32258,
+            0.19195,
+            0.58065
+          ]
+        ],
+        "rawValues": [
+          "(93.033.873)"
+        ],
+        "value": "≈ −93.000 tỷ",
+        "label": "Tiền đầu tư thuần",
+        "source": "Nguồn: Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          742,
+          438,
+          773
+        ],
+        "sha256": "9ca9c893e377ce41cc7e2188472765a5c831975be1535e69c5de18ee50043d49",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n16",
+      "chapter": 4,
+      "title": "Vốn vào và vốn trả đều phải tính",
+      "kind": "loans",
+      "text": "Sang trang số mười ba của báo cáo dòng tiền: có tiền thu từ đi vay, cũng có tiền trả gốc vay. Tính cả các dòng tài chính khác, tổng tiền tài chính thuần dương khoảng năm mươi ba nghìn chín trăm lẻ bốn tỷ đồng. Đây là số sau các dòng vào và ra của nhóm tài chính. Trả gốc đã nằm trong đó; nếu lấy tổng này trừ gốc thêm, mình sẽ tính một lần chi thành hai lần.",
+      "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+      "asset": "times-city.jpg",
+      "cues": [
+        {
+          "text": "tiền thu từ đi vay",
+          "time": 2.24
+        },
+        {
+          "text": "tiền trả gốc vay",
+          "time": 3.72
+        },
+        {
+          "text": "năm mươi ba nghìn chín trăm lẻ bốn",
+          "time": 8.24
+        },
+        {
+          "text": "Trả gốc đã nằm trong đó",
+          "time": 13.24
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "13-point-left"
+        },
+        {
+          "time": 3.5,
+          "pose": "11-point-right"
+        },
+        {
+          "time": 17.5,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 264.3666666666667,
+      "duration": 18.733333333333334,
+      "captions": [
+        {
+          "start": 0.44,
+          "end": 1.86,
+          "text": "Sang trang số mười ba của báo cáo dòng tiền:",
+          "squareLines": [
+            "Sang trang số mười ba của báo cáo dòng tiền:"
+          ]
+        },
+        {
+          "start": 1.86,
+          "end": 5.04,
+          "text": "có tiền thu từ đi vay, cũng có tiền trả gốc vay.",
+          "squareLines": [
+            "có tiền thu từ đi vay, cũng có tiền trả gốc vay."
+          ]
+        },
+        {
+          "start": 5.04,
+          "end": 7.5,
+          "text": "Tính cả các dòng tài chính khác, tổng tiền tài chính thuần",
+          "squareLines": [
+            "Tính cả các dòng tài chính",
+            "khác, tổng tiền tài chính thuần"
+          ]
+        },
+        {
+          "start": 7.5,
+          "end": 10.48,
+          "text": "dương khoảng năm mươi ba nghìn chín trăm lẻ bốn tỷ đồng.",
+          "squareLines": [
+            "dương khoảng năm mươi ba",
+            "nghìn chín trăm lẻ bốn tỷ đồng."
+          ]
+        },
+        {
+          "start": 10.48,
+          "end": 13.24,
+          "text": "Đây là số sau các dòng vào và ra của nhóm tài chính.",
+          "squareLines": [
+            "Đây là số sau các dòng vào và ra của nhóm tài chính."
+          ]
+        },
+        {
+          "start": 13.24,
+          "end": 14.84,
+          "text": "Trả gốc đã nằm trong đó;",
+          "squareLines": [
+            "Trả gốc đã nằm trong đó;"
+          ]
+        },
+        {
+          "start": 14.84,
+          "end": 18.31,
+          "text": "nếu lấy tổng này trừ gốc thêm, mình sẽ tính một lần chi thành hai lần.",
+          "squareLines": [
+            "nếu lấy tổng này trừ gốc thêm,",
+            "mình sẽ tính một lần chi thành"
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.44,
+        0.44,
+        0.44,
+        0.58,
+        0.74,
+        0.9,
+        1.1,
+        1.26,
+        1.48,
+        1.6,
+        1.86,
+        2.24,
+        2.46,
+        2.64,
+        2.86,
+        3.0,
+        3.5,
+        3.58,
+        3.72,
+        3.94,
+        4.14,
+        4.28,
+        5.04,
+        5.18,
+        5.34,
+        5.5,
+        5.64,
+        5.82,
+        5.96,
+        6.58,
+        6.76,
+        6.92,
+        7.08,
+        7.24,
+        7.5,
+        7.78,
+        8.24,
+        8.41,
+        8.58,
+        8.75,
+        8.92,
+        9.09,
+        9.26,
+        9.43,
+        9.6,
+        9.8,
+        10.48,
+        10.66,
+        10.8,
+        10.98,
+        11.2,
+        11.36,
+        11.58,
+        11.76,
+        11.98,
+        12.16,
+        12.34,
+        12.52,
+        12.68,
+        13.24,
+        13.44,
+        13.62,
+        13.88,
+        14.1,
+        14.2,
+        14.84,
+        15.04,
+        15.18,
+        15.4,
+        15.64,
+        15.88,
+        15.94,
+        16.46,
+        16.54,
+        16.68,
+        16.9,
+        17.04,
+        17.24,
+        17.36,
+        17.5,
+        17.74
+      ],
+      "evidence": {
+        "page": 16,
+        "printedPage": 13,
+        "src": "evidence/financing.png",
+        "ratio": 3.295918367346939,
+        "boxes": [
+          [
+            0.8018575851393189,
+            0.030612244897959183,
+            0.18885448916408668,
+            0.11224489795918367
+          ],
+          [
+            0.8018575851393189,
+            0.15306122448979592,
+            0.18885448916408668,
+            0.12244897959183673
+          ],
+          [
+            0.8018575851393189,
+            0.826530612244898,
+            0.18885448916408668,
+            0.14285714285714285
+          ]
+        ],
+        "rawValues": [
+          "130.466.811",
+          "(78.157.850)",
+          "53.903.711"
+        ],
+        "value": "+53.904 tỷ",
+        "label": "Tiền tài chính thuần",
+        "source": "Vingroup · BCTC hợp nhất soát xét 6T2025",
+        "unit": "Ô gốc: triệu VND · diễn giải: tỷ VND",
+        "cropPDFPoints": [
+          115,
+          237,
+          438,
+          335
+        ],
+        "sha256": "82171dcc40009131c85be7aad46d3137b4fb9f7629f5e0f92e600cf530e7d7ed",
+        "sourceSHA256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f"
+      },
+      "secondary": null
+    },
+    {
+      "id": "n17",
+      "chapter": 4,
+      "title": "Vay nối thời gian, vẫn còn ngày phải trả",
+      "kind": "refinance",
+      "text": "Trong ví dụ, một khoản vay có thể giúp trả nhà thầu trong lúc chờ khách thanh toán. Tiền vào tài khoản, nhưng ngày trả khoản vay mới cũng xuất hiện. Nếu tiền bán về đúng dự kiến, khoảng chờ được nối lại. Nếu về chậm, vốn mới đắt hơn hoặc khó vay hơn, sức ép sẽ tăng. Vì vậy, thấy vay mới chưa đủ kết luận an toàn hay nguy hiểm; phải xem điều kiện và lịch trả.",
+      "source": null,
+      "asset": "royal-city.jpg",
+      "cues": [
+        {
+          "text": "trả nhà thầu",
+          "time": 1.86
+        },
+        {
+          "text": "ngày trả khoản vay mới",
+          "time": 5.45
+        },
+        {
+          "text": "tiền bán về đúng dự kiến",
+          "time": 7.77
+        },
+        {
+          "text": "vốn mới đắt hơn",
+          "time": 11.02
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "06-idea"
+        },
+        {
+          "time": 10.44,
+          "pose": "07-worried"
+        },
+        {
+          "time": 17.44,
+          "pose": "14-point-up"
+        }
+      ],
+      "start": 283.1,
+      "duration": 19.6,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.66,
+          "text": "Trong ví dụ, một khoản vay có thể giúp trả nhà thầu trong",
+          "squareLines": [
+            "Trong ví dụ, một khoản vay",
+            "có thể giúp trả nhà thầu trong"
+          ]
+        },
+        {
+          "start": 2.66,
+          "end": 3.98,
+          "text": "lúc chờ khách thanh toán.",
+          "squareLines": [
+            "lúc chờ khách thanh toán."
+          ]
+        },
+        {
+          "start": 3.98,
+          "end": 6.92,
+          "text": "Tiền vào tài khoản, nhưng ngày trả khoản vay mới cũng xuất",
+          "squareLines": [
+            "Tiền vào tài khoản, nhưng ngày",
+            "trả khoản vay mới cũng xuất"
+          ]
+        },
+        {
+          "start": 6.92,
+          "end": 10.44,
+          "text": "hiện. Nếu tiền bán về đúng dự kiến, khoảng chờ được nối lại.",
+          "squareLines": [
+            "hiện. Nếu tiền bán về đúng dự",
+            "kiến, khoảng chờ được nối lại."
+          ]
+        },
+        {
+          "start": 10.44,
+          "end": 14.32,
+          "text": "Nếu về chậm, vốn mới đắt hơn hoặc khó vay hơn, sức ép sẽ tăng.",
+          "squareLines": [
+            "Nếu về chậm, vốn mới đắt hơn",
+            "hoặc khó vay hơn, sức ép sẽ tăng."
+          ]
+        },
+        {
+          "start": 14.32,
+          "end": 17.44,
+          "text": "Vì vậy, thấy vay mới chưa đủ kết luận an toàn hay nguy hiểm;",
+          "squareLines": [
+            "Vì vậy, thấy vay mới chưa đủ",
+            "kết luận an toàn hay nguy hiểm;"
+          ]
+        },
+        {
+          "start": 17.44,
+          "end": 19.18,
+          "text": "phải xem điều kiện và lịch trả.",
+          "squareLines": [
+            "phải xem điều kiện và lịch trả."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.18,
+        0.28,
+        0.82,
+        0.94,
+        1.13,
+        1.32,
+        1.52,
+        1.66,
+        1.86,
+        2.1,
+        2.24,
+        2.5,
+        2.66,
+        2.9000000000000004,
+        3.14,
+        3.32,
+        3.54,
+        3.98,
+        4.42,
+        4.5600000000000005,
+        4.7,
+        5.3,
+        5.449999999999999,
+        5.6,
+        5.78,
+        5.96,
+        6.14,
+        6.38,
+        6.7,
+        6.92,
+        7.52,
+        7.77,
+        8.02,
+        8.22,
+        8.38,
+        8.56,
+        8.72,
+        9.28,
+        9.45,
+        9.62,
+        9.72,
+        9.88,
+        10.44,
+        10.64,
+        10.83,
+        11.02,
+        11.36,
+        11.54,
+        11.74,
+        11.92,
+        12.36,
+        12.52,
+        12.68,
+        12.933333333333334,
+        13.186666666666666,
+        13.44,
+        13.879999999999999,
+        14.32,
+        14.5,
+        14.88,
+        14.99,
+        15.1,
+        15.34,
+        15.58,
+        15.74,
+        15.88,
+        16.04,
+        16.26,
+        16.58,
+        16.72,
+        16.88,
+        17.44,
+        17.56,
+        17.82,
+        17.96,
+        18.24,
+        18.46,
+        18.46
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n18",
+      "chapter": 5,
+      "title": "Trả lời câu hỏi tiền ở đâu",
+      "kind": "recap",
+      "text": "Vậy tiền đến từ đâu? Trong kỳ lịch sử vừa đọc, kinh doanh và tài chính thuần bổ sung tiền, còn đầu tư lấy tiền ra. Báo cáo tổng hợp không truy từng đồng đến một hóa đơn. Con số bảy mươi lăm phẩy tám tỷ mỗi ngày chỉ nói quy mô chi phí lãi vay cộng phí phát hành. Muốn hiểu sức ép trả nợ, hãy theo cả nguồn tiền lẫn ngày phải trả, như căn hộ ấy.",
+      "source": null,
+      "asset": "times-city.jpg",
+      "cues": [
+        {
+          "text": "kinh doanh và tài chính thuần bổ sung tiền",
+          "time": 2.6
+        },
+        {
+          "text": "đầu tư lấy tiền ra",
+          "time": 4.62
+        },
+        {
+          "text": "bảy mươi lăm phẩy tám",
+          "time": 9.26
+        },
+        {
+          "text": "ngày phải trả",
+          "time": 16.15
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "06-idea"
+        },
+        {
+          "time": 13.7,
+          "pose": "16-confident"
+        }
+      ],
+      "start": 302.7,
+      "duration": 18.3,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.3,
+          "text": "Vậy tiền đến từ đâu?",
+          "squareLines": [
+            "Vậy tiền đến từ đâu?"
+          ]
+        },
+        {
+          "start": 1.3,
+          "end": 3.88,
+          "text": "Trong kỳ lịch sử vừa đọc, kinh doanh và tài chính thuần bổ",
+          "squareLines": [
+            "Trong kỳ lịch sử vừa đọc, kinh",
+            "doanh và tài chính thuần bổ"
+          ]
+        },
+        {
+          "start": 3.88,
+          "end": 6.18,
+          "text": "sung tiền, còn đầu tư lấy tiền ra.",
+          "squareLines": [
+            "sung tiền, còn đầu tư lấy tiền ra."
+          ]
+        },
+        {
+          "start": 6.18,
+          "end": 8.94,
+          "text": "Báo cáo tổng hợp không truy từng đồng đến một hóa đơn.",
+          "squareLines": [
+            "Báo cáo tổng hợp không truy",
+            "từng đồng đến một hóa đơn."
+          ]
+        },
+        {
+          "start": 8.94,
+          "end": 11.88,
+          "text": "Con số bảy mươi lăm phẩy tám tỷ mỗi ngày chỉ nói quy mô chi",
+          "squareLines": [
+            "Con số bảy mươi lăm phẩy tám",
+            "tỷ mỗi ngày chỉ nói quy mô chi"
+          ]
+        },
+        {
+          "start": 11.88,
+          "end": 13.7,
+          "text": "phí lãi vay cộng phí phát hành.",
+          "squareLines": [
+            "phí lãi vay cộng phí phát hành."
+          ]
+        },
+        {
+          "start": 13.7,
+          "end": 16.48,
+          "text": "Muốn hiểu sức ép trả nợ, hãy theo cả nguồn tiền lẫn ngày phải",
+          "squareLines": [
+            "Muốn hiểu sức ép trả nợ, hãy",
+            "theo cả nguồn tiền lẫn ngày phải"
+          ]
+        },
+        {
+          "start": 16.48,
+          "end": 17.89,
+          "text": "trả, như căn hộ ấy.",
+          "squareLines": [
+            "trả, như căn hộ ấy."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.24,
+        0.44,
+        0.6,
+        0.72,
+        1.3,
+        1.42,
+        1.6,
+        1.7,
+        1.94,
+        2.14,
+        2.6,
+        2.7,
+        3.0,
+        3.14,
+        3.32,
+        3.5,
+        3.72,
+        3.88,
+        4.02,
+        4.28,
+        4.62,
+        4.8,
+        5.02,
+        5.22,
+        5.42,
+        6.18,
+        6.3,
+        6.52,
+        6.74,
+        6.94,
+        7.12,
+        7.28,
+        7.44,
+        7.68,
+        7.88,
+        8.05,
+        8.22,
+        8.94,
+        9.08,
+        9.26,
+        9.424,
+        9.588,
+        9.752,
+        9.916,
+        10.08,
+        10.34,
+        10.5,
+        10.7,
+        11.08,
+        11.26,
+        11.5,
+        11.72,
+        11.88,
+        12.1,
+        12.32,
+        12.54,
+        12.78,
+        12.94,
+        13.06,
+        13.7,
+        13.9,
+        14.1,
+        14.24,
+        14.38,
+        14.58,
+        15.06,
+        15.16,
+        15.34,
+        15.5,
+        15.76,
+        15.96,
+        16.15,
+        16.34,
+        16.48,
+        16.82,
+        17.03,
+        17.24,
+        17.42
+      ],
+      "evidence": null,
+      "secondary": null
+    },
+    {
+      "id": "n19",
+      "chapter": 5,
+      "title": "Một câu hỏi mang theo khi đọc tin",
+      "kind": "outro",
+      "text": "Lần sau gặp một tiêu đề tiền lãi mỗi ngày, bạn thử hỏi: đang nói kỳ nào, đó là chi phí hay tiền đã trả, và nguồn tiền có về kịp hạn không? Với câu chuyện này, bạn thấy chỗ nào dễ nhầm nhất? Kể mình nghe ở bình luận, và đăng ký nếu muốn cùng đọc tiếp. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "source": null,
+      "asset": "landmark-night.jpg",
+      "cues": [
+        {
+          "text": "kỳ nào",
+          "time": 3.11
+        },
+        {
+          "text": "chi phí hay tiền đã trả",
+          "time": 3.98
+        },
+        {
+          "text": "bình luận",
+          "time": 10.28
+        },
+        {
+          "text": "Đèn mình",
+          "time": 12.8
+        }
+      ],
+      "poses": [
+        {
+          "time": 0.0,
+          "pose": "05-questioning"
+        },
+        {
+          "time": 10.28,
+          "pose": "02-happy"
+        },
+        {
+          "time": 12.8,
+          "pose": "12-waving"
+        }
+      ],
+      "start": 321.0,
+      "duration": 16.533333333333335,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.84,
+          "text": "Lần sau gặp một tiêu đề tiền lãi mỗi ngày, bạn thử hỏi:",
+          "squareLines": [
+            "Lần sau gặp một tiêu đề tiền lãi mỗi ngày, bạn thử hỏi:"
+          ]
+        },
+        {
+          "start": 2.84,
+          "end": 6.0,
+          "text": "đang nói kỳ nào, đó là chi phí hay tiền đã trả, và nguồn tiền",
+          "squareLines": [
+            "đang nói kỳ nào, đó là chi phí",
+            "hay tiền đã trả, và nguồn tiền"
+          ]
+        },
+        {
+          "start": 6.0,
+          "end": 7.36,
+          "text": "có về kịp hạn không?",
+          "squareLines": [
+            "có về kịp hạn không?"
+          ]
+        },
+        {
+          "start": 7.36,
+          "end": 9.72,
+          "text": "Với câu chuyện này, bạn thấy chỗ nào dễ nhầm nhất?",
+          "squareLines": [
+            "Với câu chuyện này, bạn thấy chỗ nào dễ nhầm nhất?"
+          ]
+        },
+        {
+          "start": 9.72,
+          "end": 12.8,
+          "text": "Kể mình nghe ở bình luận, và đăng ký nếu muốn cùng đọc tiếp.",
+          "squareLines": [
+            "Kể mình nghe ở bình luận, và",
+            "đăng ký nếu muốn cùng đọc tiếp."
+          ]
+        },
+        {
+          "start": 12.8,
+          "end": 14.46,
+          "text": "Đèn mình vẫn để sáng ở đây.",
+          "squareLines": [
+            "Đèn mình vẫn để sáng ở đây."
+          ]
+        },
+        {
+          "start": 14.46,
+          "end": 16.13,
+          "text": "Hẹn bạn ở sự thật tiếp theo.",
+          "squareLines": [
+            "Hẹn bạn ở sự thật tiếp theo."
+          ]
+        }
+      ],
+      "wordTimes": [
+        0.0,
+        0.22,
+        0.38,
+        0.56,
+        0.7,
+        0.86,
+        1.04,
+        1.26,
+        1.46,
+        1.58,
+        2.04,
+        2.14,
+        2.32,
+        2.84,
+        2.94,
+        3.11,
+        3.28,
+        3.48,
+        3.82,
+        3.98,
+        4.16,
+        4.42,
+        4.54,
+        4.8,
+        4.92,
+        5.22,
+        5.54,
+        5.78,
+        6.0,
+        6.12,
+        6.3100000000000005,
+        6.5,
+        6.64,
+        7.36,
+        7.48,
+        7.62,
+        7.8,
+        8.22,
+        8.3,
+        8.48,
+        8.7,
+        8.86,
+        9.08,
+        9.3,
+        9.72,
+        9.84,
+        9.94,
+        10.14,
+        10.28,
+        10.44,
+        10.66,
+        10.94,
+        11.08,
+        11.32,
+        11.68,
+        11.88,
+        12.04,
+        12.28,
+        12.8,
+        12.9,
+        13.06,
+        13.22,
+        13.38,
+        13.64,
+        13.74,
+        14.46,
+        14.64,
+        14.78,
+        14.98,
+        15.14,
+        15.3,
+        15.44
+      ],
+      "evidence": null,
+      "secondary": null
+    }
+  ],
+  "revision": "r10-clarity",
+  "width": 1920,
+  "height": 1080,
+  "assets": {
+    "times-city.jpg": {
+      "id": "times-city",
+      "kind": "photo",
+      "file": "times-city.jpg",
+      "label": "Times City · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+      "creator": "Nguyen QuocTrung",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+      "sha256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e",
+      "cropPixels": [
+        0,
+        0,
+        1920,
+        1037
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+      "width": 1920,
+      "height": 1037
+    },
+    "central-river.jpg": {
+      "id": "central-river",
+      "kind": "photo",
+      "file": "central-river.jpg",
+      "label": "Vinhomes Central Park · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+      "creator": "Christine und Hagen Graf",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceSHA256": "bb7a4e42127bff9e96d4daea04f817e8c5d53cca06f63238c4cf17b78da300c5",
+      "sha256": "91ee4782182dfe45f92c68574075b840e3dd2c9752741815010ac13aad27a7cd",
+      "cropPixels": [
+        0,
+        29,
+        1920,
+        1253
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+      "width": 1920,
+      "height": 1224
+    },
+    "ocean-water.jpg": {
+      "id": "ocean-water",
+      "kind": "photo",
+      "file": "ocean-water.jpg",
+      "label": "Ocean Park 3 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:The_grand_voyage_vinhomes_ocean_park_3.jpg",
+      "creator": "Wkpd.donhat89",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "fe59f498e50f30dbbffa6ab2e3dcab044f822323f4ee6495ce38b21de8c5a227",
+      "sha256": "4235d446d69332441a85989498dc1779f503f979a241e5300058774d4522dce2",
+      "cropPixels": [
+        0,
+        26,
+        1920,
+        934
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+      "width": 1920,
+      "height": 908
+    },
+    "landmark-dusk.jpg": {
+      "id": "landmark-dusk",
+      "kind": "photo",
+      "file": "landmark-dusk.jpg",
+      "label": "Landmark 81 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg",
+      "creator": "Lê Minh Phát",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceSHA256": "25769cd5a1746f20b8228f58c8d86a349b11667de320bf7c98835db189a9d605",
+      "sha256": "38d5ca09acb2737a8577ae2cabbe914d0fefbcaf94c13e1e0b065af7fa717e43",
+      "cropPixels": [
+        0,
+        56,
+        1874,
+        2664
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+      "width": 1874,
+      "height": 2608
+    },
+    "vf8-side-safe.jpg": {
+      "id": "vf8-side-safe",
+      "kind": "photo",
+      "file": "vf8-side-safe.jpg",
+      "label": "VinFast VF 8 · ảnh tư liệu phần thân xe",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+      "creator": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "3431208c3acac2b43954555bf69de4ea611f5e65284ae1de883b1e01c31366df",
+      "sha256": "3b3b953bdd5f2decff2e6048f8ab8b0ed4def4196105021855e4ceab19a18544",
+      "cropPixels": [
+        192,
+        64,
+        1728,
+        629
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+      "derivedFromFile": "vf8-side.jpg",
+      "derivedFromSHA256": "6fb05f918e704e133de374d4660dfabde81faf269827ddd5c91f2778a1121d22",
+      "additionalCropPixels": [
+        600,
+        80,
+        1536,
+        520
+      ],
+      "reason": "Exclude rear V emblem, VINFAST lettering and background dish wordmark; preserve raw source and prior asset.",
+      "width": 936,
+      "height": 440
+    },
+    "royal-city.jpg": {
+      "file": "royal-city.jpg",
+      "kind": "photo",
+      "label": "Vinhomes Royal City Hanoi",
+      "creator": "Ltn12345",
+      "license": "CC BY-SA 4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "8f4416e0665b918fcd74e516c587410f367ea7401a6f9a1ec931f0315b2e425b",
+      "sha256": "8e19f7a2427ddd93c5d8669865a5cba8afd542f12f96f089c5ade24e47c262c5",
+      "width": 1920,
+      "height": 1960,
+      "cropPixels": [
+        0,
+        0,
+        1920,
+        1960
+      ],
+      "licenseChecked": "2026-11-24 official Commons pages",
+      "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+    },
+    "royal-entrance.jpg": {
+      "file": "royal-entrance.jpg",
+      "kind": "photo",
+      "label": "Vinhomes Royal City Hanoi",
+      "creator": "Ltn12345",
+      "license": "CC BY-SA 4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "754bc38458c96f86c4510a0c29f65a14145685a0aed46402aef8bf332fa0320e",
+      "sha256": "e1763e3f4bed6f69e4306800c7de13ffa7e886a44f0d1b93db04a454dd6ea4d4",
+      "width": 1920,
+      "height": 970,
+      "cropPixels": [
+        0,
+        80,
+        1920,
+        1050
+      ],
+      "licenseChecked": "2026-11-24 official Commons pages",
+      "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+    },
+    "landmark-night.jpg": {
+      "file": "landmark-night.jpg",
+      "kind": "photo",
+      "label": "The Landmark 81 in Ho Chi Minh City, Vietnam",
+      "creator": "Toanvungtau",
+      "license": "CC BY-SA 4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "426f19e40cca5752ad708cffa3bea0910e61f3ca45d64581561f6846de89f1b5",
+      "sha256": "65f768dc426de20acf40b5b80cf15e5f6c3e6edbf919f3f02bc1d4fd76ed039b",
+      "width": 1920,
+      "height": 2230,
+      "cropPixels": [
+        0,
+        0,
+        1920,
+        2230
+      ],
+      "licenseChecked": "2026-11-24 official Commons pages",
+      "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+    }
+  },
+  "burnedCaptions": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "e03",
+  "text": "Anh Lương mua một chiếc máy, Sam-sung có tiền từ thiết bị hoàn chỉnh. Ti vi, đồ gia dụng cũng đi theo phía này. Nhưng một khách hàng khác chẳng cần chiếc điện thoại nào. Họ đặt mua linh kiện để làm thiết bị và hệ thống của chính họ. Cùng một hãng, hai phía khách hàng.",
+  "captionText": "Anh Lương mua một chiếc máy, Samsung có tiền từ thiết bị hoàn chỉnh. Ti vi, đồ gia dụng cũng đi theo phía này. Nhưng một khách hàng khác chẳng cần chiếc điện thoại nào. Họ đặt mua linh kiện để làm thiết bị và hệ thống của chính họ. Cùng một hãng, hai phía khách hàng.",
+  "requestSHA256": "35eea93f7092bab2a1e095ccc2f8239085b590b3e4c7a25c232fac3abc50d6ce",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.34,
+  "sha256": "55e640b06c30d1c74b9ff8ccbd2550a24d8bbf818c21fd6b4a299f5d4e48c30f",
+  "wallSeconds": 27.77499240008183,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "06",
+  "text": "Đây là số bình quân của cả kỳ. Nó không có nghĩa sáng nào ngân hàng cũng trích đúng bảy mươi lăm phẩy tám tỷ. Một khoản có thể trả lãi theo tháng, khoản khác theo quý. Phép chia giúp mình hình dung quy mô; lịch thanh toán mới cho biết tiền phải trả vào lúc nào.",
+  "requestSHA256": "cb45aaa8fd80c5474266efc6834341cb455e407c54590a2005b6089fa3ecb8a2",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.84,
+  "sha256": "ab086b0793da26a18e986670bdf4abb1a7e3f378f4c7d322dfccd39d0edd1f60",
+  "wallSeconds": 15.908564500045031,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

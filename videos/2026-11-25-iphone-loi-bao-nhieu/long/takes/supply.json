@@ -1,0 +1,27 @@
+{
+  "id": "supply",
+  "kind": "bench",
+  "label": "Màn hình · pin · bo mạch",
+  "value": "",
+  "pose": "07-worried",
+  "beats": [
+    {
+      "caption": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh.",
+      "spoken": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh.",
+      "file": "4d778403c8453c06.wav",
+      "samples": 226560
+    },
+    {
+      "caption": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính.",
+      "spoken": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính.",
+      "file": "3d51eb5a286435bb.wav",
+      "samples": 334080
+    },
+    {
+      "caption": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện.",
+      "spoken": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện.",
+      "file": "1b5ef1bf1001bb88.wav",
+      "samples": 307200
+    }
+  ]
+}

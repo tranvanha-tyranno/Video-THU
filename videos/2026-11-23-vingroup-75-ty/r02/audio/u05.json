@@ -1,0 +1,15 @@
+{
+  "id": "u05",
+  "captionText": "Mở trang kết quả kinh doanh, mình gặp dòng chi phí lãi vay và chi phí phát hành: khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng. Chia cho một trăm tám mươi mốt ngày, ra bảy mươi lăm phẩy tám tỷ mỗi ngày. Đây chính là phép chia dựng được con số trên tiêu đề.",
+  "text": "Mở trang kết quả kinh doanh, mình gặp dòng chi phí lãi vay và chi phí phát hành: khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng. Chia cho một trăm tám mươi mốt ngày, ra bảy mươi lăm phẩy tám tỷ mỗi ngày. Đây chính là phép chia dựng được con số trên tiêu đề.",
+  "requestSHA256": "decc28c3a5dd3b55c90b4bf4f42eb1c458bc2a106edbb65ce0ec82c336bbca90",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.08,
+  "sha256": "4b9d980a38d32f619ddb8216e56748fbb0371330b0ea7d4ce12c47d0f14ccdb8",
+  "wallSeconds": 13.904468600056134,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "18",
+  "text": "Tuy vậy, dương tiền không đồng nghĩa kiếm được từng ấy lợi nhuận. Ngay trên bảng, biến động tăng các khoản phải trả đóng góp hơn sáu mươi lăm nghìn tỷ đồng. Dòng tiền kinh doanh bao gồm cả biến động vốn lưu động. Khoản điều chỉnh này giúp dòng tiền thuần tăng, nhưng chưa cho biết từng nghĩa vụ sẽ đến hạn khi nào.",
+  "requestSHA256": "b015e591f4a0c4a1096af9a9e272898fdfe3b981f9fe7aa8e7e9f0a32a0d7c1d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.86,
+  "sha256": "1f5b7be214fbc82247e3247c67626195068122b45c0fe72851823559d1d43ff5",
+  "wallSeconds": 22.744432299979962,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

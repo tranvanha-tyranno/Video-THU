@@ -1,0 +1,307 @@
+{
+  "schema": "reference-video-editorial/1",
+  "title": "Vingroup: 75,8 tỷ mỗi ngày — chi phí trên sổ, tiền ở đâu?",
+  "centralQuestion": "Con số 75,8 tỷ/ngày thực sự nói gì, và phải nhìn đâu để hiểu tiền trả nợ?",
+  "thesis": "Chi phí ghi nhận, lợi nhuận và tiền sẵn có là ba việc khác nhau; cần đọc nguồn tiền và thời hạn nghĩa vụ.",
+  "viewerStake": "Hiểu con số lớn mà không nhầm chi phí, lợi nhuận và tiền mặt.",
+  "hookPromise": "Mở đúng dòng gốc rồi giải thích tiền và hai lịch.",
+  "exclusions": [
+    "Không dự đoán giá cổ phiếu hoặc kết luận khả năng thanh toán từ một kỳ.",
+    "Không gán cảnh minh họa là giao dịch cụ thể của Vingroup."
+  ],
+  "units": [
+    {
+      "id": "s01",
+      "text": "Vingroup: bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Có phải ngày nào cũng chuyển đi từng ấy tiền? Nhưng khoan. Đây là bình quân chi phí lãi vay và phí phát hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm. Chi phí đã ghi vào báo cáo, còn tiền thực trả là chuyện khác. Vậy tiền trả nợ đến từ đâu?",
+      "phase": "hook"
+    },
+    {
+      "id": "s02",
+      "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Hôm nay, mình mở báo cáo hợp nhất đã soát xét của Vingroup, cho nửa đầu năm hai nghìn không trăm hai mươi lăm. Mình sẽ chỉ đúng từng dòng số. Đây là chia sẻ cách đọc, không phải lời khuyên đầu tư.",
+      "phase": "disclaimer"
+    },
+    {
+      "id": "s03",
+      "text": "Trước tiên, nhìn trang mười. Dòng được khoanh là chi phí lãi vay và chi phí phát hành. Quy ra tỷ đồng, khoảng mười ba nghìn bảy trăm mười bảy tỷ. Đó là tổng chi phí của cả nửa năm, không phải một hóa đơn phải trả trong một ngày.",
+      "phase": "content"
+    },
+    {
+      "id": "s04",
+      "text": "Nửa năm ấy có một trăm tám mươi mốt ngày. Lấy tổng chi phí chia cho số ngày, được khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Con số nghe rất lớn. Nhưng phép chia chỉ giúp hình dung quy mô. Nó không cho biết hôm nào chuyển tiền, hôm nào chưa chuyển.",
+      "phase": "content"
+    },
+    {
+      "id": "s05",
+      "text": "Còn một chi tiết dễ đọc lướt. Dòng vừa rồi gộp cả tiền lãi và phí phát hành. Ở thuyết minh ba mươi hai, trang tám mươi, riêng lãi vay là khoảng mười hai nghìn sáu trăm năm mươi tỷ. Vì vậy, gọi toàn bộ con số trên tiêu đề là tiền lãi thì chưa thật chính xác.",
+      "phase": "content"
+    },
+    {
+      "id": "s06",
+      "text": "Muốn biết tiền đã ra thật, mình chuyển sang trang mười hai, báo cáo dòng tiền. Dòng tiền lãi vay đã trả ghi khoảng mười hai nghìn không trăm tám mươi lăm tỷ. Đây là tiền đã thanh toán trong kỳ. Nó khác với dòng chi phí vừa xem, cả về nội dung lẫn thời điểm.",
+      "phase": "content"
+    },
+    {
+      "id": "s07",
+      "text": "Lấy một ví dụ cho dễ hình dung nhé. Cuối tháng Sáu, tiền lãi đã phát sinh nên được ghi vào chi phí. Đến tháng Bảy mới tới hẹn chuyển tiền. Vậy chi phí có trước, tiền ra sau. Ví dụ này giải thích chuyện lệch ngày, không phải lời giải cho toàn bộ chênh lệch của Vingroup.",
+      "phase": "content"
+    },
+    {
+      "id": "s08",
+      "text": "Đến đây, bạn có thể hỏi: lãi vay lớn thế thì công ty còn có lãi không? Quay lại trang mười, lợi nhuận sau thuế vẫn dương khoảng bốn nghìn năm trăm bốn mươi tỷ đồng. Tiền lãi vay đã được tính trong kết quả này rồi. Mình không trừ thêm một lần nữa.",
+      "phase": "content"
+    },
+    {
+      "id": "s09",
+      "text": "Nhưng vì sao vẫn có lãi? Trên trang mười, dòng lợi nhuận thuần từ hoạt động kinh doanh âm khoảng chín nghìn tỷ. Dòng lợi nhuận khác dương hơn hai mươi nghìn tỷ, bù lại phần âm đó. Sau thuế, tổng kết quả vẫn dương. Đây là số hợp nhất của cả nhóm công ty, đã tính cả thu nhập và chi phí tài chính; không phải riêng lỗ bán ô tô.",
+      "phase": "content"
+    },
+    {
+      "id": "s10",
+      "text": "Đọc tiếp thuyết minh ba mươi bốn, trang tám mươi mốt. Có khoản thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Báo cáo giải thích: chủ yếu là tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho VinFast. Khoản này khác tiền khách mua xe trả tại quầy.",
+      "phase": "content"
+    },
+    {
+      "id": "s11",
+      "text": "Khoản tài trợ giúp mình hiểu vì sao có lợi nhuận được ghi nhận. Nhưng chỉ dòng ấy chưa cho biết tiền đã nhận lúc nào, còn lại bao nhiêu, hay đã dùng vào việc gì. Đó là lý do phải đọc thêm trang dòng tiền. Lợi nhuận và tiền sẵn có không phải cùng một câu hỏi.",
+      "phase": "content"
+    },
+    {
+      "id": "s12",
+      "text": "Thử hình dung một căn hộ đã bàn giao, nhưng khách còn hẹn trả một phần tiền sau. Cùng lúc, hóa đơn nhà thầu đã tới hạn. Trên sổ có thể có lãi; tài khoản lại chưa đủ tiền để trả ngay. Đây là ví dụ minh họa. Mấu chốt nằm ở hai ngày hẹn không trùng nhau.",
+      "phase": "content"
+    },
+    {
+      "id": "s13",
+      "text": "Vậy tiền kinh doanh của Vingroup trong kỳ ra sao? Ở trang mười hai, dòng tiền kinh doanh thuần dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng. Số này đã trừ tiền lãi thực trả và thuế đã nộp. Đừng lấy nó trừ lại tiền lãi thêm một lần.",
+      "phase": "content"
+    },
+    {
+      "id": "s14",
+      "text": "Nhưng tiền dương không có nghĩa bán hàng lời từng ấy. Cũng ở trang mười hai, tăng các khoản phải trả làm tăng dòng tiền kinh doanh hơn sáu mươi lăm nghìn tỷ khi tính theo cách của báo cáo. Khoản này đã nằm trong tổng tiền kinh doanh, không cộng thêm lần nữa. Chưa thể từ đây kết luận ai đang bị trả chậm.",
+      "phase": "content"
+    },
+    {
+      "id": "s15",
+      "text": "Nhìn một công trình cho dễ hiểu. Người mua chuyển trước một phần tiền. Vật tư đã tới, nhưng hóa đơn nhà thầu hẹn đến kỳ sau mới trả. Hôm nay tài khoản có thể đầy hơn. Song nhà vẫn phải giao, hóa đơn vẫn phải thanh toán. Tiền còn đó, nghĩa vụ cũng còn đó. Đây là mô hình minh họa, không phải cơ cấu mọi khoản phải trả của Vingroup.",
+      "phase": "content"
+    },
+    {
+      "id": "s16",
+      "text": "Tiếp theo là tiền đầu tư. Vẫn ở trang mười hai, dòng tiền đầu tư thuần âm khoảng chín mươi ba nghìn tỷ. Trong đó có nhiều hoạt động đầu tư, không chỉ xây một nhà máy. Vì thế, tiền kinh doanh đang dương vẫn có thể chưa đủ bù toàn bộ tiền đem đầu tư. Mình cần xem thêm tiền huy động.",
+      "phase": "content"
+    },
+    {
+      "id": "s17",
+      "text": "Sang trang mười ba. Tiền thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Cùng kỳ, tiền trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Cần nhìn cả hai cửa. Chỉ nhìn vay mới, hoặc chỉ nhìn tiền còn trong tài khoản, đều chưa đủ.",
+      "phase": "content"
+    },
+    {
+      "id": "s18",
+      "text": "Một khoản vay mới làm hai việc cùng lúc. Nó thêm tiền vào tài khoản hôm nay, đồng thời tạo nghĩa vụ trả về sau. Khoản vay có thể giúp nối một khoảng chờ tiền bán hàng. Nhưng không vì tiền vừa tăng mà cho rằng nghĩa vụ đã biến mất. Báo cáo tổng hợp cũng chưa chỉ ra từng khoản vay đã đi vào dự án nào.",
+      "phase": "content"
+    },
+    {
+      "id": "s19",
+      "text": "Bây giờ nối các phần lại. Theo trang mười ba, tiền đầu kỳ khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung tiền, đầu tư lấy ra, hoạt động tài chính bổ sung thêm, rồi có điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Phải nhìn cả đường đi, không chọn riêng một con số đẹp.",
+      "phase": "content"
+    },
+    {
+      "id": "s20",
+      "text": "Quay lại công trình ban nãy. Một lịch hẹn ngày thu tiền; lịch kia hẹn ngày trả lãi và trả gốc. Nếu tiền bán về chậm, nhưng hạn trả không đổi, doanh nghiệp phải dùng tiền dự trữ, tìm nguồn vốn khác, hoặc thương lượng lại kỳ hạn. Một tòa nhà rất có giá trị vẫn không tự trả giúp hóa đơn đến hạn hôm nay.",
+      "phase": "content"
+    },
+    {
+      "id": "s21",
+      "text": "Vậy cứ vay mới trả cũ là nguy hiểm sao? Chưa thể kết luận chỉ bằng một câu như vậy. Tái cấp vốn có thể cho dự án thêm thời gian. Điều cần theo dõi là vốn mới có đắt hơn không, có khó vay hơn không, và tiền bán hàng có về đúng dự tính không. Các điều kiện xấu đi thì khoảng đệm sẽ mỏng đi.",
+      "phase": "content"
+    },
+    {
+      "id": "s22",
+      "text": "Và nhớ mốc thời gian: tất cả phép tính vừa xem thuộc nửa đầu năm hai nghìn không trăm hai mươi lăm. Đừng lấy bình quân của kỳ cũ để nói hôm nay ngày nào cũng trả đúng từng ấy. Khi có báo cáo mới, mình phải đọc lại kỳ báo cáo và tên chỉ tiêu.",
+      "phase": "content"
+    },
+    {
+      "id": "s23",
+      "text": "Vậy tiền ở đâu? Trong kỳ này, tiền kinh doanh dương và hoạt động tài chính bổ sung tiền; đồng thời, đầu tư và trả gốc lấy tiền ra. Báo cáo chưa cho biết từng đồng dùng trả khoản nợ nào. Còn bảy mươi lăm phẩy tám tỷ mỗi ngày là bình quân chi phí lãi vay và phí phát hành. Khi gặp một tiêu đề như vậy, bạn hỏi ba điều: đang nói chi phí hay tiền đã trả? Tiền đến từ đâu? Và có về kịp ngày phải trả không?",
+      "phase": "content"
+    },
+    {
+      "id": "s24",
+      "text": "Bạn muốn mình mở tiếp phần nào của báo cáo? Kể mình nghe ở bình luận nhé. Bạn có thể đăng ký để cùng đọc những câu chuyện khác. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "phase": "cta"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "75 tỷ là chi phí nào, có phải tiền trả mỗi ngày?",
+      "question": "75 tỷ là chi phí nào, có phải tiền trả mỗi ngày?",
+      "answer": "Lấy một ví dụ cho dễ hình dung nhé. Cuối tháng Sáu, tiền lãi đã phát sinh nên được ghi vào chi phí. Đến tháng Bảy mới tới hẹn chuyển tiền. Vậy chi phí có trước, tiền ra sau. Ví dụ này giải thích chuyện lệch ngày, không phải lời giải cho toàn bộ chênh lệch của Vingroup.",
+      "unitIds": [
+        "s03",
+        "s04",
+        "s05",
+        "s06",
+        "s07"
+      ],
+      "mechanism": "TỪ MỘT DÒNG CHI PHÍ → CHIA ĐỀU KHÔNG PHẢI LỊCH TRẢ → TIỀN LÃI VÀ PHÍ LÀ HAI PHẦN → ĐÃ THỰC TRẢ BAO NHIÊU? → THÁNG SÁU GHI, THÁNG BẢY TRẢ",
+      "whyItMatters": "Tách số kế toán khỏi tiền và lịch thanh toán để đọc đúng tiêu đề.",
+      "takeaway": "THÁNG SÁU GHI, THÁNG BẢY TRẢ",
+      "evidenceExamples": [
+        {
+          "kind": "primary",
+          "detail": "Các ô số gốc trên báo cáo soát xét; đơn vị triệu VND được chuyển sang tỷ VND để đọc.",
+          "source": "../research/6M2025-reviewed.pdf"
+        }
+      ],
+      "emphasis": {
+        "spokenQuote": "Lấy một ví dụ cho dễ hình dung nhé. Cuối tháng Sáu, tiền lãi đã phát sinh nên được ghi vào chi phí. Đến tháng Bảy mới tới hẹn chuyển tiền. Vậy chi phí có trước, tiền ra sau. Ví dụ này giải thích chuyện lệch ngày, không phải lời giải cho toàn bộ chênh lệch của Vingroup.",
+        "visualFocus": "THÁNG SÁU GHI, THÁNG BẢY TRẢ",
+        "purpose": "Trả lời câu hỏi trước khi mở phần tiếp theo."
+      },
+      "bridge": {
+        "reason": "Phần trước chưa giải thích mắt xích nguồn tiền hoặc hạn trả.",
+        "nextQuestion": "Lợi nhuận đến từ đâu, có phải tiền đã sẵn trong tài khoản?"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Lợi nhuận đến từ đâu, có phải tiền đã sẵn trong tài khoản?",
+      "question": "Lợi nhuận đến từ đâu, có phải tiền đã sẵn trong tài khoản?",
+      "answer": "Thử hình dung một căn hộ đã bàn giao, nhưng khách còn hẹn trả một phần tiền sau. Cùng lúc, hóa đơn nhà thầu đã tới hạn. Trên sổ có thể có lãi; tài khoản lại chưa đủ tiền để trả ngay. Đây là ví dụ minh họa. Mấu chốt nằm ở hai ngày hẹn không trùng nhau.",
+      "unitIds": [
+        "s08",
+        "s09",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "mechanism": "CÓ LÃI CHƯA CHẮC CÓ SẴN TIỀN → PHẢI NHÌN NGUỒN TẠO LỢI NHUẬN → KHOẢN TÀI TRỢ TRONG THUYẾT MINH → GHI NHẬN KHÁC TIỀN CÒN TRONG TÀI KHOẢN → NHÀ ĐÃ GIAO, TIỀN CÓ THỂ CHƯA VỀ ĐỦ",
+      "whyItMatters": "Tách số kế toán khỏi tiền và lịch thanh toán để đọc đúng tiêu đề.",
+      "takeaway": "NHÀ ĐÃ GIAO, TIỀN CÓ THỂ CHƯA VỀ ĐỦ",
+      "evidenceExamples": [
+        {
+          "kind": "primary",
+          "detail": "Các ô số gốc trên báo cáo soát xét; đơn vị triệu VND được chuyển sang tỷ VND để đọc.",
+          "source": "../research/6M2025-reviewed.pdf"
+        }
+      ],
+      "emphasis": {
+        "spokenQuote": "Thử hình dung một căn hộ đã bàn giao, nhưng khách còn hẹn trả một phần tiền sau. Cùng lúc, hóa đơn nhà thầu đã tới hạn. Trên sổ có thể có lãi; tài khoản lại chưa đủ tiền để trả ngay. Đây là ví dụ minh họa. Mấu chốt nằm ở hai ngày hẹn không trùng nhau.",
+        "visualFocus": "NHÀ ĐÃ GIAO, TIỀN CÓ THỂ CHƯA VỀ ĐỦ",
+        "purpose": "Trả lời câu hỏi trước khi mở phần tiếp theo."
+      },
+      "bridge": {
+        "reason": "Phần trước chưa giải thích mắt xích nguồn tiền hoặc hạn trả.",
+        "nextQuestion": "Tiền đi vào, đi ra bằng những đường nào?"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Tiền đi vào, đi ra bằng những đường nào?",
+      "question": "Tiền đi vào, đi ra bằng những đường nào?",
+      "answer": "Bây giờ nối các phần lại. Theo trang mười ba, tiền đầu kỳ khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung tiền, đầu tư lấy ra, hoạt động tài chính bổ sung thêm, rồi có điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Phải nhìn cả đường đi, không chọn riêng một con số đẹp.",
+      "unitIds": [
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19"
+      ],
+      "mechanism": "TIỀN KINH DOANH ĐANG DƯƠNG → TIỀN DƯƠNG CÒN LIÊN QUAN NGHĨA VỤ → NHẬN TIỀN TRƯỚC, VIỆC CHƯA XONG → ĐẦU TƯ LẠI LẤY TIỀN RA → VAY VÀO, TRẢ GỐC RA → MỘT KHOẢN VAY, HAI THAY ĐỔI → NỐI ĐẦU KỲ TỚI CUỐI KỲ",
+      "whyItMatters": "Tách số kế toán khỏi tiền và lịch thanh toán để đọc đúng tiêu đề.",
+      "takeaway": "NỐI ĐẦU KỲ TỚI CUỐI KỲ",
+      "evidenceExamples": [
+        {
+          "kind": "primary",
+          "detail": "Các ô số gốc trên báo cáo soát xét; đơn vị triệu VND được chuyển sang tỷ VND để đọc.",
+          "source": "../research/6M2025-reviewed.pdf"
+        }
+      ],
+      "emphasis": {
+        "spokenQuote": "Bây giờ nối các phần lại. Theo trang mười ba, tiền đầu kỳ khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung tiền, đầu tư lấy ra, hoạt động tài chính bổ sung thêm, rồi có điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Phải nhìn cả đường đi, không chọn riêng một con số đẹp.",
+        "visualFocus": "NỐI ĐẦU KỲ TỚI CUỐI KỲ",
+        "purpose": "Trả lời câu hỏi trước khi mở phần tiếp theo."
+      },
+      "bridge": {
+        "reason": "Phần trước chưa giải thích mắt xích nguồn tiền hoặc hạn trả.",
+        "nextQuestion": "Tiền về có kịp hạn trả không?"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Tiền về có kịp hạn trả không?",
+      "question": "Tiền về có kịp hạn trả không?",
+      "answer": "Vậy tiền ở đâu? Trong kỳ này, tiền kinh doanh dương và hoạt động tài chính bổ sung tiền; đồng thời, đầu tư và trả gốc lấy tiền ra. Báo cáo chưa cho biết từng đồng dùng trả khoản nợ nào. Còn bảy mươi lăm phẩy tám tỷ mỗi ngày là bình quân chi phí lãi vay và phí phát hành. Khi gặp một tiêu đề như vậy, bạn hỏi ba điều: đang nói chi phí hay tiền đã trả? Tiền đến từ đâu? Và có về kịp ngày phải trả không?",
+      "unitIds": [
+        "s20",
+        "s21",
+        "s22",
+        "s23"
+      ],
+      "mechanism": "QUAN TRỌNG LÀ CÓ KỊP NGÀY HẸN → VAY MỚI TRẢ CŨ: XEM ĐIỀU KIỆN → CON SỐ NÀY THUỘC 6T2025 → BA CÂU HỎI THAY VÌ MỘT CON SỐ",
+      "whyItMatters": "Tách số kế toán khỏi tiền và lịch thanh toán để đọc đúng tiêu đề.",
+      "takeaway": "BA CÂU HỎI THAY VÌ MỘT CON SỐ",
+      "evidenceExamples": [
+        {
+          "kind": "primary",
+          "detail": "Các ô số gốc trên báo cáo soát xét; đơn vị triệu VND được chuyển sang tỷ VND để đọc.",
+          "source": "../research/6M2025-reviewed.pdf"
+        }
+      ],
+      "emphasis": {
+        "spokenQuote": "Vậy tiền ở đâu? Trong kỳ này, tiền kinh doanh dương và hoạt động tài chính bổ sung tiền; đồng thời, đầu tư và trả gốc lấy tiền ra. Báo cáo chưa cho biết từng đồng dùng trả khoản nợ nào. Còn bảy mươi lăm phẩy tám tỷ mỗi ngày là bình quân chi phí lãi vay và phí phát hành. Khi gặp một tiêu đề như vậy, bạn hỏi ba điều: đang nói chi phí hay tiền đã trả? Tiền đến từ đâu? Và có về kịp ngày phải trả không?",
+        "visualFocus": "BA CÂU HỎI THAY VÌ MỘT CON SỐ",
+        "purpose": "Trả lời câu hỏi trước khi mở phần tiếp theo."
+      },
+      "bridge": {
+        "reason": "Phần trước chưa giải thích mắt xích nguồn tiền hoặc hạn trả.",
+        "nextQuestion": "Trả lời câu hỏi mở đầu."
+      }
+    }
+  ],
+  "payoff": {
+    "answer": "Chi phí ghi nhận, lợi nhuận và tiền sẵn có là ba việc khác nhau; cần đọc nguồn tiền và thời hạn nghĩa vụ.",
+    "unitIds": [
+      "s23"
+    ]
+  },
+  "review": {
+    "status": "accepted",
+    "method": "full_script_read",
+    "reviewer": {
+      "kind": "agent",
+      "name": "Codex full-script editorial review"
+    },
+    "checks": {
+      "structure": {
+        "decision": "accepted",
+        "observation": "Câu hỏi 75 tỷ dẫn tới chi phí, lợi nhuận, dòng tiền, kỳ hạn; CTA sau lời đáp."
+      },
+      "focus": {
+        "decision": "accepted",
+        "observation": "Một báo cáo 6T2025 và một mô hình công trình; bỏ vốn hóa và bình quân lãi thực trả để bớt quá tải."
+      },
+      "evidence": {
+        "decision": "accepted",
+        "observation": "Số từ trang in 10,12,13,80,81; có phát ngôn nguồn, đơn vị và ngày kỳ; không gọi tất cả 75,8 là lãi riêng."
+      },
+      "progression": {
+        "decision": "accepted",
+        "observation": "Số trên sổ → thời điểm chuyển → nguồn lợi nhuận → nguồn tiền → hạn trả."
+      },
+      "payoff": {
+        "decision": "accepted",
+        "observation": "s23 trả lại câu hỏi hook và ba cách kiểm tra cụ thể."
+      },
+      "spokenNaturalness": {
+        "decision": "accepted",
+        "observation": "Đọc toàn bộ 24 đoạn: câu ngắn, nói số bằng chữ, giải thích bằng căn hộ/hóa đơn; không đọc mã chỉ tiêu."
+      }
+    },
+    "unresolvedIssues": [],
+    "contentSHA256": "e204ab2916a5dfd865040a7376eeb6cc9d113973b8ea40783c403e968b8ba0cc"
+  }
+}

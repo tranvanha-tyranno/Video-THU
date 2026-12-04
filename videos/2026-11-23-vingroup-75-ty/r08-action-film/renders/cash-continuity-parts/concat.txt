@@ -1,0 +1,5 @@
+file 'C:/Users/tyranno/Documents/Project/Video-THU/videos/2026-11-23-vingroup-75-ty/r08-action-film/renders/cash-continuity-parts/keep-0-5817.mp4'
+file 'C:/Users/tyranno/Documents/Project/Video-THU/videos/2026-11-23-vingroup-75-ty/r08-action-film/renders/cash-continuity-parts/patch-s15.mp4'
+file 'C:/Users/tyranno/Documents/Project/Video-THU/videos/2026-11-23-vingroup-75-ty/r08-action-film/renders/cash-continuity-parts/keep-6360-7226.mp4'
+file 'C:/Users/tyranno/Documents/Project/Video-THU/videos/2026-11-23-vingroup-75-ty/r08-action-film/renders/cash-continuity-parts/patch-s18.mp4'
+file 'C:/Users/tyranno/Documents/Project/Video-THU/videos/2026-11-23-vingroup-75-ty/r08-action-film/renders/cash-continuity-parts/keep-7710-10539.mp4'

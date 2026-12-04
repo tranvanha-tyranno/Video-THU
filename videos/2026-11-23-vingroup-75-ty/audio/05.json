@@ -1,0 +1,13 @@
+{
+  "id": "05",
+  "text": "Từ đầu tháng một đến hết tháng sáu năm đó có một trăm tám mươi mốt ngày. Chia tổng chi phí này cho số ngày, kết quả xấp xỉ bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Vậy tiêu đề có một cơ sở số học. Nhưng tên đúng của tử số dài hơn hai chữ tiền lãi.",
+  "requestSHA256": "a184100e2cb279ffe49eaf2c6d4bab73a02ca798c0f6195c6f75b7362921ec6f",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.6,
+  "sha256": "f03d54c3419c328a4a3a86842d32438bc77c4a451f1df94e58371e3dcbfe92ab",
+  "wallSeconds": 16.40672650001943,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

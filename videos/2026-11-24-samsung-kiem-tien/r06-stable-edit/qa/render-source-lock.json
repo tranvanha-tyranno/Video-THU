@@ -1,0 +1,22 @@
+[
+  {
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\src\\samsung-stable\\index.tsx",
+    "sha256": "5f8a6d6953afc028c178985a601f3cadec9d3192bb1d4c8b69a9992d889f31e7"
+  },
+  {
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\src\\samsung-stable\\art.tsx",
+    "sha256": "dccdebe4ed1847c6f554b9a9062470f50d11ab92b1d816cce10fe6cbced9101c"
+  },
+  {
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\src\\samsung-stable-entry.tsx",
+    "sha256": "5b6a74326c720e84480cad0f6e606d0beb8862e7ad12a8f9a97afcce758811a1"
+  },
+  {
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\scripts\\render-samsung-stable.mjs",
+    "sha256": "e7fb7ce10fcc8353d81ce7344f1b6907d7db8728ba3f32cc005929428120b3b7"
+  },
+  {
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\timeline.json",
+    "sha256": "42bc381c735d37ac7b707018b8f19992ad19cc626cebc6d6d6c2db2929baba8f"
+  }
+]

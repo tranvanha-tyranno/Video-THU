@@ -1,0 +1,47 @@
+{
+  "original": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r02-energy\\renders\\Samsung-energy-picture-16x9.mp4",
+  "originalSHA256": "ec6c67fe16e96242683b9a668949d7ad6355255687c85a62a7a7ab5929ad98db",
+  "final": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r02-energy\\renders\\Samsung-energy-picture-repaired-16x9.mp4",
+  "metadata": {
+    "r_frame_rate": "30/1",
+    "time_base": "1/90000",
+    "duration": "236.766667",
+    "nb_frames": "7103",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "parts": [
+    {
+      "part": "part-00.mp4",
+      "fromFrame": 0,
+      "toFrameExclusive": 2471,
+      "sceneRepair": null,
+      "frames": 2471,
+      "timeBase": "1/90000",
+      "sha256": "3ce268d1b799755b5cb3fc5417dc81524623bca2ab7c9304d16bebab8d7098fb"
+    },
+    {
+      "part": "part-01.mp4",
+      "fromFrame": 2471,
+      "toFrameExclusive": 3180,
+      "sceneRepair": "e07",
+      "frames": 709,
+      "timeBase": "1/90000",
+      "sha256": "60f06d5c0a97a526d17d76d0239be6854bb2b3e5d6e66cd51c757495c1b16489"
+    },
+    {
+      "part": "part-02.mp4",
+      "fromFrame": 3180,
+      "toFrameExclusive": 7103,
+      "sceneRepair": null,
+      "frames": 3923,
+      "timeBase": "1/90000",
+      "sha256": "9f0a314acfa61f20373063aafbd4de7814250f9474c101a3083ba0c235f0657e"
+    }
+  ],
+  "changes": [
+    "e07 bandwidth retains already-built vertical connections at full opacity across cut"
+  ],
+  "scope": "Scene rendering changes; untouched intervals copied where frame-safe, each part normalized to 90000 timebase. Prior full picture retained."
+}

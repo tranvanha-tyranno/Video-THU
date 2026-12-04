@@ -1,0 +1,245 @@
+{
+  "checks": [
+    {
+      "scene": "02",
+      "frame": 319,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.24406635802469137
+    },
+    {
+      "scene": "02",
+      "frame": 490,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.22954989711934157
+    },
+    {
+      "scene": "02",
+      "frame": 660,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.11483796296296296
+    },
+    {
+      "scene": "02",
+      "frame": 317,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.07915637860082304
+    },
+    {
+      "scene": "02",
+      "frame": 662,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.04534722222222222
+    },
+    {
+      "scene": "13",
+      "frame": 5013,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.05675668724279835
+    },
+    {
+      "scene": "13",
+      "frame": 5243,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.15478652263374484
+    },
+    {
+      "scene": "13",
+      "frame": 5473,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.10106481481481482
+    },
+    {
+      "scene": "13",
+      "frame": 5011,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.061278292181069956
+    },
+    {
+      "scene": "13",
+      "frame": 5475,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.3283564814814815
+    },
+    {
+      "scene": "14",
+      "frame": 5476,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.3159567901234568
+    },
+    {
+      "scene": "14",
+      "frame": 5717,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.2649485596707819
+    },
+    {
+      "scene": "14",
+      "frame": 5957,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.14005915637860084
+    },
+    {
+      "scene": "14",
+      "frame": 5474,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.1628832304526749
+    },
+    {
+      "scene": "14",
+      "frame": 5959,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.06592849794238684
+    },
+    {
+      "scene": "20",
+      "frame": 8140,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.23938786008230453
+    },
+    {
+      "scene": "20",
+      "frame": 8327,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.2504758230452675
+    },
+    {
+      "scene": "20",
+      "frame": 8514,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.2672170781893004
+    },
+    {
+      "scene": "20",
+      "frame": 8138,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.06222222222222222
+    },
+    {
+      "scene": "20",
+      "frame": 8516,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.04587191358024691
+    },
+    {
+      "scene": "23",
+      "frame": 9358,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.12482767489711934
+    },
+    {
+      "scene": "23",
+      "frame": 9584,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.21569701646090536
+    },
+    {
+      "scene": "23",
+      "frame": 9810,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.0959670781893004
+    },
+    {
+      "scene": "23",
+      "frame": 9356,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.08161265432098766
+    },
+    {
+      "scene": "23",
+      "frame": 9812,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.03497685185185185
+    },
+    {
+      "scene": "25",
+      "frame": 10293,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.2447196502057613
+    },
+    {
+      "scene": "25",
+      "frame": 10506,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.2234156378600823
+    },
+    {
+      "scene": "25",
+      "frame": 10718,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.08049382716049383
+    },
+    {
+      "scene": "25",
+      "frame": 10291,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.09365740740740741
+    },
+    {
+      "scene": "25",
+      "frame": 10720,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.27188786008230453
+    },
+    {
+      "scene": "26",
+      "frame": 10721,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.15807098765432098
+    },
+    {
+      "scene": "26",
+      "frame": 10953,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.2392875514403292
+    },
+    {
+      "scene": "26",
+      "frame": 11185,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.1200437242798354
+    },
+    {
+      "scene": "26",
+      "frame": 10719,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.7068235596707819
+    },
+    {
+      "scene": "26",
+      "frame": 11187,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.07070216049382716
+    },
+    {
+      "scene": "35",
+      "frame": 14680,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.22324331275720163
+    },
+    {
+      "scene": "35",
+      "frame": 14783,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.23715792181069958
+    },
+    {
+      "scene": "35",
+      "frame": 14886,
+      "comparison": "selected final frame vs corrected render",
+      "meanAbsRGBAt480": 0.23699588477366254
+    },
+    {
+      "scene": "35",
+      "frame": 14678,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.0371167695473251
+    },
+    {
+      "scene": "35",
+      "frame": 14888,
+      "comparison": "unselected neighbor vs preserved original render",
+      "meanAbsRGBAt480": 0.0660133744855967
+    }
+  ],
+  "scope": "Decoded downscaled pixel differences after lossy re-encode; not byte-identical appearance, playback or listening approval."
+}

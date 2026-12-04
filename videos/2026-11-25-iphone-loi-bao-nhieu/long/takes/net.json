@@ -1,0 +1,27 @@
+{
+  "id": "net",
+  "kind": "ledger",
+  "label": "Qua sổ chi phí",
+  "value": "Lãi ròng?",
+  "pose": "05-questioning",
+  "beats": [
+    {
+      "caption": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động.",
+      "spoken": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động.",
+      "file": "74d93c1f7a0ca76a.wav",
+      "samples": 218880
+    },
+    {
+      "caption": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập.",
+      "spoken": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập.",
+      "file": "15012ebe2b622807.wav",
+      "samples": 211200
+    },
+    {
+      "caption": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Apple bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có.",
+      "spoken": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Áp pồ bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có.",
+      "file": "560464953950294d.wav",
+      "samples": 376320
+    }
+  ]
+}

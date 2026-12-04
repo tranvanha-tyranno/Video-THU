@@ -1,0 +1,53 @@
+{
+  "u23": [
+    {
+      "text": "Tiền ban đầu",
+      "time": 313.52666666666664,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "Kinh doanh bổ sung",
+      "time": 315.9866666666667,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "đầu tư lấy ra",
+      "time": 316.78666666666663,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "tài chính bổ sung",
+      "time": 318.14666666666665,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "điều chỉnh tỷ giá",
+      "time": 319.34666666666664,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "Cuối kỳ",
+      "time": 320.34666666666664,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    }
+  ],
+  "u30": [
+    {
+      "text": "Một:",
+      "time": 413.4,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "Hai:",
+      "time": 415.59999999999997,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    },
+    {
+      "text": "Ba:",
+      "time": 419.53999999999996,
+      "method": "literal case/punctuation occurrence + ASR token interpolation"
+    }
+  ],
+  "method": "Literal phrase with original punctuation/case resolves repeated words; matched-token interpolation is an estimate, not verified phoneme timing.",
+  "mixUnchanged": true
+}

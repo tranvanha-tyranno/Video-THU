@@ -1,0 +1,296 @@
+{
+  "audioSHA256": "8b24912bb5a2ab580876ce49b5551ef2659856ed8f36190d2de7dcb27a81134d",
+  "text": "Mình là cú đen của sự thật ẩn dấu. Hôm nay, mình mở báo cáo hợp nhất đã xoát xét của vị đồng dúc cho nửa đầu năm 2025. Mình sẽ chỉ đúng từng gióng số. Đây là chia sẻ cách đọc, không phải lời khuyên đầu tư.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "text": " Mình",
+      "probability": 0.833553671836853
+    },
+    {
+      "start": 0.22,
+      "end": 0.36,
+      "text": " là",
+      "probability": 0.9980971217155457
+    },
+    {
+      "start": 0.36,
+      "end": 0.56,
+      "text": " cú",
+      "probability": 0.684384360909462
+    },
+    {
+      "start": 0.56,
+      "end": 0.82,
+      "text": " đen",
+      "probability": 0.9632652103900909
+    },
+    {
+      "start": 0.82,
+      "end": 0.94,
+      "text": " của",
+      "probability": 0.9911741614341736
+    },
+    {
+      "start": 0.94,
+      "end": 1.06,
+      "text": " sự",
+      "probability": 0.9986280202865601
+    },
+    {
+      "start": 1.06,
+      "end": 1.24,
+      "text": " thật",
+      "probability": 0.9946445226669312
+    },
+    {
+      "start": 1.24,
+      "end": 1.42,
+      "text": " ẩn",
+      "probability": 0.8018335103988647
+    },
+    {
+      "start": 1.42,
+      "end": 1.64,
+      "text": " dấu.",
+      "probability": 0.8868029415607452
+    },
+    {
+      "start": 2.0,
+      "end": 2.12,
+      "text": " Hôm",
+      "probability": 0.988621175289154
+    },
+    {
+      "start": 2.12,
+      "end": 2.3,
+      "text": " nay,",
+      "probability": 0.9324229955673218
+    },
+    {
+      "start": 2.64,
+      "end": 2.74,
+      "text": " mình",
+      "probability": 0.9806720614433289
+    },
+    {
+      "start": 2.74,
+      "end": 2.96,
+      "text": " mở",
+      "probability": 0.9296281337738037
+    },
+    {
+      "start": 2.96,
+      "end": 3.12,
+      "text": " báo",
+      "probability": 0.9605803489685059
+    },
+    {
+      "start": 3.12,
+      "end": 3.36,
+      "text": " cáo",
+      "probability": 0.989757239818573
+    },
+    {
+      "start": 3.36,
+      "end": 3.52,
+      "text": " hợp",
+      "probability": 0.9867739081382751
+    },
+    {
+      "start": 3.52,
+      "end": 3.62,
+      "text": " nhất",
+      "probability": 0.9893090724945068
+    },
+    {
+      "start": 3.62,
+      "end": 3.84,
+      "text": " đã",
+      "probability": 0.9701834917068481
+    },
+    {
+      "start": 3.84,
+      "end": 4.06,
+      "text": " xoát",
+      "probability": 0.6131192694107691
+    },
+    {
+      "start": 4.06,
+      "end": 4.28,
+      "text": " xét",
+      "probability": 0.9187373518943787
+    },
+    {
+      "start": 4.28,
+      "end": 4.4,
+      "text": " của",
+      "probability": 0.9918102622032166
+    },
+    {
+      "start": 4.4,
+      "end": 4.52,
+      "text": " vị",
+      "probability": 0.9543084502220154
+    },
+    {
+      "start": 4.52,
+      "end": 4.72,
+      "text": " đồng",
+      "probability": 0.41576753556728363
+    },
+    {
+      "start": 4.72,
+      "end": 4.94,
+      "text": " dúc",
+      "probability": 0.6140191853046417
+    },
+    {
+      "start": 4.94,
+      "end": 5.28,
+      "text": " cho",
+      "probability": 0.9234816431999207
+    },
+    {
+      "start": 5.28,
+      "end": 5.54,
+      "text": " nửa",
+      "probability": 0.9103904763857523
+    },
+    {
+      "start": 5.54,
+      "end": 5.66,
+      "text": " đầu",
+      "probability": 0.945273756980896
+    },
+    {
+      "start": 5.66,
+      "end": 5.82,
+      "text": " năm",
+      "probability": 0.9725412726402283
+    },
+    {
+      "start": 5.82,
+      "end": 6.54,
+      "text": " 2025.",
+      "probability": 0.8559364080429077
+    },
+    {
+      "start": 7.24,
+      "end": 7.56,
+      "text": " Mình",
+      "probability": 0.9916042685508728
+    },
+    {
+      "start": 7.56,
+      "end": 7.74,
+      "text": " sẽ",
+      "probability": 0.9837899804115295
+    },
+    {
+      "start": 7.74,
+      "end": 7.96,
+      "text": " chỉ",
+      "probability": 0.9906186461448669
+    },
+    {
+      "start": 7.96,
+      "end": 8.18,
+      "text": " đúng",
+      "probability": 0.9771143198013306
+    },
+    {
+      "start": 8.18,
+      "end": 8.44,
+      "text": " từng",
+      "probability": 0.9618252813816071
+    },
+    {
+      "start": 8.44,
+      "end": 8.62,
+      "text": " gióng",
+      "probability": 0.6551155149936676
+    },
+    {
+      "start": 8.62,
+      "end": 8.78,
+      "text": " số.",
+      "probability": 0.9937474727630615
+    },
+    {
+      "start": 9.28,
+      "end": 9.42,
+      "text": " Đây",
+      "probability": 0.9608407616615295
+    },
+    {
+      "start": 9.42,
+      "end": 9.6,
+      "text": " là",
+      "probability": 0.9982799291610718
+    },
+    {
+      "start": 9.6,
+      "end": 9.74,
+      "text": " chia",
+      "probability": 0.9871103763580322
+    },
+    {
+      "start": 9.74,
+      "end": 9.96,
+      "text": " sẻ",
+      "probability": 0.9416288435459137
+    },
+    {
+      "start": 9.96,
+      "end": 10.1,
+      "text": " cách",
+      "probability": 0.984459638595581
+    },
+    {
+      "start": 10.1,
+      "end": 10.58,
+      "text": " đọc,",
+      "probability": 0.8216720124085745
+    },
+    {
+      "start": 10.64,
+      "end": 10.74,
+      "text": " không",
+      "probability": 0.9747048020362854
+    },
+    {
+      "start": 10.74,
+      "end": 10.94,
+      "text": " phải",
+      "probability": 0.9990324974060059
+    },
+    {
+      "start": 10.94,
+      "end": 11.12,
+      "text": " lời",
+      "probability": 0.9805185496807098
+    },
+    {
+      "start": 11.12,
+      "end": 11.3,
+      "text": " khuyên",
+      "probability": 0.9627323150634766
+    },
+    {
+      "start": 11.3,
+      "end": 11.44,
+      "text": " đầu",
+      "probability": 0.9898588061332703
+    },
+    {
+      "start": 11.44,
+      "end": 11.68,
+      "text": " tư.",
+      "probability": 0.9887793362140656
+    }
+  ],
+  "tokenSimilarity": 0.8,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

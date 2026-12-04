@@ -1,0 +1,61 @@
+{
+  "id": "pexels-8731467",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/businessmen-reading-a-paperwork-8731467/",
+  "mediaURL": "https://videos.pexels.com/video-files/8731467/8731467-hd_1280_720_25fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Mikhail Nilov",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "389f849672090568fde2654d729305070cb135e38856c0d615deb9912330b1b3",
+    "derivative": "317c8208c927bc2731467c2c29e31e739a479206df64e98bdd6257728bc034a6"
+  },
+  "rawPath": "raw/pexels-8731467.mp4",
+  "derivativePath": "derivatives/office-report-8731467-12s.mp4",
+  "actualSubject": "Two suited men discuss and look down at paperwork; faces dominate and document contents are not readable.",
+  "intendedSubject": "office-report",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/office-report-8731467-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Two suited men discuss and look down at paperwork; faces dominate and document contents are not readable. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "s15",
+  "captionText": "Nhìn một công trình cho dễ hiểu. Người mua chuyển trước một phần tiền. Vật tư đã tới, nhưng hóa đơn nhà thầu hẹn đến kỳ sau mới trả. Hôm nay tài khoản có thể đầy hơn. Song nhà vẫn phải giao, hóa đơn vẫn phải thanh toán. Tiền còn đó, nghĩa vụ cũng còn đó. Đây là mô hình minh họa, không phải cơ cấu mọi khoản phải trả của Vingroup.",
+  "text": "Nhìn một công trình cho dễ hiểu. Người mua chuyển trước một phần tiền. Vật tư đã tới, nhưng hóa đơn nhà thầu hẹn đến kỳ sau mới trả. Hôm nay tài khoản có thể đầy hơn. Song nhà vẫn phải giao, hóa đơn vẫn phải thanh toán. Tiền còn đó, nghĩa vụ cũng còn đó. Đây là mô hình minh họa, không phải cơ cấu mọi khoản phải trả của Vin-grúp.",
+  "requestSHA256": "434edb5ffbffc2b41ea1e6d7a43c67a73fb61d6b77403baa64965f48e4d5cde9",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.67,
+  "sha256": "f4a8c39cf5af27b428ac8a5f5f66710ffc606baba03d87693f8f2ccbd78bdcf3",
+  "wallSeconds": 19.562625300022773,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,27 @@
+{
+  "id": "balance",
+  "kind": "balance",
+  "label": "Giá vốn giả định",
+  "value": "≈ 16,86 triệu",
+  "pose": "06-idea",
+  "beats": [
+    {
+      "caption": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu.",
+      "spoken": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu.",
+      "file": "2ee2dba2af5e0106.wav",
+      "samples": 449280
+    },
+    {
+      "caption": "Đây là số suy ra từ giả định của mình.",
+      "spoken": "Đây là số suy ra từ giả định của mình.",
+      "file": "dc9cd3fc5457a409.wav",
+      "samples": 107520
+    },
+    {
+      "caption": "Muốn biết Apple thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm.",
+      "spoken": "Muốn biết Áp pồ thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm.",
+      "file": "b9a9982d89ae94dc.wav",
+      "samples": 264960
+    }
+  ]
+}

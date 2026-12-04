@@ -1,0 +1,15 @@
+{
+  "id": "s17",
+  "captionText": "Sang trang mười ba. Tiền thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Cùng kỳ, tiền trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Cần nhìn cả hai cửa. Chỉ nhìn vay mới, hoặc chỉ nhìn tiền còn trong tài khoản, đều chưa đủ.",
+  "text": "Sang trang mười ba. Tiền thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Cùng kỳ, tiền trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Cần nhìn cả hai cửa. Chỉ nhìn vay mới, hoặc chỉ nhìn tiền còn trong tài khoản, đều chưa đủ.",
+  "requestSHA256": "b972d18913b66f64722980da70ad4792a5b84ac07bbf0da0002eb8bde674b7ef",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.51,
+  "sha256": "e8088a6019c0c1db5caac47357f1d6b1ad568f95b8696406e6e8df58cf478261",
+  "wallSeconds": 12.550960499909706,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

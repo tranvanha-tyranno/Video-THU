@@ -1,0 +1,950 @@
+[
+  {
+    "second": 0.0,
+    "meanDifference": null
+  },
+  {
+    "second": 1.0,
+    "meanDifference": 8.86601448059082
+  },
+  {
+    "second": 2.0,
+    "meanDifference": 0.07183963805437088
+  },
+  {
+    "second": 3.0,
+    "meanDifference": 0.00390625
+  },
+  {
+    "second": 4.0,
+    "meanDifference": 13.636751174926758
+  },
+  {
+    "second": 5.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 6.0,
+    "meanDifference": 0.0017200360307469964
+  },
+  {
+    "second": 7.0,
+    "meanDifference": 176.59873962402344
+  },
+  {
+    "second": 8.0,
+    "meanDifference": 0.00032150206970982254
+  },
+  {
+    "second": 9.0,
+    "meanDifference": 0.00035365225630812347
+  },
+  {
+    "second": 10.0,
+    "meanDifference": 16.838300704956055
+  },
+  {
+    "second": 11.0,
+    "meanDifference": 0.0009484310867264867
+  },
+  {
+    "second": 12.0,
+    "meanDifference": 0.0009162808419205248
+  },
+  {
+    "second": 13.0,
+    "meanDifference": 119.8564682006836
+  },
+  {
+    "second": 14.0,
+    "meanDifference": 102.1955337524414
+  },
+  {
+    "second": 15.0,
+    "meanDifference": 28.848796844482422
+  },
+  {
+    "second": 16.0,
+    "meanDifference": 0.1378922313451767
+  },
+  {
+    "second": 17.0,
+    "meanDifference": 0.0025720165576785803
+  },
+  {
+    "second": 18.0,
+    "meanDifference": 141.8626251220703
+  },
+  {
+    "second": 19.0,
+    "meanDifference": 0.13392168283462524
+  },
+  {
+    "second": 20.0,
+    "meanDifference": 23.415203094482422
+  },
+  {
+    "second": 21.0,
+    "meanDifference": 17.771299362182617
+  },
+  {
+    "second": 22.0,
+    "meanDifference": 0.002475565765053034
+  },
+  {
+    "second": 23.0,
+    "meanDifference": 27.105693817138672
+  },
+  {
+    "second": 24.0,
+    "meanDifference": 2.1035237312316895
+  },
+  {
+    "second": 25.0,
+    "meanDifference": 2.151716709136963
+  },
+  {
+    "second": 26.0,
+    "meanDifference": 25.319604873657227
+  },
+  {
+    "second": 27.0,
+    "meanDifference": 166.54225158691406
+  },
+  {
+    "second": 28.0,
+    "meanDifference": 2.1649627685546875
+  },
+  {
+    "second": 29.0,
+    "meanDifference": 0.14372749626636505
+  },
+  {
+    "second": 30.0,
+    "meanDifference": 29.968219757080078
+  },
+  {
+    "second": 31.0,
+    "meanDifference": 18.40594482421875
+  },
+  {
+    "second": 32.0,
+    "meanDifference": 0.060570988804101944
+  },
+  {
+    "second": 33.0,
+    "meanDifference": 174.49171447753906
+  },
+  {
+    "second": 34.0,
+    "meanDifference": 4.301375865936279
+  },
+  {
+    "second": 35.0,
+    "meanDifference": 4.691599369049072
+  },
+  {
+    "second": 36.0,
+    "meanDifference": 2.545508623123169
+  },
+  {
+    "second": 37.0,
+    "meanDifference": 0.14581726491451263
+  },
+  {
+    "second": 38.0,
+    "meanDifference": 10.963364601135254
+  },
+  {
+    "second": 39.0,
+    "meanDifference": 0.0007073045126162469
+  },
+  {
+    "second": 40.0,
+    "meanDifference": 21.12152862548828
+  },
+  {
+    "second": 41.0,
+    "meanDifference": 7.382057189941406
+  },
+  {
+    "second": 42.0,
+    "meanDifference": 184.6771240234375
+  },
+  {
+    "second": 43.0,
+    "meanDifference": 7.61855411529541
+  },
+  {
+    "second": 44.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 45.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 46.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 47.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 48.0,
+    "meanDifference": 0.0007716049440205097
+  },
+  {
+    "second": 49.0,
+    "meanDifference": 184.61541748046875
+  },
+  {
+    "second": 50.0,
+    "meanDifference": 0.06960519403219223
+  },
+  {
+    "second": 51.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 52.0,
+    "meanDifference": 24.82347869873047
+  },
+  {
+    "second": 53.0,
+    "meanDifference": 1.5898759365081787
+  },
+  {
+    "second": 54.0,
+    "meanDifference": 0.0005465535214170814
+  },
+  {
+    "second": 55.0,
+    "meanDifference": 180.97158813476562
+  },
+  {
+    "second": 56.0,
+    "meanDifference": 0.0006590792327187955
+  },
+  {
+    "second": 57.0,
+    "meanDifference": 0.0004018775653094053
+  },
+  {
+    "second": 58.0,
+    "meanDifference": 0.0004340277810115367
+  },
+  {
+    "second": 59.0,
+    "meanDifference": 0.0001125257185776718
+  },
+  {
+    "second": 60.0,
+    "meanDifference": 0.0006108538946136832
+  },
+  {
+    "second": 61.0,
+    "meanDifference": 36.542213439941406
+  },
+  {
+    "second": 62.0,
+    "meanDifference": 2.1653966903686523
+  },
+  {
+    "second": 63.0,
+    "meanDifference": 30.256494522094727
+  },
+  {
+    "second": 64.0,
+    "meanDifference": 0.1365419179201126
+  },
+  {
+    "second": 65.0,
+    "meanDifference": 0.0015914351679384708
+  },
+  {
+    "second": 66.0,
+    "meanDifference": 146.816650390625
+  },
+  {
+    "second": 67.0,
+    "meanDifference": 2.0735275745391846
+  },
+  {
+    "second": 68.0,
+    "meanDifference": 0.0027166923973709345
+  },
+  {
+    "second": 69.0,
+    "meanDifference": 0.0021540638990700245
+  },
+  {
+    "second": 70.0,
+    "meanDifference": 70.94013977050781
+  },
+  {
+    "second": 71.0,
+    "meanDifference": 16.390029907226562
+  },
+  {
+    "second": 72.0,
+    "meanDifference": 12.897183418273926
+  },
+  {
+    "second": 73.0,
+    "meanDifference": 17.146379470825195
+  },
+  {
+    "second": 74.0,
+    "meanDifference": 20.047292709350586
+  },
+  {
+    "second": 75.0,
+    "meanDifference": 66.02857971191406
+  },
+  {
+    "second": 76.0,
+    "meanDifference": 20.911378860473633
+  },
+  {
+    "second": 77.0,
+    "meanDifference": 0.16587898135185242
+  },
+  {
+    "second": 78.0,
+    "meanDifference": 1.7168209552764893
+  },
+  {
+    "second": 79.0,
+    "meanDifference": 0.10231802612543106
+  },
+  {
+    "second": 80.0,
+    "meanDifference": 0.0002732767607085407
+  },
+  {
+    "second": 81.0,
+    "meanDifference": 0.43217915296554565
+  },
+  {
+    "second": 82.0,
+    "meanDifference": 0.43010544776916504
+  },
+  {
+    "second": 83.0,
+    "meanDifference": 0.1413644552230835
+  },
+  {
+    "second": 84.0,
+    "meanDifference": 11.486898422241211
+  },
+  {
+    "second": 85.0,
+    "meanDifference": 3.215020478819497e-05
+  },
+  {
+    "second": 86.0,
+    "meanDifference": 0.004967206623405218
+  },
+  {
+    "second": 87.0,
+    "meanDifference": 11.496463775634766
+  },
+  {
+    "second": 88.0,
+    "meanDifference": 0.30658435821533203
+  },
+  {
+    "second": 89.0,
+    "meanDifference": 0.00041795268771238625
+  },
+  {
+    "second": 90.0,
+    "meanDifference": 1.5525333881378174
+  },
+  {
+    "second": 91.0,
+    "meanDifference": 4.256285190582275
+  },
+  {
+    "second": 92.0,
+    "meanDifference": 0.10059799253940582
+  },
+  {
+    "second": 93.0,
+    "meanDifference": 0.0010127314599230886
+  },
+  {
+    "second": 94.0,
+    "meanDifference": 4.304349899291992
+  },
+  {
+    "second": 95.0,
+    "meanDifference": 0.09329989552497864
+  },
+  {
+    "second": 96.0,
+    "meanDifference": 25.575794219970703
+  },
+  {
+    "second": 97.0,
+    "meanDifference": 2.4848411083221436
+  },
+  {
+    "second": 98.0,
+    "meanDifference": 10.955214500427246
+  },
+  {
+    "second": 99.0,
+    "meanDifference": 0.0019129372667521238
+  },
+  {
+    "second": 100.0,
+    "meanDifference": 0.001880787080153823
+  },
+  {
+    "second": 101.0,
+    "meanDifference": 22.199138641357422
+  },
+  {
+    "second": 102.0,
+    "meanDifference": 0.000337577163008973
+  },
+  {
+    "second": 103.0,
+    "meanDifference": 0.000337577163008973
+  },
+  {
+    "second": 104.0,
+    "meanDifference": 19.92317771911621
+  },
+  {
+    "second": 105.0,
+    "meanDifference": 3.885223865509033
+  },
+  {
+    "second": 106.0,
+    "meanDifference": 176.8169403076172
+  },
+  {
+    "second": 107.0,
+    "meanDifference": 0.27010995149612427
+  },
+  {
+    "second": 108.0,
+    "meanDifference": 3.0038580894470215
+  },
+  {
+    "second": 109.0,
+    "meanDifference": 0.7030446529388428
+  },
+  {
+    "second": 110.0,
+    "meanDifference": 0.1105484813451767
+  },
+  {
+    "second": 111.0,
+    "meanDifference": 0.07372042536735535
+  },
+  {
+    "second": 112.0,
+    "meanDifference": 0.00016075103485491127
+  },
+  {
+    "second": 113.0,
+    "meanDifference": 0.00016075103485491127
+  },
+  {
+    "second": 114.0,
+    "meanDifference": 0.0050154319033026695
+  },
+  {
+    "second": 115.0,
+    "meanDifference": 17.147327423095703
+  },
+  {
+    "second": 116.0,
+    "meanDifference": 0.0002250514371553436
+  },
+  {
+    "second": 117.0,
+    "meanDifference": 0.0002411265450064093
+  },
+  {
+    "second": 118.0,
+    "meanDifference": 25.02647590637207
+  },
+  {
+    "second": 119.0,
+    "meanDifference": 0.0002250514371553436
+  },
+  {
+    "second": 120.0,
+    "meanDifference": 11.132619857788086
+  },
+  {
+    "second": 121.0,
+    "meanDifference": 0.005770961754024029
+  },
+  {
+    "second": 122.0,
+    "meanDifference": 22.78798484802246
+  },
+  {
+    "second": 123.0,
+    "meanDifference": 4.060892581939697
+  },
+  {
+    "second": 124.0,
+    "meanDifference": 0.0002732767607085407
+  },
+  {
+    "second": 125.0,
+    "meanDifference": 0.00016075103485491127
+  },
+  {
+    "second": 126.0,
+    "meanDifference": 4.109793186187744
+  },
+  {
+    "second": 127.0,
+    "meanDifference": 1.0391589403152466
+  },
+  {
+    "second": 128.0,
+    "meanDifference": 0.0004661779967136681
+  },
+  {
+    "second": 129.0,
+    "meanDifference": 3.215020478819497e-05
+  },
+  {
+    "second": 130.0,
+    "meanDifference": 0.004099151119589806
+  },
+  {
+    "second": 131.0,
+    "meanDifference": 0.20298032462596893
+  },
+  {
+    "second": 132.0,
+    "meanDifference": 19.52600860595703
+  },
+  {
+    "second": 133.0,
+    "meanDifference": 0.006317515391856432
+  },
+  {
+    "second": 134.0,
+    "meanDifference": 20.967864990234375
+  },
+  {
+    "second": 135.0,
+    "meanDifference": 0.2146669179201126
+  },
+  {
+    "second": 136.0,
+    "meanDifference": 0.00014467592700384557
+  },
+  {
+    "second": 137.0,
+    "meanDifference": 2.753488302230835
+  },
+  {
+    "second": 138.0,
+    "meanDifference": 0.7892393469810486
+  },
+  {
+    "second": 139.0,
+    "meanDifference": 0.2950906753540039
+  },
+  {
+    "second": 140.0,
+    "meanDifference": 0.0036972735542804003
+  },
+  {
+    "second": 141.0,
+    "meanDifference": 19.549816131591797
+  },
+  {
+    "second": 142.0,
+    "meanDifference": 0.4818512201309204
+  },
+  {
+    "second": 143.0,
+    "meanDifference": 176.0481719970703
+  },
+  {
+    "second": 144.0,
+    "meanDifference": 2.411297559738159
+  },
+  {
+    "second": 145.0,
+    "meanDifference": 0.002957819029688835
+  },
+  {
+    "second": 146.0,
+    "meanDifference": 10.959362030029297
+  },
+  {
+    "second": 147.0,
+    "meanDifference": 0.0007394547574222088
+  },
+  {
+    "second": 148.0,
+    "meanDifference": 0.00028935185400769114
+  },
+  {
+    "second": 149.0,
+    "meanDifference": 27.630529403686523
+  },
+  {
+    "second": 150.0,
+    "meanDifference": 0.5748938918113708
+  },
+  {
+    "second": 151.0,
+    "meanDifference": 0.5148051977157593
+  },
+  {
+    "second": 152.0,
+    "meanDifference": 0.5144675970077515
+  },
+  {
+    "second": 153.0,
+    "meanDifference": 12.387779235839844
+  },
+  {
+    "second": 154.0,
+    "meanDifference": 10.373665809631348
+  },
+  {
+    "second": 155.0,
+    "meanDifference": 2.169222593307495
+  },
+  {
+    "second": 156.0,
+    "meanDifference": 74.4168930053711
+  },
+  {
+    "second": 157.0,
+    "meanDifference": 82.01102447509766
+  },
+  {
+    "second": 158.0,
+    "meanDifference": 3.6369597911834717
+  },
+  {
+    "second": 159.0,
+    "meanDifference": 4.623376369476318
+  },
+  {
+    "second": 160.0,
+    "meanDifference": 23.467559814453125
+  },
+  {
+    "second": 161.0,
+    "meanDifference": 2.150254011154175
+  },
+  {
+    "second": 162.0,
+    "meanDifference": 2.156780481338501
+  },
+  {
+    "second": 163.0,
+    "meanDifference": 83.57050323486328
+  },
+  {
+    "second": 164.0,
+    "meanDifference": 37.72297668457031
+  },
+  {
+    "second": 165.0,
+    "meanDifference": 89.78168487548828
+  },
+  {
+    "second": 166.0,
+    "meanDifference": 3.6368472576141357
+  },
+  {
+    "second": 167.0,
+    "meanDifference": 1.3146541118621826
+  },
+  {
+    "second": 168.0,
+    "meanDifference": 0.5183899402618408
+  },
+  {
+    "second": 169.0,
+    "meanDifference": 3.87974214553833
+  },
+  {
+    "second": 170.0,
+    "meanDifference": 1.7510126829147339
+  },
+  {
+    "second": 171.0,
+    "meanDifference": 0.0004661779967136681
+  },
+  {
+    "second": 172.0,
+    "meanDifference": 0.00020897634385619313
+  },
+  {
+    "second": 173.0,
+    "meanDifference": 0.0003054269473068416
+  },
+  {
+    "second": 174.0,
+    "meanDifference": 173.90625
+  },
+  {
+    "second": 175.0,
+    "meanDifference": 0.0008680555620230734
+  },
+  {
+    "second": 176.0,
+    "meanDifference": 0.0
+  },
+  {
+    "second": 177.0,
+    "meanDifference": 0.00016075103485491127
+  },
+  {
+    "second": 178.0,
+    "meanDifference": 165.28211975097656
+  },
+  {
+    "second": 179.0,
+    "meanDifference": 165.4695281982422
+  },
+  {
+    "second": 180.0,
+    "meanDifference": 0.4857574701309204
+  },
+  {
+    "second": 181.0,
+    "meanDifference": 0.00032150206970982254
+  },
+  {
+    "second": 182.0,
+    "meanDifference": 0.00032150206970982254
+  },
+  {
+    "second": 183.0,
+    "meanDifference": 0.7861207723617554
+  },
+  {
+    "second": 184.0,
+    "meanDifference": 0.0007233796059153974
+  },
+  {
+    "second": 185.0,
+    "meanDifference": 16.71741485595703
+  },
+  {
+    "second": 186.0,
+    "meanDifference": 0.013937113806605339
+  },
+  {
+    "second": 187.0,
+    "meanDifference": 0.2930651903152466
+  },
+  {
+    "second": 188.0,
+    "meanDifference": 24.609840393066406
+  },
+  {
+    "second": 189.0,
+    "meanDifference": 0.22802533209323883
+  },
+  {
+    "second": 190.0,
+    "meanDifference": 24.034931182861328
+  },
+  {
+    "second": 191.0,
+    "meanDifference": 0.0031828703358769417
+  },
+  {
+    "second": 192.0,
+    "meanDifference": 0.0031828703358769417
+  },
+  {
+    "second": 193.0,
+    "meanDifference": 0.0031828703358769417
+  },
+  {
+    "second": 194.0,
+    "meanDifference": 0.0031828703358769417
+  },
+  {
+    "second": 195.0,
+    "meanDifference": 0.0031828703358769417
+  },
+  {
+    "second": 196.0,
+    "meanDifference": 0.004115226212888956
+  },
+  {
+    "second": 197.0,
+    "meanDifference": 1.166184425354004
+  },
+  {
+    "second": 198.0,
+    "meanDifference": 23.519948959350586
+  },
+  {
+    "second": 199.0,
+    "meanDifference": 2.832642078399658
+  },
+  {
+    "second": 200.0,
+    "meanDifference": 0.024996785447001457
+  },
+  {
+    "second": 201.0,
+    "meanDifference": 9.143133163452148
+  },
+  {
+    "second": 202.0,
+    "meanDifference": 0.0014628343051299453
+  },
+  {
+    "second": 203.0,
+    "meanDifference": 0.000996656366623938
+  },
+  {
+    "second": 204.0,
+    "meanDifference": 38.35255813598633
+  },
+  {
+    "second": 205.0,
+    "meanDifference": 14.770190238952637
+  },
+  {
+    "second": 206.0,
+    "meanDifference": 30.348411560058594
+  },
+  {
+    "second": 207.0,
+    "meanDifference": 2.197852373123169
+  },
+  {
+    "second": 208.0,
+    "meanDifference": 2.269225835800171
+  },
+  {
+    "second": 209.0,
+    "meanDifference": 167.6511688232422
+  },
+  {
+    "second": 210.0,
+    "meanDifference": 5.020560264587402
+  },
+  {
+    "second": 211.0,
+    "meanDifference": 5.031732082366943
+  },
+  {
+    "second": 212.0,
+    "meanDifference": 5.005256652832031
+  },
+  {
+    "second": 213.0,
+    "meanDifference": 12.051167488098145
+  },
+  {
+    "second": 214.0,
+    "meanDifference": 0.009178883396089077
+  },
+  {
+    "second": 215.0,
+    "meanDifference": 0.0005144032766111195
+  },
+  {
+    "second": 216.0,
+    "meanDifference": 95.80213165283203
+  },
+  {
+    "second": 217.0,
+    "meanDifference": 11.74131965637207
+  },
+  {
+    "second": 218.0,
+    "meanDifference": 89.21809387207031
+  },
+  {
+    "second": 219.0,
+    "meanDifference": 0.007507073227316141
+  },
+  {
+    "second": 220.0,
+    "meanDifference": 0.0033596965949982405
+  },
+  {
+    "second": 221.0,
+    "meanDifference": 154.68028259277344
+  },
+  {
+    "second": 222.0,
+    "meanDifference": 0.13371270895004272
+  },
+  {
+    "second": 223.0,
+    "meanDifference": 0.22937564551830292
+  },
+  {
+    "second": 224.0,
+    "meanDifference": 12.331517219543457
+  },
+  {
+    "second": 225.0,
+    "meanDifference": 0.2934510111808777
+  },
+  {
+    "second": 226.0,
+    "meanDifference": 0.2686149775981903
+  },
+  {
+    "second": 227.0,
+    "meanDifference": 13.498360633850098
+  },
+  {
+    "second": 228.0,
+    "meanDifference": 0.13313400745391846
+  },
+  {
+    "second": 229.0,
+    "meanDifference": 0.40319573879241943
+  },
+  {
+    "second": 230.0,
+    "meanDifference": 0.20063336193561554
+  },
+  {
+    "second": 231.0,
+    "meanDifference": 0.5572916865348816
+  },
+  {
+    "second": 232.0,
+    "meanDifference": 0.1340663582086563
+  },
+  {
+    "second": 233.0,
+    "meanDifference": 0.22683577239513397
+  },
+  {
+    "second": 234.0,
+    "meanDifference": 2.134307384490967
+  },
+  {
+    "second": 235.0,
+    "meanDifference": 0.13414673507213593
+  },
+  {
+    "second": 236.0,
+    "meanDifference": 0.22591949999332428
+  }
+]

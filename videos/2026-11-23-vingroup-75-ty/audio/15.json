@@ -1,0 +1,13 @@
+{
+  "id": "15",
+  "text": "Báo cáo soát xét ghi nhận lợi nhuận sau thuế hợp nhất khoảng bốn nghìn năm trăm bốn mươi tỷ đồng. Nếu lấy lợi nhuận này trừ tiếp hơn mười ba nghìn tỷ chi phí lãi vay và phát hành, mình đã tính chi phí hai lần. Chi phí ghi trên báo cáo kết quả kinh doanh đã tham gia tính lợi nhuận rồi.",
+  "requestSHA256": "3524a1f7f9958fb2f9b27a1c4261b457dabaeeff1e68c833eb535bd8693a9e59",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.35,
+  "sha256": "4ebc6e3fac817251e0dcfe957bc2890e0db0af79cbf8bbae62760713419d952f",
+  "wallSeconds": 18.035571899963543,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

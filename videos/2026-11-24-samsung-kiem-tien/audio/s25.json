@@ -1,0 +1,15 @@
+{
+  "id": "s25",
+  "text": "Bây giờ quay lại quầy điện thoại. Giá bộ nhớ thuận lợi cho người bán linh kiện, nhưng có thể tạo áp lực cho bên làm thiết bị cần mua linh kiện. Với một doanh nghiệp có nhiều hoạt động, các phía không nhất thiết cùng vui như nhau. Mình không cộng đơn giản mọi giao dịch giữa những quầy nội bộ thành doanh thu mới. Báo cáo hợp nhất phải xử lý các giao dịch nội bộ ấy.",
+  "captionText": "Bây giờ quay lại quầy điện thoại. Giá bộ nhớ thuận lợi cho người bán linh kiện, nhưng có thể tạo áp lực cho bên làm thiết bị cần mua linh kiện. Với một doanh nghiệp có nhiều hoạt động, các phía không nhất thiết cùng vui như nhau. Mình không cộng đơn giản mọi giao dịch giữa những quầy nội bộ thành doanh thu mới. Báo cáo hợp nhất phải xử lý các giao dịch nội bộ ấy.",
+  "requestSHA256": "1190dcb13e7961299ef03ebc4eab542d0137048995b8c1cacb3c92f5b46fab87",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.11,
+  "sha256": "752f8e0da3d76240eef74d86b151cb9f38f61d276a78ab74ce3160ee78b15ab0",
+  "wallSeconds": 14.538793799933046,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

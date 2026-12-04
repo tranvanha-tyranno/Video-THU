@@ -1,0 +1,21 @@
+{
+  "id": "ident",
+  "kind": "night",
+  "label": "",
+  "value": "",
+  "pose": "11-point-right",
+  "beats": [
+    {
+      "caption": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+      "spoken": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+      "file": "ab55371fc9562c09.wav",
+      "samples": 107520
+    },
+    {
+      "caption": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+      "spoken": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+      "file": "049138d398658b08.wav",
+      "samples": 180480
+    }
+  ]
+}

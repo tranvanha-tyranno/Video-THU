@@ -1,0 +1,98 @@
+{
+  "ident": [
+    "Sự thật ẩn giấu. Mình là Cú Đèn.",
+    "Ở đây, một con số thường mới kể được nửa câu chuyện."
+  ],
+  "hook": [
+    "Anh Lương vừa đọc tin Hòa Phát lãi gấp đôi. Mở bảng giá, anh lại thấy cổ phiếu giảm.",
+    "Khoan, hai con số này có nói về cùng một khoảng thời gian không?"
+  ],
+  "P01": [
+    "Ở Dung Quất, thép rời dây chuyền cán rồi mới về kho.",
+    "Cuộn thép đã thành hình. Nhưng khách chưa nhận hàng thì chưa thể tính lãi từ việc bán cuộn đó."
+  ],
+  "profit": [
+    "Trang ba báo cáo tổng quan quý ba của Hòa Phát ghi một con số: hai mươi ba nghìn bảy trăm bốn mươi sáu tỷ đồng.",
+    "Đó là lãi sau thuế của cả tập đoàn trong chín tháng đầu năm hai nghìn không trăm hai mươi sáu."
+  ],
+  "base": [
+    "Cùng chín tháng năm trước, Hòa Phát lãi mười một nghìn sáu trăm hai mươi bảy tỷ. Vậy nói gấp đôi thì đúng.",
+    "Còn gọi là kỷ lục? Hai cột số chỉ cho ta so hai năm, chứ đâu cho biết năm cao nhất là năm nào."
+  ],
+  "P02": [
+    "Ở xưởng cán của Hòa Phát, phôi thép nóng đi qua từng cặp trục.",
+    "Máy đã lắp thì dù chạy nhiều hay ít vẫn phải trích khấu hao. Chạy được nhiều tấn hơn, mỗi tấn gánh ít chi phí máy hơn."
+  ],
+  "scope": [
+    "Nhưng một cuộn thép không đại diện cho cả tập đoàn.",
+    "Cứ lấy tổng lợi nhuận Hòa Phát chia cho số cuộn trong kho, ta sẽ gán cả lãi từ hoạt động khác cho thép."
+  ],
+  "P03": [
+    "Theo Chứng khoán Á Châu, quý ba này Hòa Phát bán được nhiều thép cuộn cán nóng hơn.",
+    "Sản lượng bán giúp giải thích một phần kết quả. Còn một nửa câu hỏi: bán xong, giữ được bao nhiêu?"
+  ],
+  "inventory": [
+    "Thử thu nhỏ nhà máy thành một cuốn sổ. Bên trái ghi hàng trong kho, bên phải ghi hàng khách đã nhận.",
+    "Thợ vừa làm xong một cuộn, bên trái có thêm một vạch. Bên phải thì sao? Vẫn trắng."
+  ],
+  "sale": [
+    "Giả sử khách nhận cuộn đó với giá mười đồng. Trên quầy lúc này có mười đồng thật.",
+    "Tám đồng bù chi phí làm hàng. Đếm lại, xưởng còn hai đồng lãi gộp. Chưa trừ lương văn phòng, lãi vay hay thuế."
+  ],
+  "P06": [
+    "Một phần chi phí đi từ lò luyện cốc vào giá thành thép.",
+    "Theo Chứng khoán Á Châu, nguyên liệu Hòa Phát mua trước ở giá thấp có thể giúp giá vốn chưa tăng ngay."
+  ],
+  "cost": [
+    "Nhưng kho nguyên liệu giá rẻ đâu dùng mãi được. Giả sử lô sau làm ra vẫn một cuộn, lần này hết chín đồng.",
+    "Khách vẫn trả mười. Cùng giá bán, chỉ cần vốn tăng một đồng là lãi gộp từ hai còn một."
+  ],
+  "volume": [
+    "Bây giờ giữ nguyên giá mười, vốn tám. Có hai khách tới lấy, xưởng lãi gộp bốn đồng.",
+    "Nếu một người dời lịch sang tháng sau thì kỳ này chỉ ghi hai. Cuộn thứ hai vẫn còn trên giá."
+  ],
+  "P07": [
+    "Ở lò luyện cốc, công nhân vẫn phải vận hành và theo dõi thiết bị.",
+    "Chi phí sản xuất không đợi đến ngày khách đặt bút nhận hàng mới bắt đầu phát sinh."
+  ],
+  "order": [
+    "Một cuộc gọi hẹn mua nghe giống tin vui, nhưng nó chưa phải phiếu giao hàng.",
+    "Ghi cả đơn đang chờ vào tháng này, rồi tháng sau lại ghi khi giao, là một cuộn thép bỗng bị đếm hai lần."
+  ],
+  "P09": [
+    "Cuộn thép di chuyển qua xưởng là chuyện ta nhìn thấy được.",
+    "Còn khách chốt giá nào ở lô kế tiếp? Điều đó chưa nằm trong khoản lãi vừa công bố."
+  ],
+  "three": [
+    "Giờ mở trang một báo cáo của Chứng khoán Á Châu, ngày mười tháng mười một năm hai nghìn không trăm hai mươi sáu.",
+    "Trong ba tháng tính đến mốc báo cáo, giá cổ phiếu Hòa Phát giảm năm phẩy tám phần trăm."
+  ],
+  "one": [
+    "Cũng trang đó, cùng hàng đó, dịch sang cột một tháng: tăng sáu phần trăm.",
+    "Chị Tằn chẳng cần đoán phiên nào ai bán. Chị chỉ đổi ngày bắt đầu. Cùng một điểm cuối mà dấu trừ thành dấu cộng."
+  ],
+  "path": [
+    "Vậy người bảo giá giảm và người bảo giá hồi có thể đều nói đúng.",
+    "Điều hai con số không kể là vì sao từng người đặt lệnh. Muốn kết luận chuyện đó phải có bằng chứng khác."
+  ],
+  "discount": [
+    "Thử một bài mặc cả. Trong phong bì là một trăm mười đồng, nhưng phải đúng một năm nữa mới được mở.",
+    "Hôm nay bạn trả bao nhiêu? Nếu muốn lời mười phần trăm, giá vừa khít là một trăm đồng."
+  ],
+  "rate": [
+    "Ngồi phía đối diện, chị Tằn cũng thấy đúng từng ấy tiền. Nhưng chị đòi lời hai mươi phần trăm mới chịu chờ.",
+    "Tính ngược lại, chị chỉ trả gần chín mươi hai đồng. Phong bì đâu có vơi đi."
+  ],
+  "analyst": [
+    "Trang một báo cáo Á Châu cũng có một cặp thay đổi như vậy: họ nâng dự báo lãi và dùng lãi suất chiết khấu cao hơn.",
+    "Đó là giả định của nhóm phân tích, không phải lời hẹn của thị trường."
+  ],
+  "end": [
+    "Trở lại màn hình của anh Lương. Chín tháng lãi tăng là chuyện đã xảy ra. Ba tháng giá giảm là chuyện của một khoảng khác.",
+    "Còn người sắp mua lại hỏi một câu ở thì tương lai: lô thép tiếp theo sẽ còn lời được bao nhiêu?"
+  ],
+  "bye": [
+    "Lần tới gặp tin doanh nghiệp lãi lớn, bạn thử nhìn kỳ báo cáo trước khi nhìn màu của bảng giá.",
+    "Đây là góc nhìn phân tích, không phải khuyến nghị đầu tư. Hẹn gặp bạn ở Sự thật ẩn giấu."
+  ]
+}

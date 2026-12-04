@@ -1,0 +1,48 @@
+[
+  {
+    "file": "sample-new.wav",
+    "expectedText": "Một cửa hàng đông khách chưa chắc đã có lời. Tiền thuê, tiền điện và tiền công vẫn phải trả mỗi ngày. Vậy điều gì khiến khách quay lại? Giá rẻ chỉ là một phần. Sự tận tâm mới là thứ giúp một cửa hàng đi đường dài.",
+    "asrText": "Một cửa hàng đông khách chưa chắc đã có lời, tiền thuê, tiền điện và tiền công vẫn phải trả mỗi ngày. Vậy điều gì khiến khách quay lại, giá rẻ chỉ là một phần. Sư tận tầm mới là thứ giúp một cửa hàng đi đường dài.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.1000000000000005,
+        "text": " Một cửa hàng đông khách chưa chắc đã có lời, tiền thuê, tiền điện và tiền công vẫn phải trả mỗi ngày."
+      },
+      {
+        "start": 5.1000000000000005,
+        "end": 8.3,
+        "text": " Vậy điều gì khiến khách quay lại, giá rẻ chỉ là một phần."
+      },
+      {
+        "start": 8.3,
+        "end": 11.48,
+        "text": " Sư tận tầm mới là thứ giúp một cửa hàng đi đường dài."
+      }
+    ],
+    "tokenSimilarity": 0.9583333333333334,
+    "durationSeconds": 11.55,
+    "sampleRate": 48000,
+    "peak": 0.754364013671875,
+    "samplesNearFullScale": 0,
+    "note": "ASR and signal checks, not human listening or subjective voice similarity."
+  },
+  {
+    "file": "reference-denoised.wav",
+    "expectedText": "Ai mới sang Mỹ cũng được người quen dẫn vào tiệm, chỉ chỗ học, cho mượn đồ nghề, giới thiệu việc.",
+    "asrText": "ai mới sang Mỹ cũng được người quen dẫn vào tiệm, chỉ chỗ học, cho mượn đồ nghề, giới thiệu việc.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "text": " ai mới sang Mỹ cũng được người quen dẫn vào tiệm, chỉ chỗ học, cho mượn đồ nghề, giới thiệu việc."
+      }
+    ],
+    "tokenSimilarity": 1.0,
+    "durationSeconds": 5.1,
+    "sampleRate": 44100,
+    "peak": 0.8656005859375,
+    "samplesNearFullScale": 0,
+    "note": "ASR and signal checks, not human listening or subjective voice similarity."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "n10",
+  "captionText": "Đó là chỗ cần nhìn kỹ. Căn hộ có giá trị, giao dịch có thể có lãi, nhưng nhà thầu cần tiền đúng ngày hẹn. Nếu khách trả muộn hơn dự tính, chủ đầu tư phải dùng tiền dự trữ, tìm nguồn khác hoặc thương lượng lại hạn trả. Giá trị của căn nhà không tự biến thành tiền trong tài khoản. Câu chuyện này giải thích sức ép thời gian, chưa kết luận gì về Vingroup.",
+  "text": "Đó là chỗ cần nhìn kỹ. Căn hộ có giá trị, giao dịch có thể có lãi, nhưng nhà thầu cần tiền đúng ngày hẹn. Nếu khách trả muộn hơn dự tính, chủ đầu tư phải dùng tiền dự trữ, tìm nguồn khác hoặc thương lượng lại hạn trả. Giá trị của căn nhà không tự biến thành tiền trong tài khoản. Câu chuyện này giải thích sức ép thời gian, chưa kết luận gì về Vin-grúp.",
+  "requestSHA256": "d298d6b8c0bcd96e2d7cded794d3b4fe26c3a6920eb83adb0f628d0482ac76a7",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.64,
+  "sha256": "a5b6dfa90f61cda2464d3f9fb6889a0505a33ebf56dfafd9aff11a1c0c3a7456",
+  "wallSeconds": 13.29605130001437,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,28 @@
+{
+  "excluded": "All generic foreign-construction, office, aerial, retail and robot-factory stock from r02. No stock quota.",
+  "selected": [
+    {
+      "file": "times-city.jpg",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vingroup-times-city-logo-free-architecture.jpg",
+      "sha256": "e48ef3c9ff4d6dea3973c2cd7e8facf6cf4fb92c024f776c295b2968f507ffc2"
+    },
+    {
+      "file": "central-park.jpg",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vinhomes-central-park-fit.jpg",
+      "sha256": "2337c863fa9346913bceff6b5999575b347ead2103d0de0f1963034b12d5aff7"
+    },
+    {
+      "file": "car-detail.jpg",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vinfast-vfe34-logo-free-detail.jpg",
+      "sha256": "48ec6b3a3de213dd46b7b37c83cf64fc8fd425b4e0c4207c8d875b768b558a14"
+    },
+    {
+      "file": "owl.png",
+      "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\brand\\cu-den-canonical-transparent-tight.png",
+      "sha256": "793ba11590796fa07805ed88a1448e9f1adc87e87a73f8b4f28e46bfa628033b"
+    }
+  ],
+  "documents": "Exact report crops from retained reviewed6T2025 source; period/unit labels remain visible.",
+  "role": "Actual entity photos for asset context; source documents for evidence; coded mechanisms for accounting/cash/obligations.",
+  "logos": "No inserted logo. Previously inspected logo-free architecture/car crops; no creator watermark removal."
+}

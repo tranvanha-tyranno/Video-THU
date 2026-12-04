@@ -1,0 +1,15 @@
+{
+  "id": "u13",
+  "captionText": "Lật sang thuyết minh ba mươi bốn, có mục thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Báo cáo giải thích khoản mục này chủ yếu gồm tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho công ty VinFast theo thỏa thuận tài trợ vốn. Đó không phải tiền khách mua xe trả tại quầy.",
+  "text": "Lật sang thuyết minh ba mươi bốn, có mục thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Báo cáo giải thích khoản mục này chủ yếu gồm tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho công ty Vin-phát theo thỏa thuận tài trợ vốn. Đó không phải tiền khách mua xe trả tại quầy.",
+  "requestSHA256": "3df72cf8c36285192a0ae0eb2d41b57a877ff3dfa344ed1257186f0c2debefd6",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.85,
+  "sha256": "107958d71253e2115de4ccd8542d797902eb371eb91924e5a114a04aa9a61c23",
+  "wallSeconds": 17.267316399957053,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

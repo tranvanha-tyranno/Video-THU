@@ -1,0 +1,15 @@
+{
+  "id": "n12",
+  "captionText": "Thuyết minh ba mươi bốn, trang tám mươi mốt, ghi thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Chú thích nói chủ yếu là tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho VinFast. Đây là một thành phần của kết quả được ghi nhận. Riêng dòng này chưa cho biết tiền nhận khi nào, còn bao nhiêu, hay đã dùng để trả khoản nào.",
+  "text": "Thuyết minh ba mươi bốn, trang tám mươi mốt, ghi thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Chú thích nói chủ yếu là tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho Vin-phát. Đây là một thành phần của kết quả được ghi nhận. Riêng dòng này chưa cho biết tiền nhận khi nào, còn bao nhiêu, hay đã dùng để trả khoản nào.",
+  "requestSHA256": "cefe7c76fcd1e6ccc261935bcf79b78d54919ba669e06921b50139cc447f80e5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.8,
+  "sha256": "b8758e5314fab4a373faf182b22870930265e2fb44bdd0776af05d3f1c402de5",
+  "wallSeconds": 12.558230899972841,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

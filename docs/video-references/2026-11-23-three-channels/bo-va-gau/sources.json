@@ -1,0 +1,1724 @@
+{
+  "researched_on": "2026-11-23",
+  "retrieved_at_utc": "2026-11-23T15:00:00.560529+00:00",
+  "scope": "BÒ VÀ GẤU channel research only, no project-film/workflow/AGENTS changes",
+  "sample_size": 3,
+  "unverified_prior_claim": "Attached claim of 12-video study is not independently established and is not adopted.",
+  "channel": {
+    "name": "Học viện Bò và Gấu",
+    "handle_url": "https://www.youtube.com/@HocvienBovaGau",
+    "channel_id": "UCQ0Rm899RpYkdH3Ssyczt4w",
+    "canonical_channel_url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w",
+    "source_url": "https://www.youtube.com/@HocvienBovaGau/videos",
+    "verification": "Direct YouTube channel-tab metadata ID equals channel_id in all three separately extracted official watch-page records.",
+    "description": "Bạn cảm thấy kiến thức kinh tế thật khô khan? \nBạn chưa biết đầu tư chứng khoán như nào?\nBạn muốn kiếm tiền nhưng chưa biết bắt đầu từ đâu?\nChào mừng bạn đến với Bò và Gấu!\nChúng mình trả lời bất kỳ câu hỏi nào của các bạn về kinh doanh - tài chính - đầu tư, dễ hiểu và nhanh nhất có thể 🤗",
+    "retrieval_log": "channel.log",
+    "subscribers_and_views": "No current count asserted in RESEARCH.md/sources.json; raw provider metadata may contain retrieval-time counters."
+  },
+  "tools": {
+    "yt_dlp": "2026.10.26",
+    "global_python": true,
+    "authentication": "No cookies/account used",
+    "frame_extraction": "imageio_ffmpeg bundled FFmpeg; 640x360 video-only originals decoded to PNG",
+    "initial_progressive_attempt": "Requested format unavailable; logs preserved",
+    "video_only_retry": "Successful for all three; initial 256x144 and subsequent 640x360 study copies retained",
+    "warnings": [
+      "Missing supported JS runtime; some formats/metadata may be unavailable.",
+      "No impersonation backend.",
+      "ffprobe unavailable for post-download metadata; actual 640x360 frame decode succeeded."
+    ]
+  },
+  "evidence_totals": {
+    "full_caption_texts_read": 3,
+    "thumbnails_inspected": 3,
+    "distinct_640x360_timestamps_inspected": 39,
+    "additional_144p_samples_same_timestamps": 36,
+    "continuous_av_review": false,
+    "listening_review": false
+  },
+  "videos": [
+    {
+      "id": "onE9lph5pzo",
+      "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo",
+      "title_exact": "ĐẠI CHIẾN MÌ GÓI - THƯƠNG HIỆU NÀO LÀ SỐ 1???? | CÂU CHUYỆN KINH DOANH",
+      "title_source": "YouTube metadata extracted with preferred language vi",
+      "upload_date": "20241213",
+      "upload_date_iso": "2024-12-13",
+      "duration_s": 627,
+      "duration_timecode": "10:27",
+      "channel": "Học viện Bò và Gấu",
+      "channel_id": "UCQ0Rm899RpYkdH3Ssyczt4w",
+      "channel_url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w",
+      "uploader_url": "https://www.youtube.com/@HocvienBovaGau",
+      "metadata_file": "private-study/onE9lph5pzo/onE9lph5pzo.info.json",
+      "description_file": "private-study/onE9lph5pzo/onE9lph5pzo.description",
+      "metadata_sha256": "81fc2bf899db9ef07f60291b1c1dc3431b7d601290560a43458cc9263da845ef",
+      "caption_type": "YouTube automatic vi-orig; no manually authored Vietnamese subtitles listed",
+      "manual_subtitle_languages": [],
+      "caption_source_url": "https://www.youtube.com/watch?v=onE9lph5pzo",
+      "caption_raw_file": "private-study/onE9lph5pzo/onE9lph5pzo.vi-orig.json3",
+      "caption_raw_sha256": "ec33a788b39c08ded0f4d8965455c37e1fcf46b7a13fa999569767dd28fb2e9c",
+      "caption_cue_count": 355,
+      "transcript_file": "private-study/onE9lph5pzo/transcript-timed.txt",
+      "transcript_processing": "Join JSON3 text segments per event, preserve ASR errors and source times; no listening correction or phoneme alignment",
+      "thumbnail": {
+        "file": "private-study/onE9lph5pzo/onE9lph5pzo.webp",
+        "source_url": "https://i.ytimg.com/vi/onE9lph5pzo/maxresdefault.jpg",
+        "sha256": "30dad27beaf344675c50f43b3f2ee8477343ef9f374e144fcc2dcfa86e3d9955",
+        "inspection": "Thumbnail visually inspected"
+      },
+      "official_chapters": null,
+      "analyst_chapters": [
+        {
+          "start_s": 0,
+          "end_s": 33,
+          "analyst_label": "Familiar food hook and supermarket journey",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 17,
+          "first_caption_cue_s": 0.72,
+          "last_caption_cue_s": 31.84
+        },
+        {
+          "start_s": 33,
+          "end_s": 74,
+          "analyst_label": "Cheap/convenient premise challenged by price segmentation",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 25,
+          "first_caption_cue_s": 33.6,
+          "last_caption_cue_s": 72.84
+        },
+        {
+          "start_s": 74,
+          "end_s": 169,
+          "analyst_label": "Hao Hao: taste pivot and usage occasions",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 56,
+          "first_caption_cue_s": 74.44,
+          "last_caption_cue_s": 168.56
+        },
+        {
+          "start_s": 169,
+          "end_s": 245,
+          "analyst_label": "Miliket: packaging recognition and hotpot context",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 43,
+          "first_caption_cue_s": 170.48,
+          "last_caption_cue_s": 244.72
+        },
+        {
+          "start_s": 245,
+          "end_s": 294,
+          "analyst_label": "Indomie: dry noodle segment",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 28,
+          "first_caption_cue_s": 246.52,
+          "last_caption_cue_s": 293.64
+        },
+        {
+          "start_s": 294,
+          "end_s": 415,
+          "analyst_label": "Omachi: positioning and product-range expansion",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 70,
+          "first_caption_cue_s": 295.36,
+          "last_caption_cue_s": 413.0
+        },
+        {
+          "start_s": 415,
+          "end_s": 434,
+          "analyst_label": "DNSE advertisement",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 10,
+          "first_caption_cue_s": 415.32,
+          "last_caption_cue_s": 432.6
+        },
+        {
+          "start_s": 434,
+          "end_s": 531,
+          "analyst_label": "Samyang: heat becomes social challenge/distribution",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 54,
+          "first_caption_cue_s": 434.4,
+          "last_caption_cue_s": 530.6
+        },
+        {
+          "start_s": 531,
+          "end_s": 565,
+          "analyst_label": "Consumption context and audience preference callback",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 18,
+          "first_caption_cue_s": 532.04,
+          "last_caption_cue_s": 563.36
+        },
+        {
+          "start_s": 565,
+          "end_s": 615,
+          "analyst_label": "Community Q&A",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 27,
+          "first_caption_cue_s": 565.44,
+          "last_caption_cue_s": 613.72
+        },
+        {
+          "start_s": 615,
+          "end_s": 627,
+          "analyst_label": "Thanks and end card",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 7,
+          "first_caption_cue_s": 615.32,
+          "last_caption_cue_s": 624.76
+        }
+      ],
+      "frame_observations": [
+        {
+          "timestamp_s": 2,
+          "timecode": "00:02",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bowl, noodle block, two small sachets on gold background",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0002s.png",
+          "sha256": "fdea1a58acab0c35aecc87d744ab60fb3b47fdd9e9165a335251d3188b1d3f33",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=2s"
+        },
+        {
+          "timestamp_s": 26,
+          "timecode": "00:26",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Shared channel popcorn bumper",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0026s.png",
+          "sha256": "d41ea4e6308f7528d0342851b7e9ee3a1aa618890dee8d2a6f139d8a2aa5d1b0",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=26s"
+        },
+        {
+          "timestamp_s": 60,
+          "timecode": "01:00",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bull character holds banknotes beside instant noodle packet",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0060s.png",
+          "sha256": "64175fbc61edef50d2055161eebcdeb474954f949c26ee46a5e417ce8db06152",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=60s"
+        },
+        {
+          "timestamp_s": 115,
+          "timecode": "01:55",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Product packets and money in shop interaction",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0115s.png",
+          "sha256": "7e870fc4ac87f2ac2861f4b746430343af1ff5b58e76461f5582842579b6d92c",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=115s"
+        },
+        {
+          "timestamp_s": 180,
+          "timecode": "03:00",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Twin shrimp symbol next to Miliket packet",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0180s.png",
+          "sha256": "321793c12c8ed3fc349c65810173f32af47173934b8f176ceac5cddac115fa38",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=180s"
+        },
+        {
+          "timestamp_s": 240,
+          "timecode": "04:00",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Magnifying glass over packet printing",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0240s.png",
+          "sha256": "4e31a58664fcf623715523c1676160f49a3adf202a4cb6e0c3acab18f3b85189",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=240s"
+        },
+        {
+          "timestamp_s": 310,
+          "timecode": "05:10",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Masan-logo character holds Nam Ngu bottle",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0310s.png",
+          "sha256": "8feb87bcbcf9d72403c21acf0e6b507c2b0e59a032ebb0ae380535739e3d592b",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=310s"
+        },
+        {
+          "timestamp_s": 390,
+          "timecode": "06:30",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Masan-logo character with noodle dish at table",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0390s.png",
+          "sha256": "32501c8c0cd8fb1b786a6e788c0be5d5d8659669f308939615147678056d9b26",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=390s"
+        },
+        {
+          "timestamp_s": 430,
+          "timecode": "07:10",
+          "type": "visually_inspected_sample_frame",
+          "observation": "DNSE/Entrade app imagery and money-bag character; advertisement",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0430s.png",
+          "sha256": "f79a2551029f8f9a035902095f829f433130e2dae32d2c6c6e6b7d5dce7df279",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=430s"
+        },
+        {
+          "timestamp_s": 490,
+          "timecode": "08:10",
+          "type": "visually_inspected_sample_frame",
+          "observation": "YouTube-style interface depicts spicy-noodle challenge",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0490s.png",
+          "sha256": "20bf6c1c12d8a3ded3a5b6b9aa6b3b196e1e01187cabad9d1753506c752d624b",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=490s"
+        },
+        {
+          "timestamp_s": 555,
+          "timecode": "09:15",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bull and food background with large 85/year statistic",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0555s.png",
+          "sha256": "ba05e4fc032dbc7ccaf96a2e9a97ca880cb007dea73491104615fd19a61722c1",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=555s"
+        },
+        {
+          "timestamp_s": 615,
+          "timecode": "10:15",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bull gestures beside comment display",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0615s.png",
+          "sha256": "aa2daaf7fe8ac014168e70852012abbc83e886c99805b0a36146bc9da34a5135",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=615s"
+        },
+        {
+          "timestamp_s": 620,
+          "timecode": "10:20",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Like/subscribe/share/comment end card with two characters in cinema seats",
+          "frame_file": "private-study/onE9lph5pzo/frames360/0620s.png",
+          "sha256": "07171973e3e0c04368e31c00d8a6d089c2acd7244b949398003dbf32a3bf5702",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=onE9lph5pzo&t=620s"
+        }
+      ],
+      "limits": [
+        "Caption words/numbers may be wrong; content/business assertions not independently fact-checked.",
+        "39 total distinct sampled timestamps across three videos; not continuous audiovisual review.",
+        "Downloaded study videos are video-only. No listening or subjective narrator/sound assessment."
+      ]
+    },
+    {
+      "id": "jWzvu5iFUVQ",
+      "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ",
+      "title_exact": "MIXUE - CƠN LỐC KEM VÀ TRÀ SỮA GIÁ RẺ CUỐN BAY VÍ TIỀN GIỚI TRẺ | CÂU CHUYỆN KINH DOANH",
+      "title_source": "YouTube metadata extracted with preferred language vi",
+      "upload_date": "20250117",
+      "upload_date_iso": "2025-01-17",
+      "duration_s": 574,
+      "duration_timecode": "9:34",
+      "channel": "Học viện Bò và Gấu",
+      "channel_id": "UCQ0Rm899RpYkdH3Ssyczt4w",
+      "channel_url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w",
+      "uploader_url": "https://www.youtube.com/@HocvienBovaGau",
+      "metadata_file": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.info.json",
+      "description_file": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.description",
+      "metadata_sha256": "f94cf61ff67b97f5e6085d88390f11942396c6e76e6f9bdc0a0b80e2a2d810ea",
+      "caption_type": "YouTube automatic vi-orig; no manually authored Vietnamese subtitles listed",
+      "manual_subtitle_languages": [],
+      "caption_source_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ",
+      "caption_raw_file": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.vi-orig.json3",
+      "caption_raw_sha256": "4bf31132922eb7df51fb0492b8232c53d984576ce822111598cc29660f1637fb",
+      "caption_cue_count": 331,
+      "transcript_file": "private-study/jWzvu5iFUVQ/transcript-timed.txt",
+      "transcript_processing": "Join JSON3 text segments per event, preserve ASR errors and source times; no listening correction or phoneme alignment",
+      "thumbnail": {
+        "file": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.webp",
+        "source_url": "https://i.ytimg.com/vi_webp/jWzvu5iFUVQ/maxresdefault.webp",
+        "sha256": "e8d4985cc88e93c5f4150000adfcfe38c8ad5c978bddcd2f7b78e0efa6ad2d77",
+        "inspection": "Thumbnail visually inspected"
+      },
+      "official_chapters": null,
+      "analyst_chapters": [
+        {
+          "start_s": 0,
+          "end_s": 25,
+          "analyst_label": "Brand-recognition hook",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 10,
+          "first_caption_cue_s": 1.28,
+          "last_caption_cue_s": 22.68
+        },
+        {
+          "start_s": 25,
+          "end_s": 114,
+          "analyst_label": "Small shaved-ice stall, seasonality, restart",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 54,
+          "first_caption_cue_s": 25.6,
+          "last_caption_cue_s": 112.56
+        },
+        {
+          "start_s": 114,
+          "end_s": 172,
+          "analyst_label": "Low-price cone versus alternatives",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 35,
+          "first_caption_cue_s": 114.36,
+          "last_caption_cue_s": 171.84
+        },
+        {
+          "start_s": 172,
+          "end_s": 241,
+          "analyst_label": "Franchise replication and support system",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 40,
+          "first_caption_cue_s": 174.04,
+          "last_caption_cue_s": 239.36
+        },
+        {
+          "start_s": 241,
+          "end_s": 299,
+          "analyst_label": "R&D, internal production, logistics and sourcing",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 35,
+          "first_caption_cue_s": 241.08,
+          "last_caption_cue_s": 297.48
+        },
+        {
+          "start_s": 299,
+          "end_s": 387,
+          "analyst_label": "Vietnam price comparison, branding and merchandise",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 49,
+          "first_caption_cue_s": 299.2,
+          "last_caption_cue_s": 384.56
+        },
+        {
+          "start_s": 387,
+          "end_s": 406,
+          "analyst_label": "DNSE advertisement",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 11,
+          "first_caption_cue_s": 387.2,
+          "last_caption_cue_s": 405.96
+        },
+        {
+          "start_s": 406,
+          "end_s": 498,
+          "analyst_label": "Franchisee saturation and price/input squeeze asserted by channel",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 55,
+          "first_caption_cue_s": 408.68,
+          "last_caption_cue_s": 497.88
+        },
+        {
+          "start_s": 498,
+          "end_s": 508,
+          "analyst_label": "Origin and wallet callback",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 4,
+          "first_caption_cue_s": 499.919,
+          "last_caption_cue_s": 505.68
+        },
+        {
+          "start_s": 508,
+          "end_s": 562,
+          "analyst_label": "Community Q&A",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 31,
+          "first_caption_cue_s": 508.12,
+          "last_caption_cue_s": 561.04
+        },
+        {
+          "start_s": 562,
+          "end_s": 574,
+          "analyst_label": "Thanks and end card",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 7,
+          "first_caption_cue_s": 562.2,
+          "last_caption_cue_s": 571.92
+        }
+      ],
+      "frame_observations": [
+        {
+          "timestamp_s": 2,
+          "timecode": "00:02",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Three Mixue snowman figures holding cones",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0002s.png",
+          "sha256": "e7c02a8ea16ef20113a30762a67edad969096f02e7c8caf4668821cb0103e5ee",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=2s"
+        },
+        {
+          "timestamp_s": 18,
+          "timecode": "00:18",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Shared channel popcorn bumper",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0018s.png",
+          "sha256": "9bf831f77823f5566fbca830fe4562c6d9f28a5a143a2e630cca89447b56083c",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=18s"
+        },
+        {
+          "timestamp_s": 55,
+          "timecode": "00:55",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Refrigerator and shaved-ice menu in simple interior",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0055s.png",
+          "sha256": "cb0514d5befa6f6768aa2c86063d9c791936efc087b2c7fc49362bdd9cf00ffd",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=55s"
+        },
+        {
+          "timestamp_s": 82,
+          "timecode": "01:22",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Snowy storefront and winter-clothed characters",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0082s.png",
+          "sha256": "cddefe7c8bb8454bce60db93c39fcdd54a7066a9a6fe98d0b921342540dd1135",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=82s"
+        },
+        {
+          "timestamp_s": 155,
+          "timecode": "02:35",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Characters with cone in front of Mixue storefront",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0155s.png",
+          "sha256": "1d252072841121394bd02988745cfc46fa93f0a917d114fde558c2c9dd4696de",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=155s"
+        },
+        {
+          "timestamp_s": 193,
+          "timecode": "03:13",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Franchise-model board with repeated storefronts",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0193s.png",
+          "sha256": "c7f17958503240e7cf3e3182ac8de0c211aa45fdcb2e2d904eefa381941174ed",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=193s"
+        },
+        {
+          "timestamp_s": 250,
+          "timecode": "04:10",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Products/figure in center setting",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0250s.png",
+          "sha256": "7ab8755fda3c92c70ed5be31e019dcb0f4e421e3a76371268e5398f77bf02908",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=250s"
+        },
+        {
+          "timestamp_s": 280,
+          "timecode": "04:40",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Seesaw comparison of Mixue and competitor with money bags",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0280s.png",
+          "sha256": "954d3356b53f416b11e5f24130f10982330d4c77eda6a71735afda5b0b1aedef",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=280s"
+        },
+        {
+          "timestamp_s": 325,
+          "timecode": "05:25",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Drink cup with price-comparison cue and store background",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0325s.png",
+          "sha256": "c69fb7fb52066cbd27f3e6eed4930ba01110f4cf36ac3a507cc94e81fc04ed51",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=325s"
+        },
+        {
+          "timestamp_s": 443,
+          "timecode": "07:23",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Snowman/money bag amid repeated storefronts",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0443s.png",
+          "sha256": "4e90c7fee891a977b91f2ba8d251305fbf4321f69ea44ed4b42c0fef3b7c936b",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=443s"
+        },
+        {
+          "timestamp_s": 476,
+          "timecode": "07:56",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Dust-cloud illustration obscures storefront",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0476s.png",
+          "sha256": "26fb18081ec020243b885f7677582cbafa2ed720ea1ad270ed81ccfd97e27bf2",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=476s"
+        },
+        {
+          "timestamp_s": 505,
+          "timecode": "08:25",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Three characters return in front of Mixue stores",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0505s.png",
+          "sha256": "77f28a502d3547ee62f27cdec2d66c3bbff9df2bf544b2059ee1779261516456",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=505s"
+        },
+        {
+          "timestamp_s": 566,
+          "timecode": "09:26",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Shared four-button end card, cinema seats",
+          "frame_file": "private-study/jWzvu5iFUVQ/frames360/0566s.png",
+          "sha256": "07a8c1eb913f1c844ac0c8916283ed7da843f9c9daed12a44a74c38d08c9660a",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ&t=566s"
+        }
+      ],
+      "limits": [
+        "Caption words/numbers may be wrong; content/business assertions not independently fact-checked.",
+        "39 total distinct sampled timestamps across three videos; not continuous audiovisual review.",
+        "Downloaded study videos are video-only. No listening or subjective narrator/sound assessment."
+      ]
+    },
+    {
+      "id": "-lK9luofdtU",
+      "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU",
+      "title_exact": "'GIA VỊ' TUỔI THƠ - NHỮNG THƯƠNG HIỆU IN ĐẬM TRONG KÝ ỨC NGƯỜI VIỆT | CÂU CHUYỆN KINH DOANH",
+      "title_source": "YouTube metadata extracted with preferred language vi",
+      "upload_date": "20260327",
+      "upload_date_iso": "2026-03-27",
+      "duration_s": 672,
+      "duration_timecode": "11:12",
+      "channel": "Học viện Bò và Gấu",
+      "channel_id": "UCQ0Rm899RpYkdH3Ssyczt4w",
+      "channel_url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w",
+      "uploader_url": "https://www.youtube.com/@HocvienBovaGau",
+      "metadata_file": "private-study/-lK9luofdtU/-lK9luofdtU.info.json",
+      "description_file": "private-study/-lK9luofdtU/-lK9luofdtU.description",
+      "metadata_sha256": "12f8ab973fe96412cb35e701283d4ef9ea79482549ba86fc8ea0e1240bc99030",
+      "caption_type": "YouTube automatic vi-orig; no manually authored Vietnamese subtitles listed",
+      "manual_subtitle_languages": [],
+      "caption_source_url": "https://www.youtube.com/watch?v=-lK9luofdtU",
+      "caption_raw_file": "private-study/-lK9luofdtU/-lK9luofdtU.vi-orig.json3",
+      "caption_raw_sha256": "4130c77326c5e138af77590df4af4bfcce6d89e48fc199a900b58023497c6160",
+      "caption_cue_count": 333,
+      "transcript_file": "private-study/-lK9luofdtU/transcript-timed.txt",
+      "transcript_processing": "Join JSON3 text segments per event, preserve ASR errors and source times; no listening correction or phoneme alignment",
+      "thumbnail": {
+        "file": "private-study/-lK9luofdtU/-lK9luofdtU.webp",
+        "source_url": "https://i.ytimg.com/vi/-lK9luofdtU/maxresdefault.jpg",
+        "sha256": "2ceb25bd749a9dc7a74115caf69402633fc9d121c471cec5e1d2a01b51c114d5",
+        "inspection": "Thumbnail visually inspected"
+      },
+      "official_chapters": null,
+      "analyst_chapters": [
+        {
+          "start_s": 1,
+          "end_s": 31,
+          "analyst_label": "Childhood kitchen hook",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 15,
+          "first_caption_cue_s": 1.079,
+          "last_caption_cue_s": 28.279
+        },
+        {
+          "start_s": 31,
+          "end_s": 158,
+          "analyst_label": "Ong Tho: opening can, food uses, reuse and variants",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 60,
+          "first_caption_cue_s": 31.0,
+          "last_caption_cue_s": 154.72
+        },
+        {
+          "start_s": 158,
+          "end_s": 227,
+          "analyst_label": "Hao Hao: household stock and convenience",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 35,
+          "first_caption_cue_s": 158.04,
+          "last_caption_cue_s": 224.56
+        },
+        {
+          "start_s": 227,
+          "end_s": 271,
+          "analyst_label": "DNSE advertisement",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 18,
+          "first_caption_cue_s": 227.287,
+          "last_caption_cue_s": 269.12
+        },
+        {
+          "start_s": 271,
+          "end_s": 350,
+          "analyst_label": "Fish sauce: ready-use convenience",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 42,
+          "first_caption_cue_s": 271.173,
+          "last_caption_cue_s": 348.28
+        },
+        {
+          "start_s": 350,
+          "end_s": 407,
+          "analyst_label": "Chili sauce: expanded usage occasions",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 30,
+          "first_caption_cue_s": 350.6,
+          "last_caption_cue_s": 405.039
+        },
+        {
+          "start_s": 407,
+          "end_s": 535,
+          "analyst_label": "Ajinomoto: flavor discovery and cooking-time story",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 64,
+          "first_caption_cue_s": 407.56,
+          "last_caption_cue_s": 534.64
+        },
+        {
+          "start_s": 535,
+          "end_s": 640,
+          "analyst_label": "Maggi: origin correction, labor/nutrition need, household habit",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 55,
+          "first_caption_cue_s": 537.399,
+          "last_caption_cue_s": 638.399
+        },
+        {
+          "start_s": 640,
+          "end_s": 663,
+          "analyst_label": "Kitchen callback and request for missing examples",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 13,
+          "first_caption_cue_s": 640.12,
+          "last_caption_cue_s": 662.959
+        },
+        {
+          "start_s": 665,
+          "end_s": 672,
+          "analyst_label": "End card",
+          "basis": "Full automatic Vietnamese caption-text reading; analyst segmentation, not official chapters or verified cut boundaries",
+          "caption_cue_count": 1,
+          "first_caption_cue_s": 665.487,
+          "last_caption_cue_s": 665.487
+        }
+      ],
+      "frame_observations": [
+        {
+          "timestamp_s": 2,
+          "timecode": "00:02",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bear leans on railing outdoors",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0002s.png",
+          "sha256": "5ce5c6d4fe0f961ab57ad0667ab15cd26b8491c7cdf9e79aca5cda021362bb83",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=2s"
+        },
+        {
+          "timestamp_s": 23,
+          "timecode": "00:23",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Intermediate popcorn-bumper frame",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0023s.png",
+          "sha256": "65d495c43d6772fa8f7bfa05c4abe64748385b3bb7e9eaf0bac04612a85e5174",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=23s"
+        },
+        {
+          "timestamp_s": 55,
+          "timecode": "00:55",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Red can on yellow radial background",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0055s.png",
+          "sha256": "280f649b8deee25aef797eddbdcd84fc57478b1700e03817256af89a2f40b062",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=55s"
+        },
+        {
+          "timestamp_s": 110,
+          "timecode": "01:50",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bull at household rice/storage setting holding metal container",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0110s.png",
+          "sha256": "ba82dbf18c1ffa38aec9e4d95921469e27e82f529962fdc00adcae77bb14cfa8",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=110s"
+        },
+        {
+          "timestamp_s": 155,
+          "timecode": "02:35",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Actual product-package cutouts of Ong Tho tubes",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0155s.png",
+          "sha256": "b6d52fa29f3480403097ee9e325e5e94ac89718569fc38f31d45b1cc9e618dae",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=155s"
+        },
+        {
+          "timestamp_s": 180,
+          "timecode": "03:00",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bull holding noodle bowl with identifiable food ingredients",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0180s.png",
+          "sha256": "91d801db9baa0c06b890cbc842aa38babafc849341c33779b7e9dd7a45ad4288",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=180s"
+        },
+        {
+          "timestamp_s": 240,
+          "timecode": "04:00",
+          "type": "visually_inspected_sample_frame",
+          "observation": "DNSE phone, banknotes and money symbol; advertisement",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0240s.png",
+          "sha256": "54c7c9efa683073a1a4316b49ff5f2b5e973d465912547ac85d60f8195ffbba1",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=240s"
+        },
+        {
+          "timestamp_s": 300,
+          "timecode": "05:00",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Masan-logo figure with binoculars and bottles",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0300s.png",
+          "sha256": "181233c21faa7e576fc4a17ef2c860cc878b01f9e033d2e4f037318068fd6768",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=300s"
+        },
+        {
+          "timestamp_s": 370,
+          "timecode": "06:10",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Bear holds red chili-sauce bottle beside prepared foods",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0370s.png",
+          "sha256": "b9a7857e739f0b027cd35104be259b963c3b6901ddc55e78600b8603d7e856fc",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=370s"
+        },
+        {
+          "timestamp_s": 450,
+          "timecode": "07:30",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Illustrated man tastes soup",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0450s.png",
+          "sha256": "43cd3ccee3a725b6e1dd58a6346337e49098fdc14abe1ef577bbcc1aecd4856f",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=450s"
+        },
+        {
+          "timestamp_s": 565,
+          "timecode": "09:25",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Illustrated bespectacled man beside stylized body figure",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0565s.png",
+          "sha256": "e9ba7e0ed86991c8a0ef24c820fb8cb4785aa449835fe88c24651cdbe5ce54b1",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=565s"
+        },
+        {
+          "timestamp_s": 645,
+          "timecode": "10:45",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Kitchen shelf callback with noodle/milk/condiment products",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0645s.png",
+          "sha256": "7b517a2de6037768f34f35cc884b6c0b44f4cbc9c37038e6b3ee1ecf1969ec99",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=645s"
+        },
+        {
+          "timestamp_s": 665,
+          "timecode": "11:05",
+          "type": "visually_inspected_sample_frame",
+          "observation": "Shared four-button end card, cinema seats",
+          "frame_file": "private-study/-lK9luofdtU/frames360/0665s.png",
+          "sha256": "e340072bf8ddca8cc5c6a6796fcd17a2bd981eb988014ba1d4a1216ca97aecce",
+          "source_resolution": [
+            640,
+            360
+          ],
+          "watch_url": "https://www.youtube.com/watch?v=-lK9luofdtU&t=665s"
+        }
+      ],
+      "limits": [
+        "Caption words/numbers may be wrong; content/business assertions not independently fact-checked.",
+        "39 total distinct sampled timestamps across three videos; not continuous audiovisual review.",
+        "Downloaded study videos are video-only. No listening or subjective narrator/sound assessment."
+      ]
+    }
+  ],
+  "web_discovery_sources": [
+    {
+      "url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w",
+      "role": "Official channel identity cross-check via web search; direct open sometimes footer only."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=onE9lph5pzo",
+      "role": "Official video URL discovered in web search, then direct yt-dlp verification."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jWzvu5iFUVQ",
+      "role": "Official title/description search result, then direct yt-dlp verification."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-lK9luofdtU",
+      "role": "Official title/description search result, then direct yt-dlp verification."
+    }
+  ],
+  "rights": "Private study only. Source descriptions assert channel copyright / do not reup. No permission to reuse reference sentences, characters, thumbnails, music or footage in project output is inferred. Raw metadata includes expiring media/caption URLs; keep private. No publishing/commit action performed.",
+  "inventory": [
+    {
+      "path": "-lK9luofdtU-360.log",
+      "bytes": 89379,
+      "sha256": "91a86a0975b32b026ffdac231e14d518f9a55bb08b137a53ebfc9a405f7c2bc1",
+      "private_study": false
+    },
+    {
+      "path": "-lK9luofdtU-download.log",
+      "bytes": 703,
+      "sha256": "afcc9c83970c78b1d7240864b7b7bf9919447511c8023bc18cdae6a54a4b966d",
+      "private_study": false
+    },
+    {
+      "path": "-lK9luofdtU-video-only.log",
+      "bytes": 61911,
+      "sha256": "281c7263680e5639974126d341a5ed96df833799f087e2517482b8145e844c4f",
+      "private_study": false
+    },
+    {
+      "path": "-lK9luofdtU.log",
+      "bytes": 3364,
+      "sha256": "acb939c3e818b2f0dbd314946aebb2bbbb26da6f32155069ca4b8ccf4793c2f9",
+      "private_study": false
+    },
+    {
+      "path": "channel.log",
+      "bytes": 14427,
+      "sha256": "eadd84159fce67e0d78cde7e28cea63aced604c5690a1636f3a9b795b2e25cc0",
+      "private_study": false
+    },
+    {
+      "path": "jWzvu5iFUVQ-360.log",
+      "bytes": 77761,
+      "sha256": "b278366999a835d5ff9f5fd0021855c8b45ff6be414bcdf11a11f481ac04f80b",
+      "private_study": false
+    },
+    {
+      "path": "jWzvu5iFUVQ-download.log",
+      "bytes": 703,
+      "sha256": "c2a439ac71ecb6099d93dd199b61559ef3dda13d4547eb8df048b4fdee9f5bf6",
+      "private_study": false
+    },
+    {
+      "path": "jWzvu5iFUVQ-video-only.log",
+      "bytes": 54063,
+      "sha256": "3553938f271698e84dc300b3cb84f32e30ee73674fdba225595569d9b39925dc",
+      "private_study": false
+    },
+    {
+      "path": "jWzvu5iFUVQ.log",
+      "bytes": 3268,
+      "sha256": "ef34183b860109bd55256ef7290332a9c5c11fa777ce953c4707aa3170edfee4",
+      "private_study": false
+    },
+    {
+      "path": "onE9lph5pzo-360.log",
+      "bytes": 86327,
+      "sha256": "9b179a65c6c1ad946193d02f3254b6a6163e17e28b3daae107becfb600cbc93d",
+      "private_study": false
+    },
+    {
+      "path": "onE9lph5pzo-download.log",
+      "bytes": 703,
+      "sha256": "087508d072fa42d59d8ee9d5a04615c2647498e731bf44d042776e6a803aa49c",
+      "private_study": false
+    },
+    {
+      "path": "onE9lph5pzo-video-only.log",
+      "bytes": 56216,
+      "sha256": "146c8d8c66fe23c5334d6c602e122827794366a1f6a6b1909c5843b511f9eb58",
+      "private_study": false
+    },
+    {
+      "path": "onE9lph5pzo.log",
+      "bytes": 3268,
+      "sha256": "3919ed83e1ac91dd0c7a7136d594f8e67128183004a9abc16bad1c76b3d84d89",
+      "private_study": false
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.description",
+      "bytes": 1731,
+      "sha256": "fde4cb749f87fd05d84382c2e805c46335715bf77590e518e85b4c430ee9aa06",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.info.json",
+      "bytes": 612274,
+      "sha256": "12f8ab973fe96412cb35e701283d4ef9ea79482549ba86fc8ea0e1240bc99030",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.study.mp4",
+      "bytes": 3938469,
+      "sha256": "728ba66abb848850091a44ec6e6b569914f21944838c9a00a14c28ef20badccb",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.study360.mp4",
+      "bytes": 30523679,
+      "sha256": "956508ee8ff8c44554da678bbfd2388fe80d25d14636f81a831a37ec0ca7196c",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.vi-orig.json3",
+      "bytes": 285688,
+      "sha256": "4130c77326c5e138af77590df4af4bfcce6d89e48fc199a900b58023497c6160",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.vi.json3",
+      "bytes": 285688,
+      "sha256": "4130c77326c5e138af77590df4af4bfcce6d89e48fc199a900b58023497c6160",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/-lK9luofdtU.webp",
+      "bytes": 127666,
+      "sha256": "2ceb25bd749a9dc7a74115caf69402633fc9d121c471cec5e1d2a01b51c114d5",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0002s.png",
+      "bytes": 58865,
+      "sha256": "08c6d7c7d8bc479d6242f016e7f2c71bd5058f7fff6b26390b18c401bb7e7ced",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0023s.png",
+      "bytes": 23403,
+      "sha256": "3c0f21c11edf899c191a756acdffdf6bc3fbe97c24553254794ac714c5353b80",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0055s.png",
+      "bytes": 51786,
+      "sha256": "edb69ae4fab779051c7ca3b7c19467f1d80bd24ca4e9802c996e0285548ca9d1",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0110s.png",
+      "bytes": 72859,
+      "sha256": "490d81facf6ce24f3b8aa4c0cc329d2b993cf8d17abad8253f6f5777ba697ee0",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0155s.png",
+      "bytes": 77189,
+      "sha256": "5cd51688d6d538125d06813b1a611989fac7e41c19acf1351b93960bb53b0bfe",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0180s.png",
+      "bytes": 78753,
+      "sha256": "abc7ab4bbc6b45ecd335ed51cc9adc52139ec0d4066816cfc418cbade8a8a1ed",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0240s.png",
+      "bytes": 88945,
+      "sha256": "e4409881719c0a720e1a424e911fd840bf7e6fd252b9459dbe42697ee81c878e",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0300s.png",
+      "bytes": 62706,
+      "sha256": "fec267df02ccdd95a4c4cad1f2c5ad5a3d53b4b8fec94eb459d5dbe31c790acb",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0370s.png",
+      "bytes": 79777,
+      "sha256": "e6329a5cc7531d873c597beec060f87c703e28b038187149f8d3c016bfba755f",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0450s.png",
+      "bytes": 80814,
+      "sha256": "5b88b74ff8f59d49df9489b77fbe1529531931cd1ab6736bfda86d8aa59865dd",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0565s.png",
+      "bytes": 59377,
+      "sha256": "17d10631b75c0883b05b0e323018dea2e5f796d2d97245258f1870d66b3b3173",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames/0645s.png",
+      "bytes": 83004,
+      "sha256": "6c2f6e9e33d2d42e4a4d3b851c283026c8768e92749017fb46d5230ca3bb5acc",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0002s.png",
+      "bytes": 240428,
+      "sha256": "5ce5c6d4fe0f961ab57ad0667ab15cd26b8491c7cdf9e79aca5cda021362bb83",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0023s.png",
+      "bytes": 96246,
+      "sha256": "65d495c43d6772fa8f7bfa05c4abe64748385b3bb7e9eaf0bac04612a85e5174",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0055s.png",
+      "bytes": 153476,
+      "sha256": "280f649b8deee25aef797eddbdcd84fc57478b1700e03817256af89a2f40b062",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0110s.png",
+      "bytes": 346556,
+      "sha256": "ba82dbf18c1ffa38aec9e4d95921469e27e82f529962fdc00adcae77bb14cfa8",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0155s.png",
+      "bytes": 354770,
+      "sha256": "b6d52fa29f3480403097ee9e325e5e94ac89718569fc38f31d45b1cc9e618dae",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0180s.png",
+      "bytes": 440275,
+      "sha256": "91d801db9baa0c06b890cbc842aa38babafc849341c33779b7e9dd7a45ad4288",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0240s.png",
+      "bytes": 386497,
+      "sha256": "54c7c9efa683073a1a4316b49ff5f2b5e973d465912547ac85d60f8195ffbba1",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0300s.png",
+      "bytes": 240424,
+      "sha256": "181233c21faa7e576fc4a17ef2c860cc878b01f9e033d2e4f037318068fd6768",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0370s.png",
+      "bytes": 381510,
+      "sha256": "b9a7857e739f0b027cd35104be259b963c3b6901ddc55e78600b8603d7e856fc",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0450s.png",
+      "bytes": 321954,
+      "sha256": "43cd3ccee3a725b6e1dd58a6346337e49098fdc14abe1ef577bbcc1aecd4856f",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0565s.png",
+      "bytes": 255186,
+      "sha256": "e9ba7e0ed86991c8a0ef24c820fb8cb4785aa449835fe88c24651cdbe5ce54b1",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0645s.png",
+      "bytes": 388049,
+      "sha256": "7b517a2de6037768f34f35cc884b6c0b44f4cbc9c37038e6b3ee1ecf1969ec99",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/frames360/0665s.png",
+      "bytes": 228371,
+      "sha256": "e340072bf8ddca8cc5c6a6796fcd17a2bd981eb988014ba1d4a1216ca97aecce",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/sample-sheet.png",
+      "bytes": 636392,
+      "sha256": "240dd80d853419df9d067fd1a66ada37f7c6e249a86a4ac5b19140a7711b3e4f",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/sample-sheet360.png",
+      "bytes": 1437002,
+      "sha256": "3232ea420ad5b99f50b69cd393f9529c2fcca017c92893d39a3946096a046c25",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/transcript-timed.json",
+      "bytes": 40641,
+      "sha256": "c0e1737adb7fcf7cac01a435d684f37018c3e79bf66c13c478821eaef47e8ef1",
+      "private_study": true
+    },
+    {
+      "path": "private-study/-lK9luofdtU/transcript-timed.txt",
+      "bytes": 19997,
+      "sha256": "f447be56b27b82825077d280de7f7df14a818f0032b9f45bfa66eb0c7109b20f",
+      "private_study": true
+    },
+    {
+      "path": "private-study/ending-frames.png",
+      "bytes": 275282,
+      "sha256": "2c3b67cd0dea2b2b38f1ea1cc0d38500af426094c3671631000f9e51fe796be7",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0002s.png",
+      "bytes": 70166,
+      "sha256": "b3b0b0b01b99b8c2239c583e1515a1e2c1c09e22fa9c626781d45e3ea903ee4f",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0018s.png",
+      "bytes": 40724,
+      "sha256": "e2ece83e26497509d071170826cc5211122cf6ebe2a7038f35e2a8ba6a3358f9",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0055s.png",
+      "bytes": 52845,
+      "sha256": "9608f7b6f4a2e9d93da4492fdd1de1a4d3105d1d5348f42d980eb7ba279589e9",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0082s.png",
+      "bytes": 71119,
+      "sha256": "1a2ddfa248cab6d45f83339ab1227add98a314d3cdee805d61f6127da8f31fb8",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0155s.png",
+      "bytes": 87074,
+      "sha256": "2f71fb2c1f8a42e2f3e2db560d18899ef6e96a1d6adeb97738b85c849764d118",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0193s.png",
+      "bytes": 73413,
+      "sha256": "88fd0ae36444db425b4d576b3b802e8c6cb2b356471629a0f32b4ad923f7756a",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0250s.png",
+      "bytes": 44795,
+      "sha256": "b7b1ed7e6ab397c6aed32d5a71911fb79d8d1cf4e9fcee7fc93d79c45a7f0611",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0280s.png",
+      "bytes": 51285,
+      "sha256": "299989e2ad46badd3cf4418faaa7bc5258be25dee9af5b2720871f0337690359",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0325s.png",
+      "bytes": 65303,
+      "sha256": "099d617da764713f08ed7d5bcb87a5375b3d13754aeaf1f2d22bed2d56af6214",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0443s.png",
+      "bytes": 73935,
+      "sha256": "2b6ec7710c56aba9eb87a6f6ffedb3afe05a28e1b82abc565ca8d5ed1d0ade20",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0476s.png",
+      "bytes": 32927,
+      "sha256": "788b993cf4a2f0c60544d35f4fc5d1fcd68c170c03a75d2fe37b9c3a2d72966c",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames/0505s.png",
+      "bytes": 90360,
+      "sha256": "0b281f41803519040158b18bcb3450a6bb617537efddc780d28ef83e922e5c8a",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0002s.png",
+      "bytes": 277553,
+      "sha256": "e7c02a8ea16ef20113a30762a67edad969096f02e7c8caf4668821cb0103e5ee",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0018s.png",
+      "bytes": 164600,
+      "sha256": "9bf831f77823f5566fbca830fe4562c6d9f28a5a143a2e630cca89447b56083c",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0055s.png",
+      "bytes": 194487,
+      "sha256": "cb0514d5befa6f6768aa2c86063d9c791936efc087b2c7fc49362bdd9cf00ffd",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0082s.png",
+      "bytes": 361798,
+      "sha256": "cddefe7c8bb8454bce60db93c39fcdd54a7066a9a6fe98d0b921342540dd1135",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0155s.png",
+      "bytes": 389476,
+      "sha256": "1d252072841121394bd02988745cfc46fa93f0a917d114fde558c2c9dd4696de",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0193s.png",
+      "bytes": 333110,
+      "sha256": "c7f17958503240e7cf3e3182ac8de0c211aa45fdcb2e2d904eefa381941174ed",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0250s.png",
+      "bytes": 177147,
+      "sha256": "7ab8755fda3c92c70ed5be31e019dcb0f4e421e3a76371268e5398f77bf02908",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0280s.png",
+      "bytes": 255541,
+      "sha256": "954d3356b53f416b11e5f24130f10982330d4c77eda6a71735afda5b0b1aedef",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0325s.png",
+      "bytes": 258968,
+      "sha256": "c69fb7fb52066cbd27f3e6eed4930ba01110f4cf36ac3a507cc94e81fc04ed51",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0443s.png",
+      "bytes": 282658,
+      "sha256": "4e90c7fee891a977b91f2ba8d251305fbf4321f69ea44ed4b42c0fef3b7c936b",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0476s.png",
+      "bytes": 92483,
+      "sha256": "26fb18081ec020243b885f7677582cbafa2ed720ea1ad270ed81ccfd97e27bf2",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0505s.png",
+      "bytes": 419503,
+      "sha256": "77f28a502d3547ee62f27cdec2d66c3bbff9df2bf544b2059ee1779261516456",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/frames360/0566s.png",
+      "bytes": 232539,
+      "sha256": "07a8c1eb913f1c844ac0c8916283ed7da843f9c9daed12a44a74c38d08c9660a",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.description",
+      "bytes": 1503,
+      "sha256": "5f895111f729a5357411091038ca8d6600cc3dea3f82cc5193a177e5f954a005",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.info.json",
+      "bytes": 619073,
+      "sha256": "f94cf61ff67b97f5e6085d88390f11942396c6e76e6f9bdc0a0b80e2a2d810ea",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.study.mp4",
+      "bytes": 3673270,
+      "sha256": "8c2e43fda0633d798d6d4dbcaa0da77735c8da5780c5bc317724b9742f303862",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.study360.mp4",
+      "bytes": 27157557,
+      "sha256": "71d1ff28a30fd030fabedf27191df38bd862b4b7a761bb363b57e73b806607a2",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.vi-orig.json3",
+      "bytes": 203755,
+      "sha256": "4bf31132922eb7df51fb0492b8232c53d984576ce822111598cc29660f1637fb",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.vi.json3",
+      "bytes": 203755,
+      "sha256": "4bf31132922eb7df51fb0492b8232c53d984576ce822111598cc29660f1637fb",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/jWzvu5iFUVQ.webp",
+      "bytes": 137896,
+      "sha256": "e8d4985cc88e93c5f4150000adfcfe38c8ad5c978bddcd2f7b78e0efa6ad2d77",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/sample-sheet.png",
+      "bytes": 609500,
+      "sha256": "476bb0d875d70bef10bd744b1f762f7ea4a6862d991231c0dff8ffaba98efdfe",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/sample-sheet360.png",
+      "bytes": 1331255,
+      "sha256": "a10e45042f7b416a1a399f83ac5be6a8a19fe28b1b20bea354339e5d51a00b59",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/transcript-timed.json",
+      "bytes": 38071,
+      "sha256": "22d5c29a5b63fa585db60f364ff66bea13e3361703105cc2202ca05b237d8515",
+      "private_study": true
+    },
+    {
+      "path": "private-study/jWzvu5iFUVQ/transcript-timed.txt",
+      "bytes": 17766,
+      "sha256": "f9c29bbc25e5d7d87a9831748723c7bee5994a1e87fd7cf697998c63da2d9f54",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0002s.png",
+      "bytes": 38900,
+      "sha256": "3ba470e15fd7aed8b42cc11c62aacacd352b4a3a8cb46df2d1e433de692e251d",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0026s.png",
+      "bytes": 39958,
+      "sha256": "6d09ac35e8f4c474e72ce9d91a10073a981dc931fef87da3397e4bf26a218b15",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0060s.png",
+      "bytes": 60380,
+      "sha256": "1f717f3551f91d0c495e6842b4b7ecdec8a0fa105f239688dee3cb9542b98106",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0115s.png",
+      "bytes": 80367,
+      "sha256": "c4dbe29984c009758a2671bf8ebad29c0c144189275aee689af5726b2a8769dd",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0180s.png",
+      "bytes": 67136,
+      "sha256": "3e1d8cf269e1e8191d3d10e38e9f81eb7a04aeb65d377d6f1d156badcd538a70",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0240s.png",
+      "bytes": 65528,
+      "sha256": "586d428f1b058470a7ca6157987ba8688e8f705c047c346af39f3756a0fede85",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0310s.png",
+      "bytes": 53194,
+      "sha256": "1b86860f1348ebd21068809ddf438c1c6887944df33efc7aaf15f74cb9519bc9",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0390s.png",
+      "bytes": 75515,
+      "sha256": "dcc953a54a9b0a90e8d25c6afdce0ee672be3958999bb2e43b749b296fa64322",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0430s.png",
+      "bytes": 75942,
+      "sha256": "328e81669ffde4d51b3f45eb4544b1d5fd8d9e9ab8b9ad82dab8a1ac6e8ff5ab",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0490s.png",
+      "bytes": 73450,
+      "sha256": "2311680dc70593b03aff65e31c2c68e512f04422b5b735fc6c7a023f2b8b9144",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0555s.png",
+      "bytes": 64390,
+      "sha256": "1d7dbcc714b978de41278edbf8df82f5a24eb2cd064273bf48006e2abbb894a7",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames/0615s.png",
+      "bytes": 42614,
+      "sha256": "f9542f9a00a4681f189df2befcee6522c8cf76301a2208e88d8874542d1df5f3",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0002s.png",
+      "bytes": 337289,
+      "sha256": "fdea1a58acab0c35aecc87d744ab60fb3b47fdd9e9165a335251d3188b1d3f33",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0026s.png",
+      "bytes": 144186,
+      "sha256": "d41ea4e6308f7528d0342851b7e9ee3a1aa618890dee8d2a6f139d8a2aa5d1b0",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0060s.png",
+      "bytes": 237579,
+      "sha256": "64175fbc61edef50d2055161eebcdeb474954f949c26ee46a5e417ce8db06152",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0115s.png",
+      "bytes": 351286,
+      "sha256": "7e870fc4ac87f2ac2861f4b746430343af1ff5b58e76461f5582842579b6d92c",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0180s.png",
+      "bytes": 246023,
+      "sha256": "321793c12c8ed3fc349c65810173f32af47173934b8f176ceac5cddac115fa38",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0240s.png",
+      "bytes": 252809,
+      "sha256": "4e31a58664fcf623715523c1676160f49a3adf202a4cb6e0c3acab18f3b85189",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0310s.png",
+      "bytes": 210020,
+      "sha256": "8feb87bcbcf9d72403c21acf0e6b507c2b0e59a032ebb0ae380535739e3d592b",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0390s.png",
+      "bytes": 320320,
+      "sha256": "32501c8c0cd8fb1b786a6e788c0be5d5d8659669f308939615147678056d9b26",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0430s.png",
+      "bytes": 290012,
+      "sha256": "f79a2551029f8f9a035902095f829f433130e2dae32d2c6c6e6b7d5dce7df279",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0490s.png",
+      "bytes": 299420,
+      "sha256": "20bf6c1c12d8a3ded3a5b6b9aa6b3b196e1e01187cabad9d1753506c752d624b",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0555s.png",
+      "bytes": 257118,
+      "sha256": "ba05e4fc032dbc7ccaf96a2e9a97ca880cb007dea73491104615fd19a61722c1",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0615s.png",
+      "bytes": 161975,
+      "sha256": "aa2daaf7fe8ac014168e70852012abbc83e886c99805b0a36146bc9da34a5135",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/frames360/0620s.png",
+      "bytes": 230090,
+      "sha256": "07171973e3e0c04368e31c00d8a6d089c2acd7244b949398003dbf32a3bf5702",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.description",
+      "bytes": 1553,
+      "sha256": "9ccd4899dab6c5cb100fbb7608d5140c631265baa6e79138eb2d432eb476ae30",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.info.json",
+      "bytes": 617111,
+      "sha256": "81fc2bf899db9ef07f60291b1c1dc3431b7d601290560a43458cc9263da845ef",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.study.mp4",
+      "bytes": 2967206,
+      "sha256": "0bd353dc40f078c0834d5c9f4156ac91869c0816339ab6d770a79fd9da1f8259",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.study360.mp4",
+      "bytes": 29917621,
+      "sha256": "75d1241e2bd2ebf6b888cb13b2a797f4fdb0d909c4eb6b86bb98606595676e55",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.vi-orig.json3",
+      "bytes": 230623,
+      "sha256": "ec33a788b39c08ded0f4d8965455c37e1fcf46b7a13fa999569767dd28fb2e9c",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.vi.json3",
+      "bytes": 230623,
+      "sha256": "ec33a788b39c08ded0f4d8965455c37e1fcf46b7a13fa999569767dd28fb2e9c",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/onE9lph5pzo.webp",
+      "bytes": 162462,
+      "sha256": "30dad27beaf344675c50f43b3f2ee8477343ef9f374e144fcc2dcfa86e3d9955",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/sample-sheet.png",
+      "bytes": 575934,
+      "sha256": "ee9628864470c7b03335808b740b29555f7b7c1464d37a0611a32ef0d5ee57cb",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/sample-sheet360.png",
+      "bytes": 1292983,
+      "sha256": "2920351e5805e7fb75d8921fe6505b4272eaf0683334477811d820536bd5cd4b",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/transcript-timed.json",
+      "bytes": 41631,
+      "sha256": "129092cc9bab0748deac9c31cfce529a6296ee9e1eb370f82eefad9c5a49b8b1",
+      "private_study": true
+    },
+    {
+      "path": "private-study/onE9lph5pzo/transcript-timed.txt",
+      "bytes": 19828,
+      "sha256": "79314cf9c36780ec1a59089c3338a8c2efdaf4d8c1b2c5956a5471d9c8ce2199",
+      "private_study": true
+    },
+    {
+      "path": "private-study/thumbnails-sheet.png",
+      "bytes": 351013,
+      "sha256": "c59dc28a1354fe3b6a71dafe7306aba90a20b82d9df87a61d3393c30aff8016d",
+      "private_study": true
+    },
+    {
+      "path": "RESEARCH.md",
+      "bytes": 23079,
+      "sha256": "09ed41ed54192a0bf942f1ac397a9d23395305c7f5fd310ded6cce15a1a5e73f",
+      "private_study": false
+    }
+  ]
+}

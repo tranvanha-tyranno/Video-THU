@@ -1,0 +1,404 @@
+[
+  {
+    "label": "network-root",
+    "roi": [
+      870,
+      40,
+      200,
+      390
+    ],
+    "onsetFrameAbove05": 3725,
+    "settledFrameAbove95": 3736,
+    "rampFrames": 11,
+    "rows": [
+      {
+        "frame": 3720,
+        "time": 124.0,
+        "estimatedAlpha": 0.0,
+        "fitResidualRGB": 0.0
+      },
+      {
+        "frame": 3721,
+        "time": 124.03333333333333,
+        "estimatedAlpha": 0.0002,
+        "fitResidualRGB": 0.563
+      },
+      {
+        "frame": 3722,
+        "time": 124.06666666666666,
+        "estimatedAlpha": 0.0087,
+        "fitResidualRGB": 18.138
+      },
+      {
+        "frame": 3723,
+        "time": 124.1,
+        "estimatedAlpha": 0.0088,
+        "fitResidualRGB": 18.14
+      },
+      {
+        "frame": 3724,
+        "time": 124.13333333333334,
+        "estimatedAlpha": 0.0088,
+        "fitResidualRGB": 18.146
+      },
+      {
+        "frame": 3725,
+        "time": 124.16666666666667,
+        "estimatedAlpha": 0.3516,
+        "fitResidualRGB": 91.184
+      },
+      {
+        "frame": 3726,
+        "time": 124.2,
+        "estimatedAlpha": 0.4025,
+        "fitResidualRGB": 83.924
+      },
+      {
+        "frame": 3727,
+        "time": 124.23333333333333,
+        "estimatedAlpha": 0.4555,
+        "fitResidualRGB": 76.009
+      },
+      {
+        "frame": 3728,
+        "time": 124.26666666666667,
+        "estimatedAlpha": 0.5108,
+        "fitResidualRGB": 68.737
+      },
+      {
+        "frame": 3729,
+        "time": 124.3,
+        "estimatedAlpha": 0.5664,
+        "fitResidualRGB": 61.199
+      },
+      {
+        "frame": 3730,
+        "time": 124.33333333333333,
+        "estimatedAlpha": 0.6178,
+        "fitResidualRGB": 54.867
+      },
+      {
+        "frame": 3731,
+        "time": 124.36666666666666,
+        "estimatedAlpha": 0.68,
+        "fitResidualRGB": 47.404
+      },
+      {
+        "frame": 3732,
+        "time": 124.4,
+        "estimatedAlpha": 0.7345,
+        "fitResidualRGB": 41.753
+      },
+      {
+        "frame": 3733,
+        "time": 124.43333333333334,
+        "estimatedAlpha": 0.7909,
+        "fitResidualRGB": 37.122
+      },
+      {
+        "frame": 3734,
+        "time": 124.46666666666667,
+        "estimatedAlpha": 0.858,
+        "fitResidualRGB": 29.517
+      },
+      {
+        "frame": 3735,
+        "time": 124.5,
+        "estimatedAlpha": 0.9145,
+        "fitResidualRGB": 27.518
+      },
+      {
+        "frame": 3736,
+        "time": 124.53333333333333,
+        "estimatedAlpha": 0.9733,
+        "fitResidualRGB": 28.499
+      },
+      {
+        "frame": 3737,
+        "time": 124.56666666666666,
+        "estimatedAlpha": 0.9904,
+        "fitResidualRGB": 18.672
+      },
+      {
+        "frame": 3738,
+        "time": 124.6,
+        "estimatedAlpha": 0.9904,
+        "fitResidualRGB": 18.664
+      },
+      {
+        "frame": 3739,
+        "time": 124.63333333333334,
+        "estimatedAlpha": 0.9904,
+        "fitResidualRGB": 18.657
+      },
+      {
+        "frame": 3740,
+        "time": 124.66666666666667,
+        "estimatedAlpha": 0.9904,
+        "fitResidualRGB": 18.522
+      },
+      {
+        "frame": 3741,
+        "time": 124.7,
+        "estimatedAlpha": 0.9999,
+        "fitResidualRGB": 2.087
+      },
+      {
+        "frame": 3742,
+        "time": 124.73333333333333,
+        "estimatedAlpha": 0.9999,
+        "fitResidualRGB": 2.072
+      },
+      {
+        "frame": 3743,
+        "time": 124.76666666666667,
+        "estimatedAlpha": 1.0,
+        "fitResidualRGB": 2.068
+      },
+      {
+        "frame": 3744,
+        "time": 124.8,
+        "estimatedAlpha": 1.0,
+        "fitResidualRGB": 2.04
+      },
+      {
+        "frame": 3745,
+        "time": 124.83333333333333,
+        "estimatedAlpha": 1.0001,
+        "fitResidualRGB": 2.036
+      },
+      {
+        "frame": 3746,
+        "time": 124.86666666666666,
+        "estimatedAlpha": 0.9997,
+        "fitResidualRGB": 1.786
+      },
+      {
+        "frame": 3747,
+        "time": 124.9,
+        "estimatedAlpha": 0.9998,
+        "fitResidualRGB": 1.731
+      },
+      {
+        "frame": 3748,
+        "time": 124.93333333333334,
+        "estimatedAlpha": 0.9998,
+        "fitResidualRGB": 1.27
+      },
+      {
+        "frame": 3749,
+        "time": 124.96666666666667,
+        "estimatedAlpha": 0.9905,
+        "fitResidualRGB": 19.718
+      },
+      {
+        "frame": 3750,
+        "time": 125.0,
+        "estimatedAlpha": 1.0,
+        "fitResidualRGB": 0.0
+      }
+    ],
+    "method": "Least-squares alpha against local before/settled pixels, fixedROI; compression/background changes create residuals. Estimates visible fade, not original keyframes/easing."
+  },
+  {
+    "label": "network-branches",
+    "roi": [
+      450,
+      390,
+      1020,
+      500
+    ],
+    "onsetFrameAbove05": 3835,
+    "settledFrameAbove95": 3843,
+    "rampFrames": 8,
+    "rows": [
+      {
+        "frame": 3830,
+        "time": 127.66666666666667,
+        "estimatedAlpha": 0.0,
+        "fitResidualRGB": 0.0
+      },
+      {
+        "frame": 3831,
+        "time": 127.7,
+        "estimatedAlpha": 0.0001,
+        "fitResidualRGB": 0.132
+      },
+      {
+        "frame": 3832,
+        "time": 127.73333333333333,
+        "estimatedAlpha": 0.0001,
+        "fitResidualRGB": 0.145
+      },
+      {
+        "frame": 3833,
+        "time": 127.76666666666667,
+        "estimatedAlpha": 0.0168,
+        "fitResidualRGB": 7.393
+      },
+      {
+        "frame": 3834,
+        "time": 127.8,
+        "estimatedAlpha": 0.0399,
+        "fitResidualRGB": 15.16
+      },
+      {
+        "frame": 3835,
+        "time": 127.83333333333333,
+        "estimatedAlpha": 0.4652,
+        "fitResidualRGB": 70.376
+      },
+      {
+        "frame": 3836,
+        "time": 127.86666666666666,
+        "estimatedAlpha": 0.5779,
+        "fitResidualRGB": 61.007
+      },
+      {
+        "frame": 3837,
+        "time": 127.9,
+        "estimatedAlpha": 0.7034,
+        "fitResidualRGB": 41.013
+      },
+      {
+        "frame": 3838,
+        "time": 127.93333333333334,
+        "estimatedAlpha": 0.7514,
+        "fitResidualRGB": 39.29
+      },
+      {
+        "frame": 3839,
+        "time": 127.96666666666667,
+        "estimatedAlpha": 0.7882,
+        "fitResidualRGB": 44.276
+      },
+      {
+        "frame": 3840,
+        "time": 128.0,
+        "estimatedAlpha": 0.835,
+        "fitResidualRGB": 47.617
+      },
+      {
+        "frame": 3841,
+        "time": 128.03333333333333,
+        "estimatedAlpha": 0.9116,
+        "fitResidualRGB": 47.95
+      },
+      {
+        "frame": 3842,
+        "time": 128.06666666666666,
+        "estimatedAlpha": 0.9485,
+        "fitResidualRGB": 38.429
+      },
+      {
+        "frame": 3843,
+        "time": 128.1,
+        "estimatedAlpha": 0.9885,
+        "fitResidualRGB": 20.962
+      },
+      {
+        "frame": 3844,
+        "time": 128.13333333333333,
+        "estimatedAlpha": 0.9904,
+        "fitResidualRGB": 22.174
+      },
+      {
+        "frame": 3845,
+        "time": 128.16666666666666,
+        "estimatedAlpha": 0.9741,
+        "fitResidualRGB": 35.236
+      },
+      {
+        "frame": 3846,
+        "time": 128.2,
+        "estimatedAlpha": 0.974,
+        "fitResidualRGB": 35.23
+      },
+      {
+        "frame": 3847,
+        "time": 128.23333333333332,
+        "estimatedAlpha": 0.974,
+        "fitResidualRGB": 35.232
+      },
+      {
+        "frame": 3848,
+        "time": 128.26666666666668,
+        "estimatedAlpha": 0.974,
+        "fitResidualRGB": 35.235
+      },
+      {
+        "frame": 3849,
+        "time": 128.3,
+        "estimatedAlpha": 0.9741,
+        "fitResidualRGB": 35.238
+      },
+      {
+        "frame": 3850,
+        "time": 128.33333333333334,
+        "estimatedAlpha": 0.974,
+        "fitResidualRGB": 35.238
+      },
+      {
+        "frame": 3851,
+        "time": 128.36666666666667,
+        "estimatedAlpha": 0.9741,
+        "fitResidualRGB": 35.238
+      },
+      {
+        "frame": 3852,
+        "time": 128.4,
+        "estimatedAlpha": 0.9741,
+        "fitResidualRGB": 35.237
+      },
+      {
+        "frame": 3853,
+        "time": 128.43333333333334,
+        "estimatedAlpha": 0.9741,
+        "fitResidualRGB": 35.237
+      },
+      {
+        "frame": 3854,
+        "time": 128.46666666666667,
+        "estimatedAlpha": 0.9907,
+        "fitResidualRGB": 22.261
+      },
+      {
+        "frame": 3855,
+        "time": 128.5,
+        "estimatedAlpha": 0.9908,
+        "fitResidualRGB": 22.236
+      },
+      {
+        "frame": 3856,
+        "time": 128.53333333333333,
+        "estimatedAlpha": 0.9905,
+        "fitResidualRGB": 22.194
+      },
+      {
+        "frame": 3857,
+        "time": 128.56666666666666,
+        "estimatedAlpha": 0.9907,
+        "fitResidualRGB": 22.177
+      },
+      {
+        "frame": 3858,
+        "time": 128.6,
+        "estimatedAlpha": 1.0001,
+        "fitResidualRGB": 1.161
+      },
+      {
+        "frame": 3859,
+        "time": 128.63333333333333,
+        "estimatedAlpha": 1.0003,
+        "fitResidualRGB": 0.616
+      },
+      {
+        "frame": 3860,
+        "time": 128.66666666666666,
+        "estimatedAlpha": 1.0,
+        "fitResidualRGB": 0.0
+      }
+    ],
+    "method": "Least-squares alpha against local before/settled pixels, fixedROI; compression/background changes create residuals. Estimates visible fade, not original keyframes/easing."
+  }
+]

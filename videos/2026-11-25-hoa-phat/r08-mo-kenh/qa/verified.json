@@ -1,0 +1,25 @@
+{
+  "checkedRealSections": 36,
+  "realFrames": 3510,
+  "allRealVideoPacketsUnchanged": true,
+  "frameAt59SecondsUnchanged": true,
+  "frames": 17550,
+  "fps": 30,
+  "audio": {
+    "input_i": "-17.44",
+    "input_tp": "-4.68",
+    "input_lra": "2.60",
+    "input_thresh": "-28.04",
+    "output_i": "-15.99",
+    "output_tp": "-4.00",
+    "output_lra": "2.50",
+    "output_thresh": "-26.60",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  },
+  "delivered": {
+    "Hoa-Phat-mo-kenh.mp4": "a5861497da696865876538f91f8a9edb84d13792f1bd6bb644d09075e253438b",
+    "Mo-dau-Su-that-an-giau.mp4": "2868b2aabcbe2a8cf80021279e10de9df4e000cba582ca982284d053b54df3fe",
+    "Hoa-Phat-mo-kenh.srt": "20d0f88b0985c5495bbbb2b477dd5791b848e3eeb52640b2ba6642163f051b25"
+  }
+}

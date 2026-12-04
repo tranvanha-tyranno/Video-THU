@@ -1,0 +1,201 @@
+{
+  "annual": {
+    "sourcePDF": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\research\\2025_4Q_conference_eng.pdf",
+    "sourceSHA256": "3d6e2e12d3a28376ad93833b01429d3bb1bd306eadb866c890f463ec116b0325",
+    "page": 5,
+    "originalImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\annual-fullpage.png",
+    "originalImageSHA256": "a2f618ebc21c607cfcc2006a080c647c650f398260ef32998b0dea7031d48cb9",
+    "displayImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\annual-display-fullpage.png",
+    "displaySHA256": "bd92d72cd588bc4c8f5fe5caea3ec447af828745123b7ac2ffb4a285e89a62d9",
+    "dimensions": [
+      2880,
+      1620
+    ],
+    "crop": null,
+    "sourceBoxPDF": [
+      1172.9599609375,
+      292.8399963378906,
+      1318.449951171875,
+      361.2099914550781
+    ],
+    "fromFrame": 188,
+    "toFrame": 279,
+    "label": "CẢ NĂM 2025 · LÃI HOẠT ĐỘNG",
+    "source": "Samsung · 2025 4Q",
+    "unit": "KRW trillion",
+    "brandTreatment": {
+      "rectPixels": [
+        2500,
+        0,
+        2860,
+        130
+      ],
+      "method": "Row background continuation over isolated company wordmark; page bounds/data/title unchanged. Not a creator watermark. Original PDF/page retained."
+    }
+  },
+  "quarter": {
+    "sourcePDF": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\research\\2026_1Q_conference_eng.pdf",
+    "sourceSHA256": "33140e1501207e19741efa7220b9cd39a4f68ba288854b526ab26a6a17e1db83",
+    "page": 5,
+    "originalImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\quarter-fullpage.png",
+    "originalImageSHA256": "9141115b7e057686d59f4f0df6fdd5f034198f34d9f3941d7d6f8c325207f957",
+    "displayImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\quarter-display-fullpage.png",
+    "displaySHA256": "e4455820edd8743ba84c7595c3d57322b68aa1ddd4bc69f765e5aa8a9ee699b8",
+    "dimensions": [
+      2880,
+      1620
+    ],
+    "crop": null,
+    "sourceBoxPDF": [
+      646.3499755859375,
+      296.8900146484375,
+      831.6348876953125,
+      377.8900146484375
+    ],
+    "fromFrame": 279,
+    "toFrame": 369,
+    "label": "QUÝ I/2026 · LÃI HOẠT ĐỘNG",
+    "source": "Samsung · 2026 1Q",
+    "unit": "KRW trillion",
+    "brandTreatment": {
+      "rectPixels": [
+        2500,
+        0,
+        2860,
+        130
+      ],
+      "method": "Row background continuation over isolated company wordmark; page bounds/data/title unchanged. Not a creator watermark. Original PDF/page retained."
+    }
+  },
+  "ds": {
+    "sourcePDF": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\research\\2026_1Q_conference_eng.pdf",
+    "sourceSHA256": "33140e1501207e19741efa7220b9cd39a4f68ba288854b526ab26a6a17e1db83",
+    "page": 6,
+    "originalImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\ds-fullpage.png",
+    "originalImageSHA256": "6e444c17bcf2dcf392e6e7f9df4b0d256fe6b6046706cae6f3c0091cc3ec23b0",
+    "displayImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\ds-display-fullpage.png",
+    "displaySHA256": "f5c49658daf26d945ba5299e8307d4090ea5a8a010cbd3b0b9a9f50e7eb034d5",
+    "dimensions": [
+      2880,
+      1620
+    ],
+    "crop": null,
+    "sourceBoxPDF": [
+      815.5499877929688,
+      269.3299865722656,
+      877.6943969726562,
+      303.28997802734375
+    ],
+    "fromFrame": 1257,
+    "toFrame": 1441,
+    "label": "BÁN DẪN DS · QUÝ I/2026",
+    "source": "Samsung · 2026 1Q",
+    "unit": "KRW trillion · cột Op. Profit",
+    "brandTreatment": {
+      "rectPixels": [
+        2500,
+        0,
+        2860,
+        130
+      ],
+      "method": "Row background continuation over isolated company wordmark; page bounds/data/title unchanged. Not a creator watermark. Original PDF/page retained."
+    }
+  },
+  "mx": {
+    "sourcePDF": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\research\\2026_1Q_conference_eng.pdf",
+    "sourceSHA256": "33140e1501207e19741efa7220b9cd39a4f68ba288854b526ab26a6a17e1db83",
+    "page": 10,
+    "originalImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\mx-fullpage.png",
+    "originalImageSHA256": "2b06b1580cea4383e434ef2cabfa13bf3d10c44c17b5e71f5e754a8106d60f6a",
+    "displayImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\mx-display-fullpage.png",
+    "displaySHA256": "43b604cfcb59546dce6a328d1661ad5f08b7425dc876ad269fba14b9554b0052",
+    "dimensions": [
+      2880,
+      1620
+    ],
+    "crop": null,
+    "sourceBoxPDF": [
+      741.1799926757812,
+      624.0272216796875,
+      781.970458984375,
+      652.1714477539062
+    ],
+    "fromFrame": 1633,
+    "toFrame": 1812,
+    "label": "ĐIỆN THOẠI & MẠNG · QUÝ I/2026",
+    "source": "Samsung · 2026 1Q",
+    "unit": "KRW trillion · OP · 1Q26",
+    "brandTreatment": {
+      "rectPixels": [
+        2500,
+        0,
+        2860,
+        130
+      ],
+      "method": "Row background continuation over isolated company wordmark; page bounds/data/title unchanged. Not a creator watermark. Original PDF/page retained."
+    },
+    "additionalBrandTreatment": {
+      "rectPixels": [
+        [
+          201,
+          1408,
+          255,
+          1448
+        ],
+        [
+          315,
+          1410,
+          371,
+          1450
+        ],
+        [
+          429,
+          1410,
+          484,
+          1450
+        ],
+        [
+          576,
+          1410,
+          633,
+          1450
+        ]
+      ],
+      "method": "Localized inpaint of four intrinsic phone-back company wordmarks only; no creator watermark, page crop or data change."
+    }
+  },
+  "latest": {
+    "sourcePDF": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\research\\2026_3Q_conference_eng.pdf",
+    "sourceSHA256": "f3b09471a839eee5b0360ef9ecf9cd62ec75910174758a13a86562975fc7e241",
+    "page": 5,
+    "originalImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\latest-fullpage.png",
+    "originalImageSHA256": "889aed0ddf67b09a68079ab07e15586cdd8befc443945078b38b262986e57464",
+    "displayImage": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r05-full-images\\assets\\latest-display-fullpage.png",
+    "displaySHA256": "2bbcd80df8b13d33753842cc4207b640c09533ba38a00cf4ca9700a0147716c1",
+    "dimensions": [
+      2880,
+      1620
+    ],
+    "crop": null,
+    "sourceBoxPDF": [
+      624.969970703125,
+      282.6700134277344,
+      856.0199584960938,
+      375.2950134277344
+    ],
+    "fromFrame": 5673,
+    "toFrame": 5938,
+    "label": "QUÝ III/2026 · LÃI HOẠT ĐỘNG",
+    "source": "Samsung · 2026 3Q",
+    "unit": "KRW trillion",
+    "brandTreatment": {
+      "rectPixels": [
+        2500,
+        0,
+        2860,
+        130
+      ],
+      "method": "Row background continuation over isolated company wordmark; page bounds/data/title unchanged. Not a creator watermark. Original PDF/page retained."
+    }
+  }
+}

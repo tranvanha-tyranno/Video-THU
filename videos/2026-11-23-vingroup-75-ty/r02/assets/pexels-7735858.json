@@ -1,0 +1,61 @@
+{
+  "id": "pexels-7735858",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/close-up-shot-of-a-woman-counting-bank-notes-7735858/",
+  "mediaURL": "https://videos.pexels.com/video-files/7735858/7735858-hd_1280_720_25fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Mikhail Nilov",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "7ffd1ebd2d32caceb12175a5dc779ec88cbdacc3d985051f209d7ea8a9517c41",
+    "derivative": "11ebc152c830b726dfb0aac4187aceafb6cebd7555b5232a287c786fe69e518c"
+  },
+  "rawPath": "raw/pexels-7735858.mp4",
+  "derivativePath": "derivatives/banknotes-counting-7735858-12s.mp4",
+  "actualSubject": "Hands place and count US dollar banknotes on a wooden table; not Vietnamese dong.",
+  "intendedSubject": "banknotes-counting",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/banknotes-counting-7735858-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Hands place and count US dollar banknotes on a wooden table; not Vietnamese dong. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

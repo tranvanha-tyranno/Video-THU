@@ -1,0 +1,96 @@
+{
+  "id": "construction-process-disjoint-12s",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+  "mediaURL": "https://videos.pexels.com/video-files/9991145/9991145-hd_1280_720_24fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "James Cheney; utopia 36",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+    "derivative": "93d08e9e35dccb796501bd49a9c2af63626c177d9cfe114ab91bd38298c2dd05"
+  },
+  "rawPath": "raw/pexels-9991145.mp4",
+  "derivativePath": "derivatives/construction-process-disjoint-12s.mp4",
+  "actualSubject": "Two-shot real construction edit: workers guide crane-lifted steel (source 9991145 12–18s), then unfinished apartment structures and crane (source 14059249 24–30s). Separate sites; no claimed continuity.",
+  "intendedSubject": "construction-workers",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale.",
+    "Two separate illustrative construction sites; hard cut at 6s does not establish same-site continuity. SourceSegments contains both source/license/hash receipts."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12,
+    "basis": "Edited sequence clock. Actual raw source intervals are in sourceSegments; rawPath/hash.raw reference the first source only."
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "Two aspect-fit real shots, hard cut at 6s; no time stretch, loop, or added watermark."
+  },
+  "inspection": {
+    "method": "OpenCV 1Hz plus samples on both sides of cut and final frame",
+    "contactSheet": "derivatives/construction-process-disjoint-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      5.9666667,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.9666667
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Workers and suspended steel move beside a crane in first shot; hard cut at exactly 6s to moving view of unfinished apartment structures. Separate illustrative sites, no claimed same-site continuity. OpenCV timestamped sheet spanning entire edit inspected; no continuous watching or listening claimed."
+  },
+  "sourceSegments": [
+    {
+      "parentAssetID": "pexels-9991145",
+      "rawPath": "raw/pexels-9991145.mp4",
+      "rawSHA256": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+      "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+      "mediaURL": "https://videos.pexels.com/video-files/9991145/9991145-hd_1280_720_24fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "James Cheney",
+      "sourceStartSeconds": 12,
+      "sourceEndSeconds": 18.1,
+      "editStartSeconds": 0,
+      "editEndSeconds": 6
+    },
+    {
+      "parentAssetID": "pexels-14059249",
+      "rawPath": "raw/pexels-14059249.mp4",
+      "rawSHA256": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+      "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+      "mediaURL": "https://videos.pexels.com/video-files/14059249/14059249-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "utopia 36",
+      "sourceStartSeconds": 24,
+      "sourceEndSeconds": 30.1,
+      "editStartSeconds": 6,
+      "editEndSeconds": 12
+    }
+  ],
+  "selectionStatus": "selected",
+  "usableForFilm": true
+}

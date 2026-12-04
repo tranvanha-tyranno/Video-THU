@@ -1,0 +1,409 @@
+[
+  {
+    "at": 0,
+    "source": "original signature",
+    "hz": 220
+  },
+  {
+    "at": 0.47,
+    "source": "original signature",
+    "hz": 329.63
+  },
+  {
+    "at": 1.06,
+    "source": "original signature",
+    "hz": 293.66
+  },
+  {
+    "scene": "s02",
+    "at": 10.535,
+    "source": "audio-assets/key.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Một chiếc máy quay nhỏ bằng lòng bàn tay từng đưa GoPro lên mức định giá khoảng 10 tỷ đô. Mười hai năm sau, hãng ký một thỏa thuận để bên mua nắm quyền kiểm soát. Nghe như thể ai đó đã tiêu hết một két tiền khổng lồ. Nhưng ngay từ đầu, trong két đâu có 10 tỷ đô. Vậy thứ gì đã biến mất?"
+  },
+  {
+    "scene": "s03",
+    "at": 21.5,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.043,
+    "action": "turn",
+    "line": "Bạn thử hình dung đang đạp xe xuống một con dốc. Khúc cua đến rất nhanh. Hai tay phải giữ ghi đông, mắt phải nhìn đường. Bạn định lấy tay nào ra để quay? Khi máy đã gắn chắc lên người hoặc lên xe, bạn chỉ việc đi tiếp. Con đường đổi hướng, góc nhìn đổi theo. Người ở nhà nhìn thấy khúc cua gần như đúng lúc người lái nhìn thấy nó."
+  },
+  {
+    "scene": "s03",
+    "at": 25.267,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.043,
+    "action": "hands",
+    "line": "Bạn thử hình dung đang đạp xe xuống một con dốc. Khúc cua đến rất nhanh. Hai tay phải giữ ghi đông, mắt phải nhìn đường. Bạn định lấy tay nào ra để quay? Khi máy đã gắn chắc lên người hoặc lên xe, bạn chỉ việc đi tiếp. Con đường đổi hướng, góc nhìn đổi theo. Người ở nhà nhìn thấy khúc cua gần như đúng lúc người lái nhìn thấy nó."
+  },
+  {
+    "scene": "s04",
+    "at": 38.167,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.043,
+    "action": "water",
+    "line": "Xuống dưới mặt nước, câu chuyện còn rõ hơn. Bạn di chuyển tới đâu, chiếc máy mang theo ghi lại khung cảnh tới đó. Chẳng cần một người quay khác bơi lùi trước mặt mình. Trước đây người đứng trên bờ có thể quay được bạn từ xa. Giờ người xem thấy thứ ở ngay trước mắt bạn. Hai cảnh cùng xảy ra một lúc, nhưng kể hai câu chuyện hẳn khác nhau."
+  },
+  {
+    "scene": "s05",
+    "at": 55.0,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.043,
+    "action": "kite",
+    "line": "Nhìn người lướt ván diều từ phía trên. Tấm ván đổi hướng, vệt nước trắng vẽ lại đường vừa đi. Cảnh ấy cho bạn thấy chuyển động mà một người đứng tận trên bờ rất khó theo kịp. Một người mê thể thao quay xong chuyến đi, cắt lấy khúc hay nhất rồi gửi cho bạn bè. Người xem có thể chẳng nhớ tên con đường, nhưng lại hỏi: cậu gắn máy ở đâu mà quay được vậy? Lúc ấy khách hàng vừa làm một việc mà tờ quảng cáo khó làm được. Họ cho người khác thấy chiếc máy có ích ra sao, trong một tình huống thật của chính mình."
+  },
+  {
+    "scene": "s05",
+    "at": 63.6,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.043,
+    "action": "share",
+    "line": "Nhìn người lướt ván diều từ phía trên. Tấm ván đổi hướng, vệt nước trắng vẽ lại đường vừa đi. Cảnh ấy cho bạn thấy chuyển động mà một người đứng tận trên bờ rất khó theo kịp. Một người mê thể thao quay xong chuyến đi, cắt lấy khúc hay nhất rồi gửi cho bạn bè. Người xem có thể chẳng nhớ tên con đường, nhưng lại hỏi: cậu gắn máy ở đâu mà quay được vậy? Lúc ấy khách hàng vừa làm một việc mà tờ quảng cáo khó làm được. Họ cho người khác thấy chiếc máy có ích ra sao, trong một tình huống thật của chính mình."
+  },
+  {
+    "scene": "s06",
+    "at": 86.045,
+    "source": "audio-assets/key.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Năm 2014, cổ phiếu GoPro bắt đầu giao dịch ở Mỹ. Đến ngày 22 tháng 10, dữ liệu lịch sử của FinanceCharts ghi nhận vốn hóa của hãng xấp xỉ 10 tỷ đô. Mình lấy một ngày có giá quan sát được, không gọi đó là đỉnh tuyệt đối. Vốn hóa là giá thị trường của các cổ phần cộng lại. Nó có thể đổi ngay chiều nay, dù trong quầy không bán thêm chiếc máy nào."
+  },
+  {
+    "scene": "s07",
+    "at": 100.0,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.043,
+    "action": "water",
+    "line": "Người chưa có máy thấy một đoạn quay dưới nước thì muốn mua chiếc đầu tiên. Nhưng sang mùa hè sau, cũng người đó, cũng chuyến đi ấy, chiếc máy cũ bỏ vào ba lô vẫn quay được. Muốn bán chiếc thứ hai, hãng phải đưa ra thứ đáng tiền hơn việc tiếp tục dùng chiếc thứ nhất. Với người chỉ đi du lịch vài lần mỗi năm, ngưỡng đó có thể khá cao."
+  },
+  {
+    "scene": "s07",
+    "at": 107.5,
+    "source": "audio-assets/close.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Người chưa có máy thấy một đoạn quay dưới nước thì muốn mua chiếc đầu tiên. Nhưng sang mùa hè sau, cũng người đó, cũng chuyến đi ấy, chiếc máy cũ bỏ vào ba lô vẫn quay được. Muốn bán chiếc thứ hai, hãng phải đưa ra thứ đáng tiền hơn việc tiếp tục dùng chiếc thứ nhất. Với người chỉ đi du lịch vài lần mỗi năm, ngưỡng đó có thể khá cao."
+  },
+  {
+    "scene": "s08",
+    "at": 124.567,
+    "source": "audio-assets/close.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Giờ mình theo một chiếc máy vào cửa hàng. Khi nhà bán lẻ nhận hàng, hãng có thể đã ghi nhận doanh thu theo hợp đồng. Nhưng chiếc máy vẫn nằm trong hộp, chưa tới tay người quay. Nếu các hộp trên kệ chưa vơi, lần tới cửa hàng sẽ đặt ít đi. Từ góc nhìn của nhà sản xuất, tín hiệu xấu có thể đến sau cái ngày khách bắt đầu đi ngang quầy mà không mua."
+  },
+  {
+    "scene": "s09",
+    "at": 144.767,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Năm 2015, GoPro gặp đúng một tình huống khó xử với HERO4 Session. Hãng hạ giá. Khách mới có lý do nhìn lại chiếc máy nhỏ này. Còn cửa hàng đã nhập hàng theo giá cũ thì sao? Kết quả quý tư do GoPro công bố ghi khoản điều chỉnh bảo vệ giá liên quan tới lần hạ giá tháng 12 làm doanh thu giảm 21 triệu đô. Đây không phải 21 triệu chiếc máy bán thiếu."
+  },
+  {
+    "scene": "s09",
+    "at": 143.747,
+    "source": "audio-assets/close.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Năm 2015, GoPro gặp đúng một tình huống khó xử với HERO4 Session. Hãng hạ giá. Khách mới có lý do nhìn lại chiếc máy nhỏ này. Còn cửa hàng đã nhập hàng theo giá cũ thì sao? Kết quả quý tư do GoPro công bố ghi khoản điều chỉnh bảo vệ giá liên quan tới lần hạ giá tháng 12 làm doanh thu giảm 21 triệu đô. Đây không phải 21 triệu chiếc máy bán thiếu."
+  },
+  {
+    "scene": "s10",
+    "at": 157.467,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Hai con số trong cùng một báo cáo nhìn tưởng mâu thuẫn. Doanh thu cả năm 2015 lên gần 1,62 tỷ đô, cao hơn năm trước. Nhưng riêng quý cuối năm, doanh thu thấp hơn cùng quý năm trước khoảng 31 phần trăm. Một năm có thể lập thành tích nhờ các quý đầu, trong lúc quầy hàng cuối năm đã nguội. Nếu chỉ nhìn con số cả năm, bạn sẽ đến muộn đúng một khúc cua."
+  },
+  {
+    "scene": "s10",
+    "at": 162.067,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Hai con số trong cùng một báo cáo nhìn tưởng mâu thuẫn. Doanh thu cả năm 2015 lên gần 1,62 tỷ đô, cao hơn năm trước. Nhưng riêng quý cuối năm, doanh thu thấp hơn cùng quý năm trước khoảng 31 phần trăm. Một năm có thể lập thành tích nhờ các quý đầu, trong lúc quầy hàng cuối năm đã nguội. Nếu chỉ nhìn con số cả năm, bạn sẽ đến muộn đúng một khúc cua."
+  },
+  {
+    "scene": "s10",
+    "at": 160.66,
+    "source": "audio-assets/key.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Hai con số trong cùng một báo cáo nhìn tưởng mâu thuẫn. Doanh thu cả năm 2015 lên gần 1,62 tỷ đô, cao hơn năm trước. Nhưng riêng quý cuối năm, doanh thu thấp hơn cùng quý năm trước khoảng 31 phần trăm. Một năm có thể lập thành tích nhờ các quý đầu, trong lúc quầy hàng cuối năm đã nguội. Nếu chỉ nhìn con số cả năm, bạn sẽ đến muộn đúng một khúc cua."
+  },
+  {
+    "scene": "s11",
+    "at": 174.5,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.043,
+    "action": "lift",
+    "line": "Muốn tạo một góc quay mới, GoPro còn thử đưa máy lên trời. Thay vì gắn máy vào người quay, chiếc máy bay nhỏ Karma mang máy ra xa để nhìn cả người chơi lẫn khoảng không quanh họ. Ý tưởng có lý. Người đã thích góc nhìn từ tay lái có thể cũng muốn một cảnh toàn từ trên cao. Nhưng làm ra máy quay chịu rung và làm ra thiết bị bay an toàn là hai bài toán khác nhau."
+  },
+  {
+    "scene": "s11",
+    "at": 179.89,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Muốn tạo một góc quay mới, GoPro còn thử đưa máy lên trời. Thay vì gắn máy vào người quay, chiếc máy bay nhỏ Karma mang máy ra xa để nhìn cả người chơi lẫn khoảng không quanh họ. Ý tưởng có lý. Người đã thích góc nhìn từ tay lái có thể cũng muốn một cảnh toàn từ trên cao. Nhưng làm ra máy quay chịu rung và làm ra thiết bị bay an toàn là hai bài toán khác nhau."
+  },
+  {
+    "scene": "s12",
+    "at": 193.0,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Tháng 11 năm 2016, GoPro thông báo thu hồi khoảng 2.500 chiếc Karma đã được khách mua. Một số ít chiếc bị mất điện khi đang hoạt động. Hãng cho trả lại máy để nhận đủ tiền. Khi đưa sản phẩm trở lại, GoPro giải thích chốt giữ pin có vấn đề. Chỉ cần pin mất tiếp xúc, chiếc máy quay có thể còn nguyên. Nhưng thứ đang giữ nó trên không thì không còn lực nâng."
+  },
+  {
+    "scene": "s12",
+    "at": 199.407,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Tháng 11 năm 2016, GoPro thông báo thu hồi khoảng 2.500 chiếc Karma đã được khách mua. Một số ít chiếc bị mất điện khi đang hoạt động. Hãng cho trả lại máy để nhận đủ tiền. Khi đưa sản phẩm trở lại, GoPro giải thích chốt giữ pin có vấn đề. Chỉ cần pin mất tiếp xúc, chiếc máy quay có thể còn nguyên. Nhưng thứ đang giữ nó trên không thì không còn lực nâng."
+  },
+  {
+    "scene": "s13",
+    "at": 218.988,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Với một chiếc máy quay, mất điện làm bạn hụt một đoạn phim. Với một thiết bị đang bay, mất điện còn tạo rủi ro cho thứ nằm bên dưới. Cùng một lỗi, hậu quả đã đổi hẳn. Thu hồi không chỉ là chuyển tiền ngược về cho khách. Hàng phải quay về, đội kỹ thuật phải sửa, rồi hãng còn phải thuyết phục người mua thử lần nữa. Trong lúc ấy, đối thủ vẫn bán hàng."
+  },
+  {
+    "scene": "s14",
+    "at": 231.333,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.043,
+    "action": "coast",
+    "line": "Nhìn cảnh đường bờ biển trải ra dưới máy quay, bạn sẽ hiểu vì sao hãng muốn đặt cược. Dưới mặt đất người quay chỉ nhìn ngang. Khi điểm nhìn nhấc lên, bãi cát và mặt nước hiện ra trong cùng một khung. Nhưng có được cảnh đẹp chưa trả lời được câu hỏi ai làm ra nó với chi phí thấp hơn. Đầu năm 2018, GoPro nói sẽ rời thị trường máy bay không người lái sau khi bán hết lượng Karma còn lại."
+  },
+  {
+    "scene": "s14",
+    "at": 237.188,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Nhìn cảnh đường bờ biển trải ra dưới máy quay, bạn sẽ hiểu vì sao hãng muốn đặt cược. Dưới mặt đất người quay chỉ nhìn ngang. Khi điểm nhìn nhấc lên, bãi cát và mặt nước hiện ra trong cùng một khung. Nhưng có được cảnh đẹp chưa trả lời được câu hỏi ai làm ra nó với chi phí thấp hơn. Đầu năm 2018, GoPro nói sẽ rời thị trường máy bay không người lái sau khi bán hết lượng Karma còn lại."
+  },
+  {
+    "scene": "s15",
+    "at": 256.707,
+    "source": "audio-assets/tap.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Trong khi GoPro lo một chiếc máy bay, có một đối thủ chẳng cần bay. Nó nằm sẵn trong túi người mua. Bạn gặp bạn bè ở quán, rút điện thoại ra, bấm quay rồi gửi luôn vào nhóm. Chiếc điện thoại không nhất thiết quay đẹp hơn ở mọi góc. Nó chỉ cần đủ tốt trong khoảnh khắc này. Và để làm đoạn phim ấy, người dùng không phải mua thêm gì cả."
+  },
+  {
+    "scene": "s16",
+    "at": 269.167,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.043,
+    "action": "turn",
+    "line": "Quay lại đoạn đường đổ dốc. Ngay khi người lái ôm cua, lợi thế của chiếc máy gắn cố định lại hiện ra. Không ai muốn vừa cầm điện thoại trên một tay vừa điều khiển chiếc xe trên nền đường xóc. Xuống nước cũng thế. Khi bơi qua rạn san hô, điều đáng giá là mang được mắt nhìn theo mình xuống dưới mặt sóng. Vậy nên sẽ sai nếu bảo từ khi điện thoại quay đẹp, GoPro trở thành món đồ vô dụng."
+  },
+  {
+    "scene": "s16",
+    "at": 278.667,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.043,
+    "action": "water",
+    "line": "Quay lại đoạn đường đổ dốc. Ngay khi người lái ôm cua, lợi thế của chiếc máy gắn cố định lại hiện ra. Không ai muốn vừa cầm điện thoại trên một tay vừa điều khiển chiếc xe trên nền đường xóc. Xuống nước cũng thế. Khi bơi qua rạn san hô, điều đáng giá là mang được mắt nhìn theo mình xuống dưới mặt sóng. Vậy nên sẽ sai nếu bảo từ khi điện thoại quay đẹp, GoPro trở thành món đồ vô dụng."
+  },
+  {
+    "scene": "s17",
+    "at": 288.5,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.043,
+    "action": "share",
+    "line": "Thử nghĩ tới việc xảy ra sau chuyến đi. Trong máy có một đoạn đường khá dài. Bạn chỉ muốn gửi đúng khúc cua mình vừa vượt qua. Còn phải tìm đoạn đó, cắt đầu đuôi, chuyển sang điện thoại rồi gửi đi. Ai làm ngắn được quãng đường từ thẻ nhớ tới màn hình của người bạn sẽ lấy lại được một phần lợi thế. Cuộc cạnh tranh lúc này nằm cả sau khi ống kính đã ngừng quay."
+  },
+  {
+    "scene": "s17",
+    "at": 293.632,
+    "source": "audio-assets/tap.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Thử nghĩ tới việc xảy ra sau chuyến đi. Trong máy có một đoạn đường khá dài. Bạn chỉ muốn gửi đúng khúc cua mình vừa vượt qua. Còn phải tìm đoạn đó, cắt đầu đuôi, chuyển sang điện thoại rồi gửi đi. Ai làm ngắn được quãng đường từ thẻ nhớ tới màn hình của người bạn sẽ lấy lại được một phần lợi thế. Cuộc cạnh tranh lúc này nằm cả sau khi ống kính đã ngừng quay."
+  },
+  {
+    "scene": "s18",
+    "at": 311.643,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Đó là lý do đáng nhìn sang dịch vụ. Với những gói phù hợp, người dùng có thể đưa phim lên kho lưu trữ trực tuyến, rồi dùng công cụ của hãng để quản lý và biên tập. Lần sau gặp khách, GoPro không nhất thiết phải thuyết phục họ bỏ chiếc máy đang dùng. Hãng có thể hỏi một câu dễ hơn: bạn còn muốn giữ và dùng bộ phim của mình theo cách này không?"
+  },
+  {
+    "scene": "s19",
+    "at": 328.167,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Mở trang 50 của báo cáo thường niên năm 2025 đã điều chỉnh. Trong bảng doanh thu của GoPro, dòng thuê bao và dịch vụ là khoảng 106,3 triệu đô cho cả năm. Kéo mắt lên dòng phần cứng: khoảng 545,3 triệu đô. Như vậy trong sáu đồng doanh thu, xấp xỉ năm đồng vẫn đến từ phần cứng. Có dịch vụ không đồng nghĩa hãng đã thôi phụ thuộc vào những chiếc hộp."
+  },
+  {
+    "scene": "s19",
+    "at": 334.2,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Mở trang 50 của báo cáo thường niên năm 2025 đã điều chỉnh. Trong bảng doanh thu của GoPro, dòng thuê bao và dịch vụ là khoảng 106,3 triệu đô cho cả năm. Kéo mắt lên dòng phần cứng: khoảng 545,3 triệu đô. Như vậy trong sáu đồng doanh thu, xấp xỉ năm đồng vẫn đến từ phần cứng. Có dịch vụ không đồng nghĩa hãng đã thôi phụ thuộc vào những chiếc hộp."
+  },
+  {
+    "scene": "s19",
+    "at": 330.498,
+    "source": "audio-assets/slide.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Mở trang 50 của báo cáo thường niên năm 2025 đã điều chỉnh. Trong bảng doanh thu của GoPro, dòng thuê bao và dịch vụ là khoảng 106,3 triệu đô cho cả năm. Kéo mắt lên dòng phần cứng: khoảng 545,3 triệu đô. Như vậy trong sáu đồng doanh thu, xấp xỉ năm đồng vẫn đến từ phần cứng. Có dịch vụ không đồng nghĩa hãng đã thôi phụ thuộc vào những chiếc hộp."
+  },
+  {
+    "scene": "s20",
+    "at": 350.333,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Ngay ở trang 50, dòng tổng cho thấy doanh thu từ khoảng 801,5 triệu đô năm 2024 xuống còn 651,5 triệu đô năm 2025. Chênh nhau gần 150 triệu đô chỉ sau một năm. Đặt hai con số cạnh nhau, bạn thấy vì sao thuê bao chưa đủ sức kéo cả hãng. Một dòng doanh thu có thể hữu ích và khá ổn định, nhưng nếu dòng lớn hơn co lại nhanh, tổng cộng vẫn đi xuống."
+  },
+  {
+    "scene": "s20",
+    "at": 345.333,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Ngay ở trang 50, dòng tổng cho thấy doanh thu từ khoảng 801,5 triệu đô năm 2024 xuống còn 651,5 triệu đô năm 2025. Chênh nhau gần 150 triệu đô chỉ sau một năm. Đặt hai con số cạnh nhau, bạn thấy vì sao thuê bao chưa đủ sức kéo cả hãng. Một dòng doanh thu có thể hữu ích và khá ổn định, nhưng nếu dòng lớn hơn co lại nhanh, tổng cộng vẫn đi xuống."
+  },
+  {
+    "scene": "s20",
+    "at": 356.533,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Ngay ở trang 50, dòng tổng cho thấy doanh thu từ khoảng 801,5 triệu đô năm 2024 xuống còn 651,5 triệu đô năm 2025. Chênh nhau gần 150 triệu đô chỉ sau một năm. Đặt hai con số cạnh nhau, bạn thấy vì sao thuê bao chưa đủ sức kéo cả hãng. Một dòng doanh thu có thể hữu ích và khá ổn định, nhưng nếu dòng lớn hơn co lại nhanh, tổng cộng vẫn đi xuống."
+  },
+  {
+    "scene": "s21",
+    "at": 368.667,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Cũng theo bảng đó, trong năm 2025 GoPro xuất đi khoảng 1,8 triệu máy quay. Xuất đi là cách công ty đếm máy giao vào các kênh bán, không phải con số đo từng người mua mới. Báo cáo của hãng nêu nhiều nguyên nhân cùng lúc: lịch và cơ cấu sản phẩm, sức mua yếu và cạnh tranh. Không có cơ sở để khoanh tròn một chiếc điện thoại rồi bảo đó là thủ phạm của toàn bộ phần giảm."
+  },
+  {
+    "scene": "s21",
+    "at": 378.347,
+    "source": "audio-assets/close.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Cũng theo bảng đó, trong năm 2025 GoPro xuất đi khoảng 1,8 triệu máy quay. Xuất đi là cách công ty đếm máy giao vào các kênh bán, không phải con số đo từng người mua mới. Báo cáo của hãng nêu nhiều nguyên nhân cùng lúc: lịch và cơ cấu sản phẩm, sức mua yếu và cạnh tranh. Không có cơ sở để khoanh tròn một chiếc điện thoại rồi bảo đó là thủ phạm của toàn bộ phần giảm."
+  },
+  {
+    "scene": "s22",
+    "at": 398.913,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Đến đây mình gấp bảng doanh thu lại. Giả sử bạn mở một xưởng: tiền linh kiện phải trả tuần này, còn cửa hàng hẹn thanh toán lô máy vào tháng tới. Được hẹn trả không giúp bạn trả nhà cung cấp hôm nay. Quay về GoPro, trong báo cáo quý kết thúc tháng 9 năm 2026, hãng cho biết thỏa thuận với một nhà sản xuất đã thay đổi. Hãng phải mua hàng tồn kho trực tiếp từ nhà cung cấp trước khi sản phẩm được làm ra."
+  },
+  {
+    "scene": "s23",
+    "at": 419.4,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Nghĩa là cần tiền sớm hơn trong vòng sản xuất. Linh kiện có thể vẫn đang trên bàn lắp ráp, mà một phần tiền đã rời tay. Bán chậm một nhịp thì thời gian phải tự gánh khoản đó lại dài thêm. Trang 11 báo cáo quý cho biết trong chín tháng đầu năm, hoạt động kinh doanh dùng ròng khoảng 52 triệu rưỡi đô. Đây là dòng tiền thực của cả kỳ, khác với một con số lỗ kế toán."
+  },
+  {
+    "scene": "s23",
+    "at": 419.113,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Nghĩa là cần tiền sớm hơn trong vòng sản xuất. Linh kiện có thể vẫn đang trên bàn lắp ráp, mà một phần tiền đã rời tay. Bán chậm một nhịp thì thời gian phải tự gánh khoản đó lại dài thêm. Trang 11 báo cáo quý cho biết trong chín tháng đầu năm, hoạt động kinh doanh dùng ròng khoảng 52 triệu rưỡi đô. Đây là dòng tiền thực của cả kỳ, khác với một con số lỗ kế toán."
+  },
+  {
+    "scene": "s24",
+    "at": 429.167,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Cũng tại trang ấy, cuối tháng 9 hãng có khoảng 33 triệu rưỡi đô tiền và tương đương tiền. Đây là số dư ở một ngày. Đừng trừ thêm khoản đã dùng trong chín tháng khỏi số dư cuối kỳ một lần nữa. Và cũng đừng lấy số dư chia máy móc cho mức chi vừa rồi để đoán ngày hết tiền. Lịch vay, hạn thanh toán và tiến độ thu tiền không chạy đều như đồng hồ. Điều rõ hơn là hãng không còn nhiều chỗ để sai."
+  },
+  {
+    "scene": "s24",
+    "at": 439.647,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Cũng tại trang ấy, cuối tháng 9 hãng có khoảng 33 triệu rưỡi đô tiền và tương đương tiền. Đây là số dư ở một ngày. Đừng trừ thêm khoản đã dùng trong chín tháng khỏi số dư cuối kỳ một lần nữa. Và cũng đừng lấy số dư chia máy móc cho mức chi vừa rồi để đoán ngày hết tiền. Lịch vay, hạn thanh toán và tiến độ thu tiền không chạy đều như đồng hồ. Điều rõ hơn là hãng không còn nhiều chỗ để sai."
+  },
+  {
+    "scene": "s25",
+    "at": 457.768,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Tháng 5 năm 2026, hội đồng quản trị công bố việc xem xét các phương án, trong đó có bán công ty hoặc sáp nhập. Ở mốc này mới có quyết định tìm phương án, chưa có chữ ký chuyển giao nào. Ngày 1 tháng 9, GoPro ký thỏa thuận sáp nhập với Action Acquisition và công ty con của bên đó. Văn bản sau đó được sửa ngày 6 tháng 11. Bây giờ mới có một giao dịch cụ thể để cổ đông cân nhắc."
+  },
+  {
+    "scene": "s26",
+    "at": 472.833,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Theo hồ sơ gửi cổ đông, nếu thương vụ hoàn tất như thỏa thuận, mỗi cổ phần đủ điều kiện đổi lấy 1,14 đô tiền mặt, kèm một phần mười cổ phần loại A của công ty còn lại sau sáp nhập. Phần bằng tiền và phần bằng cổ phiếu là hai thứ khác nhau. Đừng nhìn riêng khoản tiền mặt rồi nhân lên để gọi đó là toàn bộ giá mua. Cổ đông cũ còn có một phần lợi ích gắn với tương lai của công ty."
+  },
+  {
+    "scene": "s26",
+    "at": 478.333,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Theo hồ sơ gửi cổ đông, nếu thương vụ hoàn tất như thỏa thuận, mỗi cổ phần đủ điều kiện đổi lấy 1,14 đô tiền mặt, kèm một phần mười cổ phần loại A của công ty còn lại sau sáp nhập. Phần bằng tiền và phần bằng cổ phiếu là hai thứ khác nhau. Đừng nhìn riêng khoản tiền mặt rồi nhân lên để gọi đó là toàn bộ giá mua. Cổ đông cũ còn có một phần lợi ích gắn với tương lai của công ty."
+  },
+  {
+    "scene": "s26",
+    "at": 479.085,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Theo hồ sơ gửi cổ đông, nếu thương vụ hoàn tất như thỏa thuận, mỗi cổ phần đủ điều kiện đổi lấy 1,14 đô tiền mặt, kèm một phần mười cổ phần loại A của công ty còn lại sau sáp nhập. Phần bằng tiền và phần bằng cổ phiếu là hai thứ khác nhau. Đừng nhìn riêng khoản tiền mặt rồi nhân lên để gọi đó là toàn bộ giá mua. Cổ đông cũ còn có một phần lợi ích gắn với tương lai của công ty."
+  },
+  {
+    "scene": "s27",
+    "at": 493.0,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.046,
+    "action": "report visible",
+    "line": "Theo cấu trúc dự kiến, bên mua nắm khoảng 90 phần trăm cổ phần loại A của công ty sau sáp nhập, nhóm cổ đông cũ giữ khoảng 10 phần trăm. Chiếc máy vẫn có thể mang tên cũ, nhưng người nắm phần lớn quyền sở hữu thay đổi. Tính đến ngày 25 tháng 11 năm 2026, tài liệu sơ bộ gửi cổ đông vẫn đặt thỏa thuận ra biểu quyết. Nói GoPro đã ký để bán quyền kiểm soát thì có căn cứ. Nói công ty đã hoàn tất việc đổi chủ thì đi xa hơn hồ sơ."
+  },
+  {
+    "scene": "s27",
+    "at": 500.647,
+    "source": "audio-assets/paper.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Theo cấu trúc dự kiến, bên mua nắm khoảng 90 phần trăm cổ phần loại A của công ty sau sáp nhập, nhóm cổ đông cũ giữ khoảng 10 phần trăm. Chiếc máy vẫn có thể mang tên cũ, nhưng người nắm phần lớn quyền sở hữu thay đổi. Tính đến ngày 25 tháng 11 năm 2026, tài liệu sơ bộ gửi cổ đông vẫn đặt thỏa thuận ra biểu quyết. Nói GoPro đã ký để bán quyền kiểm soát thì có căn cứ. Nói công ty đã hoàn tất việc đổi chủ thì đi xa hơn hồ sơ."
+  },
+  {
+    "scene": "s28",
+    "at": 518.167,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.043,
+    "action": "turn",
+    "line": "Nhớ lại khúc cua đầu phim. Người lái vẫn cần cả hai tay. Góc nhìn mà GoPro giúp ghi lại vẫn đáng giá như trước. Thứ sụp trước tiên là kỳ vọng chiếc máy này sẽ làm doanh nghiệp lớn mãi theo cùng một cách. Lúc khách hàng đầu tiên hỏi mua, hãng đã giải được một bài toán rất thật. Đến lần mua sau, họ có thể dùng lại máy cũ, rút điện thoại ra, hoặc chọn máy khác. Ba quyết định nhỏ ấy cộng lại thành bài toán lớn của cả công ty. Từ mức vốn hóa khoảng 10 tỷ đô tới bàn đàm phán là khoảng cách giữa thứ người ta từng kỳ vọng và tiền một công ty thực sự có thể tạo ra. Mình là Cú Đèn. Cảm ơn bạn đã xem Sự thật ẩn giấu. Hẹn gặp bạn ở tập sau."
+  },
+  {
+    "scene": "s28",
+    "at": 528.258,
+    "source": "audio-assets/click.ogg",
+    "peak": 0.055,
+    "action": "object changes state",
+    "line": "Nhớ lại khúc cua đầu phim. Người lái vẫn cần cả hai tay. Góc nhìn mà GoPro giúp ghi lại vẫn đáng giá như trước. Thứ sụp trước tiên là kỳ vọng chiếc máy này sẽ làm doanh nghiệp lớn mãi theo cùng một cách. Lúc khách hàng đầu tiên hỏi mua, hãng đã giải được một bài toán rất thật. Đến lần mua sau, họ có thể dùng lại máy cũ, rút điện thoại ra, hoặc chọn máy khác. Ba quyết định nhỏ ấy cộng lại thành bài toán lớn của cả công ty. Từ mức vốn hóa khoảng 10 tỷ đô tới bàn đàm phán là khoảng cách giữa thứ người ta từng kỳ vọng và tiền một công ty thực sự có thể tạo ra. Mình là Cú Đèn. Cảm ơn bạn đã xem Sự thật ẩn giấu. Hẹn gặp bạn ở tập sau."
+  }
+]

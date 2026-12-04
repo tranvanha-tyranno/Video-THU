@@ -1,0 +1,15 @@
+{
+  "id": "s14",
+  "captionText": "Nhưng tiền dương không có nghĩa bán hàng lời từng ấy. Cũng ở trang mười hai, tăng các khoản phải trả làm tăng dòng tiền kinh doanh hơn sáu mươi lăm nghìn tỷ khi tính theo cách của báo cáo. Khoản này đã nằm trong tổng tiền kinh doanh, không cộng thêm lần nữa. Chưa thể từ đây kết luận ai đang bị trả chậm.",
+  "text": "Nhưng tiền dương không có nghĩa bán hàng lời từng ấy. Cũng ở trang mười hai, tăng các khoản phải trả làm tăng dòng tiền kinh doanh hơn sáu mươi lăm nghìn tỷ khi tính theo cách của báo cáo. Khoản này đã nằm trong tổng tiền kinh doanh, không cộng thêm lần nữa. Chưa thể từ đây kết luận ai đang bị trả chậm.",
+  "requestSHA256": "a6d7a09f79cf3e85e05adc298a935dbba567468d32cc3c86971c440cc5501481",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.99,
+  "sha256": "9f89d9ffbd6425d97b3e2a031f372451ba758afbb18810c0ee16d60dce2425db",
+  "wallSeconds": 15.14695920003578,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

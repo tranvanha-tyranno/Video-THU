@@ -1,0 +1,15 @@
+{
+  "id": "s21",
+  "captionText": "Vậy cứ vay mới trả cũ là nguy hiểm sao? Chưa thể kết luận chỉ bằng một câu như vậy. Tái cấp vốn có thể cho dự án thêm thời gian. Điều cần theo dõi là vốn mới có đắt hơn không, có khó vay hơn không, và tiền bán hàng có về đúng dự tính không. Các điều kiện xấu đi thì khoảng đệm sẽ mỏng đi.",
+  "text": "Vậy cứ vay mới trả cũ là nguy hiểm sao? Chưa thể kết luận chỉ bằng một câu như vậy. Tái cấp vốn có thể cho dự án thêm thời gian. Điều cần theo dõi là vốn mới có đắt hơn không, có khó vay hơn không, và tiền bán hàng có về đúng dự tính không. Các điều kiện xấu đi thì khoảng đệm sẽ mỏng đi.",
+  "requestSHA256": "a27813316c44ef80a5ff6fe52e45096b742e32a335b6d1cefb3ce7899177bd0b",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.24,
+  "sha256": "cc0c715664fa5ecc1d47dc18816b8446b96fb015d2c44cb278708826e8d6fcd8",
+  "wallSeconds": 16.758947600028478,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,25 @@
+{
+  "pexelsID": 7646276,
+  "pageURL": "https://www.pexels.com/video/man-signing-a-document-7646276/",
+  "actualSubject": "signing a document and handing over keys",
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "id": "pexels-7646276",
+  "file": "assets/raw/pexels-7646276.mp4",
+  "sha256": "f602f7a29ec7852b2d6a429bd71f52638a8c2adb06ae8b6d6ef62671f860e26f",
+  "bytes": 2822309,
+  "durationSeconds": 8.92,
+  "downloadURL": "https://videos.pexels.com/video-files/7646276/7646276-hd_1280_720_25fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 2.182,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-7646276.jpg"
+  },
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

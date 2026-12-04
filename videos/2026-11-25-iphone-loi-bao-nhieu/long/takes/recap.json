@@ -1,0 +1,27 @@
+{
+  "id": "recap",
+  "kind": "book",
+  "label": "Mua trực tiếp · giả định",
+  "value": "≈ 10,9 triệu",
+  "pose": "11-point-right",
+  "beats": [
+    {
+      "caption": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+      "spoken": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+      "file": "1c4569d481f746e5.wav",
+      "samples": 314880
+    },
+    {
+      "caption": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng.",
+      "spoken": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng.",
+      "file": "5cd1fe57d7ce2fb0.wav",
+      "samples": 307200
+    },
+    {
+      "caption": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.",
+      "spoken": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.",
+      "file": "4a4694ecc9f36593.wav",
+      "samples": 291840
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "u26",
+  "captionText": "Chị Tằn hỏi tiếp: vậy cứ vay mới trả cũ là nguy hiểm à? Cú Đèn đáp: chưa thể kết luận như thế. Tái cấp vốn có thể kéo dài thời gian cho một dự án. Nhưng nếu vốn mới đắt hơn, khó vay hơn, hoặc tiền bán hàng về chậm hơn dự tính, khoảng đệm sẽ mỏng đi. Điều cần theo dõi là điều kiện có giữ được không.",
+  "text": "Chị Tằn hỏi tiếp: vậy cứ vay mới trả cũ là nguy hiểm à? Cú Đèn đáp: chưa thể kết luận như thế. Tái cấp vốn có thể kéo dài thời gian cho một dự án. Nhưng nếu vốn mới đắt hơn, khó vay hơn, hoặc tiền bán hàng về chậm hơn dự tính, khoảng đệm sẽ mỏng đi. Điều cần theo dõi là điều kiện có giữ được không.",
+  "requestSHA256": "0b530156b2168a0f56e930c7903ea52705cd7d46d00da418a3b0329f74e85197",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.59,
+  "sha256": "185661e07db28c4882d185e042d234520b78b6a780f59a1d5d1fd6e639a0a952",
+  "wallSeconds": 37.44967160001397,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

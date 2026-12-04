@@ -1,0 +1,46 @@
+{
+  "method": "Pillow median-cut, 10 colors, frames every 10 nominal seconds, resized 160x90",
+  "scope": "Encoded video estimates including footage/text, not original brand swatches",
+  "colors": [
+    {
+      "hex": "#112440",
+      "share": 0.1824
+    },
+    {
+      "hex": "#f6eedd",
+      "share": 0.1665
+    },
+    {
+      "hex": "#6c5553",
+      "share": 0.1411
+    },
+    {
+      "hex": "#99938b",
+      "share": 0.0989
+    },
+    {
+      "hex": "#373c47",
+      "share": 0.0959
+    },
+    {
+      "hex": "#f1ead9",
+      "share": 0.0894
+    },
+    {
+      "hex": "#0d1524",
+      "share": 0.0807
+    },
+    {
+      "hex": "#f5edda",
+      "share": 0.0572
+    },
+    {
+      "hex": "#e5d1b3",
+      "share": 0.051
+    },
+    {
+      "hex": "#f5ebd8",
+      "share": 0.0371
+    }
+  ]
+}

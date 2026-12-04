@@ -1,0 +1,15 @@
+{
+  "id": "n04",
+  "captionText": "Cũng cần gọi đúng tên khoản chi. Thuyết minh ba mươi hai, trang tám mươi, tách riêng chi phí lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ đồng; ngoài ra còn có phí phát hành. Vậy tiêu đề rút gọn thành tiền lãi đã bỏ mất một phần nội dung. Mình giữ cả hai tên để không đem hai khoản khác nhau so như cùng một thứ.",
+  "text": "Cũng cần gọi đúng tên khoản chi. Thuyết minh ba mươi hai, trang tám mươi, tách riêng chi phí lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ đồng; ngoài ra còn có phí phát hành. Vậy tiêu đề rút gọn thành tiền lãi đã bỏ mất một phần nội dung. Mình giữ cả hai tên để không đem hai khoản khác nhau so như cùng một thứ.",
+  "requestSHA256": "b6c60c1d9c65c3f6712ad00dc9813c1c31270597e076d548157e117b34559613",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.41,
+  "sha256": "5b1e042f5b8139c419883355931c933951e1ef473efc3bc49989d074e283bab2",
+  "wallSeconds": 12.533873499953188,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

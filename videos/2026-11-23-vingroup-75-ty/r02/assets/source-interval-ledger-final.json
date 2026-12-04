@@ -1,0 +1,140 @@
+{
+  "semantics": "Half-open [start,end) source bounds; construction edit has conservative decode bounds and separately specified 6s output segments.",
+  "overlapCheck": "passed",
+  "sources": {
+    "raw/pexels-7735858.mp4": [
+      {
+        "assetID": "pexels-7735858",
+        "start": 0,
+        "end": 12,
+        "usableForFilm": false
+      },
+      {
+        "assetID": "pexels-7735858-s012-024",
+        "start": 12,
+        "end": 24,
+        "usableForFilm": false
+      }
+    ],
+    "raw/pexels-9991145.mp4": [
+      {
+        "assetID": "pexels-9991145",
+        "start": 0,
+        "end": 12,
+        "usableForFilm": true
+      },
+      {
+        "assetID": "construction-process-disjoint-12s",
+        "start": 12,
+        "end": 18.1,
+        "boundsNote": "Conservative decode bounds; segment contributes 180 output frames / 6s.",
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-14059249.mp4": [
+      {
+        "assetID": "pexels-14059249",
+        "start": 0,
+        "end": 12,
+        "usableForFilm": true
+      },
+      {
+        "assetID": "pexels-14059249-s012-024",
+        "start": 12,
+        "end": 24,
+        "usableForFilm": true
+      },
+      {
+        "assetID": "construction-process-disjoint-12s",
+        "start": 24,
+        "end": 30.1,
+        "boundsNote": "Conservative decode bounds; segment contributes 180 output frames / 6s.",
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-8731467.mp4": [
+      {
+        "assetID": "pexels-8731467",
+        "start": 0,
+        "end": 12,
+        "usableForFilm": true
+      },
+      {
+        "assetID": "pexels-8731467-s012-024",
+        "start": 12,
+        "end": 24,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-5240899.mp4": [
+      {
+        "assetID": "pexels-5240899",
+        "start": 8,
+        "end": 19.98,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-7646681.mp4": [
+      {
+        "assetID": "pexels-7646681",
+        "start": 0,
+        "end": 8.44,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-13761469.mp4": [
+      {
+        "assetID": "pexels-13761469",
+        "start": 0,
+        "end": 11.478133333333334,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-6450803.mp4": [
+      {
+        "assetID": "pexels-6450803",
+        "start": 0,
+        "end": 8.4,
+        "usableForFilm": false
+      }
+    ],
+    "raw/pexels-4468754.mp4": [
+      {
+        "assetID": "pexels-4468754",
+        "start": 0,
+        "end": 9.083333333333334,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-14335821.mp4": [
+      {
+        "assetID": "pexels-14335821",
+        "start": 0,
+        "end": 12,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-4388349.mp4": [
+      {
+        "assetID": "pexels-4388349",
+        "start": 0,
+        "end": 12,
+        "usableForFilm": true
+      },
+      {
+        "assetID": "pexels-4388349-s012-024",
+        "start": 12,
+        "end": 24,
+        "usableForFilm": true
+      }
+    ],
+    "raw/pexels-3450024.mp4": [
+      {
+        "assetID": "pexels-3450024",
+        "start": 0,
+        "end": 10.710700000000001,
+        "usableForFilm": true
+      }
+    ]
+  }
+}

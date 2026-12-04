@@ -1,0 +1,27 @@
+{
+  "id": "markdown",
+  "kind": "shop",
+  "label": "Giá tại quầy thay đổi",
+  "value": "",
+  "pose": "07-worried",
+  "beats": [
+    {
+      "caption": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ.",
+      "spoken": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ.",
+      "file": "f90e749b97f00bfa.wav",
+      "samples": 238080
+    },
+    {
+      "caption": "Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác.",
+      "spoken": "Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác.",
+      "file": "c2a016d705a1ddbc.wav",
+      "samples": 314880
+    },
+    {
+      "caption": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Apple đã ghi nhận giá nào cho lô hàng.",
+      "spoken": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Áp pồ đã ghi nhận giá nào cho lô hàng.",
+      "file": "9513fcf42d1877dc.wav",
+      "samples": 257280
+    }
+  ]
+}

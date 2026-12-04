@@ -1,0 +1,25 @@
+{
+  "pexelsID": 6927297,
+  "pageURL": "https://www.pexels.com/video/a-person-calculating-using-a-smart-phone-6927297/",
+  "actualSubject": "phone calculation",
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "id": "pexels-6927297",
+  "file": "assets/raw/pexels-6927297.mp4",
+  "sha256": "9a83c393bbbeaefc2c6122442e7c2bbc1fcb5b18b9d9febca2b92ce321c86605",
+  "bytes": 1476242,
+  "durationSeconds": 4.25,
+  "downloadURL": "https://videos.pexels.com/video-files/6927297/6927297-hd_720_1280_30fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 1.273,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-6927297.jpg"
+  },
+  "usableIntervals": [],
+  "width": 720,
+  "height": 1280
+}

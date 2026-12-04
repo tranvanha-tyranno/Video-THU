@@ -1,0 +1,481 @@
+{
+  "times-city.jpg": {
+    "id": "times-city",
+    "kind": "photo",
+    "file": "times-city.jpg",
+    "label": "Times City · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+    "creator": "Nguyen QuocTrung",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+    "sha256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e",
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      1037
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "width": 1920,
+    "height": 1037
+  },
+  "central-river.jpg": {
+    "id": "central-river",
+    "kind": "photo",
+    "file": "central-river.jpg",
+    "label": "Vinhomes Central Park · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+    "creator": "Christine und Hagen Graf",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "sourceSHA256": "bb7a4e42127bff9e96d4daea04f817e8c5d53cca06f63238c4cf17b78da300c5",
+    "sha256": "91ee4782182dfe45f92c68574075b840e3dd2c9752741815010ac13aad27a7cd",
+    "cropPixels": [
+      0,
+      29,
+      1920,
+      1253
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "width": 1920,
+    "height": 1224
+  },
+  "ocean-water.jpg": {
+    "id": "ocean-water",
+    "kind": "photo",
+    "file": "ocean-water.jpg",
+    "label": "Ocean Park 3 · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_grand_voyage_vinhomes_ocean_park_3.jpg",
+    "creator": "Wkpd.donhat89",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "fe59f498e50f30dbbffa6ab2e3dcab044f822323f4ee6495ce38b21de8c5a227",
+    "sha256": "4235d446d69332441a85989498dc1779f503f979a241e5300058774d4522dce2",
+    "cropPixels": [
+      0,
+      26,
+      1920,
+      934
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "width": 1920,
+    "height": 908
+  },
+  "landmark-dusk.jpg": {
+    "id": "landmark-dusk",
+    "kind": "photo",
+    "file": "landmark-dusk.jpg",
+    "label": "Landmark 81 · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg",
+    "creator": "Lê Minh Phát",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "sourceSHA256": "25769cd5a1746f20b8228f58c8d86a349b11667de320bf7c98835db189a9d605",
+    "sha256": "38d5ca09acb2737a8577ae2cabbe914d0fefbcaf94c13e1e0b065af7fa717e43",
+    "cropPixels": [
+      0,
+      56,
+      1874,
+      2664
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "width": 1874,
+    "height": 2608
+  },
+  "vf8-side-safe.jpg": {
+    "id": "vf8-side-safe",
+    "kind": "photo",
+    "file": "vf8-side-safe.jpg",
+    "label": "VinFast VF 8 · ảnh tư liệu phần thân xe",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+    "creator": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "3431208c3acac2b43954555bf69de4ea611f5e65284ae1de883b1e01c31366df",
+    "sha256": "3b3b953bdd5f2decff2e6048f8ab8b0ed4def4196105021855e4ceab19a18544",
+    "cropPixels": [
+      192,
+      64,
+      1728,
+      629
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "derivedFromFile": "vf8-side.jpg",
+    "derivedFromSHA256": "6fb05f918e704e133de374d4660dfabde81faf269827ddd5c91f2778a1121d22",
+    "additionalCropPixels": [
+      600,
+      80,
+      1536,
+      520
+    ],
+    "reason": "Exclude rear V emblem, VINFAST lettering and background dish wordmark; preserve raw source and prior asset.",
+    "width": 936,
+    "height": 440
+  },
+  "handover.mp4": {
+    "id": "handover",
+    "kind": "video",
+    "file": "handover.mp4",
+    "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+    "sourceURL": "https://www.pexels.com/video/man-signing-a-document-7646276/",
+    "creator": "See retained Pexels source page",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "rawSHA256": "f602f7a29ec7852b2d6a429bd71f52638a8c2adb06ae8b6d6ef62671f860e26f",
+    "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1",
+    "sourceStart": 4.3,
+    "sourceEnd": 8.7,
+    "duration": 4.4,
+    "transform": "",
+    "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+  },
+  "build-c.mp4": {
+    "id": "build-c",
+    "kind": "video",
+    "file": "build-c.mp4",
+    "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+    "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+    "creator": "utopia 36",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "rawSHA256": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+    "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1",
+    "sourceStart": 0,
+    "sourceEnd": 5,
+    "duration": 5,
+    "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+  },
+  "royal-city.jpg": {
+    "file": "royal-city.jpg",
+    "kind": "photo",
+    "label": "Vinhomes Royal City Hanoi",
+    "creator": "Ltn12345",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "8f4416e0665b918fcd74e516c587410f367ea7401a6f9a1ec931f0315b2e425b",
+    "sha256": "8e19f7a2427ddd93c5d8669865a5cba8afd542f12f96f089c5ade24e47c262c5",
+    "width": 1920,
+    "height": 1960,
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      1960
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+  },
+  "royal-entrance.jpg": {
+    "file": "royal-entrance.jpg",
+    "kind": "photo",
+    "label": "Vinhomes Royal City Hanoi",
+    "creator": "Ltn12345",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "754bc38458c96f86c4510a0c29f65a14145685a0aed46402aef8bf332fa0320e",
+    "sha256": "e1763e3f4bed6f69e4306800c7de13ffa7e886a44f0d1b93db04a454dd6ea4d4",
+    "width": 1920,
+    "height": 970,
+    "cropPixels": [
+      0,
+      80,
+      1920,
+      1050
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+  },
+  "landmark-night.jpg": {
+    "file": "landmark-night.jpg",
+    "kind": "photo",
+    "label": "The Landmark 81 in Ho Chi Minh City, Vietnam",
+    "creator": "Toanvungtau",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "426f19e40cca5752ad708cffa3bea0910e61f3ca45d64581561f6846de89f1b5",
+    "sha256": "65f768dc426de20acf40b5b80cf15e5f6c3e6edbf919f3f02bc1d4fd76ed039b",
+    "width": 1920,
+    "height": 2230,
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      2230
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+  },
+  "project-cutout.png": {
+    "file": "project-cutout.png",
+    "kind": "cutout",
+    "label": "Vinhomes Royal City Hanoi",
+    "creator": "Ltn12345",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "8f4416e0665b918fcd74e516c587410f367ea7401a6f9a1ec931f0315b2e425b",
+    "sha256": "7e67a68e8e71c009200d8615f4d91ddc98df76b44f7daa431be580d4d4d8a1ec",
+    "width": 1920,
+    "height": 1960,
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      1960
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Manually bounded real-photograph silhouette, same source pixels/attribution; no invented building geometry"
+  },
+  "concrete.mp4": {
+    "file": "concrete.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 9,
+    "sourceURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "creator": "Nishant Aneja",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "sha256": "1ae907bd87563f7b9dfcebb383349e373e82db1151f95965297f7102b2439970",
+    "sourceInterval": [
+      0,
+      9
+    ],
+    "inspection": "Contact sheets inspected: concrete work and material handling; no visible logo observed in these crops. Illustrative operation only, not evidence of a named transaction."
+  },
+  "concrete-detail.mp4": {
+    "file": "concrete-detail.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 8,
+    "sourceURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "creator": "Nishant Aneja",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "sha256": "abb810a8ebe0d7819536ca949bdd38c6bbc1042237a226bff26443b9309e4924",
+    "sourceInterval": [
+      9,
+      17
+    ],
+    "inspection": "Contact sheets inspected: concrete work and material handling; no visible logo observed in these crops. Illustrative operation only, not evidence of a named transaction."
+  },
+  "slab.mp4": {
+    "file": "slab.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 14,
+    "sourceURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "creator": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "sha256": "f2c69358815277c9624c876d0a706606afbf3484bab02911cda9dc851325176a",
+    "sourceInterval": [
+      0,
+      14
+    ],
+    "inspection": "Contact sheets inspected: concrete work and material handling; no visible logo observed in these crops. Illustrative operation only, not evidence of a named transaction."
+  },
+  "materials.mp4": {
+    "file": "materials.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 14,
+    "sourceURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "creator": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "sha256": "a267e6b94668c98db61db83ad1477807f86ed122682a5457ff1b926a5207baa1",
+    "sourceInterval": [
+      14,
+      28
+    ],
+    "inspection": "Contact sheets inspected: concrete work and material handling; no visible logo observed in these crops. Illustrative operation only, not evidence of a named transaction."
+  },
+  "site-detail.jpg": {
+    "file": "site-detail.jpg",
+    "kind": "photo",
+    "label": "Công trường minh họa · không phải dự án Vingroup",
+    "sourceURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "creator": "Nishant Aneja",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "sha256": "db98368f85eb0eef50ca0826c6c4069baa847286d97731c80644152d8d1bc501",
+    "sourceTime": 7,
+    "width": 1920,
+    "height": 1080
+  },
+  "materials-detail.jpg": {
+    "file": "materials-detail.jpg",
+    "kind": "photo",
+    "label": "Công trường minh họa · không phải dự án Vingroup",
+    "sourceURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "creator": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "sha256": "acdcc20882cde776adcd6bd48b8c79e1ef71ce60388dc7dfbe4d0b78774502c1",
+    "sourceTime": 24,
+    "width": 1280,
+    "height": 720
+  },
+  "concrete-safe.mp4": {
+    "file": "concrete-safe.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 9,
+    "sourceURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "creator": "Nishant Aneja",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "sha256": "1ce2183686efd4c626dbc091ee270570996e07e8a4bbad6ef3e9ee5ceefa7a30",
+    "sourceInterval": [
+      0,
+      9
+    ],
+    "inspection": "Inspected left crop excludes the right worker with printed shirt seen in original wide frame. Source intervals retained, no logo erasure.",
+    "cropPixels": [
+      0,
+      120,
+      1120,
+      630
+    ]
+  },
+  "concrete-detail-safe.mp4": {
+    "file": "concrete-detail-safe.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 8,
+    "sourceURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "creator": "Nishant Aneja",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "sha256": "8c68713158a9a14128825ceec2b777ce21e2a780f92cdf8034cc842861659e8a",
+    "sourceInterval": [
+      9,
+      17
+    ],
+    "inspection": "Inspected left crop excludes the right worker with printed shirt seen in original wide frame. Source intervals retained, no logo erasure.",
+    "cropPixels": [
+      0,
+      120,
+      1120,
+      630
+    ]
+  },
+  "site-detail-safe.jpg": {
+    "file": "site-detail-safe.jpg",
+    "kind": "photo",
+    "label": "Công trường minh họa · không phải dự án Vingroup",
+    "sourceURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "creator": "Nishant Aneja",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "sha256": "8ca47deb9858108d26216e582efd0e91fbba753c70716751ff1c0d0360ca6aee",
+    "sourceTime": 7,
+    "width": 1120,
+    "height": 630,
+    "cropPixels": [
+      0,
+      120,
+      1120,
+      630
+    ],
+    "inspection": "Same reviewed left crop, printed-shirt worker excluded."
+  },
+  "slab-safe.mp4": {
+    "file": "slab-safe.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 12,
+    "sourceURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "creator": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "sha256": "a18885b25f1b4ae510a0ec7abca174a20bffdb45c5fc79dc5c0ea55984a2e1d5",
+    "sourceInterval": [
+      1,
+      13
+    ],
+    "inspection": "Right work area excludes grey ASL-shirt worker; material handling retained. Original unmodified bytes archived; no wordmark erasure.",
+    "cropPixels": [
+      960,
+      170,
+      960,
+      540
+    ],
+    "cropCoordinateSpace": "After normalization to1920x1080; raw source1280x720. Crop960x540 at960,170, output1920x1080 forvideo. Old failed direct-crop derivatives were caught in source review, not used in corrected master."
+  },
+  "materials-safe.mp4": {
+    "file": "materials-safe.mp4",
+    "kind": "video",
+    "label": "Cảnh công trường minh họa · không phải dự án Vingroup",
+    "width": 1920,
+    "height": 1080,
+    "duration": 14,
+    "sourceURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "creator": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "sha256": "befb07b95bc0a3871b58f337b2b2f592d3c953081b1ba3376d9969877a967590",
+    "sourceInterval": [
+      14,
+      28
+    ],
+    "inspection": "Right work area excludes grey ASL-shirt worker; material handling retained. Original unmodified bytes archived; no wordmark erasure.",
+    "cropPixels": [
+      960,
+      170,
+      960,
+      540
+    ],
+    "cropCoordinateSpace": "After normalization to1920x1080; raw source1280x720. Crop960x540 at960,170, output1920x1080 forvideo. Old failed direct-crop derivatives were caught in source review, not used in corrected master."
+  },
+  "materials-detail-safe.jpg": {
+    "file": "materials-detail-safe.jpg",
+    "kind": "photo",
+    "label": "Công trường minh họa · không phải dự án Vingroup",
+    "sourceURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "creator": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "sha256": "e5299f65f32a15eba286812f33816850a7987858d21c3274ca8af1ac69731c76",
+    "sourceTime": 24,
+    "width": 960,
+    "height": 540,
+    "cropPixels": [
+      960,
+      170,
+      960,
+      540
+    ],
+    "cropCoordinateSpace": "After normalization to1920x1080; raw source1280x720. Crop960x540 at960,170, output1920x1080 forvideo. Old failed direct-crop derivatives were caught in source review, not used in corrected master."
+  }
+}

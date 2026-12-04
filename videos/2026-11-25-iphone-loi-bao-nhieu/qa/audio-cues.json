@@ -1,0 +1,692 @@
+[
+  {
+    "frame": 0,
+    "endSample": 96000,
+    "action": "Nhạc hiệu mở đầu theo bản Hòa Phát",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -25.04,
+    "line": null
+  },
+  {
+    "frame": 14,
+    "endSample": 118400,
+    "action": "Nhạc hiệu mở đầu theo bản Hòa Phát",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -26.38,
+    "line": null
+  },
+  {
+    "frame": 32,
+    "endSample": 147200,
+    "action": "Nhạc hiệu mở đầu theo bản Hòa Phát",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -27.96,
+    "line": null
+  },
+  {
+    "frame": 118,
+    "endSample": 294400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 183,
+    "endSample": 398400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 234,
+    "endSample": 393468,
+    "action": "Tay nhấc điện thoại và thẻ giá trượt",
+    "source": {
+      "file": "audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.56,
+    "line": "Bạn trả 30 triệu cho một chiếc iPhone."
+  },
+  {
+    "frame": 248,
+    "endSample": 502400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 313,
+    "endSample": 606400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 378,
+    "endSample": 710400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 393,
+    "endSample": 632323,
+    "action": "Máy đẩy giấy",
+    "source": {
+      "file": "audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -32.04,
+    "line": "Thử mua thẳng từ Apple. Giá 30 triệu đã có thuế giá trị gia tăng 8%."
+  },
+  {
+    "frame": 399,
+    "endSample": 641923,
+    "action": "Máy đẩy giấy",
+    "source": {
+      "file": "audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -32.04,
+    "line": "Thử mua thẳng từ Apple. Giá 30 triệu đã có thuế giá trị gia tăng 8%."
+  },
+  {
+    "frame": 406,
+    "endSample": 653123,
+    "action": "Máy đẩy giấy",
+    "source": {
+      "file": "audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -32.04,
+    "line": "Thử mua thẳng từ Apple. Giá 30 triệu đã có thuế giá trị gia tăng 8%."
+  },
+  {
+    "frame": 413,
+    "endSample": 664323,
+    "action": "Máy đẩy giấy",
+    "source": {
+      "file": "audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -32.04,
+    "line": "Thử mua thẳng từ Apple. Giá 30 triệu đã có thuế giá trị gia tăng 8%."
+  },
+  {
+    "frame": 443,
+    "endSample": 814400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 508,
+    "endSample": 918400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 539,
+    "endSample": 870551,
+    "action": "Tách dòng thuế trên hóa đơn",
+    "source": {
+      "file": "audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -23.1,
+    "line": "Tách phần thuế ra, giá trước thuế còn khoảng 27,78 triệu đồng."
+  },
+  {
+    "frame": 573,
+    "endSample": 1022400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 580,
+    "endSample": 933888,
+    "action": "Giá trước thuế hiện",
+    "source": {
+      "file": "audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -28.87,
+    "line": "Tách phần thuế ra, giá trước thuế còn khoảng 27,78 triệu đồng."
+  },
+  {
+    "frame": 638,
+    "endSample": 1126400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 676,
+    "endSample": 1089751,
+    "action": "Mở báo cáo",
+    "source": {
+      "file": "audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -27.96,
+    "line": "Mở trang 27 báo cáo năm tài chính 2026 của Apple."
+  },
+  {
+    "frame": 703,
+    "endSample": 1230400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 768,
+    "endSample": 1334400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 833,
+    "endSample": 1438400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 836,
+    "endSample": 1341899,
+    "action": "Đóng khung ô Products 39,3%",
+    "source": {
+      "file": "audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -23.88,
+    "line": "Dòng sản phẩm ghi biên lãi gộp 39,3%."
+  },
+  {
+    "frame": 898,
+    "endSample": 1542400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 963,
+    "endSample": 1646400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1028,
+    "endSample": 1750400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1093,
+    "endSample": 1854400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1104,
+    "endSample": 1785468,
+    "action": "Đưa giá vào sổ",
+    "source": {
+      "file": "audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -28.64,
+    "line": "Nếu chiếc iPhone này có cùng biên lãi gộp với cả nhóm thì sao?"
+  },
+  {
+    "frame": 1158,
+    "endSample": 1958400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1212,
+    "endSample": 1945088,
+    "action": "Chia thanh giá trị",
+    "source": {
+      "file": "audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -27.96,
+    "line": "Lấy giá trước thuế nhân 39,3%, mình được khoảng 10,9 triệu đồng lãi gộp."
+  },
+  {
+    "frame": 1223,
+    "endSample": 2062400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1270,
+    "endSample": 2064160,
+    "action": "Kết quả lãi gộp minh họa",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -26.94,
+    "line": null
+  },
+  {
+    "frame": 1288,
+    "endSample": 2166400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1353,
+    "endSample": 2270400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1390,
+    "endSample": 2229888,
+    "action": "Đưa thẻ giá vào khung",
+    "source": {
+      "file": "audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -28.4,
+    "line": "Còn khi bạn chọn iPhone ở đại lý, thẻ giá cho biết số tiền bạn trả."
+  },
+  {
+    "frame": 1418,
+    "endSample": 2374400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1483,
+    "endSample": 2478400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1546,
+    "endSample": 2486093,
+    "action": "Điện thoại tới khay đại lý",
+    "source": {
+      "file": "audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -27.13,
+    "line": "Để tính phần của Apple, mình còn cần giá hãng bán cho kênh phân phối."
+  },
+  {
+    "frame": 1548,
+    "endSample": 2582400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1613,
+    "endSample": 2686400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1651,
+    "endSample": 2660668,
+    "action": "Tách mô phỏng lớp linh kiện",
+    "source": {
+      "file": "audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -29.63,
+    "line": "Nhìn chiếc máy trên tay, bạn dễ nghĩ ngay đến màn hình và linh kiện."
+  },
+  {
+    "frame": 1678,
+    "endSample": 2790400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1743,
+    "endSample": 2894400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1802,
+    "endSample": 2886723,
+    "action": "Đặt phiếu chi vào sổ",
+    "source": {
+      "file": "audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -27.96,
+    "line": "Sổ của Apple còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập."
+  },
+  {
+    "frame": 1808,
+    "endSample": 2998400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1835,
+    "endSample": 2941888,
+    "action": "Đặt phiếu chi vào sổ",
+    "source": {
+      "file": "audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -27.96,
+    "line": "Sổ của Apple còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập."
+  },
+  {
+    "frame": 1858,
+    "endSample": 2977099,
+    "action": "Đặt phiếu chi vào sổ",
+    "source": {
+      "file": "audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -27.96,
+    "line": "Sổ của Apple còn có chi phí nghiên cứu, bán hàng và quản lý. Lãi ròng phải tính đến các khoản đó và thuế thu nhập."
+  },
+  {
+    "frame": 1873,
+    "endSample": 3102400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1938,
+    "endSample": 3206400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 1997,
+    "endSample": 3201088,
+    "action": "Thẻ kết quả trượt vào cạnh điện thoại",
+    "source": {
+      "file": "audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -28.4,
+    "line": "Mười triệu chín trăm nghìn đồng là lãi gộp minh họa, khi mua trực tiếp và dùng biên lãi bình quân."
+  },
+  {
+    "frame": 2003,
+    "endSample": 3310400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 2068,
+    "endSample": 3414400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 2133,
+    "endSample": 3518400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 2179,
+    "endSample": 3494551,
+    "action": "Mở phần lãi từng chiếc",
+    "source": {
+      "file": "audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -29.9,
+    "line": "Còn số lãi của từng chiếc iPhone, báo cáo công khai của Apple không có con số đó."
+  },
+  {
+    "frame": 2198,
+    "endSample": 3622400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 2263,
+    "endSample": 3726400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 2320,
+    "endSample": 3808000,
+    "action": "Nhạc hiệu kết",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -28.87,
+    "line": null
+  },
+  {
+    "frame": 2328,
+    "endSample": 3830400,
+    "action": "Nhạc nền dây nhẹ",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -40.45,
+    "line": null
+  },
+  {
+    "frame": 2336,
+    "endSample": 3833600,
+    "action": "Nhạc hiệu kết",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -28.87,
+    "line": null
+  },
+  {
+    "frame": 2354,
+    "endSample": 3862400,
+    "action": "Nhạc hiệu kết",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -28.87,
+    "line": null
+  }
+]

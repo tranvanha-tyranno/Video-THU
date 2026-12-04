@@ -1,0 +1,40 @@
+{
+  "pexelsID": "14335821",
+  "pageURL": "https://www.pexels.com/video/drone-footage-of-apartment-buildings-14335821/",
+  "creator": "Grind 4K videos",
+  "intendedSubject": "residential-city-aerial",
+  "dimensions": [
+    "1280_720",
+    "1920_1080",
+    "3840_2160"
+  ],
+  "fps": [
+    25,
+    30,
+    24,
+    50,
+    60,
+    29,
+    23
+  ],
+  "id": "pexels-14335821",
+  "file": "raw/pexels-14335821.mp4",
+  "sha256": "943bc808ba48677cce84b3ae943607498728e26d696468db3368ebec60522ed8",
+  "bytes": 7290475,
+  "durationSeconds": 18.97,
+  "downloadURL": "https://videos.pexels.com/video-files/14335821/14335821-hd_1280_720_30fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 1.459,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-14335821.jpg"
+  },
+  "sourceRole": "Illustrative stock; not Vingroup/VinFast/Vinhomes operations, premises, people or transactions.",
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

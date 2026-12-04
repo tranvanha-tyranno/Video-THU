@@ -1,0 +1,136 @@
+{
+  "revision": "r07-directed",
+  "date": "2026-11-24",
+  "durationSeconds": 351.3,
+  "fps": 30,
+  "frames": 10539,
+  "sixCorrections": {
+    "owl": "11 distinct semantically cued supplied poses; all18 original sprites retained",
+    "media": "5 entity context photos,2 exact-action clips; no named-company transaction inferred from stock",
+    "hook": "entity,75.8 figure,period,interest+fees and question visible immediately",
+    "graphics": "new clean2D/isometric geometry and source-cell crops, object transfers and accounting states",
+    "evidence": "11 source entries, actual original-number cells boxed and report/page spoken; full support note retained",
+    "speechAndSound": "24 new same-identity local takes, simpler phrasing;33 actual-file SFX cues, licensed music ducked under voice"
+  },
+  "verification": {
+    "main": {
+      "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r07-directed\\exports\\Vingroup-r07-16x9.mp4",
+      "sha256": "a94cdb4a09aab5ba48629c199d727e7602b122dbd0fc7e1cba34d085a2e0e0f5",
+      "decodedFrames": 10539,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 351.3,
+      "mascotFramesChecked": 10539,
+      "mascotPoseFrameCounts": {
+        "04-surprised": 875,
+        "14-point-up": 2149,
+        "05-questioning": 1043,
+        "12-waving": 338,
+        "11-point-right": 1591,
+        "06-idea": 1984,
+        "15-shrugging": 583,
+        "13-point-left": 375,
+        "07-worried": 1163,
+        "16-confident": 257,
+        "02-happy": 181
+      },
+      "mascotInnerRGBErrorMedian": 14.398089171974522,
+      "mascotInnerRGBErrorP99": 22.745473908413206,
+      "audioCorrelationToFinalMix": 0.9997140003671001,
+      "mixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+      "loudness": {
+        "stereo": {
+          "input_i": "-16.06",
+          "input_tp": "-5.25",
+          "input_lra": "1.70",
+          "input_thresh": "-26.41",
+          "output_i": "-16.00",
+          "output_tp": "-5.24",
+          "output_lra": "1.60",
+          "output_thresh": "-26.35",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.00"
+        },
+        "mono": {
+          "input_i": "-16.06",
+          "input_tp": "-5.25",
+          "input_lra": "1.70",
+          "input_thresh": "-26.41",
+          "output_i": "-16.00",
+          "output_tp": "-5.24",
+          "output_lra": "1.60",
+          "output_thresh": "-26.35",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.00"
+        }
+      },
+      "minMeanLuma": 47.279704861111114,
+      "minLumaStd": 24.698697807269255,
+      "scope": "Full decode, every-frame mascot identity/pose diagnostics at downsampled resolution, sampled native crops/seams and measured sound. These do not establish aesthetic approval, no-logo certification, listening or continuous AV playback.",
+      "userApproval": "pending"
+    },
+    "square": {
+      "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r07-directed\\exports\\Vingroup-r07-1x1.mp4",
+      "sha256": "89da0004ae7a32269a25015ba2ce0c0ed99b1392110c1db081aa6c82b8cd44bf",
+      "decodedFrames": 10539,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1080,
+      "durationSeconds": 351.3,
+      "mascotFramesChecked": 10539,
+      "mascotPoseFrameCounts": {
+        "04-surprised": 875,
+        "14-point-up": 2149,
+        "05-questioning": 1043,
+        "12-waving": 338,
+        "11-point-right": 1591,
+        "06-idea": 1984,
+        "15-shrugging": 583,
+        "13-point-left": 375,
+        "07-worried": 1163,
+        "16-confident": 257,
+        "02-happy": 181
+      },
+      "mascotInnerRGBErrorMedian": 6.182098765432099,
+      "mascotInnerRGBErrorP99": 26.347540983606557,
+      "audioCorrelationToFinalMix": 0.9997140003671001,
+      "mixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+      "loudness": {
+        "stereo": {
+          "input_i": "-16.06",
+          "input_tp": "-5.25",
+          "input_lra": "1.70",
+          "input_thresh": "-26.41",
+          "output_i": "-16.00",
+          "output_tp": "-5.24",
+          "output_lra": "1.60",
+          "output_thresh": "-26.35",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.00"
+        },
+        "mono": {
+          "input_i": "-16.06",
+          "input_tp": "-5.25",
+          "input_lra": "1.70",
+          "input_thresh": "-26.41",
+          "output_i": "-16.00",
+          "output_tp": "-5.24",
+          "output_lra": "1.60",
+          "output_thresh": "-26.35",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.00"
+        }
+      },
+      "minMeanLuma": 121.40390625,
+      "minLumaStd": 25.542739496473864,
+      "scope": "Full decode, every-frame mascot identity/pose diagnostics at downsampled resolution, sampled native crops/seams and measured sound. These do not establish aesthetic approval, no-logo certification, listening or continuous AV playback.",
+      "userApproval": "pending"
+    }
+  },
+  "visualReview": "Native sample sheets main-export-01..09 inspected after full decode; moving proof frame sequences, individual source crops, source frame sheets and independent critic retained. This is not continuous audiovisual listening or user aesthetic approval.",
+  "userApproval": "pending",
+  "paidApiCalls": 0,
+  "sources": "assets/evidence.json, assets/media-manifest.json, audio/music-manifest.json, assets/sfx-manifest.json",
+  "rules": "workflows/reference-video/VINGROUP_DIRECTED.md"
+}

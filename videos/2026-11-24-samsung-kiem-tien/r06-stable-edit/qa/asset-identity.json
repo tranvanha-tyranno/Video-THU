@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "full-page",
+    "key": "annual",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-evidence\\annual.png",
+    "sha256": "bd92d72cd588bc4c8f5fe5caea3ec447af828745123b7ac2ffb4a285e89a62d9"
+  },
+  {
+    "kind": "full-page",
+    "key": "quarter",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-evidence\\quarter.png",
+    "sha256": "e4455820edd8743ba84c7595c3d57322b68aa1ddd4bc69f765e5aa8a9ee699b8"
+  },
+  {
+    "kind": "full-page",
+    "key": "ds",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-evidence\\ds.png",
+    "sha256": "f5c49658daf26d945ba5299e8307d4090ea5a8a010cbd3b0b9a9f50e7eb034d5"
+  },
+  {
+    "kind": "full-page",
+    "key": "mx",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-evidence\\mx.png",
+    "sha256": "43b604cfcb59546dce6a328d1661ad5f08b7425dc876ad269fba14b9554b0052"
+  },
+  {
+    "kind": "full-page",
+    "key": "latest",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-evidence\\latest.png",
+    "sha256": "2bbcd80df8b13d33753842cc4207b640c09533ba38a00cf4ca9700a0147716c1"
+  },
+  {
+    "kind": "live-footage",
+    "key": "remote",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\remote.mp4",
+    "sha256": "c8c6f24665960094b844dcb8c222a429c3b15d9bcd10790cd39eb784a556e73e"
+  },
+  {
+    "kind": "live-footage",
+    "key": "laundry",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\laundry.mp4",
+    "sha256": "a94ae2e06b808caecb918ce15c71b00a6d47e70f2eb41aaf43ac9fd43b60e1a3"
+  },
+  {
+    "kind": "live-footage",
+    "key": "cables",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\cables.mp4",
+    "sha256": "05dea18eefe9a50dd7aab0a65dfd5d4a5e18916f61ec1724470d194d721d1e4b"
+  },
+  {
+    "kind": "live-footage",
+    "key": "pc-build",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\pc-build.mp4",
+    "sha256": "a67ebf11b214d77e6a53b4aac30360f45275e9872bd467d3e482bc56db16878c"
+  },
+  {
+    "kind": "live-footage",
+    "key": "room",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\room.mp4",
+    "sha256": "d228835d596beca0ec1ef3f4efaf0f3ff0ff696ad5cccb2aaddcf0338ccc504b"
+  },
+  {
+    "kind": "live-footage",
+    "key": "inspection",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\inspection.mp4",
+    "sha256": "d34be7d318b14749f146d1c8d86e003ff4ccfb6bfca06e83f197f5c0c1176821"
+  },
+  {
+    "kind": "live-footage",
+    "key": "cpu",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\cpu.mp4",
+    "sha256": "535c4b75eac86810151fe93d19076cfb068564889b4a6c9c8f230b0315704a4c"
+  },
+  {
+    "kind": "live-footage",
+    "key": "phone",
+    "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\render-public\\stable-media\\phone.mp4",
+    "sha256": "ba394d939f98a3bbb3ce606712f9c99b875e2d87033eba9420447324cd9665fa"
+  }
+]

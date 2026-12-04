@@ -1,0 +1,10 @@
+{
+  "scenes": 19,
+  "unchanged": "exact spoken text, captions as optional SRT, start/duration/cues/voice mix",
+  "foreignStockVideoAssets": 0,
+  "contextPhotoCount": 6,
+  "contextAssetSourceHashes": "matched6/6",
+  "durationFrames": 10126,
+  "burnedCaptions": false,
+  "note": "These checks do not establish semantic/aesthetic approval; actual proof review recorded separately."
+}

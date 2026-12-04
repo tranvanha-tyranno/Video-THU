@@ -1,0 +1,27 @@
+{
+  "id": "multiply",
+  "kind": "book",
+  "label": "Lãi gộp giả định",
+  "value": "≈ 10,9 triệu",
+  "pose": "11-point-right",
+  "beats": [
+    {
+      "caption": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm.",
+      "spoken": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm.",
+      "file": "a9056435c3f70dc8.wav",
+      "samples": 364800
+    },
+    {
+      "caption": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+      "spoken": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+      "file": "6b6a1038634aa7c7.wav",
+      "samples": 218880
+    },
+    {
+      "caption": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.",
+      "spoken": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.",
+      "file": "f601968ffa3f5054.wav",
+      "samples": 241920
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "originalFilename": "construction-process-disjoint-12s.mp4",
+  "newFilename": "construction-process-disjoint-12s-logo-free-crop.mp4",
+  "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-process-disjoint-12s.mp4",
+  "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-process-disjoint-12s-logo-free-crop.mp4",
+  "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\construction-process-disjoint-12s-logo-free-crop.mp4",
+  "sourceSHA256": "93d08e9e35dccb796501bd49a9c2af63626c177d9cfe114ab91bd38298c2dd05",
+  "outputSHA256": "1e5120f07b135ac7427d84735fc3b7a649e21ffba69a49a6f58ccacfd6e1fc34",
+  "cropCoordinatesXYWH": [
+    0,
+    0,
+    1280,
+    620
+  ],
+  "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+  "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+  "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+  "frames": 360,
+  "fps": 30.0,
+  "durationSeconds": 12.0,
+  "inspection": {
+    "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-process-disjoint-12s-logo-free-crop.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      5.9666667,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.966666666666667
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "result": "No visible recognizable logo/wordmark found in all inspected 1Hz and endpoint samples. This is sampled crop review, not every-frame certification."
+  },
+  "fullDecode": "passed",
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12,
+    "basis": "Edited sequence clock. Actual raw source intervals are in sourceSegments; rawPath/hash.raw reference the first source only."
+  },
+  "sourceSegments": [
+    {
+      "parentAssetID": "pexels-9991145",
+      "rawPath": "raw/pexels-9991145.mp4",
+      "rawSHA256": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+      "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+      "mediaURL": "https://videos.pexels.com/video-files/9991145/9991145-hd_1280_720_24fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "James Cheney",
+      "sourceStartSeconds": 12,
+      "sourceEndSeconds": 18.1,
+      "editStartSeconds": 0,
+      "editEndSeconds": 6
+    },
+    {
+      "parentAssetID": "pexels-14059249",
+      "rawPath": "raw/pexels-14059249.mp4",
+      "rawSHA256": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+      "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+      "mediaURL": "https://videos.pexels.com/video-files/14059249/14059249-hd_1280_720_25fps.mp4",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "creator": "utopia 36",
+      "sourceStartSeconds": 24,
+      "sourceEndSeconds": 30.1,
+      "editStartSeconds": 6,
+      "editEndSeconds": 12
+    }
+  ],
+  "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+  "sourceRawSHA256": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+  "publicSHA256": "1e5120f07b135ac7427d84735fc3b7a649e21ffba69a49a6f58ccacfd6e1fc34"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pexels-5240899",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/salesperson-handing-over-the-product-to-customer-5240899/",
+  "mediaURL": "https://videos.pexels.com/video-files/5240899/5240899-hd_1280_720_50fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Kaboompics.com",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "c2788e1623b77d8d09ec871c63700fd945d2ae1ba70a1428b1bcdb264da0698c",
+    "derivative": "64cc6dd6ad062baedb59c2dd2bb115a538ef38c84957076cf8efa4ba612314e6"
+  },
+  "rawPath": "raw/pexels-5240899.mp4",
+  "derivativePath": "derivatives/customer-handover-5240899-12s.mp4",
+  "actualSubject": "Shop assistant offers a payment terminal, customer presents a card, assistant handles terminal then lifts a small shopping bag toward customer; complete handoff not visible before end.",
+  "intendedSubject": "customer-handover",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 8,
+    "sourceEndSeconds": 19.98,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/customer-handover-5240899-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Shop assistant offers a payment terminal, customer presents a card, assistant handles terminal then lifts a small shopping bag toward customer; complete handoff not visible before end. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

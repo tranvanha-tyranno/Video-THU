@@ -1,0 +1,13 @@
+{
+  "id": "13",
+  "text": "Trước khi hỏi ai gánh khoản lãi này, phải nhớ mình đang đọc báo cáo hợp nhất. Nó bao gồm công ty mẹ và các công ty con thuộc phạm vi hợp nhất, sau khi loại trừ giao dịch nội bộ theo quy định. Không thể mặc nhiên gắn toàn bộ con số ấy cho một nhà máy, một dự án, hay riêng một thương hiệu.",
+  "requestSHA256": "d36f71b3b66591dbd354fbbc723deabb0fd9aabc7a69ca772e59a9381d97ebbc",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.09,
+  "sha256": "7fa8803e15e9d01e564cb05dbc30660d8f4d68ecf3d9be0f99c7e5f330dc32ef",
+  "wallSeconds": 18.133721900056116,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

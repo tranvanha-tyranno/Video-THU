@@ -1,0 +1,15 @@
+{
+  "id": "e01",
+  "text": "Sam-sung Ê-léc-trô-ních lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won chỉ trong quý một năm hai nghìn không trăm hai mươi sáu. Cả năm trước: bốn mươi ba phẩy sáu nghìn tỷ. Hai báo cáo kết quả, cùng ở trang năm, cho thấy sự chênh lệch ấy. Điện thoại bán chạy đến thế sao? Cánh cửa dẫn đến khoản lãi lớn nhất lại nằm phía sau quầy điện thoại.",
+  "captionText": "Samsung Electronics lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won chỉ trong quý một năm hai nghìn không trăm hai mươi sáu. Cả năm trước: bốn mươi ba phẩy sáu nghìn tỷ. Hai báo cáo kết quả, cùng ở trang năm, cho thấy sự chênh lệch ấy. Điện thoại bán chạy đến thế sao? Cánh cửa dẫn đến khoản lãi lớn nhất lại nằm phía sau quầy điện thoại.",
+  "requestSHA256": "1e19bb60715a7bfda1fe950fadeb5bda4cfd1e5e1451709917a36721ef138b78",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.42,
+  "sha256": "24387bac680684e863dcbc828a6e31f5a9d847a85a1d9bd6103c45c321fcb8e0",
+  "wallSeconds": 36.23383959999774,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

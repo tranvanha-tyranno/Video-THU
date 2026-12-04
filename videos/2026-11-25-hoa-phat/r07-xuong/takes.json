@@ -1,0 +1,133 @@
+{
+  "P01": [
+    {
+      "text": "Ở Dung Quất, một cuộn thép đi từ dây chuyền cán sang kho thành phẩm. Chi phí làm ra nó đã phát sinh.",
+      "file": "1c1853ef8c490058.wav",
+      "samples": 276480
+    },
+    {
+      "text": "Nhưng cho tới khi bán được hàng, Hòa Phát vẫn chưa biết phần chênh lệch cuối cùng của lô thép ấy.",
+      "file": "fec8911c2216fde3.wav",
+      "samples": 230400
+    }
+  ],
+  "P02": [
+    {
+      "text": "Trong xưởng cán của Hòa Phát ở Dung Quất, phôi nóng đi qua các trục cán.",
+      "file": "f4b0aa53dc127966.wav",
+      "samples": 192000
+    },
+    {
+      "text": "Dây chuyền cán thêm được nhiều tấn thì chi phí máy móc được chia trên nhiều tấn thép hơn.",
+      "file": "f99f74c08a85df6d.wav",
+      "samples": 207360
+    }
+  ],
+  "P03": [
+    {
+      "text": "Thép cuộn cán nóng là đầu mối quan trọng của câu chuyện này.",
+      "file": "eeaf500e95d55a7f.wav",
+      "samples": 145920
+    },
+    {
+      "text": "Theo Chứng khoán Á Châu, bán được nhiều thép cuộn hơn là một phần lý do quý ba có lãi cao.",
+      "file": "57e81109f9d684b7.wav",
+      "samples": 230400
+    }
+  ],
+  "P03-after": [
+    {
+      "text": "Nhưng bán thép cuộn chỉ là một phần trong kết quả hợp nhất.",
+      "file": "f10551b79144255f.wav",
+      "samples": 134400
+    }
+  ],
+  "P04": [
+    {
+      "text": "Dây chuyền cán phải được đầu tư trước khi có đồng doanh thu đầu tiên.",
+      "file": "773620b0e1ec2be5.wav",
+      "samples": 184320
+    },
+    {
+      "text": "Khoản khấu hao vẫn còn đó, dù xưởng chạy ít hay nhiều.",
+      "file": "43a1096c203b1d3a.wav",
+      "samples": 145920
+    }
+  ],
+  "P05": [
+    {
+      "text": "Cũng chừng ấy máy móc, nếu xưởng làm ra và bán được nhiều tấn hơn, mỗi tấn gánh ít tiền khấu hao hơn.",
+      "file": "ff48d449af42cf16.wav",
+      "samples": 264960
+    }
+  ],
+  "P05-after": [
+    {
+      "text": "Còn thép đã vào kho mà chưa bán thì vẫn là hàng tồn.",
+      "file": "2ffe008ca359f99d.wav",
+      "samples": 153600
+    }
+  ],
+  "P06": [
+    {
+      "text": "Ở đầu kia của dây chuyền là nguyên liệu. Luyện gang cần than cốc.",
+      "file": "6c5735ad3bc4127d.wav",
+      "samples": 172800
+    },
+    {
+      "text": "Theo Chứng khoán Á Châu, khi Hòa Phát dùng nguyên liệu giá thấp đã mua từ trước, giá vốn có thể tăng chậm hơn giá mua mới.",
+      "file": "d64e3f5c96bd560e.wav",
+      "samples": 291840
+    }
+  ],
+  "P07": [
+    {
+      "text": "Khi lô nguyên liệu cũ dùng hết, xưởng phải tính đến giá của lô thay thế.",
+      "file": "3adf67ce6810dfe3.wav",
+      "samples": 176640
+    },
+    {
+      "text": "Nếu đầu vào đắt hơn mà khách không chịu mua thép giá cao hơn, phần lãi trên mỗi tấn sẽ mỏng đi.",
+      "file": "20ee59b5c408c807.wav",
+      "samples": 230400
+    }
+  ],
+  "P08": [
+    {
+      "text": "Ở Dung Quất, thợ đo tấm đồng của thiết bị đúc.",
+      "file": "947e857830eda115.wav",
+      "samples": 119040
+    },
+    {
+      "text": "Theo dõi độ mòn giúp xưởng chủ động lúc thay, bớt phải dừng máy bất ngờ.",
+      "file": "a91c47c0e79622db.wav",
+      "samples": 180480
+    }
+  ],
+  "P08-after": [
+    {
+      "text": "Đến lô kế tiếp, thử giữ nguyên giá bán xem sao.",
+      "file": "b0d687a0d543ab66.wav",
+      "samples": 126720
+    }
+  ],
+  "P09": [
+    {
+      "text": "Cuộn đã xếp vào kho thì xưởng vẫn phải giữ vốn ở đó.",
+      "file": "beb1cfe83d59e09a.wav",
+      "samples": 142080
+    },
+    {
+      "text": "Khách nhận chậm, tiền hàng cũng có thể về muộn hơn dự tính.",
+      "file": "26f99b7fb41b7fef.wav",
+      "samples": 149760
+    }
+  ],
+  "P09-after": [
+    {
+      "text": "Hai cuộn ra xưởng cùng ngày chưa chắc được giao cùng ngày.",
+      "file": "d1d49ec4fb4f158d.wav",
+      "samples": 142080
+    }
+  ]
+}

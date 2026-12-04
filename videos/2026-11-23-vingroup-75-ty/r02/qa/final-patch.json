@@ -1,0 +1,48 @@
+{
+  "repairs": [
+    {
+      "format": "main",
+      "sceneIds": [
+        "u01",
+        "u02",
+        "u10",
+        "u12",
+        "u14",
+        "u18",
+        "u19",
+        "u20",
+        "u22",
+        "u26",
+        "u29",
+        "u30"
+      ],
+      "backup": "renderer-upgrade\\main-picture-before-final-patch.mp4",
+      "wallSeconds": 319.1247715000063,
+      "frames": 13206
+    },
+    {
+      "format": "square",
+      "sceneIds": [
+        "u01",
+        "u02",
+        "u10",
+        "u12",
+        "u14",
+        "u18",
+        "u19",
+        "u20",
+        "u22",
+        "u26",
+        "u29",
+        "u30"
+      ],
+      "backup": "renderer-upgrade\\square-picture-before-final-patch.mp4",
+      "wallSeconds": 164.1878697000211,
+      "frames": 13206
+    }
+  ],
+  "audioSHA256Unchanged": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8",
+  "timingAndCaptionTextUnchanged": true,
+  "reason": "Remove all inserted logos, crop flagged intrinsic source brands and signage, exclude branded robot/hotel footage and mismatched retail footage; correct result-chart negative/positive common baseline and graphic continuation after footage.",
+  "method": "Exact-frame whole-scene replacement then H264 encoding; unselected composition unchanged, not claimed byte-identical pixels."
+}

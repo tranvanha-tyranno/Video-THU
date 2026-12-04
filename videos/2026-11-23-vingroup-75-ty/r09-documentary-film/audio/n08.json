@@ -1,0 +1,15 @@
+{
+  "id": "n08",
+  "captionText": "Vật tư đã tới công trường. Công trình có thêm vật liệu, nhà thầu gửi hóa đơn, nhưng hai bên đã hẹn kỳ sau mới thanh toán. Tiền chưa rời tài khoản ngay hôm nay. Song khoản phải trả đã ở đó, bên cạnh nghĩa vụ giao nhà cho khách. Nhìn riêng số dư lúc này rất dễ thấy yên tâm quá sớm: tiền còn, việc phải làm và tiền phải trả cũng còn.",
+  "text": "Vật tư đã tới công trường. Công trình có thêm vật liệu, nhà thầu gửi hóa đơn, nhưng hai bên đã hẹn kỳ sau mới thanh toán. Tiền chưa rời tài khoản ngay hôm nay. Song khoản phải trả đã ở đó, bên cạnh nghĩa vụ giao nhà cho khách. Nhìn riêng số dư lúc này rất dễ thấy yên tâm quá sớm: tiền còn, việc phải làm và tiền phải trả cũng còn.",
+  "requestSHA256": "d5c68f576a730d9ad07ecebd6174c0c92b8c5d52a685af9121e18754fd47434e",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.31,
+  "sha256": "e607bba5cdca43c761251b006ee22f246b8c3bd0b5c8881c14737933c0bafd4f",
+  "wallSeconds": 12.360114000039175,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

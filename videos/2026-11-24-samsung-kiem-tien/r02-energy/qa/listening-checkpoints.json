@@ -1,0 +1,67 @@
+[
+  {
+    "time": 26.966666666666665,
+    "frame": 809,
+    "scene": "e03",
+    "action": "thẻ chạm máy thanh toán",
+    "asset": "key",
+    "duration": 0.25,
+    "sourceTrimSeconds": 0.0,
+    "requestedPeakGainBeforeCompression": 0.12,
+    "actualPeak": 0.23530052602291107,
+    "targetRMS": 0.03,
+    "sfxRMSDBFS": -32.19152566579642,
+    "voiceRMSDBFS": -21.945257235810537,
+    "relativeRMSDB": -10.24626842998588
+  },
+  {
+    "time": 107.28,
+    "frame": 3218,
+    "scene": "e08",
+    "action": "người1nhận khay",
+    "asset": "crate",
+    "duration": 0.3,
+    "sourceTrimSeconds": 0.0616875,
+    "requestedPeakGainBeforeCompression": 0.14,
+    "actualPeak": 0.20725426077842712,
+    "targetRMS": 0.038,
+    "sfxRMSDBFS": -28.871274065641575,
+    "voiceRMSDBFS": -19.022531254088545,
+    "relativeRMSDB": -9.848742811553029
+  },
+  {
+    "scene": "e09",
+    "time": 129.33333333333331,
+    "action": "Phần còn lại thành40, cùng lô vàchi phí80"
+  },
+  {
+    "time": 157.43333333333337,
+    "frame": 4723,
+    "scene": "e11",
+    "action": "đầu kiểm chạm chip",
+    "asset": "machine",
+    "duration": 0.35,
+    "sourceTrimSeconds": 0.028583333333333332,
+    "requestedPeakGainBeforeCompression": 0.15,
+    "actualPeak": 0.19459134340286255,
+    "targetRMS": 0.038,
+    "sfxRMSDBFS": -29.035823739700252,
+    "voiceRMSDBFS": -23.51170402335969,
+    "relativeRMSDB": -5.52411971634056
+  },
+  {
+    "time": 169.68333333333334,
+    "frame": 5090,
+    "scene": "e12",
+    "action": "khách nhận hàng",
+    "asset": "crate",
+    "duration": 0.4,
+    "sourceTrimSeconds": 0.0616875,
+    "requestedPeakGainBeforeCompression": 0.14,
+    "actualPeak": 0.2176346331834793,
+    "targetRMS": 0.038,
+    "sfxRMSDBFS": -28.99559852057994,
+    "voiceRMSDBFS": -23.48550830815676,
+    "relativeRMSDB": -5.5100902124231785
+  }
+]

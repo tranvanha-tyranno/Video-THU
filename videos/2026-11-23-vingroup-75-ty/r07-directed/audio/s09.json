@@ -1,0 +1,15 @@
+{
+  "id": "s09",
+  "captionText": "Nhưng vì sao vẫn có lãi? Trên trang mười, dòng lợi nhuận thuần từ hoạt động kinh doanh âm khoảng chín nghìn tỷ. Dòng lợi nhuận khác dương hơn hai mươi nghìn tỷ, bù lại phần âm đó. Sau thuế, tổng kết quả vẫn dương. Đây là số hợp nhất của cả nhóm công ty, đã tính cả thu nhập và chi phí tài chính; không phải riêng lỗ bán ô tô.",
+  "text": "Nhưng vì sao vẫn có lãi? Trên trang mười, dòng lợi nhuận thuần từ hoạt động kinh doanh âm khoảng chín nghìn tỷ. Dòng lợi nhuận khác dương hơn hai mươi nghìn tỷ, bù lại phần âm đó. Sau thuế, tổng kết quả vẫn dương. Đây là số hợp nhất của cả nhóm công ty, đã tính cả thu nhập và chi phí tài chính; không phải riêng lỗ bán ô tô.",
+  "requestSHA256": "a6ed78b5d0147c9d95bed32f9ff13b2baaffdd56718d0222ca401556a4f9bac4",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.6,
+  "sha256": "5d16b504dd1a5dd89d5df764b1376f5f4f4a62b7e2c725c00525692d75977d36",
+  "wallSeconds": 17.360132599947974,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

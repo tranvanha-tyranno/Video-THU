@@ -1,0 +1,74 @@
+[
+  {
+    "file": "vingroup_upgrade.py",
+    "sha256": "a9663902c0b0633d619c06b5b52db14a305789c4702f1809ba05bad31554f8aa"
+  },
+  {
+    "file": "vingroup_upgrade_content.py",
+    "sha256": "690b8ef6e9726a41b33d849fad3b8224ac3fa3558c7d1a4f5fcd201d338b3780"
+  },
+  {
+    "file": "vingroup_upgrade_qa.py",
+    "sha256": "eef32371b5adae5ac0579573df1ecdc5f6203f099fc8b3ec23700e2f3b08173d"
+  },
+  {
+    "file": "OVA_PROJECT_PROMPT.md",
+    "sha256": "ec08fbb4d0b7e7aa6f401bbed2a4eec5b4fe0f811fd544b0b2689ce06aca5788"
+  },
+  {
+    "file": "Graphics.tsx",
+    "sha256": "d968a8979735e88915e53b9cfa9ebb15968a689ad60b19aa84c00b30ac58f756"
+  },
+  {
+    "file": "index.tsx",
+    "sha256": "99d2156fe20fff89af5ce54d56bcb6f95ee45a62a5958e4329ab8479c25ae7b9"
+  },
+  {
+    "file": "Mechanisms.tsx",
+    "sha256": "59db0f18dc173798befacb8879e8cced0a3b016a2a195300d018c60a55945392"
+  },
+  {
+    "file": "types.ts",
+    "sha256": "62184739baef0d49f33cc3cfdbd49fef06961a3c9df84f09d5724251055e1146"
+  },
+  {
+    "file": "vingroup-upgrade-entry.tsx",
+    "sha256": "940a418dc0f4b9d414794c5fd8b755411388b3ea96b92b42396f52245137ea8c"
+  },
+  {
+    "file": "render-vingroup-upgrade.mjs",
+    "sha256": "de633eb8bb36bd6f610bc7f2ca7d3718b732355c7c01ece9b38860f5de065eda"
+  },
+  {
+    "file": "timeline.json",
+    "sha256": "32a69a257d88f7c4ec7edd525f0b4f90e28d30e1acf66f9debff309cdc70308d"
+  },
+  {
+    "file": "content.json",
+    "sha256": "fd71e17be5baa44fc9c6adbaf3a69763bc370584a4f6a6c5510f3bffdc751a8e"
+  },
+  {
+    "file": "editorial-map.json",
+    "sha256": "553506c7d268961deb65779d6d992ba983fffa1a7d82111ef161d2abaa361f7b"
+  },
+  {
+    "file": "ASSET-CREDITS.md",
+    "sha256": "6d59f575369e2c69dcdea9bb45d0f62a640212bdb511c44f8f1a959332e9918e"
+  },
+  {
+    "file": "logo-free-video-map.json",
+    "sha256": "498fb2a3502f1645e7f1f7cdceab4f67ca0cb2f62a5eb415a35d0d875590d018"
+  },
+  {
+    "file": "logo-free-photo-crops.json",
+    "sha256": "4b4ebcce1188e172c813b77d46b1a1d7faa3b9ea225bb8e5c65e8ab5cfe8b04d"
+  },
+  {
+    "file": "voice-preset.json",
+    "sha256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1"
+  },
+  {
+    "file": "vingroup_upgrade_packaging.py",
+    "sha256": "a4e4678b3e2f3b6fc67277bd863f3ba5b43a5c8d298d6131202b42f29edb7e6c"
+  }
+]

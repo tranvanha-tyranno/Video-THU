@@ -1,0 +1,15 @@
+{
+  "id": "bye",
+  "kind": "night",
+  "label": "",
+  "value": "",
+  "pose": "06-idea",
+  "beats": [
+    {
+      "caption": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "spoken": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "file": "246607728331240a.wav",
+      "samples": 153600
+    }
+  ]
+}

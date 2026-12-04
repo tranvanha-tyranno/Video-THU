@@ -1,0 +1,15 @@
+{
+  "id": "s19",
+  "captionText": "Bây giờ nối các phần lại. Theo trang mười ba, tiền đầu kỳ khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung tiền, đầu tư lấy ra, hoạt động tài chính bổ sung thêm, rồi có điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Phải nhìn cả đường đi, không chọn riêng một con số đẹp.",
+  "text": "Bây giờ nối các phần lại. Theo trang mười ba, tiền đầu kỳ khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung tiền, đầu tư lấy ra, hoạt động tài chính bổ sung thêm, rồi có điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Phải nhìn cả đường đi, không chọn riêng một con số đẹp.",
+  "requestSHA256": "bd9f14ca873e8de96a9bcbfc46220036e71bdd7c8221611c9d2d273be4953643",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.68,
+  "sha256": "e21df7a483268c0541553e4b84dfbab5637be5df381b62ef7a1a03343ff587c1",
+  "wallSeconds": 16.439618599950336,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

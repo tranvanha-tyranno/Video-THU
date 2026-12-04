@@ -1,0 +1,326 @@
+{
+  "audioSHA256": "79db97ea4fd3e3a39808bc9279933586757250f7b2920f2957d442ba62d3c71a",
+  "text": "Thuyết minh 32 tác tiếp, riêng lãi vai khoảng 12 .650 tỷ, chi phí phát hành hơn 1 .066 tỷ. Cộng lại mới ra con số trên tiêu đề, riêng lãi vai bình quân khoảng 69 ,9 tỷ mỗi ngày. Đây là chi phí sử dụng vốn khác với lợi nhuận kiếm được.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.2,
+      "text": " Thuyết",
+      "probability": 0.6116534223159155
+    },
+    {
+      "start": 0.2,
+      "end": 0.4,
+      "text": " minh",
+      "probability": 0.6843379884958267
+    },
+    {
+      "start": 0.4,
+      "end": 0.78,
+      "text": " 32",
+      "probability": 0.922440230846405
+    },
+    {
+      "start": 0.78,
+      "end": 1.06,
+      "text": " tác",
+      "probability": 0.8261455297470093
+    },
+    {
+      "start": 1.06,
+      "end": 1.2,
+      "text": " tiếp,",
+      "probability": 0.8310478925704956
+    },
+    {
+      "start": 1.6,
+      "end": 1.74,
+      "text": " riêng",
+      "probability": 0.9452145497004191
+    },
+    {
+      "start": 1.74,
+      "end": 1.94,
+      "text": " lãi",
+      "probability": 0.8784046769142151
+    },
+    {
+      "start": 1.94,
+      "end": 2.04,
+      "text": " vai",
+      "probability": 0.6954635977745056
+    },
+    {
+      "start": 2.04,
+      "end": 2.34,
+      "text": " khoảng",
+      "probability": 0.9832174181938171
+    },
+    {
+      "start": 2.34,
+      "end": 2.66,
+      "text": " 12",
+      "probability": 0.9868921637535095
+    },
+    {
+      "start": 2.66,
+      "end": 3.4,
+      "text": ".650",
+      "probability": 0.8922022978464762
+    },
+    {
+      "start": 3.4,
+      "end": 3.7,
+      "text": " tỷ,",
+      "probability": 0.9059281150499979
+    },
+    {
+      "start": 4.12,
+      "end": 4.16,
+      "text": " chi",
+      "probability": 0.7050430774688721
+    },
+    {
+      "start": 4.16,
+      "end": 4.4,
+      "text": " phí",
+      "probability": 0.9463926553726196
+    },
+    {
+      "start": 4.4,
+      "end": 4.6,
+      "text": " phát",
+      "probability": 0.9922695755958557
+    },
+    {
+      "start": 4.6,
+      "end": 4.78,
+      "text": " hành",
+      "probability": 0.9831258058547974
+    },
+    {
+      "start": 4.78,
+      "end": 4.9,
+      "text": " hơn",
+      "probability": 0.9995573163032532
+    },
+    {
+      "start": 4.9,
+      "end": 5.08,
+      "text": " 1",
+      "probability": 0.9374048113822937
+    },
+    {
+      "start": 5.08,
+      "end": 6.12,
+      "text": ".066",
+      "probability": 0.954090436299642
+    },
+    {
+      "start": 6.12,
+      "end": 6.4,
+      "text": " tỷ.",
+      "probability": 0.9875268340110779
+    },
+    {
+      "start": 6.82,
+      "end": 7.0,
+      "text": " Cộng",
+      "probability": 0.9722161889076233
+    },
+    {
+      "start": 7.0,
+      "end": 7.16,
+      "text": " lại",
+      "probability": 0.518231987953186
+    },
+    {
+      "start": 7.16,
+      "end": 7.34,
+      "text": " mới",
+      "probability": 0.9798226952552795
+    },
+    {
+      "start": 7.34,
+      "end": 7.54,
+      "text": " ra",
+      "probability": 0.9640200138092041
+    },
+    {
+      "start": 7.54,
+      "end": 7.66,
+      "text": " con",
+      "probability": 0.9586573839187622
+    },
+    {
+      "start": 7.66,
+      "end": 7.92,
+      "text": " số",
+      "probability": 0.997868537902832
+    },
+    {
+      "start": 7.92,
+      "end": 8.12,
+      "text": " trên",
+      "probability": 0.997978150844574
+    },
+    {
+      "start": 8.12,
+      "end": 8.32,
+      "text": " tiêu",
+      "probability": 0.9283795654773712
+    },
+    {
+      "start": 8.32,
+      "end": 8.54,
+      "text": " đề,",
+      "probability": 0.8985079824924469
+    },
+    {
+      "start": 9.02,
+      "end": 9.3,
+      "text": " riêng",
+      "probability": 0.9917697707811991
+    },
+    {
+      "start": 9.3,
+      "end": 9.52,
+      "text": " lãi",
+      "probability": 0.9979279041290283
+    },
+    {
+      "start": 9.52,
+      "end": 9.62,
+      "text": " vai",
+      "probability": 0.9894854426383972
+    },
+    {
+      "start": 9.62,
+      "end": 9.8,
+      "text": " bình",
+      "probability": 0.9051983952522278
+    },
+    {
+      "start": 9.8,
+      "end": 10.06,
+      "text": " quân",
+      "probability": 0.9712986350059509
+    },
+    {
+      "start": 10.06,
+      "end": 10.54,
+      "text": " khoảng",
+      "probability": 0.9373085498809814
+    },
+    {
+      "start": 10.54,
+      "end": 11.0,
+      "text": " 69",
+      "probability": 0.9938335418701172
+    },
+    {
+      "start": 11.0,
+      "end": 11.5,
+      "text": ",9",
+      "probability": 0.9099485576152802
+    },
+    {
+      "start": 11.5,
+      "end": 11.74,
+      "text": " tỷ",
+      "probability": 0.9892991979916891
+    },
+    {
+      "start": 11.74,
+      "end": 11.88,
+      "text": " mỗi",
+      "probability": 0.9511200487613678
+    },
+    {
+      "start": 11.88,
+      "end": 12.06,
+      "text": " ngày.",
+      "probability": 0.994257926940918
+    },
+    {
+      "start": 12.62,
+      "end": 12.82,
+      "text": " Đây",
+      "probability": 0.6002011895179749
+    },
+    {
+      "start": 12.82,
+      "end": 13.0,
+      "text": " là",
+      "probability": 0.9990766048431396
+    },
+    {
+      "start": 13.0,
+      "end": 13.16,
+      "text": " chi",
+      "probability": 0.9922142624855042
+    },
+    {
+      "start": 13.16,
+      "end": 13.38,
+      "text": " phí",
+      "probability": 0.9966503381729126
+    },
+    {
+      "start": 13.38,
+      "end": 13.56,
+      "text": " sử",
+      "probability": 0.990641862154007
+    },
+    {
+      "start": 13.56,
+      "end": 13.78,
+      "text": " dụng",
+      "probability": 0.9990785717964172
+    },
+    {
+      "start": 13.78,
+      "end": 14.02,
+      "text": " vốn",
+      "probability": 0.9945077896118164
+    },
+    {
+      "start": 14.02,
+      "end": 14.46,
+      "text": " khác",
+      "probability": 0.7759841680526733
+    },
+    {
+      "start": 14.46,
+      "end": 14.72,
+      "text": " với",
+      "probability": 0.9664262533187866
+    },
+    {
+      "start": 14.72,
+      "end": 14.92,
+      "text": " lợi",
+      "probability": 0.9799457987149557
+    },
+    {
+      "start": 14.92,
+      "end": 15.1,
+      "text": " nhuận",
+      "probability": 0.8116624355316162
+    },
+    {
+      "start": 15.1,
+      "end": 15.34,
+      "text": " kiếm",
+      "probability": 0.9759423732757568
+    },
+    {
+      "start": 15.34,
+      "end": 15.46,
+      "text": " được.",
+      "probability": 0.9967454671859741
+    }
+  ],
+  "tokenSimilarity": 0.7107438016528925,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

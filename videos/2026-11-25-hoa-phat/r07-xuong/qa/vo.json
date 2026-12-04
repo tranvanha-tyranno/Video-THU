@@ -1,0 +1,128 @@
+[
+  [
+    "P01",
+    21.352083333333333,
+    27.112083333333334,
+    "Ở Dung Quất, một cuộn thép đi từ dây chuyền cán sang kho thành phẩm. Chi phí làm ra nó đã phát sinh."
+  ],
+  [
+    "P01",
+    27.382916666666667,
+    32.182916666666664,
+    "Nhưng cho tới khi bán được hàng, Hòa Phát vẫn chưa biết phần chênh lệch cuối cùng của lô thép ấy."
+  ],
+  [
+    "P02",
+    53.85208333333333,
+    57.85208333333333,
+    "Trong xưởng cán của Hòa Phát ở Dung Quất, phôi nóng đi qua các trục cán."
+  ],
+  [
+    "P02",
+    58.12291666666667,
+    62.44291666666667,
+    "Dây chuyền cán thêm được nhiều tấn thì chi phí máy móc được chia trên nhiều tấn thép hơn."
+  ],
+  [
+    "P03",
+    108.75208333333333,
+    111.79208333333334,
+    "Thép cuộn cán nóng là đầu mối quan trọng của câu chuyện này."
+  ],
+  [
+    "P03",
+    112.06291666666667,
+    116.86291666666666,
+    "Theo Chứng khoán Á Châu, bán được nhiều thép cuộn hơn là một phần lý do quý ba có lãi cao."
+  ],
+  [
+    "P03-after",
+    117.51875,
+    120.31875,
+    "Nhưng bán thép cuộn chỉ là một phần trong kết quả hợp nhất."
+  ],
+  [
+    "P04",
+    147.98541666666668,
+    151.82541666666665,
+    "Dây chuyền cán phải được đầu tư trước khi có đồng doanh thu đầu tiên."
+  ],
+  [
+    "P04",
+    152.09625,
+    155.13625,
+    "Khoản khấu hao vẫn còn đó, dù xưởng chạy ít hay nhiều."
+  ],
+  [
+    "P05",
+    159.48541666666668,
+    165.00541666666666,
+    "Cũng chừng ấy máy móc, nếu xưởng làm ra và bán được nhiều tấn hơn, mỗi tấn gánh ít tiền khấu hao hơn."
+  ],
+  [
+    "P05-after",
+    168.05208333333334,
+    171.25208333333333,
+    "Còn thép đã vào kho mà chưa bán thì vẫn là hàng tồn."
+  ],
+  [
+    "P06",
+    197.75208333333333,
+    201.35208333333333,
+    "Ở đầu kia của dây chuyền là nguyên liệu. Luyện gang cần than cốc."
+  ],
+  [
+    "P06",
+    201.62291666666667,
+    207.70291666666665,
+    "Theo Chứng khoán Á Châu, khi Hòa Phát dùng nguyên liệu giá thấp đã mua từ trước, giá vốn có thể tăng chậm hơn giá mua mới."
+  ],
+  [
+    "P07",
+    210.11875,
+    213.79875,
+    "Khi lô nguyên liệu cũ dùng hết, xưởng phải tính đến giá của lô thay thế."
+  ],
+  [
+    "P07",
+    214.06958333333333,
+    218.86958333333334,
+    "Nếu đầu vào đắt hơn mà khách không chịu mua thép giá cao hơn, phần lãi trên mỗi tấn sẽ mỏng đi."
+  ],
+  [
+    "P08",
+    269.61875,
+    272.09875,
+    "Ở Dung Quất, thợ đo tấm đồng của thiết bị đúc."
+  ],
+  [
+    "P08",
+    272.3695833333333,
+    276.12958333333336,
+    "Theo dõi độ mòn giúp xưởng chủ động lúc thay, bớt phải dừng máy bất ngờ."
+  ],
+  [
+    "P08-after",
+    277.5520833333333,
+    280.19208333333336,
+    "Đến lô kế tiếp, thử giữ nguyên giá bán xem sao."
+  ],
+  [
+    "P09",
+    328.41875,
+    331.37875,
+    "Cuộn đã xếp vào kho thì xưởng vẫn phải giữ vốn ở đó."
+  ],
+  [
+    "P09",
+    331.64958333333334,
+    334.76958333333334,
+    "Khách nhận chậm, tiền hàng cũng có thể về muộn hơn dự tính."
+  ],
+  [
+    "P09-after",
+    336.91875,
+    339.87875,
+    "Hai cuộn ra xưởng cùng ngày chưa chắc được giao cùng ngày."
+  ]
+]

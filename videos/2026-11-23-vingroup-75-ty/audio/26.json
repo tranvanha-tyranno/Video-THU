@@ -1,0 +1,13 @@
+{
+  "id": "26",
+  "text": "Một dự án có giá trị lớn không thể tự bước vào ngân hàng để trả lãi. Nó cần hoàn thành điều kiện bán, bàn giao và thu tiền. Thiết bị sản xuất cũng cần tạo ra sản phẩm có người mua. Vì thế, tổng tài sản lớn là một dữ kiện; chuyển được tài sản thành tiền đúng thời điểm là bài toán khác.",
+  "requestSHA256": "d34c9f4d72755db838a7b061ec21ef177fac1e7435f8356ed4a82afac4f3b1ca",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.22,
+  "sha256": "560f2e67b9bc2ffe81a86c549dca5fec027c6b9e674f4c268f144ee7a75893d9",
+  "wallSeconds": 22.961905799922533,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

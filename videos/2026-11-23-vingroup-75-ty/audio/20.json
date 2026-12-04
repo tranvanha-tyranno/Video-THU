@@ -1,0 +1,13 @@
+{
+  "id": "20",
+  "text": "Ở ngăn đầu tư, tiền thuần lại âm khoảng chín mươi ba nghìn không trăm ba mươi bốn tỷ đồng. Dòng này tổng hợp nhiều hoạt động đầu tư, chứ không chỉ xây nhà máy. Nó giải thích vì sao dòng tiền kinh doanh dương vẫn có thể đi cùng nhu cầu huy động thêm vốn.",
+  "requestSHA256": "8529f3cd4072f510419a3c158bff43e40a605502a6bef576fabfe401dd5090f5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.22,
+  "sha256": "34eed04a7376f0cf383d7dc07d26fcedd404896a52ea4a2206bc23ada97c4a14",
+  "wallSeconds": 14.279516500071622,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

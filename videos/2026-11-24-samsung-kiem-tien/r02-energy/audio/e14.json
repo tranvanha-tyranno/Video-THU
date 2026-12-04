@@ -1,0 +1,15 @@
+{
+  "id": "e14",
+  "text": "Và câu chuyện đã đi tiếp. Công bố quý ba năm hai nghìn không trăm hai mươi sáu ghi lãi hoạt động một trăm lẻ bảy phẩy bốn nghìn tỷ won, tại trang năm tài liệu kết quả. Đó là kết quả đã công bố. Còn chuyện sau đó phải nhìn lại đơn hàng, giá bán và khả năng giao hàng, chứ không kéo thẳng một đường đi lên.",
+  "captionText": "Và câu chuyện đã đi tiếp. Công bố quý ba năm hai nghìn không trăm hai mươi sáu ghi lãi hoạt động một trăm lẻ bảy phẩy bốn nghìn tỷ won, tại trang năm tài liệu kết quả. Đó là kết quả đã công bố. Còn chuyện sau đó phải nhìn lại đơn hàng, giá bán và khả năng giao hàng, chứ không kéo thẳng một đường đi lên.",
+  "requestSHA256": "989a08f5b69ec7e8c6e899960178baf1312c51c9043b53e79ed9df58ed3c607c",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.88,
+  "sha256": "2b7fd10f449bc7ea51868599aa4fca5af77df72ec056b951b85003f5635d9943",
+  "wallSeconds": 25.302316799992695,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

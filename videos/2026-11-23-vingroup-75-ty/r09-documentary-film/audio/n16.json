@@ -1,0 +1,15 @@
+{
+  "id": "n16",
+  "captionText": "Sang trang số mười ba của báo cáo dòng tiền: có tiền thu từ đi vay, cũng có tiền trả gốc vay. Tính cả các dòng tài chính khác, tổng tiền tài chính thuần dương khoảng năm mươi ba nghìn chín trăm lẻ bốn tỷ đồng. Đây là số sau các dòng vào và ra của nhóm tài chính. Trả gốc đã nằm trong đó; nếu lấy tổng này trừ gốc thêm, mình sẽ tính một lần chi thành hai lần.",
+  "text": "Sang trang số mười ba của báo cáo dòng tiền: có tiền thu từ đi vay, cũng có tiền trả gốc vay. Tính cả các dòng tài chính khác, tổng tiền tài chính thuần dương khoảng năm mươi ba nghìn chín trăm lẻ bốn tỷ đồng. Đây là số sau các dòng vào và ra của nhóm tài chính. Trả gốc đã nằm trong đó; nếu lấy tổng này trừ gốc thêm, mình sẽ tính một lần chi thành hai lần.",
+  "requestSHA256": "40e10873506c47187ba8d137452c757bbcd7d7882b8bd8d02d67c376e4c5f84d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.31,
+  "sha256": "4465f32e13fe6e759eec6b559b6dfe7c79c54530cdbfa0641bed87a483a61f7c",
+  "wallSeconds": 11.322650299989618,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

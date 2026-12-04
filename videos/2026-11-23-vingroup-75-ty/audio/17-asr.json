@@ -1,0 +1,272 @@
+{
+  "audioSHA256": "82bb4c3d7c4b4989bf07ef7ffd611397efacad31ceeaf66a694da054dae1d9d3",
+  "text": "Ở bản đã xóa xét này, lưu chuyển tiền thuân từ hoạt động kinh doanh dương khoảng 70 .749 tỷ đồng. Đây là dòng tiền thuân sau khi đã trừ tiền lại vai trả trong kỳ và thuế thu nhập doanh nghiệp đã nộp.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.16,
+      "text": " Ở",
+      "probability": 0.85013747215271
+    },
+    {
+      "start": 0.16,
+      "end": 0.34,
+      "text": " bản",
+      "probability": 0.9393756687641144
+    },
+    {
+      "start": 0.34,
+      "end": 0.58,
+      "text": " đã",
+      "probability": 0.5314577221870422
+    },
+    {
+      "start": 0.58,
+      "end": 0.86,
+      "text": " xóa",
+      "probability": 0.6820584734280905
+    },
+    {
+      "start": 0.86,
+      "end": 0.98,
+      "text": " xét",
+      "probability": 0.8591715097427368
+    },
+    {
+      "start": 0.98,
+      "end": 1.1,
+      "text": " này,",
+      "probability": 0.9956005811691284
+    },
+    {
+      "start": 1.5,
+      "end": 1.68,
+      "text": " lưu",
+      "probability": 0.9747967521349589
+    },
+    {
+      "start": 1.68,
+      "end": 1.84,
+      "text": " chuyển",
+      "probability": 0.9794707000255585
+    },
+    {
+      "start": 1.84,
+      "end": 2.0,
+      "text": " tiền",
+      "probability": 0.897914707660675
+    },
+    {
+      "start": 2.0,
+      "end": 2.24,
+      "text": " thuân",
+      "probability": 0.7696652114391327
+    },
+    {
+      "start": 2.24,
+      "end": 2.44,
+      "text": " từ",
+      "probability": 0.9860172867774963
+    },
+    {
+      "start": 2.44,
+      "end": 2.58,
+      "text": " hoạt",
+      "probability": 0.9661383628845215
+    },
+    {
+      "start": 2.58,
+      "end": 2.76,
+      "text": " động",
+      "probability": 0.9996097683906555
+    },
+    {
+      "start": 2.76,
+      "end": 2.98,
+      "text": " kinh",
+      "probability": 0.7287848740816116
+    },
+    {
+      "start": 2.98,
+      "end": 3.2,
+      "text": " doanh",
+      "probability": 0.9936526119709015
+    },
+    {
+      "start": 3.2,
+      "end": 3.44,
+      "text": " dương",
+      "probability": 0.5787561386823654
+    },
+    {
+      "start": 3.44,
+      "end": 3.86,
+      "text": " khoảng",
+      "probability": 0.9603211879730225
+    },
+    {
+      "start": 3.86,
+      "end": 4.14,
+      "text": " 70",
+      "probability": 0.8708412051200867
+    },
+    {
+      "start": 4.14,
+      "end": 5.14,
+      "text": ".749",
+      "probability": 0.958678146203359
+    },
+    {
+      "start": 5.14,
+      "end": 5.34,
+      "text": " tỷ",
+      "probability": 0.9192356069882711
+    },
+    {
+      "start": 5.34,
+      "end": 5.54,
+      "text": " đồng.",
+      "probability": 0.89835324883461
+    },
+    {
+      "start": 6.04,
+      "end": 6.2,
+      "text": " Đây",
+      "probability": 0.9867180585861206
+    },
+    {
+      "start": 6.2,
+      "end": 6.32,
+      "text": " là",
+      "probability": 0.9993255138397217
+    },
+    {
+      "start": 6.32,
+      "end": 6.5,
+      "text": " dòng",
+      "probability": 0.7868087887763977
+    },
+    {
+      "start": 6.5,
+      "end": 6.72,
+      "text": " tiền",
+      "probability": 0.9950225353240967
+    },
+    {
+      "start": 6.72,
+      "end": 7.0,
+      "text": " thuân",
+      "probability": 0.9954384863376617
+    },
+    {
+      "start": 7.0,
+      "end": 7.34,
+      "text": " sau",
+      "probability": 0.7300755977630615
+    },
+    {
+      "start": 7.34,
+      "end": 7.52,
+      "text": " khi",
+      "probability": 0.9914501309394836
+    },
+    {
+      "start": 7.52,
+      "end": 7.72,
+      "text": " đã",
+      "probability": 0.9884693026542664
+    },
+    {
+      "start": 7.72,
+      "end": 7.98,
+      "text": " trừ",
+      "probability": 0.6582563519477844
+    },
+    {
+      "start": 7.98,
+      "end": 8.18,
+      "text": " tiền",
+      "probability": 0.984561949968338
+    },
+    {
+      "start": 8.18,
+      "end": 8.3,
+      "text": " lại",
+      "probability": 0.850153386592865
+    },
+    {
+      "start": 8.3,
+      "end": 8.44,
+      "text": " vai",
+      "probability": 0.8821991682052612
+    },
+    {
+      "start": 8.44,
+      "end": 8.74,
+      "text": " trả",
+      "probability": 0.887388676404953
+    },
+    {
+      "start": 8.74,
+      "end": 8.92,
+      "text": " trong",
+      "probability": 0.9846184849739075
+    },
+    {
+      "start": 8.92,
+      "end": 9.48,
+      "text": " kỳ",
+      "probability": 0.9221672018369039
+    },
+    {
+      "start": 9.48,
+      "end": 9.64,
+      "text": " và",
+      "probability": 0.9048213958740234
+    },
+    {
+      "start": 9.64,
+      "end": 9.88,
+      "text": " thuế",
+      "probability": 0.5727082639932632
+    },
+    {
+      "start": 9.88,
+      "end": 9.98,
+      "text": " thu",
+      "probability": 0.847449004650116
+    },
+    {
+      "start": 9.98,
+      "end": 10.16,
+      "text": " nhập",
+      "probability": 0.9670063555240631
+    },
+    {
+      "start": 10.16,
+      "end": 10.32,
+      "text": " doanh",
+      "probability": 0.9526782035827637
+    },
+    {
+      "start": 10.32,
+      "end": 10.5,
+      "text": " nghiệp",
+      "probability": 0.9736834367116293
+    },
+    {
+      "start": 10.5,
+      "end": 10.6,
+      "text": " đã",
+      "probability": 0.9808990955352783
+    },
+    {
+      "start": 10.6,
+      "end": 10.86,
+      "text": " nộp.",
+      "probability": 0.9214803775151571
+    }
+  ],
+  "tokenSimilarity": 0.7872340425531915,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

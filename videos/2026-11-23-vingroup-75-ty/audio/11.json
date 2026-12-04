@@ -1,0 +1,13 @@
+{
+  "id": "11",
+  "text": "Còn một ngả đường nữa: chi phí đi vay có thể được vốn hóa khi đủ điều kiện. Khi ấy, nó đi vào giá trị dự án hoặc tài sản đang hình thành, thay vì đi ngay toàn bộ vào chi phí của kỳ. Thuyết minh mười bảy ghi khoảng một nghìn một trăm năm mươi ba tỷ được vốn hóa trong kỳ. Vì thế, nhìn một dòng chi phí chưa chắc đã thấy hết chi phí đi vay.",
+  "requestSHA256": "cc85aa686924b44847becc7bb5b6a7fd1ba76ac51d6f0cd3284ed5ed10651480",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.49,
+  "sha256": "97db63d389f96fd920b0889e6e8bc6b4f9a4c8ec08a86fd65c8fc07718074d1c",
+  "wallSeconds": 20.524442599969916,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

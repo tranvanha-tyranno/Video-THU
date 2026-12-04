@@ -1,0 +1,89 @@
+{
+  "cues": [
+    {
+      "time": 41.9,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 75.94,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "u06"
+    },
+    {
+      "time": 98.7,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 160.0,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 203.03333333333333,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 279.0,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 284.46,
+      "asset": "kenney-interface-click-001",
+      "peak": 0.045,
+      "reason": "visible figure/state reveal",
+      "scene": "u21"
+    },
+    {
+      "time": 346.8,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    },
+    {
+      "time": 393.06666666666666,
+      "asset": "qubodup-60013-whoosh",
+      "peak": 0.07,
+      "reason": "chapter transition"
+    }
+  ],
+  "musicSelections": [
+    {
+      "asset": "mixkit-723",
+      "start": 0,
+      "duration": 96.0,
+      "fadeSeconds": 4.0
+    },
+    {
+      "asset": "mixkit-419",
+      "start": 92,
+      "duration": 96.02085416666667,
+      "fadeSeconds": 4.0
+    },
+    {
+      "asset": "mixkit-634",
+      "start": 182,
+      "duration": 236.07691666666668,
+      "fadeSeconds": 4.0
+    },
+    {
+      "asset": "mixkit-723",
+      "start": 408,
+      "duration": 32.2,
+      "fadeSeconds": 4.0
+    }
+  ],
+  "speechDuckDb": 8,
+  "speechSpeedChanged": false,
+  "note": "Edits follow narration phrases, not a forced music beat grid. Actual recorded CC0 sounds, not synthesized beeps. Preview derivatives retained with source receipts."
+}

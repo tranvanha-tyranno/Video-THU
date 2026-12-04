@@ -1,0 +1,27 @@
+{
+  "id": "mix",
+  "kind": "balance",
+  "label": "Giỏ hàng đổi",
+  "value": "",
+  "pose": "07-worried",
+  "beats": [
+    {
+      "caption": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi.",
+      "spoken": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi.",
+      "file": "238ed6bc175d77e1.wav",
+      "samples": 280320
+    },
+    {
+      "caption": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ.",
+      "spoken": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ.",
+      "file": "292fe91c74085230.wav",
+      "samples": 188160
+    },
+    {
+      "caption": "Với Apple, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ.",
+      "spoken": "Với Áp pồ, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ.",
+      "file": "aaefd94778d0d4ea.wav",
+      "samples": 380160
+    }
+  ]
+}

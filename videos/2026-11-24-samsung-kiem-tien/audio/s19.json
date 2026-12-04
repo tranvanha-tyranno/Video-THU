@@ -1,0 +1,15 @@
+{
+  "id": "s19",
+  "text": "Bây giờ vẫn lô hàng đó, lượng bán không đổi. Giả sử giá thuận lợi hơn, doanh thu lên một trăm hai mươi, còn chi phí trong ví dụ vẫn là tám mươi. Phần còn lại thành bốn mươi. Doanh thu thêm hai mươi phần trăm, nhưng phần lãi trong phép tính này tăng gấp đôi. Đó là lý do một thay đổi ở giá có thể tạo thay đổi lớn hơn nhiều ở phần còn lại.",
+  "captionText": "Bây giờ vẫn lô hàng đó, lượng bán không đổi. Giả sử giá thuận lợi hơn, doanh thu lên một trăm hai mươi, còn chi phí trong ví dụ vẫn là tám mươi. Phần còn lại thành bốn mươi. Doanh thu thêm hai mươi phần trăm, nhưng phần lãi trong phép tính này tăng gấp đôi. Đó là lý do một thay đổi ở giá có thể tạo thay đổi lớn hơn nhiều ở phần còn lại.",
+  "requestSHA256": "48b6b05e546c69e55e28a38817628f316a7d7857cce096172f991455b25dc494",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.96,
+  "sha256": "f590cf9c447f42d47baf0644a8ec068284dc021d981bd8b367664619e9b0a064",
+  "wallSeconds": 12.866703200037591,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,27 @@
+{
+  "id": "promise",
+  "kind": "book",
+  "label": "Mua trực tiếp · giả định",
+  "value": "≈ 10,9 triệu",
+  "pose": "16-confident",
+  "beats": [
+    {
+      "caption": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+      "spoken": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+      "file": "0703d357bd376456.wav",
+      "samples": 226560
+    },
+    {
+      "caption": "Phép tính mượn biên lãi của cả nhóm sản phẩm Apple, nên nó cho bạn một mốc để hiểu cách tính.",
+      "spoken": "Phép tính mượn biên lãi của cả nhóm sản phẩm Áp pồ, nên nó cho bạn một mốc để hiểu cách tính.",
+      "file": "2ce57fac6d03549b.wav",
+      "samples": 238080
+    },
+    {
+      "caption": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau.",
+      "spoken": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau.",
+      "file": "9d952f128d0e03ac.wav",
+      "samples": 288000
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "pexelsID": 9226321,
+  "pageURL": "https://www.pexels.com/video/time-lapse-of-men-working-at-a-construction-site-9226321/",
+  "actualSubject": "Active construction time lapse; context only, not measured actual speed/progress of Vingroup",
+  "id": "pexels-9226321",
+  "file": "assets/raw/pexels-9226321.mp4",
+  "sha256": "8cd6be88dd28ab6b4de4b1bb8604ff6b1d6b48d6412e45c35f384424307bec6b",
+  "bytes": 9076743,
+  "durationSeconds": 25.4,
+  "downloadURL": "https://videos.pexels.com/video-files/9226321/9226321-hd_1280_720_30fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 5.932,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-9226321.jpg"
+  },
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

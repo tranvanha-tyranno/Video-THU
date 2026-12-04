@@ -1,0 +1,39 @@
+{
+  "mono": {
+    "integratedLUFS": -19.0,
+    "truePeakDBTP": -5.2,
+    "method": "Average L/R channels equally; no renormalization."
+  },
+  "checks": [
+    {
+      "time": 52.12,
+      "label": "Phone payment contact",
+      "frame": 1564,
+      "scope": "Actual MP4 frames at cue +/-0.1s and mixed waveform; not isolated audible SFX or continuous listening."
+    },
+    {
+      "time": 274.8,
+      "label": "First delivery after footage",
+      "frame": 8244,
+      "scope": "Actual MP4 frames at cue +/-0.1s and mixed waveform; not isolated audible SFX or continuous listening."
+    },
+    {
+      "time": 306.16,
+      "label": "Illustrative revenue change",
+      "frame": 9185,
+      "scope": "Actual MP4 frames at cue +/-0.1s and mixed waveform; not isolated audible SFX or continuous listening."
+    },
+    {
+      "time": 382.1833333,
+      "label": "Probe touches chip",
+      "frame": 11465,
+      "scope": "Actual MP4 frames at cue +/-0.1s and mixed waveform; not isolated audible SFX or continuous listening."
+    },
+    {
+      "time": 408.5633333,
+      "label": "Customer accepts test",
+      "frame": 12257,
+      "scope": "Actual MP4 frames at cue +/-0.1s and mixed waveform; not isolated audible SFX or continuous listening."
+    }
+  ]
+}

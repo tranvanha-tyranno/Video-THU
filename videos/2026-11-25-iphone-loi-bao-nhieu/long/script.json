@@ -1,0 +1,620 @@
+[
+  {
+    "id": "ident",
+    "kind": "night",
+    "label": "",
+    "value": "",
+    "pose": "11-point-right",
+    "beats": [
+      {
+        "caption": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+        "spoken": "Sự thật ẩn giấu. Mình là Cú Đèn."
+      },
+      {
+        "caption": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+        "spoken": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày."
+      }
+    ]
+  },
+  {
+    "id": "hook",
+    "kind": "shop",
+    "label": "Giá trên hóa đơn",
+    "value": "30 triệu",
+    "pose": "06-idea",
+    "beats": [
+      {
+        "caption": "Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản.",
+        "spoken": "Bạn cầm chiếc ai phôn, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản."
+      },
+      {
+        "caption": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Apple giữ lại bao nhiêu sau khi trừ giá vốn?",
+        "spoken": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Áp pồ giữ lại bao nhiêu sau khi trừ giá vốn?"
+      },
+      {
+        "caption": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.",
+        "spoken": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu."
+      }
+    ]
+  },
+  {
+    "id": "promise",
+    "kind": "book",
+    "label": "Mua trực tiếp · giả định",
+    "value": "≈ 10,9 triệu",
+    "pose": "16-confident",
+    "beats": [
+      {
+        "caption": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+        "spoken": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp."
+      },
+      {
+        "caption": "Phép tính mượn biên lãi của cả nhóm sản phẩm Apple, nên nó cho bạn một mốc để hiểu cách tính.",
+        "spoken": "Phép tính mượn biên lãi của cả nhóm sản phẩm Áp pồ, nên nó cho bạn một mốc để hiểu cách tính."
+      },
+      {
+        "caption": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau.",
+        "spoken": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau."
+      }
+    ]
+  },
+  {
+    "id": "receipt",
+    "kind": "receipt",
+    "label": "Tổng thanh toán",
+    "value": "30 triệu",
+    "pose": "05-questioning",
+    "beats": [
+      {
+        "caption": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng.",
+        "spoken": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng."
+      },
+      {
+        "caption": "Khi Apple bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng.",
+        "spoken": "Khi Áp pồ bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng."
+      },
+      {
+        "caption": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng.",
+        "spoken": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng."
+      }
+    ]
+  },
+  {
+    "id": "vat",
+    "kind": "receipt",
+    "label": "Giá trước thuế",
+    "value": "27,78 triệu",
+    "pose": "13-point-left",
+    "beats": [
+      {
+        "caption": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám.",
+        "spoken": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám."
+      },
+      {
+        "caption": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám.",
+        "spoken": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám."
+      },
+      {
+        "caption": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.",
+        "spoken": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế."
+      }
+    ]
+  },
+  {
+    "id": "direct",
+    "kind": "shop",
+    "label": "Giá đã tách thuế",
+    "value": "27,78 triệu",
+    "pose": "14-point-up",
+    "beats": [
+      {
+        "caption": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Apple bán trực tiếp, đây là điểm bắt đầu để minh họa.",
+        "spoken": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Áp pồ bán trực tiếp, đây là điểm bắt đầu để minh họa."
+      },
+      {
+        "caption": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan.",
+        "spoken": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan."
+      },
+      {
+        "caption": "Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao.",
+        "spoken": "Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao."
+      }
+    ]
+  },
+  {
+    "id": "supply",
+    "kind": "bench",
+    "label": "Màn hình · pin · bo mạch",
+    "value": "",
+    "pose": "07-worried",
+    "beats": [
+      {
+        "caption": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh.",
+        "spoken": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh."
+      },
+      {
+        "caption": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính.",
+        "spoken": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính."
+      },
+      {
+        "caption": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện.",
+        "spoken": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện."
+      }
+    ]
+  },
+  {
+    "id": "assembly",
+    "kind": "bench",
+    "label": "Từ linh kiện đến máy",
+    "value": "",
+    "pose": "11-point-right",
+    "beats": [
+      {
+        "caption": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được.",
+        "spoken": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được."
+      },
+      {
+        "caption": "Apple mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện.",
+        "spoken": "Áp pồ mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện."
+      },
+      {
+        "caption": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp.",
+        "spoken": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp."
+      }
+    ]
+  },
+  {
+    "id": "logistics",
+    "kind": "warehouse",
+    "label": "Máy vào kho",
+    "value": "",
+    "pose": "06-idea",
+    "beats": [
+      {
+        "caption": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng.",
+        "spoken": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng."
+      },
+      {
+        "caption": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo.",
+        "spoken": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo."
+      },
+      {
+        "caption": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Apple ghi nhận và khoản giá vốn Apple ghi sổ.",
+        "spoken": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Áp pồ ghi nhận và khoản giá vốn Áp pồ ghi sổ."
+      }
+    ]
+  },
+  {
+    "id": "revenue",
+    "kind": "revenue",
+    "label": "",
+    "value": "",
+    "pose": "16-confident",
+    "beats": [
+      {
+        "caption": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng iPhone, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu.",
+        "spoken": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng ai phôn, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu."
+      },
+      {
+        "caption": "Apple ghi doanh thu iPhone khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la.",
+        "spoken": "Áp pồ ghi doanh thu ai phôn khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la."
+      },
+      {
+        "caption": "Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.",
+        "spoken": "Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc."
+      }
+    ]
+  },
+  {
+    "id": "revenueGap",
+    "kind": "book",
+    "label": "Doanh thu iPhone",
+    "value": "Có số",
+    "pose": "05-questioning",
+    "beats": [
+      {
+        "caption": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán iPhone trong cả năm.",
+        "spoken": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán ai phôn trong cả năm."
+      },
+      {
+        "caption": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Apple ghi cho chiếc đó và giá vốn gắn với nó.",
+        "spoken": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Áp pồ ghi cho chiếc đó và giá vốn gắn với nó."
+      },
+      {
+        "caption": "Hãy thử lật sang ô giá vốn riêng của iPhone. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau.",
+        "spoken": "Hãy thử lật sang ô giá vốn riêng của ai phôn. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau."
+      }
+    ]
+  },
+  {
+    "id": "margin",
+    "kind": "margin",
+    "label": "",
+    "value": "",
+    "pose": "13-point-left",
+    "beats": [
+      {
+        "caption": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Products và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm.",
+        "spoken": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Pró đấc và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm."
+      },
+      {
+        "caption": "Nhóm sản phẩm ở đây có iPhone, máy Mac, iPad, thiết bị đeo, đồ gia dụng và phụ kiện.",
+        "spoken": "Nhóm sản phẩm ở đây có ai phôn, máy mác, ai pát, thiết bị đeo, đồ gia dụng và phụ kiện."
+      },
+      {
+        "caption": "Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.",
+        "spoken": "Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp."
+      }
+    ]
+  },
+  {
+    "id": "weight",
+    "kind": "balance",
+    "label": "Ví dụ hai mặt hàng",
+    "value": "35%",
+    "pose": "14-point-up",
+    "beats": [
+      {
+        "caption": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng.",
+        "spoken": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng."
+      },
+      {
+        "caption": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm.",
+        "spoken": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm."
+      },
+      {
+        "caption": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa.",
+        "spoken": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa."
+      }
+    ]
+  },
+  {
+    "id": "mix",
+    "kind": "balance",
+    "label": "Giỏ hàng đổi",
+    "value": "",
+    "pose": "07-worried",
+    "beats": [
+      {
+        "caption": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi.",
+        "spoken": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi."
+      },
+      {
+        "caption": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ.",
+        "spoken": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ."
+      },
+      {
+        "caption": "Với Apple, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ.",
+        "spoken": "Với Áp pồ, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ."
+      }
+    ]
+  },
+  {
+    "id": "multiply",
+    "kind": "book",
+    "label": "Lãi gộp giả định",
+    "value": "≈ 10,9 triệu",
+    "pose": "11-point-right",
+    "beats": [
+      {
+        "caption": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm.",
+        "spoken": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm."
+      },
+      {
+        "caption": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+        "spoken": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp."
+      },
+      {
+        "caption": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.",
+        "spoken": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo."
+      }
+    ]
+  },
+  {
+    "id": "balance",
+    "kind": "balance",
+    "label": "Giá vốn giả định",
+    "value": "≈ 16,86 triệu",
+    "pose": "06-idea",
+    "beats": [
+      {
+        "caption": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu.",
+        "spoken": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu."
+      },
+      {
+        "caption": "Đây là số suy ra từ giả định của mình.",
+        "spoken": "Đây là số suy ra từ giả định của mình."
+      },
+      {
+        "caption": "Muốn biết Apple thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm.",
+        "spoken": "Muốn biết Áp pồ thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm."
+      }
+    ]
+  },
+  {
+    "id": "variants",
+    "kind": "balance",
+    "label": "Hai phép thử",
+    "value": "30% · 45%",
+    "pose": "16-confident",
+    "beats": [
+      {
+        "caption": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu.",
+        "spoken": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu."
+      },
+      {
+        "caption": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu.",
+        "spoken": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu."
+      },
+      {
+        "caption": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác.",
+        "spoken": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác."
+      }
+    ]
+  },
+  {
+    "id": "retail",
+    "kind": "shop",
+    "label": "Cùng giá người mua",
+    "value": "30 triệu",
+    "pose": "05-questioning",
+    "beats": [
+      {
+        "caption": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc iPhone.",
+        "spoken": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc ai phôn."
+      },
+      {
+        "caption": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng.",
+        "spoken": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng."
+      },
+      {
+        "caption": "Vậy tại sao cùng một thẻ giá, phép tính cho Apple lại phải bắt đầu ở một số khác?",
+        "spoken": "Vậy tại sao cùng một thẻ giá, phép tính cho Áp pồ lại phải bắt đầu ở một số khác?"
+      }
+    ]
+  },
+  {
+    "id": "twoBills",
+    "kind": "transfer",
+    "label": "Hai hóa đơn",
+    "value": "",
+    "pose": "13-point-left",
+    "beats": [
+      {
+        "caption": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn.",
+        "spoken": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn."
+      },
+      {
+        "caption": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy.",
+        "spoken": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy."
+      },
+      {
+        "caption": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Apple ghi qua kênh phân phối của chiếc máy này.",
+        "spoken": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Áp pồ ghi qua kênh phân phối của chiếc máy này."
+      }
+    ]
+  },
+  {
+    "id": "channel",
+    "kind": "channel",
+    "label": "",
+    "value": "",
+    "pose": "14-point-up",
+    "beats": [
+      {
+        "caption": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai.",
+        "spoken": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai."
+      },
+      {
+        "caption": "Apple cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại.",
+        "spoken": "Áp pồ cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại."
+      },
+      {
+        "caption": "Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của iPhone bán qua đại lý ở Việt Nam.",
+        "spoken": "Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của ai phôn bán qua đại lý ở Việt Nam."
+      }
+    ]
+  },
+  {
+    "id": "markdown",
+    "kind": "shop",
+    "label": "Giá tại quầy thay đổi",
+    "value": "",
+    "pose": "07-worried",
+    "beats": [
+      {
+        "caption": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ.",
+        "spoken": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ."
+      },
+      {
+        "caption": "Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác.",
+        "spoken": "Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác."
+      },
+      {
+        "caption": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Apple đã ghi nhận giá nào cho lô hàng.",
+        "spoken": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Áp pồ đã ghi nhận giá nào cho lô hàng."
+      }
+    ]
+  },
+  {
+    "id": "risk",
+    "kind": "warehouse",
+    "label": "Chiếc máy còn trên kệ",
+    "value": "",
+    "pose": "11-point-right",
+    "beats": [
+      {
+        "caption": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn.",
+        "spoken": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn."
+      },
+      {
+        "caption": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng.",
+        "spoken": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng."
+      },
+      {
+        "caption": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau.",
+        "spoken": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau."
+      }
+    ]
+  },
+  {
+    "id": "costs",
+    "kind": "costs",
+    "label": "",
+    "value": "",
+    "pose": "06-idea",
+    "beats": [
+      {
+        "caption": "Quay lại trang hai mươi bảy báo cáo Apple. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động.",
+        "spoken": "Quay lại trang hai mươi bảy báo cáo Áp pồ. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động."
+      },
+      {
+        "caption": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu.",
+        "spoken": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu."
+      },
+      {
+        "caption": "Đó là chi phí của toàn Apple. Mình chưa có cách chia con số đó cho từng chiếc iPhone.",
+        "spoken": "Đó là chi phí của toàn Áp pồ. Mình chưa có cách chia con số đó cho từng chiếc ai phôn."
+      }
+    ]
+  },
+  {
+    "id": "rd",
+    "kind": "bench",
+    "label": "Phát triển qua nhiều đời máy",
+    "value": "",
+    "pose": "16-confident",
+    "beats": [
+      {
+        "caption": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại.",
+        "spoken": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại."
+      },
+      {
+        "caption": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ.",
+        "spoken": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ."
+      },
+      {
+        "caption": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi.",
+        "spoken": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi."
+      }
+    ]
+  },
+  {
+    "id": "net",
+    "kind": "ledger",
+    "label": "Qua sổ chi phí",
+    "value": "Lãi ròng?",
+    "pose": "05-questioning",
+    "beats": [
+      {
+        "caption": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động.",
+        "spoken": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động."
+      },
+      {
+        "caption": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập.",
+        "spoken": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập."
+      },
+      {
+        "caption": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Apple bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có.",
+        "spoken": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Áp pồ bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có."
+      }
+    ]
+  },
+  {
+    "id": "services",
+    "kind": "services",
+    "label": "",
+    "value": "",
+    "pose": "13-point-left",
+    "beats": [
+      {
+        "caption": "Ở cùng trang đó, bạn còn thấy dòng Services, tức dịch vụ. Biên lãi gộp FY hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm.",
+        "spoken": "Ở cùng trang đó, bạn còn thấy dòng sơ vịch, tức dịch vụ. Biên lãi gộp năm tài chính hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm."
+      },
+      {
+        "caption": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác.",
+        "spoken": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác."
+      },
+      {
+        "caption": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.",
+        "spoken": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng."
+      }
+    ]
+  },
+  {
+    "id": "calendar",
+    "kind": "calendar",
+    "label": "Dịch vụ có lịch riêng",
+    "value": "",
+    "pose": "14-point-up",
+    "beats": [
+      {
+        "caption": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Apple phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian.",
+        "spoken": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Áp pồ phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian."
+      },
+      {
+        "caption": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm.",
+        "spoken": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm."
+      },
+      {
+        "caption": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh.",
+        "spoken": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh."
+      }
+    ]
+  },
+  {
+    "id": "threeQuestions",
+    "kind": "transfer",
+    "label": "Ba dữ kiện cần kiểm",
+    "value": "",
+    "pose": "07-worried",
+    "beats": [
+      {
+        "caption": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ.",
+        "spoken": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ."
+      },
+      {
+        "caption": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?",
+        "spoken": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?"
+      },
+      {
+        "caption": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định.",
+        "spoken": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định."
+      }
+    ]
+  },
+  {
+    "id": "recap",
+    "kind": "book",
+    "label": "Mua trực tiếp · giả định",
+    "value": "≈ 10,9 triệu",
+    "pose": "11-point-right",
+    "beats": [
+      {
+        "caption": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+        "spoken": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng."
+      },
+      {
+        "caption": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng.",
+        "spoken": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng."
+      },
+      {
+        "caption": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.",
+        "spoken": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính."
+      }
+    ]
+  },
+  {
+    "id": "bye",
+    "kind": "night",
+    "label": "",
+    "value": "",
+    "pose": "06-idea",
+    "beats": [
+      {
+        "caption": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+        "spoken": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo."
+      }
+    ]
+  }
+]

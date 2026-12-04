@@ -1,0 +1,8 @@
+{
+  "shots": 86,
+  "maxPlannedShotSeconds": 4.033333333333333,
+  "selectedFrames": 504,
+  "monoIntegratedLUFS": -19.1,
+  "monoTruePeakDBTP": -4.7,
+  "reviewLimits": "A shot-clock count is not perceived pace; saved samples are not all independently viewed or continuous AV listening."
+}

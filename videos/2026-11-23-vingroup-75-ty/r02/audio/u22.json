@@ -1,0 +1,15 @@
+{
+  "id": "u22",
+  "captionText": "Vì thế, thấy số dư tiền tăng chưa đủ để nói mọi thứ đều khỏe; cũng không thể thấy vay mới rồi nói doanh nghiệp chỉ biết chất thêm nợ. Phải đặt cả hai phía cạnh nhau. Vay mới bổ sung tiền, đồng thời tạo thêm hạn trả. Bảng tổng hợp chưa chỉ ra khoản vay nào đã đi vào dự án nào. Nó cho thấy hai lịch đang được nối bằng nhiều nguồn vốn.",
+  "text": "Vì thế, thấy số dư tiền tăng chưa đủ để nói mọi thứ đều khỏe; cũng không thể thấy vay mới rồi nói doanh nghiệp chỉ biết chất thêm nợ. Phải đặt cả hai phía cạnh nhau. Vay mới bổ sung tiền, đồng thời tạo thêm hạn trả. Bảng tổng hợp chưa chỉ ra khoản vay nào đã đi vào dự án nào. Nó cho thấy hai lịch đang được nối bằng nhiều nguồn vốn.",
+  "requestSHA256": "cb539a57096f642af0677ff6cce739aeea4350e2a40bb0ea5bd3e90324379179",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.6,
+  "sha256": "9ca777034d90690ab0f203101ccbc78f1567202627a07dbdde2c93a5d5a14a20",
+  "wallSeconds": 25.0035976000363,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "n17",
+  "captionText": "Trong ví dụ, một khoản vay có thể giúp trả nhà thầu trong lúc chờ khách thanh toán. Tiền vào tài khoản, nhưng ngày trả khoản vay mới cũng xuất hiện. Nếu tiền bán về đúng dự kiến, khoảng chờ được nối lại. Nếu về chậm, vốn mới đắt hơn hoặc khó vay hơn, sức ép sẽ tăng. Vì vậy, thấy vay mới chưa đủ kết luận an toàn hay nguy hiểm; phải xem điều kiện và lịch trả.",
+  "text": "Trong ví dụ, một khoản vay có thể giúp trả nhà thầu trong lúc chờ khách thanh toán. Tiền vào tài khoản, nhưng ngày trả khoản vay mới cũng xuất hiện. Nếu tiền bán về đúng dự kiến, khoảng chờ được nối lại. Nếu về chậm, vốn mới đắt hơn hoặc khó vay hơn, sức ép sẽ tăng. Vì vậy, thấy vay mới chưa đủ kết luận an toàn hay nguy hiểm; phải xem điều kiện và lịch trả.",
+  "requestSHA256": "775b5a31b4b31f667b29472e2ae1d9c758c6a355f73c1466c196231cd834332b",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.18,
+  "sha256": "ad8870583ea52b46aee031477d452e0ae1f37dba965a90f82a0d5ee83589d7c3",
+  "wallSeconds": 13.988373899948783,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

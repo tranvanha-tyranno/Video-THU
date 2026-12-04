@@ -1,0 +1,15 @@
+{
+  "id": "u17",
+  "captionText": "Trong nửa năm đang xét, dòng tiền kinh doanh thuần của Vingroup dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ. Nghe rất khác với cảm giác chỉ nhìn tiền lãi, đúng không? Số này đã trừ lãi vay thực trả và thuế đã nộp. Không được lấy nó trừ lại tiền lãi thêm một lần.",
+  "text": "Trong nửa năm đang xét, dòng tiền kinh doanh thuần của Vin-grúp dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ. Nghe rất khác với cảm giác chỉ nhìn tiền lãi, đúng không? Số này đã trừ lãi vay thực trả và thuế đã nộp. Không được lấy nó trừ lại tiền lãi thêm một lần.",
+  "requestSHA256": "6f61aef25a454f1586c40856b07b782408a305da7e4b9b9e2df61ad650ccbe9c",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.33,
+  "sha256": "754fe325b6be9fbc795c5462b7ecdfe6c34568679ae5a1a2fba308461460c52f",
+  "wallSeconds": 17.221276800031774,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

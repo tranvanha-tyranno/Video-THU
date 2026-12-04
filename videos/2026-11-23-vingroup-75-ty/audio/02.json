@@ -1,0 +1,13 @@
+{
+  "id": "02",
+  "text": "Mình sẽ mở báo cáo hợp nhất, tìm đúng dòng tạo ra con số này, rồi đi theo tiền. Tính từ đâu? Đã trả thật bao nhiêu? Doanh nghiệp tạo và huy động tiền bằng cách nào? Ba câu hỏi thôi, nhưng chúng thay đổi cách nhìn.",
+  "requestSHA256": "1198a06568987e3d0254e78fe5017dd0d6d7797a6085bffe11092c92d43d6e2f",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 11.12,
+  "sha256": "4b186dc9cd0eade59933fd3a3f378a59cff1018993fb6eef83d7c75ea6d37d8c",
+  "wallSeconds": 13.601079700049013,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

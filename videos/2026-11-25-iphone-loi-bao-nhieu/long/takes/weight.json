@@ -1,0 +1,27 @@
+{
+  "id": "weight",
+  "kind": "balance",
+  "label": "Ví dụ hai mặt hàng",
+  "value": "35%",
+  "pose": "14-point-up",
+  "beats": [
+    {
+      "caption": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng.",
+      "spoken": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng.",
+      "file": "cd0c1faf8f9563bb.wav",
+      "samples": 341760
+    },
+    {
+      "caption": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm.",
+      "spoken": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm.",
+      "file": "81224d139af95ef6.wav",
+      "samples": 222720
+    },
+    {
+      "caption": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa.",
+      "spoken": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa.",
+      "file": "fabe00a364a15c2c.wav",
+      "samples": 238080
+    }
+  ]
+}

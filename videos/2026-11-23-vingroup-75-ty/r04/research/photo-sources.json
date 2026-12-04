@@ -1,0 +1,3582 @@
+[
+  {
+    "id": "c01",
+    "query": "Vinhomes Royal City",
+    "title": "File:Vinhomes Royal City.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vinhomes_Royal_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vinhomes_Royal_City.jpg/1920px-Vinhomes_Royal_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Ltn12345",
+    "description": "Vinhomes Royal City Hanoi",
+    "metadata": {
+      "size": 1791408,
+      "width": 2448,
+      "height": 3264,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vinhomes_Royal_City.jpg/1920px-Vinhomes_Royal_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 2560,
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vinhomes_Royal_City.jpg/1920px-Vinhomes_Royal_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 2560
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vinhomes_Royal_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107365538",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2021-07-09 09:30:18",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Vinhomes Royal City",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Information field template with formatting|Files with coordinates missing SDC location of creation|Photos taken by Ltn12345|Vinhomes Royal City",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "21.001739",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "105.814544",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Vinhomes Royal City Hanoi",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2021-07-09 11:27:39",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ltn12345\" title=\"User:Ltn12345\">Ltn12345</a>",
+          "source": "commons-desc-page"
+        },
+        "Attribution": {
+          "value": "Le Thanh Nguyen (Ltn12345) / <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c01.jpg",
+    "sha256": "8f4416e0665b918fcd74e516c587410f367ea7401a6f9a1ec931f0315b2e425b",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c02",
+    "query": "Vinhomes Royal City",
+    "title": "File:Vinhomes Royal City Hanoi.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Vinhomes_Royal_City_Hanoi.jpg/1920px-Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Ltn12345",
+    "description": "Vinhomes Royal City Hanoi",
+    "metadata": {
+      "size": 2066896,
+      "width": 3264,
+      "height": 2448,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Vinhomes_Royal_City_Hanoi.jpg/1920px-Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1440,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Vinhomes_Royal_City_Hanoi.jpg/1920px-Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1440,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Vinhomes_Royal_City_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107365532",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2021-07-09 09:30:14",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Vinhomes Royal City Hanoi",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Information field template with formatting|Nguyễn Trãi Road, Hanoi|Files with coordinates missing SDC location of creation|Photos taken by Ltn12345",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "21.001836",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "105.814553",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Vinhomes Royal City Hanoi",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2021-07-09 11:24:31",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ltn12345\" title=\"User:Ltn12345\">Ltn12345</a>",
+          "source": "commons-desc-page"
+        },
+        "Attribution": {
+          "value": "Le Thanh Nguyen (Ltn12345) / <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c02.jpg",
+    "sha256": "754bc38458c96f86c4510a0c29f65a14145685a0aed46402aef8bf332fa0320e",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c03",
+    "query": "Vingroup Times City",
+    "title": "File:Newone - VinCity.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Newone_-_VinCity.jpg/1920px-Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_VinCity.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Newone",
+    "description": "Biểu trưng VinCity của Vingroup ở Times City",
+    "metadata": {
+      "size": 2230064,
+      "width": 4032,
+      "height": 3024,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Newone_-_VinCity.jpg/1920px-Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1440,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Newone_-_VinCity.jpg/3840px-Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Newone_-_VinCity.jpg/1920px-Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1440,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Newone_-_VinCity.jpg/3840px-Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Newone_-_VinCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_VinCity.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65470964",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2018-01-13 09:42:58",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - VinCity",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Taken with iPhone X|Vingroup|Times City|Self-published work|January 2018 in Asia",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Biểu trưng VinCity của Vingroup ở Times City",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2018-01-13",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c03.jpg",
+    "sha256": "83b24ac92198445e82eb436bf962b129e996262c69a1f94d4b96f9aa6c1ad1b7",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c04",
+    "query": "Vingroup Times City",
+    "title": "File:VinGroup Times City.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/VinGroup_Times_City.jpg/1920px-VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Nguyen QuocTrung",
+    "description": "VinGroup Times City",
+    "metadata": {
+      "size": 1593020,
+      "width": 3264,
+      "height": 2448,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/VinGroup_Times_City.jpg/1920px-VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1440,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/VinGroup_Times_City.jpg/1920px-VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1440,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/VinGroup_Times_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/90511865",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2020-05-21 14:13:21",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinGroup Times City",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Times City|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinGroup Times City",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2018-04-26 12:52:54",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nguyen_QuocTrung\" class=\"mw-redirect\" title=\"User:Nguyen QuocTrung\">Nguyen QuocTrung</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c04.jpg",
+    "sha256": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c05",
+    "query": "Vinhomes Ocean Park",
+    "title": "File:Cau Dong Tay Vinhomes Ocean Park 3.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg/1920px-Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Wkpd.donhat89",
+    "description": "Cầu Đông Tây Vinhomes Ocean Park 3",
+    "metadata": {
+      "size": 1826642,
+      "width": 3024,
+      "height": 4032,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg/1920px-Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 2560,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg/1920px-Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 2560,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203591215",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2026-11-22 07:17:11",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Cau Dong Tay Vinhomes Ocean Park 3",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|All media needing categories as of 2026|Media needing categories as of 22 November 2026",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Cầu Đông Tây Vinhomes Ocean Park 3",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2026-08-01",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wkpd.donhat89&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wkpd.donhat89 (page does not exist)\">Wkpd.donhat89</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c05.jpg",
+    "sha256": "6d6b845c2b8c4a9e5b68737c49187ef265a930d9cc78869248beb74a573c8c5b",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c06",
+    "query": "Vinhomes Ocean Park",
+    "title": "File:Cau dong tay vhm ocean park 3.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg/1920px-Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Cau_dong_tay_vhm_ocean_park_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Wkpd.donhat89",
+    "description": "Cầu Đông Tây Grand World, Vinhomes Ocean Park 3",
+    "metadata": {
+      "size": 1796125,
+      "width": 2747,
+      "height": 3434,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg/1920px-Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 2400,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg/1920px-Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 2400,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cau_dong_tay_vhm_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cau_dong_tay_vhm_ocean_park_3.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/177271162",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-10-23 18:08:23",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Cau dong tay vhm ocean park 3",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Taken with Realme GT Explorer Master|Vinhomes Ocean Park",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Cầu Đông Tây Grand World, Vinhomes Ocean Park 3",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2025-05-01 20:55:09",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wkpd.donhat89&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wkpd.donhat89 (page does not exist)\">Wkpd.donhat89</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c06.jpg",
+    "sha256": "7cbf127f59e78c0c15549be06a675d9d9f7c1fa2257dce3f7279c8a5c1ae05ae",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c07",
+    "query": "Vinhomes Ocean Park",
+    "title": "File:The grand voyage vinhomes ocean park 3.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg/1920px-The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_grand_voyage_vinhomes_ocean_park_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Wkpd.donhat89",
+    "description": "Vinhomes Ocean Park 3",
+    "metadata": {
+      "size": 838035,
+      "width": 2496,
+      "height": 1663,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg/1920px-The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1279,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg/1920px-The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1279,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_grand_voyage_vinhomes_ocean_park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_grand_voyage_vinhomes_ocean_park_3.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/177310435",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-10-24 16:28:14",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "The grand voyage vinhomes ocean park 3",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Vinhomes Ocean Park",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Vinhomes Ocean Park 3",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2023-12-03",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wkpd.donhat89&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wkpd.donhat89 (page does not exist)\">Wkpd.donhat89</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c07.jpg",
+    "sha256": "fe59f498e50f30dbbffa6ab2e3dcab044f822323f4ee6495ce38b21de8c5a227",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c08",
+    "query": "Vinhomes Ocean Park",
+    "title": "File:Vincom Mega Mall Ocean City.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/6/62/Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincom_Mega_Mall_Ocean_City.jpg/1920px-Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vincom_Mega_Mall_Ocean_City.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Wkpd.donhat89",
+    "description": "Vincom Mega Mall Ocean City",
+    "metadata": {
+      "size": 4614434,
+      "width": 4499,
+      "height": 3375,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincom_Mega_Mall_Ocean_City.jpg/1920px-Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1440,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincom_Mega_Mall_Ocean_City.jpg/3840px-Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincom_Mega_Mall_Ocean_City.jpg/1920px-Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1440,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincom_Mega_Mall_Ocean_City.jpg/3840px-Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Vincom_Mega_Mall_Ocean_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vincom_Mega_Mall_Ocean_City.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/180655957",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-12-25 17:51:40",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Vincom Mega Mall Ocean City",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|Taken with Realme GT Explorer Master|Vinhomes Ocean Park",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Vincom Mega Mall Ocean City",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2025-12-21 17:23:32",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wkpd.donhat89&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wkpd.donhat89 (page does not exist)\">Wkpd.donhat89</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c08.jpg",
+    "sha256": "a2def0ad76278bd2705226e33b27f7bf229919c131688f88551d6be1ad1db3b3",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c09",
+    "query": "Vinhomes Ocean Park",
+    "title": "File:Vinhomes OCP 2.png",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vinhomes_OCP_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vinhomes_OCP_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_OCP_2.png",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Bangnguyenbn11",
+    "description": "The Venice at Vinhomes Ocean Park 3 in Nghia Tru, Hung Yen",
+    "metadata": {
+      "size": 2900426,
+      "width": 1919,
+      "height": 960,
+      "thumburl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vinhomes_OCP_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 1920,
+      "thumbheight": 961,
+      "thumbattribs": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vinhomes_OCP_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 961
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vinhomes_OCP_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vinhomes_OCP_2.png",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/179181194",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-11-30 08:38:12",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Vinhomes OCP 2",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Self-published work|Vinhomes Ocean Park",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "The Venice at Vinhomes Ocean Park 3 in Nghia Tru, Hung Yen",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "8/6/2024",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bangnguyenbn11&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bangnguyenbn11 (page does not exist)\">Bangnguyenbn11</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "status": "failed",
+    "error": "429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Vinhomes_OCP_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "c10",
+    "query": "Vinhomes Ocean Park",
+    "title": "File:Vinhomes Ocean Park 3 ve dem.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg/1920px-Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Ocean_Park_3_ve_dem.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Wkpd.donhat89",
+    "description": "Vinhomes Ocean Park 3 về đêm",
+    "metadata": {
+      "size": 3753278,
+      "width": 5421,
+      "height": 3979,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg/1920px-Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1409,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg/3840px-Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg/1920px-Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1409,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg/3840px-Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Vinhomes_Ocean_Park_3_ve_dem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vinhomes_Ocean_Park_3_ve_dem.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203591683",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2026-11-22 07:24:03",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Vinhomes Ocean Park 3 ve dem",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Self-published work|All media needing categories as of 2026|Media needing categories as of 22 November 2026",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Vinhomes Ocean Park 3 về đêm",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2026-02-20",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wkpd.donhat89&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wkpd.donhat89 (page does not exist)\">Wkpd.donhat89</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c10.jpg",
+    "sha256": "f1ec521656b59baee37eeb22f37072d51741e5efad3b12d4b12ed2f6f6e75081",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c11",
+    "query": "Vinhomes Smart City",
+    "title": "File:Smart City-Coupé (4558738029).jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg/1920px-Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_(4558738029).jpg",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "creator": "Michael Gil from Calgary, AB, Canada",
+    "description": "Smart Fortwo",
+    "metadata": {
+      "size": 1175560,
+      "width": 2848,
+      "height": 2132,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg/1920px-Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1437,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg/1920px-Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1437,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Smart_City-Coup%C3%A9_%284558738029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_(4558738029).jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/37166343",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2014-12-06 16:21:56",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Smart City-Coupé (4558738029)",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Apúlia (Esposende)|Flickr images reviewed by FlickreviewR|Smart automobiles in Portugal|Files with coordinates missing SDC location of creation|Photographs by Michael Gil|Smart City-Coupé",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "41.486462",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "-8.771209",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Smart Fortwo",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2007-12-01 00:00",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/msvg/4558738029/\">Smart Fortwo</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/13907834@N00\">Michael Gil</a> from Calgary, AB, Canada",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY 2.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 2.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/2.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-2.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c11.jpg",
+    "sha256": "75ad809c3fe45e0451a990c5798d4adfa47f786658349c0b1e05d04ad5dfd3d0",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c12",
+    "query": "Vinhomes Smart City",
+    "title": "File:Smart City-Coupé 151131.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/24/Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Smart_City-Coup%C3%A9_151131.jpg/1920px-Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_151131.jpg",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Trop86",
+    "description": "Smart Fortwo in Neu-Ulm",
+    "metadata": {
+      "size": 1454467,
+      "width": 2330,
+      "height": 1510,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Smart_City-Coup%C3%A9_151131.jpg/1920px-Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1244,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/2/24/Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Smart_City-Coup%C3%A9_151131.jpg/1920px-Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1244,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/24/Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Smart_City-Coup%C3%A9_151131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_151131.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153329672",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2024-09-29 16:45:03",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Smart City-Coupé 151131",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Self-published work|Blue automobiles in Neu-Ulm|Hatchbacks in Neu-Ulm|Colorful automobiles in Neu-Ulm|Smart automobiles in Neu-Ulm|Smart City-Coupé|Smart Fortwo in Germany",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Smart Fortwo in Neu-Ulm",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2024-09-29 15:11:30",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Trop86&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Trop86 (page does not exist)\">Trop86</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c12.jpg",
+    "sha256": "dedc58054fb114044b0220cdf4486796b8867cb60e86569d70dd9eadb4accb0a",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c13",
+    "query": "Vinhomes Smart City",
+    "title": "File:Smart City-Coupé passion front.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg/1920px-Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_passion_front.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "creator": "M 93",
+    "description": "Smart Fortwo",
+    "metadata": {
+      "size": 503534,
+      "width": 2295,
+      "height": 1740,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg/1920px-Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1456,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg/1920px-Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1456,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Smart_City-Coup%C3%A9_passion_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_passion_front.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4758312",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2009-08-14 20:26:12",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Smart City-Coupé passion front",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Taken with Casio Exilim EX-Z1080|Self-published work|Smart City-Coupé",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Smart Fortwo",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2008-09-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:M_93\" title=\"User:M 93\">M 93</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c13.jpg",
+    "sha256": "34cfeecbf18946b075fde77ac548614e50dba51a9575bdd4163595c5eebe17c9",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c14",
+    "query": "Vinhomes Smart City",
+    "title": "File:Smart City-Coupé passion rear.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg/1920px-Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_passion_rear.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "creator": "M 93",
+    "description": "Smart Fortwo",
+    "metadata": {
+      "size": 535795,
+      "width": 2334,
+      "height": 1839,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg/1920px-Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1513,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg/1920px-Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1513,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Smart_City-Coup%C3%A9_passion_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_passion_rear.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4758326",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2009-08-14 20:26:31",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Smart City-Coupé passion rear",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Taken with Casio Exilim EX-Z1080|Self-published work|Smart City-Coupé",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Smart Fortwo",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2008-09-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:M_93\" title=\"User:M 93\">M 93</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c14.jpg",
+    "sha256": "cc6a1a686e6e0ad0656906aecf30a4e1eb62dc7025131b42a9c8422f4c15d071",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c15",
+    "query": "Vinhomes Smart City",
+    "title": "File:Smart city and smart learning .png",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/84/Smart_city_and_smart_learning_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/8/84/Smart_city_and_smart_learning_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Smart_city_and_smart_learning_.png",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Juney1981",
+    "description": "Smart city and smart learning",
+    "metadata": {
+      "size": 459083,
+      "width": 1708,
+      "height": 836,
+      "thumburl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Smart_city_and_smart_learning_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 1920,
+      "thumbheight": 940,
+      "thumbattribs": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Smart_city_and_smart_learning_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 940
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Smart_city_and_smart_learning_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Smart_city_and_smart_learning_.png",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/47712856",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2016-03-23 22:20:46",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Smart city and smart learning ",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Smart cities|Self-published work|Smart learning",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Smart city and smart learning",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2016-03-24",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Juney1981&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Juney1981 (page does not exist)\">Juney1981</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "status": "failed",
+    "error": "429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/8/84/Smart_city_and_smart_learning_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "c16",
+    "query": "VinFast factory",
+    "title": "File:Newone - Hung An - VinFast 2020.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg/1920px-Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_Hung_An_-_VinFast_2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Nguyễn Khánh Hưng",
+    "description": "VinFast factory’s gate",
+    "metadata": {
+      "size": 2745684,
+      "width": 5632,
+      "height": 4224,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg/1920px-Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1440,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg/3840px-Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg/1920px-Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1440,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg/3840px-Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Newone_-_Hung_An_-_VinFast_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_Hung_An_-_VinFast_2020.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94152560",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2020-09-16 11:24:31",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - Hung An - VinFast 2020",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Haiphong|VinFast|2020 photographs|Taken with Huawei P30 Lite|VinFast factory",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast factory’s gate",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2020-07-02",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.facebook.com/100009761041612/posts/1262935530708470/\">https://www.facebook.com/100009761041612/posts/1262935530708470/</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Nguyễn Khánh Hưng",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "Ảnh do Nguyễn Khánh Hưng sử dụng điện thoại chụp cổng nhà máy VinFast và Trịnh Thanh An. Cả 2 người đã đồng ý cho sử dụng hình ảnh theo giấy phép CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c16.jpg",
+    "sha256": "595a766447d5ffe6a134cb2af23ffaf38e91b2cb930e87e9dd2dc081b946db20",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c17",
+    "query": "VinFast factory",
+    "title": "File:Newone - VinFast lithium-ion battery for Klara scooter by Bosch.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/83/Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg/1920px-Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Newone",
+    "description": "Pin 17INR19/65-8, 61.2V 22.0Ah model RBLi6022035CA-OS2 của Bosch sử dụng cho xe máy điện Klara của VinFast",
+    "metadata": {
+      "size": 2719773,
+      "width": 3024,
+      "height": 4032,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg/1920px-Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 2560,
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg/1920px-Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 2560
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_VinFast_lithium-ion_battery_for_Klara_scooter_by_Bosch.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/74551210",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2018-11-21 09:13:37",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - VinFast lithium-ion battery for Klara scooter by Bosch",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Lithium-ion batteries|VinFast|VinFast Klara|Self-published work|2018 photographs|Factories in Guangdong|Bosch car equipment|Made in Guangdong|Electric motor scooters in Zhongshan|Phú Diễn",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pin 17INR19/65-8, 61.2V 22.0Ah model RBLi6022035CA-OS2 của <a href=\"//commons.wikimedia.org/wiki/Robert_Bosch_GmbH\" title=\"Robert Bosch GmbH\">Bosch</a> sử dụng cho xe máy điện Klara của VinFast",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2018-11-21",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c17.jpg",
+    "sha256": "0a9f8b7d9042409a847bb76a144d13b521b600a09b4f15b83aa3307bebfeaa14",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c18",
+    "query": "VinFast factory",
+    "title": "File:Newone - Yellow VinFast Evo200 electric scooter.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg/1920px-Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Newone",
+    "description": "Yellow VinFast Evo200 electric scooter at Hai Phong factory",
+    "metadata": {
+      "size": 29641077,
+      "width": 9280,
+      "height": 6944,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg/1920px-Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1437,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg/3840px-Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg/1920px-Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1437,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg/3840px-Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo200_electric_scooter.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123727567",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2022-10-04 10:04:45",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - Yellow VinFast Evo200 electric scooter",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Haiphong|2022 in Vietnam|Self-published work|Yellow vehicles|September in Vietnam|VinFast factory|Taken with Vsmart Aris|VinFast Evo200",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Yellow VinFast Evo200 electric scooter at Hai Phong factory",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-09-29 10:20:06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c18.jpg",
+    "sha256": "2d3676c6e6ef01b777bcf099a10a8bb152bd33c730b868e0d4afb30d58067cc6",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c19",
+    "query": "VinFast factory",
+    "title": "File:Newone - Yellow VinFast Evo & Vento 01.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Newone",
+    "description": "Yellow VinFast electric scooter Evo200 and Vento at VF factory",
+    "metadata": {
+      "size": 46646947,
+      "width": 9280,
+      "height": 6944,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1437,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg/3840px-Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1437,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg/3840px-Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo_%26_Vento_01.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123724426",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2022-10-04 08:58:37",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - Yellow VinFast Evo & Vento 01",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Haiphong|2022 in Vietnam|VinFast Vento|Self-published work|Yellow vehicles|September in Vietnam|VinFast factory|Taken with Vsmart Aris|VinFast Evo200",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Yellow VinFast electric scooter Evo200 and Vento at VF factory",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-09-29 13:54:53",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c19.jpg",
+    "sha256": "ecb8aa36362dc3c573e607296bfddc2391aa9c22e8ddbf8b5c8a3b71f54f1e11",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c20",
+    "query": "VinFast factory",
+    "title": "File:Newone - Yellow VinFast Evo & Vento 02.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Newone",
+    "description": "Yellow VinFast electric scooter Evo200 and Vento at VF factory",
+    "metadata": {
+      "size": 45871324,
+      "width": 9280,
+      "height": 6944,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1437,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg/3840px-Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1437,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg/3840px-Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo_%26_Vento_02.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123724427",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2022-10-04 08:58:37",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - Yellow VinFast Evo & Vento 02",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Haiphong|2022 in Vietnam|VinFast Vento|Self-published work|Yellow vehicles|September in Vietnam|VinFast factory|Taken with Vsmart Aris|VinFast Evo200",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Yellow VinFast electric scooter Evo200 and Vento at VF factory",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-09-29 13:54:53",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c20.jpg",
+    "sha256": "9f6e67bb09d78e09f1fe2f89b961606638e3db0ed7aadde292206b77a107e116",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c21",
+    "query": "VinFast factory",
+    "title": "File:Newone - Yellow VinFast Evo & Vento 03.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Newone",
+    "description": "Yellow VinFast electric scooter Evo200 and Vento at VF factory",
+    "metadata": {
+      "size": 43486558,
+      "width": 9280,
+      "height": 6944,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1437,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg/3840px-Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg/1920px-Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1437,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg/3840px-Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Newone_-_Yellow_VinFast_Evo_%26_Vento_03.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123724428",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2022-10-04 08:58:38",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Newone - Yellow VinFast Evo & Vento 03",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Haiphong|2022 in Vietnam|VinFast Vento|Self-published work|Yellow vehicles|September in Vietnam|VinFast factory|Taken with Vsmart Aris|VinFast Evo200",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Yellow VinFast electric scooter Evo200 and Vento at VF factory",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2022-09-29 13:54:53",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c21.jpg",
+    "sha256": "cb42c95a7ac1a186f5b0858f375e57ae374be08678ddd801dc9c141141b387ca",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c22",
+    "query": "VinFast VF 8",
+    "title": "File:VinFast VF 8 DSC 8470.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/58/VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/VinFast_VF_8_DSC_8470.jpg/1920px-VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8470.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Alexander Migl",
+    "description": "VinFast VF 8 in Stuttgart-Vaihingen",
+    "metadata": {
+      "size": 12308878,
+      "width": 4723,
+      "height": 3157,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/VinFast_VF_8_DSC_8470.jpg/1920px-VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1283,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/VinFast_VF_8_DSC_8470.jpg/3840px-VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/VinFast_VF_8_DSC_8470.jpg/1920px-VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1283,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/VinFast_VF_8_DSC_8470.jpg/3840px-VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/VinFast_VF_8_DSC_8470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8470.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/163252512",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-04-06 18:03:27",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinFast VF 8 DSC 8470",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "VinFast VF 8|Uploaded with VicuñaUploader|Black SUVs|Automobiles in Stuttgart|April 2025 Baden-Württemberg photographs|User Alexander Migl - Stuttgart-Vaihingen in April 2025",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "quality",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast VF 8 in Stuttgart-Vaihingen",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2025-04-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Alexander-93\" title=\"User:Alexander-93\">Alexander Migl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c22.jpg",
+    "sha256": "038d4bc8d2a575dab6b789b7c4357dbb509e1ac4099d06833672a0895865be3c",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c23",
+    "query": "VinFast VF 8",
+    "title": "File:VinFast VF 8 DSC 8474.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/ba/VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/VinFast_VF_8_DSC_8474.jpg/1920px-VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Alexander Migl",
+    "description": "VinFast VF 8 in Stuttgart-Vaihingen",
+    "metadata": {
+      "size": 10390986,
+      "width": 4456,
+      "height": 2979,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/VinFast_VF_8_DSC_8474.jpg/1920px-VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1284,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/VinFast_VF_8_DSC_8474.jpg/3840px-VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/VinFast_VF_8_DSC_8474.jpg/1920px-VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1284,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/VinFast_VF_8_DSC_8474.jpg/3840px-VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/VinFast_VF_8_DSC_8474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/163252520",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-04-06 18:04:00",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinFast VF 8 DSC 8474",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "VinFast VF 8|Uploaded with VicuñaUploader|Black SUVs|Automobiles in Stuttgart|April 2025 Baden-Württemberg photographs|User Alexander Migl - Stuttgart-Vaihingen in April 2025",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "quality|valued",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast VF 8 in Stuttgart-Vaihingen",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2025-04-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Alexander-93\" title=\"User:Alexander-93\">Alexander Migl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c23.jpg",
+    "sha256": "3431208c3acac2b43954555bf69de4ea611f5e65284ae1de883b1e01c31366df",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c24",
+    "query": "VinFast VF 8",
+    "title": "File:VinFast VF 8 DSC 8568.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/6/61/VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/VinFast_VF_8_DSC_8568.jpg/1920px-VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8568.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Alexander Migl",
+    "description": "VinFast VF 8 in Stuttgart-Vaihingen",
+    "metadata": {
+      "size": 9876784,
+      "width": 4948,
+      "height": 2916,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/VinFast_VF_8_DSC_8568.jpg/1920px-VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1132,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/VinFast_VF_8_DSC_8568.jpg/3840px-VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/VinFast_VF_8_DSC_8568.jpg/1920px-VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1132,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/VinFast_VF_8_DSC_8568.jpg/3840px-VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/VinFast_VF_8_DSC_8568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8568.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/163812400",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-04-19 12:36:29",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinFast VF 8 DSC 8568",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "VinFast VF 8|Uploaded with VicuñaUploader|Black SUVs|Automobiles in Stuttgart|April 2025 Baden-Württemberg photographs|User Alexander Migl - Stuttgart-Vaihingen in April 2025",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "quality",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast VF 8 in Stuttgart-Vaihingen",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2025-04-18",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Alexander-93\" title=\"User:Alexander-93\">Alexander Migl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c24.jpg",
+    "sha256": "962f38e4aa73948ba5780dc25fed6bc354aa1107c52a025d0b36aaca3b80aa19",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c25",
+    "query": "VinFast VF 8",
+    "title": "File:VinFast VF 8 Greater Toronto Area, Canada.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg/1920px-VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_Greater_Toronto_Area,_Canada.jpg",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "creator": "OWS Photography",
+    "description": "VinFast VF 8 Toronto, Canada",
+    "metadata": {
+      "size": 2546244,
+      "width": 2215,
+      "height": 1772,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg/1920px-VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1536,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg/1920px-VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1536,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/VinFast_VF_8_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_Greater_Toronto_Area,_Canada.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/169211640",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2025-07-04 05:34:42",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinFast VF 8 Greater Toronto Area, Canada",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "VinFast VF 8|Self-published work|Automobiles in Toronto|June 2025 in Toronto|VinFast automobiles in Canada",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast VF 8 Toronto, Canada",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2025-06-27",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:OWS_Photography\" title=\"User:OWS Photography\">OWS Photography</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c25.jpg",
+    "sha256": "4f9d7019617d0949ef6dcb03272c1a508ff5ad8a0d95065aac9fc50446245285",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c26",
+    "query": "VinFast VF 8",
+    "title": "File:VinFast VF 8 IAA 2023 1X7A0681.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg/1920px-VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_IAA_2023_1X7A0681.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Alexander-93",
+    "description": "VinFast VF 8 at IAA 2023",
+    "metadata": {
+      "size": 11585181,
+      "width": 5498,
+      "height": 3055,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg/1920px-VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1067,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg/3840px-VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg/1920px-VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1067,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg/3840px-VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/VinFast_VF_8_IAA_2023_1X7A0681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_IAA_2023_1X7A0681.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/137145206",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2023-09-07 18:40:59",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinFast VF 8 IAA 2023 1X7A0681",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "VinFast VF 8|Uploaded with VicuñaUploader|Fotoprojekt IAA 2023 (supported by Wikimedia Deutschland)|White SUVs|IAA Summit 2023|User Alexander Migl - IAA 2023 supported by Wikimedia Deutschland",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "quality",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast VF 8 at IAA 2023",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2023-09-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Alexander-93\" title=\"User:Alexander-93\">Alexander-93</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c26.jpg",
+    "sha256": "435d18421bf186421db5a24c98f929bc70e3bd399f4d987d29a77d0a5c119f0a",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c27",
+    "query": "VinFast VF 8",
+    "title": "File:VinFast VF 8 IAA 2023 1X7A0684.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg/1920px-VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_IAA_2023_1X7A0684.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Alexander-93",
+    "description": "VinFast VF 8 at IAA 2023",
+    "metadata": {
+      "size": 22386397,
+      "width": 6383,
+      "height": 4259,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg/1920px-VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1281,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg/3840px-VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg/1920px-VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1281,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg/3840px-VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/VinFast_VF_8_IAA_2023_1X7A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_IAA_2023_1X7A0684.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/137145221",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2023-09-07 18:41:32",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "VinFast VF 8 IAA 2023 1X7A0684",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "VinFast VF 8|Uploaded with VicuñaUploader|Fotoprojekt IAA 2023 (supported by Wikimedia Deutschland)|IAA Summit 2023|User Alexander Migl - IAA 2023 supported by Wikimedia Deutschland",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "valued",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "VinFast VF 8 at IAA 2023",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2023-09-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Alexander-93\" title=\"User:Alexander-93\">Alexander-93</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c27.jpg",
+    "sha256": "05a432ea19538545636b4f0270c53d948507493be64dc723ca8c981866892f07",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c28",
+    "query": "Landmark 81",
+    "title": "File:Ho Chi Minh City panorama 2019 (cropped).jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "creator": "Lê Minh Phát",
+    "description": "Landmark 81 in 2019",
+    "metadata": {
+      "size": 954854,
+      "width": 1874,
+      "height": 2804,
+      "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 1920,
+      "thumbheight": 2873,
+      "thumbattribs": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 2873
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150554921",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2024-07-20 11:47:12",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Ho Chi Minh City panorama 2019 (cropped)",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Landmark 81|Extracted images|Files with coordinates missing SDC location of creation",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "10.800785",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "106.729190",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Landmark 81 in 2019",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-09-12 18:12:47",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/leminhphat/48721940151/\">https://www.flickr.com/photos/leminhphat/48721940151/</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Lê Minh Phát",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY 2.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 2.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/2.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-2.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c28.jpg",
+    "sha256": "25769cd5a1746f20b8228f58c8d86a349b11667de320bf7c98835db189a9d605",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c29",
+    "query": "Landmark 81",
+    "title": "File:Landmark 81 (32099609868).jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/3/32/Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Landmark_81_%2832099609868%29.jpg/1920px-Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "creator": "Christine und Hagen Graf",
+    "description": "Landmark 81, Hi Chi Min City",
+    "metadata": {
+      "size": 6308634,
+      "width": 5184,
+      "height": 3888,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Landmark_81_%2832099609868%29.jpg/1920px-Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 1440,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Landmark_81_%2832099609868%29.jpg/3840px-Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Landmark_81_%2832099609868%29.jpg/1920px-Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 1440,
+        "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Landmark_81_%2832099609868%29.jpg/3840px-Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Landmark_81_%2832099609868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/85016119",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2019-12-18 15:57:32",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Landmark 81 (32099609868)",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Landmark 81|Images with extracted images|FoP-Vietnam|Flickr images reviewed by FlickreviewR 2",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Landmark 81, Hi Chi Min City",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2018-11-20 10:49:57",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/hagengraf/32099609868/\">https://www.flickr.com/photos/hagengraf/32099609868/</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/hagengraf/\">Christine und Hagen Graf</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY 2.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 2.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/2.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-2.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c29.jpg",
+    "sha256": "bb7a4e42127bff9e96d4daea04f817e8c5d53cca06f63238c4cf17b78da300c5",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  },
+  {
+    "id": "c30",
+    "query": "Landmark 81",
+    "title": "File:Landmark 81 view from Saigon River.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Landmark_81_view_from_Saigon_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Landmark_81_view_from_Saigon_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_view_from_Saigon_River.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Josemite",
+    "description": "Landmark 81 view on the Saigon River.",
+    "metadata": {
+      "size": 1666565,
+      "width": 1552,
+      "height": 3264,
+      "thumburl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Landmark_81_view_from_Saigon_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 1920,
+      "thumbheight": 4038,
+      "thumbattribs": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Landmark_81_view_from_Saigon_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 4038
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Landmark_81_view_from_Saigon_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Landmark_81_view_from_Saigon_River.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/98402256",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2021-01-02 05:04:26",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Landmark 81 view from Saigon River",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Landmark 81|Self-published work|FoP-Vietnam|Files with coordinates missing SDC location of creation",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "10.810373",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "106.751109",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Landmark 81 view on the Saigon River.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2021-01-01 13:41:28",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Josemite\" title=\"User:Josemite\">Josemite</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "status": "failed",
+    "error": "429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Landmark_81_view_from_Saigon_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "c31",
+    "query": "Landmark 81",
+    "title": "File:The Landmark 81 at night.jpg",
+    "kind": "photo",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_Landmark_81_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Landmark_81_at_night.jpg/1920px-The_Landmark_81_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Toanvungtau",
+    "description": "The Landmark 81 in Ho Chi Minh City, Vietnam",
+    "metadata": {
+      "size": 2932732,
+      "width": 3024,
+      "height": 4032,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Landmark_81_at_night.jpg/1920px-The_Landmark_81_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1920,
+      "thumbheight": 2560,
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Landmark_81_at_night.jpg/1920px-The_Landmark_81_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1920,
+        "height": 2560
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_Landmark_81_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/76260565",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2019-02-01 14:00:17",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "The Landmark 81 at night",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Landmark 81|Self-published work|FoP-Vietnam",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "The Landmark 81 in Ho Chi Minh City, Vietnam",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-02-01",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Toanvungtau&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Toanvungtau (page does not exist)\">Toanvungtau</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "file": "assets\\raw\\c31.jpg",
+    "sha256": "426f19e40cca5752ad708cffa3bea0910e61f3ca45d64581561f6846de89f1b5",
+    "status": "downloaded-not-inspected",
+    "provenance": "Exact provider-delivered bytes; Commons resized thumbnail if downloadURL differs from originalURL, not claimed original camera file."
+  }
+]

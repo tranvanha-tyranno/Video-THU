@@ -1,0 +1,40 @@
+{
+  "pexelsID": "3450024",
+  "pageURL": "https://www.pexels.com/video/view-of-a-city-in-vietnam-3450024/",
+  "creator": "Quang Thịnh",
+  "intendedSubject": "vietnam-saigon-twilight",
+  "dimensions": [
+    "1280_720",
+    "1920_1080",
+    "3840_2160"
+  ],
+  "fps": [
+    25,
+    30,
+    24,
+    50,
+    60,
+    29,
+    23
+  ],
+  "id": "pexels-3450024",
+  "file": "raw/pexels-3450024.mp4",
+  "sha256": "f7d275ae4e2d603385c66679074c91f9afbfe48dcf6538e656a02dd869e9fde8",
+  "bytes": 3485799,
+  "durationSeconds": 10.73,
+  "downloadURL": "https://videos.pexels.com/video-files/3450024/3450024-hd_1280_720_30fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 1.807,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-3450024.jpg"
+  },
+  "sourceRole": "Illustrative Vietnam city footage; does not establish current conditions, group operations or funding.",
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

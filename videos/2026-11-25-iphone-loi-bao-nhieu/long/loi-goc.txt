@@ -1,0 +1,59 @@
+Sự thật ẩn giấu. Mình là Cú Đèn. Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.
+
+Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản. Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Apple giữ lại bao nhiêu sau khi trừ giá vốn? Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.
+
+Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp. Phép tính mượn biên lãi của cả nhóm sản phẩm Apple, nên nó cho bạn một mốc để hiểu cách tính. Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau.
+
+Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng. Khi Apple bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng. Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng.
+
+Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám. Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám. Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.
+
+Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Apple bán trực tiếp, đây là điểm bắt đầu để minh họa. Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan. Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao.
+
+Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh. Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính. Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện.
+
+Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được. Apple mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện. Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp.
+
+Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng. Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo. Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Apple ghi nhận và khoản giá vốn Apple ghi sổ.
+
+Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng iPhone, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu. Apple ghi doanh thu iPhone khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la. Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.
+
+Ở trang doanh thu, mình thấy được bao nhiêu tiền bán iPhone trong cả năm. Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Apple ghi cho chiếc đó và giá vốn gắn với nó. Hãy thử lật sang ô giá vốn riêng của iPhone. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau.
+
+Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Products và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm. Nhóm sản phẩm ở đây có iPhone, máy Mac, iPad, thiết bị đeo, đồ gia dụng và phụ kiện. Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.
+
+Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng. Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm. Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa.
+
+Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi. Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ. Với Apple, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ.
+
+Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm. Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp. Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.
+
+Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu. Đây là số suy ra từ giả định của mình. Muốn biết Apple thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm.
+
+Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu. Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu. Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác.
+
+Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc iPhone. Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng. Vậy tại sao cùng một thẻ giá, phép tính cho Apple lại phải bắt đầu ở một số khác?
+
+Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn. Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy. Từ giá bán lẻ, mình chưa đọc được mức doanh thu Apple ghi qua kênh phân phối của chiếc máy này.
+
+Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai. Apple cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại. Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của iPhone bán qua đại lý ở Việt Nam.
+
+Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ. Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác. Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Apple đã ghi nhận giá nào cho lô hàng.
+
+Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn. Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng. Mỗi mắt xích có một sổ và một bài toán lời khác nhau.
+
+Quay lại trang hai mươi bảy báo cáo Apple. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động. Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu. Đó là chi phí của toàn Apple. Mình chưa có cách chia con số đó cho từng chiếc iPhone.
+
+Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại. Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ. Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi.
+
+Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động. Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập. Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Apple bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có.
+
+Ở cùng trang đó, bạn còn thấy dòng Services, tức dịch vụ. Biên lãi gộp FY hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm. Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác. Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.
+
+Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Apple phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian. Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm. Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh.
+
+Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ. Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng? Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định.
+
+Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng. Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng. Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.
+
+Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.

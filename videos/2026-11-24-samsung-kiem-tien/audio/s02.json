@@ -1,0 +1,15 @@
+{
+  "id": "s02",
+  "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Hôm nay, mình cùng bạn theo một chiếc điện thoại, đi từ cửa hàng đến linh kiện bên trong, rồi sang phòng máy phục vụ trí tuệ nhân tạo. Mình bắt đầu nhé.",
+  "captionText": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Hôm nay, mình cùng bạn theo một chiếc điện thoại, đi từ cửa hàng đến linh kiện bên trong, rồi sang phòng máy phục vụ trí tuệ nhân tạo. Mình bắt đầu nhé.",
+  "requestSHA256": "232a2ee71454337d92db43a5dd13df21e6c5e8c78450adfe7c3096565169b85d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.48,
+  "sha256": "9acd924015e68c2832efa540fc28c33825127aa89bd07b8652bcb4065971726b",
+  "wallSeconds": 9.301122799981385,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

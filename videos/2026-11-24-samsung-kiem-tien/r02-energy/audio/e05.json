@@ -1,0 +1,15 @@
+{
+  "id": "e05",
+  "text": "Trong khi đó, điện thoại và mạng viễn thông gộp lại lãi hoạt động hai phẩy tám nghìn tỷ won, ở trang mười cùng tài liệu. Quầy điện thoại vẫn làm ra tiền. Nhưng nếu chỉ đếm máy bán được, mình sẽ tìm sai chỗ tạo cú nhảy. Sam-sung cho biết bộ nhớ đạt kết quả kỷ lục trong quý này.",
+  "captionText": "Trong khi đó, điện thoại và mạng viễn thông gộp lại lãi hoạt động hai phẩy tám nghìn tỷ won, ở trang mười cùng tài liệu. Quầy điện thoại vẫn làm ra tiền. Nhưng nếu chỉ đếm máy bán được, mình sẽ tìm sai chỗ tạo cú nhảy. Samsung cho biết bộ nhớ đạt kết quả kỷ lục trong quý này.",
+  "requestSHA256": "e99a8d39188d5069ea4679e1943b13c44fab50402b5519cb2c12ffcc6485aad5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.52,
+  "sha256": "14bfe613ef37d9766d11d1e20f98cd8f0131d9dfb3b6ca8309f193ff984f6243",
+  "wallSeconds": 29.143812299938872,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

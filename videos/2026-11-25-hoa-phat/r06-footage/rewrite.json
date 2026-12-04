@@ -1,0 +1,81 @@
+{
+  "P01": [
+    "Giả sử anh Lương đã mua cổ phiếu trước ngày Hòa Phát báo lãi.",
+    "Tin tốt vừa công bố có làm anh trả thêm tiền không?",
+    "Còn tùy trước đó anh đã kỳ vọng bao nhiêu.",
+    "Nếu kết quả đúng như anh đoán, tin tốt ấy có thể đã nằm trong giá."
+  ],
+  "P02": [
+    "Ở Dung Quất, Hòa Phát có thể làm ra nhiều thép hơn khi dây chuyền chạy gần hết công suất.",
+    "Nhưng mở rộng được đầu ra mới là chuyện quyết định nhà máy bán được bao nhiêu."
+  ],
+  "P03": [
+    "Thép cuộn cán nóng là một đầu mối đáng chú ý.",
+    "Theo Chứng khoán Á Châu, tiêu thụ thép cuộn tăng mạnh đã góp vào kết quả quý ba."
+  ],
+  "P03-after": [
+    "Lãi của tập đoàn còn bao gồm nhiều hoạt động khác."
+  ],
+  "P04": [
+    "Nhà máy càng lớn, chuyện chia tiền khấu hao cho mỗi tấn thép càng quan trọng.",
+    "Lò thép không nhỏ lại chỉ vì hôm nay bán ít hàng."
+  ],
+  "P04-after": [
+    "Cùng một dây chuyền, thử chạy thêm một ca."
+  ],
+  "P05": [
+    "Nếu bán được nhiều thép hơn, tiền khấu hao có thể chia cho nhiều tấn hàng hơn.",
+    "Chi phí trên mỗi tấn nhờ vậy có thể giảm."
+  ],
+  "P05-after": [
+    "Nhưng khách phải mua thì lợi thế ấy mới thành lãi."
+  ],
+  "P06": [
+    "Còn một độ trễ khá thú vị ở đầu vào.",
+    "Theo phân tích của Chứng khoán Á Châu, nguyên liệu mua rẻ từ trước có thể giúp giữ biên lãi, ngay khi giá mua mới đã tăng.",
+    "Điều có lợi hôm nay chưa chắc lặp lại."
+  ],
+  "P07": [
+    "Đến lượt dùng lô nguyên liệu đắt hơn, lợi thế đó có thể mỏng đi.",
+    "Bởi vậy, người mua cổ phiếu không thể cứ lấy mức lãi của quý vừa rồi nhân lên cho cả năm sau.",
+    "Phải tính cả chi phí thay thế."
+  ],
+  "P08": [
+    "Cùng một giá bán thép, xưởng giữ được bao nhiêu tiền còn tùy giá mua nguyên liệu cho lô kế tiếp.",
+    "Đó mới là chỗ dễ bỏ sót."
+  ],
+  "P08-after": [
+    "Chỉ cần đầu vào đắt thêm, phép tính đã khác."
+  ],
+  "P09": [
+    "Sản xuất đều không có nghĩa tháng nào khách cũng lấy hàng đều.",
+    "Nếu khách lùi ngày nhận, một phần kết quả có thể chuyển sang kỳ sau."
+  ],
+  "P09-after": [
+    "Đến đây, hãy tách hàng đang đợi với hàng đã giao."
+  ],
+  "P10": [
+    "Một nhà đầu tư có thể nhìn thấy biên lãi tốt mà vẫn không mua thêm.",
+    "Nếu giá đã tính trước tin tốt, điều họ chờ là một bất ngờ lớn hơn."
+  ],
+  "P10-after": [
+    "Đó là một khả năng, không phải kết luận ai đã bán."
+  ],
+  "P11": [
+    "Có người tin Hòa Phát sẽ bán được nhiều thép hơn, nhưng vẫn muốn chừa khoảng an toàn cho giá nguyên liệu.",
+    "Hai người cùng dự báo một mức lãi vẫn có thể trả hai mức giá.",
+    "Khác nhau ở cái giá của việc chờ đợi."
+  ],
+  "P12": [
+    "Vì thế, dự báo lợi nhuận tốt hơn chưa chắc kéo định giá lên, nếu phần bù rủi ro cũng tăng."
+  ],
+  "P12-after": [
+    "Đó là cách định giá, không phải lý do của mọi lệnh bán."
+  ],
+  "scope.2": [
+    "Đó không phải khoản lãi ghi riêng cho một cuộn thép."
+  ],
+  "three.5": [
+    "Mốc kết thúc thuộc báo cáo tháng mười một. Không thể lấy ngày hôm nay thay vào đó."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "originalSHA256": "81e3f12ef2de8a25824b23cfa5f4474bedcad03490465f241b4adeed51692e42",
+  "finalPictureSHA256": "413a4821ceaf47f8e42a08fb422e758a21816cf17b0b3f58f27fc6ef30f7e1f0",
+  "selected": [
+    {
+      "scene": "s15",
+      "startFrame": 5817,
+      "endFrameExclusive": 6360,
+      "patchSHA256": "e5428d328fbed6031efe912ecb68189651793ec907a20948c9b54147dd4db868",
+      "correction": "After-inflow cash remains full when revisited; no second receipt/payment is implied."
+    },
+    {
+      "scene": "s18",
+      "startFrame": 7226,
+      "endFrameExclusive": 7710,
+      "patchSHA256": "536feb5f86b4cc80dbb0a3258205fdd3438db47fbac01b8d84687aa079c1d022",
+      "correction": "After-inflow cash remains full when revisited; no second receipt/payment is implied."
+    }
+  ],
+  "mixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+  "narrationChanged": false,
+  "timingChanged": false,
+  "scope": "Only selected scenes rendered again from changed source; retained intervals reencoded at same30fps/1080p. Compression residual means encoded images are not claimed pixel-identical. Full final decode/audio verification still required."
+}

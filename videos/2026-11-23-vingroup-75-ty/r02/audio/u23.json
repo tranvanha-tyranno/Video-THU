@@ -1,0 +1,15 @@
+{
+  "id": "u23",
+  "captionText": "Thử nối từ đầu đến cuối kỳ. Tiền ban đầu khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung, đầu tư lấy ra, tài chính bổ sung thêm, rồi điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Đó là một cây cầu phải khép kín, chứ không phải chọn một con số đẹp rồi dừng lại.",
+  "text": "Thử nối từ đầu đến cuối kỳ. Tiền ban đầu khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung, đầu tư lấy ra, tài chính bổ sung thêm, rồi điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Đó là một cây cầu phải khép kín, chứ không phải chọn một con số đẹp rồi dừng lại.",
+  "requestSHA256": "416bc346e3f8b846383e4964027532543d1e58b58a8e14e3517be2070b911ef6",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.09,
+  "sha256": "d76f9e5c5b1b10b237d6b68cbc0830a2f1be6e28f4ba48543033d07c3e1202fb",
+  "wallSeconds": 21.863645099918358,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

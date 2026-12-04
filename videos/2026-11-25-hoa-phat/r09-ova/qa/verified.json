@@ -1,0 +1,163 @@
+{
+  "frames": 8250,
+  "realFrames": 1650,
+  "duration": 275.0,
+  "cuts": [
+    {
+      "start": 527,
+      "n": 91,
+      "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+      "centralCorrelation": 0.9998,
+      "motion": 64.488
+    },
+    {
+      "start": 618,
+      "n": 50,
+      "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+      "centralCorrelation": 0.9998,
+      "motion": 59.92
+    },
+    {
+      "start": 668,
+      "n": 87,
+      "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+      "centralCorrelation": 0.9998,
+      "motion": 83.992
+    },
+    {
+      "start": 755,
+      "n": 48,
+      "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+      "centralCorrelation": 0.9998,
+      "motion": 1.212
+    },
+    {
+      "start": 1584,
+      "n": 114,
+      "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+      "centralCorrelation": 0.9998,
+      "motion": 1.987
+    },
+    {
+      "start": 1698,
+      "n": 142,
+      "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+      "centralCorrelation": 0.9998,
+      "motion": 74.5
+    },
+    {
+      "start": 1840,
+      "n": 74,
+      "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+      "centralCorrelation": 0.9999,
+      "motion": 5.511
+    },
+    {
+      "start": 2262,
+      "n": 165,
+      "source": "https://www.youtube.com/watch?v=9AkVxjDu1zU",
+      "centralCorrelation": 0.9997,
+      "motion": 51.72
+    },
+    {
+      "start": 2427,
+      "n": 123,
+      "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+      "centralCorrelation": 0.9996,
+      "motion": 57.645
+    },
+    {
+      "start": 3333,
+      "n": 71,
+      "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+      "centralCorrelation": 0.9999,
+      "motion": 16.1
+    },
+    {
+      "start": 3404,
+      "n": 97,
+      "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+      "centralCorrelation": 0.999,
+      "motion": 5.389
+    },
+    {
+      "start": 3501,
+      "n": 102,
+      "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+      "centralCorrelation": 0.9986,
+      "motion": 9.935
+    },
+    {
+      "start": 4385,
+      "n": 79,
+      "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+      "centralCorrelation": 0.9997,
+      "motion": 6.36
+    },
+    {
+      "start": 4464,
+      "n": 88,
+      "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+      "centralCorrelation": 0.9985,
+      "motion": 68.79
+    },
+    {
+      "start": 4552,
+      "n": 87,
+      "source": "https://www.youtube.com/watch?v=EPMO5qnh4B4",
+      "centralCorrelation": 0.9992,
+      "motion": 62.636
+    },
+    {
+      "start": 5003,
+      "n": 50,
+      "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+      "centralCorrelation": 0.999,
+      "motion": 36.291
+    },
+    {
+      "start": 5053,
+      "n": 49,
+      "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+      "centralCorrelation": 0.9996,
+      "motion": 13.534
+    },
+    {
+      "start": 5102,
+      "n": 48,
+      "source": "https://www.youtube.com/watch?v=NBAhZmsKqOQ",
+      "centralCorrelation": 0.9998,
+      "motion": 2.403
+    },
+    {
+      "start": 5150,
+      "n": 61,
+      "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+      "centralCorrelation": 0.9992,
+      "motion": 54.512
+    },
+    {
+      "start": 5211,
+      "n": 24,
+      "source": "https://www.youtube.com/watch?v=lG1aZQ15V5E",
+      "centralCorrelation": 0.9996,
+      "motion": 65.842
+    }
+  ],
+  "loudness": {
+    "input_i": "-17.00",
+    "input_tp": "-5.08",
+    "input_lra": "4.90",
+    "input_thresh": "-27.71",
+    "output_i": "-16.01",
+    "output_tp": "-4.00",
+    "output_lra": "4.70",
+    "output_thresh": "-26.74",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  },
+  "hashes": {
+    "Hoa-Phat-OVA.mp4": "70ecce3b3861918eb2c8ca534447b7e138cc65804793599c211708af6ec53cf5",
+    "Hoa-Phat-OVA.srt": "e16ca71540438ccb78d4d9423d42248b4bc3e0255d7b458184420cf3bd6dfc6b"
+  }
+}

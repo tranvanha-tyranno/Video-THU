@@ -1,0 +1,15 @@
+{
+  "id": "u18",
+  "captionText": "Nhưng dương tiền không có nghĩa bán hàng lời từng ấy. Trên cùng bảng, tăng các khoản phải trả đóng góp hơn sáu mươi lăm nghìn tỷ vào điều chỉnh dòng tiền. Đọc nôm na: biến động nghĩa vụ thanh toán cũng làm tiền thuần trong kỳ thay đổi. Bảng này chưa nói từng nghĩa vụ sẽ đến hạn hôm nào, càng chưa chứng minh ai đang bị trả chậm.",
+  "text": "Nhưng dương tiền không có nghĩa bán hàng lời từng ấy. Trên cùng bảng, tăng các khoản phải trả đóng góp hơn sáu mươi lăm nghìn tỷ vào điều chỉnh dòng tiền. Đọc nôm na: biến động nghĩa vụ thanh toán cũng làm tiền thuần trong kỳ thay đổi. Bảng này chưa nói từng nghĩa vụ sẽ đến hạn hôm nào, càng chưa chứng minh ai đang bị trả chậm.",
+  "requestSHA256": "54fcb101b46400039f61b8f780b976d0b1f0141584738283bc5f360ed4ec676a",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.84,
+  "sha256": "1466d6e7a4efc7e63202435be66f623a5991c9b389a673d44dadad96e8ba0204",
+  "wallSeconds": 27.994703000062145,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,153 @@
+{
+  "times-city.jpg": {
+    "id": "times-city",
+    "kind": "photo",
+    "file": "times-city.jpg",
+    "label": "Times City · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+    "creator": "Nguyen QuocTrung",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+    "sha256": "36bc5511669561075947604e37aabc9896f5b7b92d511834c6054e746c53b3ad",
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      1037
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "width": 1920,
+    "height": 970,
+    "parentDerivativeSHA256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e",
+    "r10CropOnParent": [
+      0,
+      0,
+      1920,
+      970
+    ],
+    "inspection": "Further lower-band crop after actual pixel review to exclude visible commercial lettering; context only."
+  },
+  "central-river.jpg": {
+    "id": "central-river",
+    "kind": "photo",
+    "file": "central-river.jpg",
+    "label": "Vinhomes Central Park · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+    "creator": "Christine und Hagen Graf",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "sourceSHA256": "bb7a4e42127bff9e96d4daea04f817e8c5d53cca06f63238c4cf17b78da300c5",
+    "sha256": "66259cc654a3844c5368f14c1441b59836f3896ee16e39ee0c28d90902297448",
+    "cropPixels": [
+      0,
+      29,
+      1920,
+      1253
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "width": 1920,
+    "height": 940,
+    "parentDerivativeSHA256": "91ee4782182dfe45f92c68574075b840e3dd2c9752741815010ac13aad27a7cd",
+    "r10CropOnParent": [
+      0,
+      0,
+      1920,
+      940
+    ],
+    "inspection": "Further lower-band crop after actual pixel review to exclude visible commercial lettering; context only."
+  },
+  "vf8-side-safe.jpg": {
+    "id": "vf8-side-safe",
+    "kind": "photo",
+    "file": "vf8-side-safe.jpg",
+    "label": "VinFast VF 8 · ảnh tư liệu phần thân xe",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+    "creator": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "3431208c3acac2b43954555bf69de4ea611f5e65284ae1de883b1e01c31366df",
+    "sha256": "3b3b953bdd5f2decff2e6048f8ab8b0ed4def4196105021855e4ceab19a18544",
+    "cropPixels": [
+      192,
+      64,
+      1728,
+      629
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "derivedFromFile": "vf8-side.jpg",
+    "derivedFromSHA256": "6fb05f918e704e133de374d4660dfabde81faf269827ddd5c91f2778a1121d22",
+    "additionalCropPixels": [
+      600,
+      80,
+      1536,
+      520
+    ],
+    "reason": "Exclude rear V emblem, VINFAST lettering and background dish wordmark; preserve raw source and prior asset.",
+    "width": 936,
+    "height": 440
+  },
+  "royal-city.jpg": {
+    "file": "royal-city.jpg",
+    "kind": "photo",
+    "label": "Vinhomes Royal City Hanoi",
+    "creator": "Ltn12345",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "8f4416e0665b918fcd74e516c587410f367ea7401a6f9a1ec931f0315b2e425b",
+    "sha256": "8e19f7a2427ddd93c5d8669865a5cba8afd542f12f96f089c5ade24e47c262c5",
+    "width": 1920,
+    "height": 1960,
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      1960
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+  },
+  "royal-entrance.jpg": {
+    "file": "royal-entrance.jpg",
+    "kind": "photo",
+    "label": "Vinhomes Royal City Hanoi",
+    "creator": "Ltn12345",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "754bc38458c96f86c4510a0c29f65a14145685a0aed46402aef8bf332fa0320e",
+    "sha256": "e1763e3f4bed6f69e4306800c7de13ffa7e886a44f0d1b93db04a454dd6ea4d4",
+    "width": 1920,
+    "height": 970,
+    "cropPixels": [
+      0,
+      80,
+      1920,
+      1050
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+  },
+  "landmark-night.jpg": {
+    "file": "landmark-night.jpg",
+    "kind": "photo",
+    "label": "The Landmark 81 in Ho Chi Minh City, Vietnam",
+    "creator": "Toanvungtau",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "426f19e40cca5752ad708cffa3bea0910e61f3ca45d64581561f6846de89f1b5",
+    "sha256": "65f768dc426de20acf40b5b80cf15e5f6c3e6edbf919f3f02bc1d4fd76ed039b",
+    "width": 1920,
+    "height": 2230,
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      2230
+    ],
+    "licenseChecked": "2026-11-24 official Commons pages",
+    "role": "Actual entity/context architecture; not proof of cash or project-level transaction"
+  }
+}

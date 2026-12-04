@@ -1,0 +1,75 @@
+[
+  {
+    "key": "fy25-amended",
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001500435/a8569eca-8a60-45e3-bf83-893d3f3495e5.pdf",
+    "path": "fy25-amended.pdf",
+    "sha256": "1027f7082fc5a42622a9b803479683bb2695b66ae10bcea5ac1666494e97299d",
+    "physicalPagesWithKey": [
+      49,
+      50,
+      78
+    ]
+  },
+  {
+    "key": "q3-26",
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001500435/6e21b460-883c-4b6f-80ee-c54f3fee9998.pdf",
+    "path": "q3-26.pdf",
+    "sha256": "02e98c6d4b0d6feb88ef268700bbeb461eeb8097d2eb3bb2dc33548dcc55da35",
+    "physicalPagesWithKey": [
+      13,
+      71
+    ]
+  },
+  {
+    "key": "proxy-nov23",
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001500435/bd2bde3a-1a42-4a9d-bebb-ed6dbb7dedbd.pdf",
+    "path": "proxy-nov23.pdf",
+    "sha256": "85d25f32e22800a14ff60592d2ca135cdf00999b054210e912383dd1abac3510",
+    "physicalPagesWithKey": [
+      3,
+      12,
+      25,
+      54,
+      58,
+      65,
+      88,
+      137,
+      205
+    ]
+  },
+  {
+    "key": "fy15",
+    "url": "https://investor.gopro.com/press-releases/press-release-details/2016/GoPro-Announces-Fourth-Quarter-and-Full-Year-2015-Results/default.aspx",
+    "path": "fy15.html",
+    "sha256": "54f978386ec659886127e8bea68ca84cc2f3af18a00f5a61c6101434407d98ec"
+  },
+  {
+    "key": "karma-recall",
+    "url": "https://s21.q4cdn.com/291350743/files/doc_news/GoPro-Announces-Karma-Recall-and-Refund-Program.pdf",
+    "path": "karma-recall.pdf",
+    "sha256": "d66584642076676199ed5dd345b29ea94f939c23337ed5c5aa2fcba9f35e258a"
+  },
+  {
+    "key": "karma-repair",
+    "url": "https://investor.gopro.com/press-releases/press-release-details/2017/GoPros-Karma-Returns/default.aspx",
+    "path": "karma-repair.html",
+    "sha256": "0dea56e0f6ffafeca15a3add55d88851cfdf578398f0aa5868687af0379e5712"
+  },
+  {
+    "key": "karma-exit",
+    "url": "https://investor.gopro.com/press-releases/press-release-details/2018/GoPro-Announces-Preliminary-Fourth-Quarter-2017-Results/default.aspx",
+    "path": "karma-exit.html",
+    "sha256": "570a67b9f36c32d34ae7ea9e820043a898c58d7e9ecab42e51e600fb736ea857"
+  },
+  {
+    "key": "strategic-review",
+    "url": "https://s21.q4cdn.com/291350743/files/doc_news/GoPro-Board-of-Directors-Announces-Review-of-Strategic-Alternatives-2026.pdf",
+    "path": "strategic-review.pdf",
+    "sha256": "1daca916e41a9a3ff26759b55c01a18b29d1987dac9c080e696672c93e5eb4cf"
+  },
+  {
+    "key": "market-observation",
+    "url": "https://www.financecharts.com/stocks/GPRO/summary/market-cap",
+    "error": "403 Client Error: Forbidden for url: https://www.financecharts.com/stocks/GPRO/summary/market-cap"
+  }
+]

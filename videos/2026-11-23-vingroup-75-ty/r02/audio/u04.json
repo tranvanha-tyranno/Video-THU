@@ -1,0 +1,15 @@
+{
+  "id": "u04",
+  "captionText": "Trước hết, con số bình quân trong tiêu đề thuộc sáu tháng đầu năm hai nghìn không trăm hai mươi lăm. Mình dùng bản hợp nhất đã soát xét. Tức là nhìn cả công ty mẹ và các công ty con trong phạm vi báo cáo, đã loại trừ giao dịch nội bộ, chứ không riêng một nhà máy VinFast.",
+  "text": "Trước hết, con số bình quân trong tiêu đề thuộc sáu tháng đầu năm hai nghìn không trăm hai mươi lăm. Mình dùng bản hợp nhất đã soát xét. Tức là nhìn cả công ty mẹ và các công ty con trong phạm vi báo cáo, đã loại trừ giao dịch nội bộ, chứ không riêng một nhà máy Vin-phát.",
+  "requestSHA256": "12ced05e697c4452a68d904eeb75f526ec8e461b7ea4888212e2b73b9aecf0f4",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.89,
+  "sha256": "f5db397820220a2935330f4981f9a762f1f25b2ea1655f1408ad5859125b9c08",
+  "wallSeconds": 14.542719100019895,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

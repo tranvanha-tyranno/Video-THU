@@ -1,0 +1,296 @@
+{
+  "audioSHA256": "72798cc0501514332cbd3aa2cadc770a10eb3608e2e968977c6e864ab8265baa",
+  "text": "Vậy tiền kinh doanh của vị đơn rúc trong kỳ giá sau. Ở trang 12, gióng tiền kinh doanh thuần dương khoảng 70 .749 tỷ đồng. Số này đã chữ tiền lãi thức trả và thuế đã nộp. Đừng lấy nó chữ lại tiền lãi thêm một lần.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.16,
+      "text": " Vậy",
+      "probability": 0.8737844526767731
+    },
+    {
+      "start": 0.16,
+      "end": 0.34,
+      "text": " tiền",
+      "probability": 0.9456346333026886
+    },
+    {
+      "start": 0.34,
+      "end": 0.54,
+      "text": " kinh",
+      "probability": 0.9586805999279022
+    },
+    {
+      "start": 0.54,
+      "end": 0.78,
+      "text": " doanh",
+      "probability": 0.9895043075084686
+    },
+    {
+      "start": 0.78,
+      "end": 0.9,
+      "text": " của",
+      "probability": 0.9843342900276184
+    },
+    {
+      "start": 0.9,
+      "end": 1.04,
+      "text": " vị",
+      "probability": 0.9163702130317688
+    },
+    {
+      "start": 1.04,
+      "end": 1.26,
+      "text": " đơn",
+      "probability": 0.49094001948833466
+    },
+    {
+      "start": 1.26,
+      "end": 1.48,
+      "text": " rúc",
+      "probability": 0.5242486447095871
+    },
+    {
+      "start": 1.48,
+      "end": 1.66,
+      "text": " trong",
+      "probability": 0.9610575437545776
+    },
+    {
+      "start": 1.66,
+      "end": 1.92,
+      "text": " kỳ",
+      "probability": 0.9172509511311849
+    },
+    {
+      "start": 1.92,
+      "end": 2.12,
+      "text": " giá",
+      "probability": 0.6203622072935104
+    },
+    {
+      "start": 2.12,
+      "end": 2.3,
+      "text": " sau.",
+      "probability": 0.5737584233283997
+    },
+    {
+      "start": 2.82,
+      "end": 2.92,
+      "text": " Ở",
+      "probability": 0.977920413017273
+    },
+    {
+      "start": 2.92,
+      "end": 3.08,
+      "text": " trang",
+      "probability": 0.6188183650374413
+    },
+    {
+      "start": 3.08,
+      "end": 3.32,
+      "text": " 12,",
+      "probability": 0.8634165525436401
+    },
+    {
+      "start": 3.74,
+      "end": 4.0,
+      "text": " gióng",
+      "probability": 0.5987966060638428
+    },
+    {
+      "start": 4.0,
+      "end": 4.18,
+      "text": " tiền",
+      "probability": 0.9943701326847076
+    },
+    {
+      "start": 4.18,
+      "end": 4.38,
+      "text": " kinh",
+      "probability": 0.9965169131755829
+    },
+    {
+      "start": 4.38,
+      "end": 4.56,
+      "text": " doanh",
+      "probability": 0.9944081902503967
+    },
+    {
+      "start": 4.56,
+      "end": 4.76,
+      "text": " thuần",
+      "probability": 0.8580999970436096
+    },
+    {
+      "start": 4.76,
+      "end": 5.02,
+      "text": " dương",
+      "probability": 0.63127501308918
+    },
+    {
+      "start": 5.02,
+      "end": 5.48,
+      "text": " khoảng",
+      "probability": 0.9456704556941986
+    },
+    {
+      "start": 5.48,
+      "end": 5.8,
+      "text": " 70",
+      "probability": 0.9682935476303101
+    },
+    {
+      "start": 5.8,
+      "end": 6.84,
+      "text": ".749",
+      "probability": 0.9578258792559305
+    },
+    {
+      "start": 6.84,
+      "end": 7.04,
+      "text": " tỷ",
+      "probability": 0.9258036216100057
+    },
+    {
+      "start": 7.04,
+      "end": 7.24,
+      "text": " đồng.",
+      "probability": 0.9325103759765625
+    },
+    {
+      "start": 7.78,
+      "end": 7.92,
+      "text": " Số",
+      "probability": 0.8543094396591187
+    },
+    {
+      "start": 7.92,
+      "end": 8.08,
+      "text": " này",
+      "probability": 0.9977220892906189
+    },
+    {
+      "start": 8.08,
+      "end": 8.24,
+      "text": " đã",
+      "probability": 0.9792488813400269
+    },
+    {
+      "start": 8.24,
+      "end": 8.42,
+      "text": " chữ",
+      "probability": 0.3698071241378784
+    },
+    {
+      "start": 8.42,
+      "end": 8.62,
+      "text": " tiền",
+      "probability": 0.9959008991718292
+    },
+    {
+      "start": 8.62,
+      "end": 8.86,
+      "text": " lãi",
+      "probability": 0.8440718650817871
+    },
+    {
+      "start": 8.86,
+      "end": 8.96,
+      "text": " thức",
+      "probability": 0.6067160367965698
+    },
+    {
+      "start": 8.96,
+      "end": 9.26,
+      "text": " trả",
+      "probability": 0.7655381262302399
+    },
+    {
+      "start": 9.26,
+      "end": 9.6,
+      "text": " và",
+      "probability": 0.9896703362464905
+    },
+    {
+      "start": 9.6,
+      "end": 9.84,
+      "text": " thuế",
+      "probability": 0.8052690029144287
+    },
+    {
+      "start": 9.84,
+      "end": 9.96,
+      "text": " đã",
+      "probability": 0.5923529863357544
+    },
+    {
+      "start": 9.96,
+      "end": 10.2,
+      "text": " nộp.",
+      "probability": 0.70293856660525
+    },
+    {
+      "start": 10.6,
+      "end": 10.72,
+      "text": " Đừng",
+      "probability": 0.9816814959049225
+    },
+    {
+      "start": 10.72,
+      "end": 10.92,
+      "text": " lấy",
+      "probability": 0.9952479004859924
+    },
+    {
+      "start": 10.92,
+      "end": 11.04,
+      "text": " nó",
+      "probability": 0.9979092478752136
+    },
+    {
+      "start": 11.04,
+      "end": 11.26,
+      "text": " chữ",
+      "probability": 0.8924922347068787
+    },
+    {
+      "start": 11.26,
+      "end": 11.42,
+      "text": " lại",
+      "probability": 0.6144084930419922
+    },
+    {
+      "start": 11.42,
+      "end": 11.64,
+      "text": " tiền",
+      "probability": 0.9960538744926453
+    },
+    {
+      "start": 11.64,
+      "end": 11.9,
+      "text": " lãi",
+      "probability": 0.9951310753822327
+    },
+    {
+      "start": 11.9,
+      "end": 12.02,
+      "text": " thêm",
+      "probability": 0.9905545115470886
+    },
+    {
+      "start": 12.02,
+      "end": 12.14,
+      "text": " một",
+      "probability": 0.8620133399963379
+    },
+    {
+      "start": 12.14,
+      "end": 12.32,
+      "text": " lần.",
+      "probability": 0.9958336055278778
+    }
+  ],
+  "tokenSimilarity": 0.7128712871287128,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

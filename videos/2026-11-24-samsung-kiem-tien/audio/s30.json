@@ -1,0 +1,15 @@
+{
+  "id": "s30",
+  "text": "Vậy vì sao ba tháng vượt một năm? Một, Sam-sung Ê-léc-trô-ních có cả thiết bị và linh kiện. Hai, quý đang xét cho thấy sức nặng rất lớn của mảng bán dẫn, với bộ nhớ là động lực được công ty nêu. Ba, nhu cầu, nguồn cung, giá và cơ cấu sản phẩm có thể làm phần lãi thay đổi nhanh. Mình đã đi từ quầy điện thoại tới xưởng phía sau để tìm đúng động cơ ấy.",
+  "captionText": "Vậy vì sao ba tháng vượt một năm? Một, Samsung Electronics có cả thiết bị và linh kiện. Hai, quý đang xét cho thấy sức nặng rất lớn của mảng bán dẫn, với bộ nhớ là động lực được công ty nêu. Ba, nhu cầu, nguồn cung, giá và cơ cấu sản phẩm có thể làm phần lãi thay đổi nhanh. Mình đã đi từ quầy điện thoại tới xưởng phía sau để tìm đúng động cơ ấy.",
+  "requestSHA256": "f3e4f1fffaf43a66a0e2bdf77f0672340fcaa83b3eefeedeaee4827b13ffce4a",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.41,
+  "sha256": "4eeaf428583e80ff629f48aab726ca6fdd04e0d7cf02495bf4013d9bbcddbc2d",
+  "wallSeconds": 15.384612999972887,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

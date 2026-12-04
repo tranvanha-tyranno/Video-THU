@@ -1,0 +1,25 @@
+{
+  "pexelsID": 10210999,
+  "pageURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+  "actualSubject": "Workers pouring and leveling concrete; construction operation only; not Vingroup facility or transaction",
+  "id": "pexels-10210999",
+  "file": "assets/raw/pexels-10210999.mp4",
+  "sha256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+  "bytes": 11239580,
+  "durationSeconds": 17.4,
+  "downloadURL": "https://videos.pexels.com/video-files/10210999/10210999-hd_1920_1080_30fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 4.714,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-10210999.jpg"
+  },
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "usableIntervals": [],
+  "width": 1920,
+  "height": 1080
+}

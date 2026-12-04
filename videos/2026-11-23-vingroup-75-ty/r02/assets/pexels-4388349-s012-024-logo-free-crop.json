@@ -1,0 +1,53 @@
+{
+  "originalFilename": "pexels-4388349-s012-024.mp4",
+  "newFilename": "pexels-4388349-s012-024-logo-free-crop.mp4",
+  "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-4388349-s012-024.mp4",
+  "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-4388349-s012-024-logo-free-crop.mp4",
+  "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\pexels-4388349-s012-024-logo-free-crop.mp4",
+  "sourceSHA256": "5d2dc78e6a24812a24ebe5f9473bb3fd5430b9fe9b9688c0c25b955f4c023c78",
+  "outputSHA256": "990478f2d41082772c3d7d8739d977f3a0c1f9f22e9226433b4a00363f71a744",
+  "cropCoordinatesXYWH": [
+    900,
+    330,
+    160,
+    90
+  ],
+  "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+  "filter": "crop=160:90:900:330,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+  "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+  "frames": 360,
+  "fps": 30.0,
+  "durationSeconds": 12.0,
+  "inspection": {
+    "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-4388349-s012-024-logo-free-crop.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.966666666666667
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "result": "No visible recognizable logo/wordmark found in all inspected 1Hz and endpoint samples. This is sampled crop review, not every-frame certification."
+  },
+  "fullDecode": "passed",
+  "selectedInterval": {
+    "sourceStartSeconds": 12,
+    "sourceEndSeconds": 24,
+    "derivativeDurationSeconds": 12.0
+  },
+  "sourceSegments": null,
+  "sourceURL": "https://www.pexels.com/video/a-drone-video-over-a-coastal-city-4388349/",
+  "sourceRawSHA256": "f31e3b78e4922d25e0ea4d4e790a2c9506ac32787a210efac12f1b1731b905b7",
+  "publicSHA256": "990478f2d41082772c3d7d8739d977f3a0c1f9f22e9226433b4a00363f71a744",
+  "qualityLimit": "Very tight 160x90 original-pixel facade detail upscaled uniformly; original proposed hotel crop retained signage and was rejected. Current crop x900,y330,w160,h90 excludes inspected rooftop/base signage."
+}

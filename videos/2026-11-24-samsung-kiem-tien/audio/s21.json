@@ -1,0 +1,15 @@
+{
+  "id": "s21",
+  "text": "Còn một nút nữa là cơ cấu sản phẩm. Một xưởng có thể phục vụ các nhu cầu khác nhau. Khi có khả năng bán nhiều sản phẩm giá trị cao hơn, kết quả không chỉ do bán thêm bao nhiêu chiếc. Tuy vậy, sản phẩm phức tạp cũng có yêu cầu và chi phí riêng. Cần giao được hàng phù hợp và được khách chấp nhận; một danh sách công nghệ mới chưa tự biến thành lợi nhuận.",
+  "captionText": "Còn một nút nữa là cơ cấu sản phẩm. Một xưởng có thể phục vụ các nhu cầu khác nhau. Khi có khả năng bán nhiều sản phẩm giá trị cao hơn, kết quả không chỉ do bán thêm bao nhiêu chiếc. Tuy vậy, sản phẩm phức tạp cũng có yêu cầu và chi phí riêng. Cần giao được hàng phù hợp và được khách chấp nhận; một danh sách công nghệ mới chưa tự biến thành lợi nhuận.",
+  "requestSHA256": "f341b9f58ecd3e1a166981805ad325466463138856ecac1a10556e0b7b2049d0",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.54,
+  "sha256": "d0db5965f7794e0a3f2060a2802cce0aeba131b14842b811e62fbbddf4265ce6",
+  "wallSeconds": 14.08684539992828,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

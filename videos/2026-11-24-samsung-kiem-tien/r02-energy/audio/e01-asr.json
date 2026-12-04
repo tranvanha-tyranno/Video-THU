@@ -1,0 +1,356 @@
+{
+  "audioSHA256": "24387bac680684e863dcbc828a6e31f5a9d847a85a1d9bd6103c45c321fcb8e0",
+  "text": "Samsung Electronics lãi hoạt động 57 ,2000 tỷ hoàn, chỉ trong quý 1 năm 2026. Cả năm trước, 43 ,6000 tỷ, hai báo cáo kết quả, cùng ở Trang Nam, cho thấy sự trình lệch ấy, điện thoại bán chạy đến thế sau. Cánh cửa dẫn đến khoản lái lớn nhất lại nằm phía sau quay điện thoại.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "text": " Samsung",
+      "probability": 0.8933897614479065
+    },
+    {
+      "start": 0.34,
+      "end": 1.22,
+      "text": " Electronics",
+      "probability": 0.6970142126083374
+    },
+    {
+      "start": 1.22,
+      "end": 1.44,
+      "text": " lãi",
+      "probability": 0.9408870140711466
+    },
+    {
+      "start": 1.44,
+      "end": 1.58,
+      "text": " hoạt",
+      "probability": 0.9857282936573029
+    },
+    {
+      "start": 1.58,
+      "end": 1.74,
+      "text": " động",
+      "probability": 0.9997933506965637
+    },
+    {
+      "start": 1.74,
+      "end": 2.28,
+      "text": " 57",
+      "probability": 0.9493440389633179
+    },
+    {
+      "start": 2.28,
+      "end": 2.86,
+      "text": ",2000",
+      "probability": 0.7527771890163422
+    },
+    {
+      "start": 2.86,
+      "end": 3.12,
+      "text": " tỷ",
+      "probability": 0.8872369527816772
+    },
+    {
+      "start": 3.12,
+      "end": 3.36,
+      "text": " hoàn,",
+      "probability": 0.45721733570098877
+    },
+    {
+      "start": 3.8,
+      "end": 3.88,
+      "text": " chỉ",
+      "probability": 0.9883328080177307
+    },
+    {
+      "start": 3.88,
+      "end": 4.08,
+      "text": " trong",
+      "probability": 0.99406498670578
+    },
+    {
+      "start": 4.08,
+      "end": 4.28,
+      "text": " quý",
+      "probability": 0.81351438164711
+    },
+    {
+      "start": 4.28,
+      "end": 4.48,
+      "text": " 1",
+      "probability": 0.8838101625442505
+    },
+    {
+      "start": 4.48,
+      "end": 4.7,
+      "text": " năm",
+      "probability": 0.9626893997192383
+    },
+    {
+      "start": 4.7,
+      "end": 5.7,
+      "text": " 2026.",
+      "probability": 0.9022007584571838
+    },
+    {
+      "start": 6.26,
+      "end": 6.42,
+      "text": " Cả",
+      "probability": 0.8429718017578125
+    },
+    {
+      "start": 6.42,
+      "end": 6.52,
+      "text": " năm",
+      "probability": 0.9887624382972717
+    },
+    {
+      "start": 6.52,
+      "end": 6.74,
+      "text": " trước,",
+      "probability": 0.9982255101203918
+    },
+    {
+      "start": 6.94,
+      "end": 7.3,
+      "text": " 43",
+      "probability": 0.9953786134719849
+    },
+    {
+      "start": 7.3,
+      "end": 7.98,
+      "text": ",6000",
+      "probability": 0.8018929163614908
+    },
+    {
+      "start": 7.98,
+      "end": 8.22,
+      "text": " tỷ,",
+      "probability": 0.9887675841649374
+    },
+    {
+      "start": 8.66,
+      "end": 8.8,
+      "text": " hai",
+      "probability": 0.8382953405380249
+    },
+    {
+      "start": 8.8,
+      "end": 8.96,
+      "text": " báo",
+      "probability": 0.8799106180667877
+    },
+    {
+      "start": 8.96,
+      "end": 9.2,
+      "text": " cáo",
+      "probability": 0.9895828664302826
+    },
+    {
+      "start": 9.2,
+      "end": 9.36,
+      "text": " kết",
+      "probability": 0.9875234961509705
+    },
+    {
+      "start": 9.36,
+      "end": 9.68,
+      "text": " quả,",
+      "probability": 0.9960309863090515
+    },
+    {
+      "start": 9.9,
+      "end": 10.04,
+      "text": " cùng",
+      "probability": 0.772663950920105
+    },
+    {
+      "start": 10.04,
+      "end": 10.22,
+      "text": " ở",
+      "probability": 0.8528009653091431
+    },
+    {
+      "start": 10.22,
+      "end": 10.4,
+      "text": " Trang",
+      "probability": 0.7841382622718811
+    },
+    {
+      "start": 10.4,
+      "end": 10.58,
+      "text": " Nam,",
+      "probability": 0.37597426772117615
+    },
+    {
+      "start": 10.92,
+      "end": 10.98,
+      "text": " cho",
+      "probability": 0.9956530332565308
+    },
+    {
+      "start": 10.98,
+      "end": 11.18,
+      "text": " thấy",
+      "probability": 0.971737802028656
+    },
+    {
+      "start": 11.18,
+      "end": 11.38,
+      "text": " sự",
+      "probability": 0.9566972851753235
+    },
+    {
+      "start": 11.38,
+      "end": 11.58,
+      "text": " trình",
+      "probability": 0.4346761703491211
+    },
+    {
+      "start": 11.58,
+      "end": 11.82,
+      "text": " lệch",
+      "probability": 0.712077816327413
+    },
+    {
+      "start": 11.82,
+      "end": 11.94,
+      "text": " ấy,",
+      "probability": 0.759621262550354
+    },
+    {
+      "start": 12.3,
+      "end": 12.46,
+      "text": " điện",
+      "probability": 0.968674898147583
+    },
+    {
+      "start": 12.46,
+      "end": 12.64,
+      "text": " thoại",
+      "probability": 0.9954745769500732
+    },
+    {
+      "start": 12.64,
+      "end": 12.8,
+      "text": " bán",
+      "probability": 0.9856939017772675
+    },
+    {
+      "start": 12.8,
+      "end": 13.06,
+      "text": " chạy",
+      "probability": 0.8114585181077322
+    },
+    {
+      "start": 13.06,
+      "end": 13.18,
+      "text": " đến",
+      "probability": 0.944667398929596
+    },
+    {
+      "start": 13.18,
+      "end": 13.32,
+      "text": " thế",
+      "probability": 0.9865102171897888
+    },
+    {
+      "start": 13.32,
+      "end": 13.56,
+      "text": " sau.",
+      "probability": 0.9495817422866821
+    },
+    {
+      "start": 14.1,
+      "end": 14.24,
+      "text": " Cánh",
+      "probability": 0.9535685777664185
+    },
+    {
+      "start": 14.24,
+      "end": 14.54,
+      "text": " cửa",
+      "probability": 0.9898029168446859
+    },
+    {
+      "start": 14.54,
+      "end": 14.72,
+      "text": " dẫn",
+      "probability": 0.8788254261016846
+    },
+    {
+      "start": 14.72,
+      "end": 14.82,
+      "text": " đến",
+      "probability": 0.9974839687347412
+    },
+    {
+      "start": 14.82,
+      "end": 15.06,
+      "text": " khoản",
+      "probability": 0.716680034995079
+    },
+    {
+      "start": 15.06,
+      "end": 15.28,
+      "text": " lái",
+      "probability": 0.7634824812412262
+    },
+    {
+      "start": 15.28,
+      "end": 15.46,
+      "text": " lớn",
+      "probability": 0.999607503414154
+    },
+    {
+      "start": 15.46,
+      "end": 15.6,
+      "text": " nhất",
+      "probability": 0.9982169270515442
+    },
+    {
+      "start": 15.6,
+      "end": 15.88,
+      "text": " lại",
+      "probability": 0.5484904050827026
+    },
+    {
+      "start": 15.88,
+      "end": 16.1,
+      "text": " nằm",
+      "probability": 0.9257065653800964
+    },
+    {
+      "start": 16.1,
+      "end": 16.26,
+      "text": " phía",
+      "probability": 0.9840379059314728
+    },
+    {
+      "start": 16.26,
+      "end": 16.48,
+      "text": " sau",
+      "probability": 0.9930157661437988
+    },
+    {
+      "start": 16.48,
+      "end": 16.68,
+      "text": " quay",
+      "probability": 0.7484568059444427
+    },
+    {
+      "start": 16.68,
+      "end": 16.84,
+      "text": " điện",
+      "probability": 0.998701274394989
+    },
+    {
+      "start": 16.84,
+      "end": 17.04,
+      "text": " thoại.",
+      "probability": 0.9970985651016235
+    }
+  ],
+  "tokenSimilarity": 0.7076923076923077,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

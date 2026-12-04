@@ -1,0 +1,13 @@
+{
+  "id": "04",
+  "text": "Trong báo cáo kết quả kinh doanh, dòng cần tìm ghi chi phí lãi vay và chi phí phát hành. Giá trị xấp xỉ mười ba nghìn bảy trăm mười bảy tỷ đồng. Báo cáo dùng đơn vị triệu đồng. Đọc nhầm đơn vị là con số lập tức lệch một nghìn lần.",
+  "requestSHA256": "2825dbf9fd5a2f216fa68d78e106cf4b2a31963df14d92301f1182db8982bc5d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.81,
+  "sha256": "0e089fe21445e34e49168b19fd515b0a8715c943ac9f41a88fc3f692d6c7f77b",
+  "wallSeconds": 16.05585260002408,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

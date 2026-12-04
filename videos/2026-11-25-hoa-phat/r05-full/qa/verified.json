@@ -1,0 +1,28 @@
+{
+  "frames": 17550,
+  "fps": 30,
+  "seconds": 585.0,
+  "photos": 3510,
+  "percentage": 20.0,
+  "photoMismatches": [],
+  "maxPhotoMAE": 7.475589275360107,
+  "minNonPhotoMAE": 43.42971420288086,
+  "audio": {
+    "input_i": "-16.87",
+    "input_tp": "-4.56",
+    "input_lra": "1.80",
+    "input_thresh": "-27.24",
+    "output_i": "-16.03",
+    "output_tp": "-4.00",
+    "output_lra": "1.70",
+    "output_thresh": "-26.40",
+    "normalization_type": "dynamic",
+    "target_offset": "0.03"
+  },
+  "streams": [
+    "Duration: 00:09:45.00, start: 0.000000, bitrate: 573 kb/s",
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 372 kb/s, 30 fps, 30 tbr, 90k tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 192 kb/s (default)"
+  ],
+  "sha256": "063a4e00bfba02931608421fe1e439f302a386667eb4c10a398d8c348266dc1c"
+}

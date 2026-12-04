@@ -1,0 +1,17 @@
+{
+  "voice": "ova6-reference-local",
+  "text": "Chào bạn. Một ý tưởng tốt mới chỉ là khởi đầu. Muốn đi đường dài, chúng ta cần hiểu điều gì khiến người khác tin tưởng và quay lại.",
+  "sdkVersion": "3.8.5",
+  "model": "v3turbo",
+  "backend": "onnx",
+  "precision": "fp32",
+  "seed": 42,
+  "maxChars": 160,
+  "sampleRate": 48000,
+  "durationSeconds": 6.48,
+  "peak": 0.653289794921875,
+  "wallSeconds": 15.13877279998269,
+  "sha256": "97dc1f74ac5580a8f8e4a880b1daa29962d536d8790977023089b4eed79c7bc1",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "review": "Synthesis and signal checked; no subjective similarity or user approval claimed."
+}

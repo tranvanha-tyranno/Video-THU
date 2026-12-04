@@ -1,0 +1,173 @@
+{
+  "formerParitySeams": [
+    {
+      "frame": 94,
+      "old": {
+        "scale": 1.0803389335169233,
+        "translation": [
+          -61.91054383693152,
+          -33.101563407555965
+        ],
+        "inliers": 298,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 3424,
+      "old": {
+        "scale": 1.0799532546936985,
+        "translation": [
+          -61.45290006552491,
+          -33.64908595870353
+        ],
+        "inliers": 173,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 3596,
+      "old": {
+        "scale": 1.0803131463224747,
+        "translation": [
+          -61.86804171824004,
+          -33.62840378270798
+        ],
+        "inliers": 195,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 3938,
+      "old": {
+        "scale": 1.079777539292578,
+        "translation": [
+          -61.245649122766835,
+          -33.88445887921838
+        ],
+        "inliers": 169,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 4366,
+      "old": {
+        "scale": 1.0803457610146194,
+        "translation": [
+          -61.82170015205396,
+          -33.94983031661066
+        ],
+        "inliers": 279,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 5545,
+      "old": {
+        "scale": 1.079808848126047,
+        "translation": [
+          -61.45305551810924,
+          -33.45311468436853
+        ],
+        "inliers": 183,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 6022,
+      "old": {
+        "scale": 1.079936626856332,
+        "translation": [
+          -61.687272504522284,
+          -33.866392501262375
+        ],
+        "inliers": 216,
+        "matches": 400
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    },
+    {
+      "frame": 6389,
+      "old": {
+        "scale": 1.0800069357415725,
+        "translation": [
+          -61.584290026980526,
+          -33.70504251596573
+        ],
+        "inliers": 99,
+        "matches": 295
+      },
+      "new": {
+        "scale": 1.0,
+        "translation": [
+          -4.022965213397659e-15,
+          -1.6119490935641754e-14
+        ],
+        "inliers": 400,
+        "matches": 400
+      }
+    }
+  ],
+  "scope": "Robust feature registration in central stage on exposed former camera cuts. Excludes full-footage seams. Not continuous AV review."
+}

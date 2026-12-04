@@ -1,0 +1,15 @@
+{
+  "id": "s29",
+  "text": "Với người xem ở Việt Nam, bài học có thể dùng ngay là nhìn một thương hiệu qua nhiều lớp. Khi đọc tin một công ty lãi lớn, bạn thử hỏi: họ thực sự bán gì, mảng nào đóng góp, rồi giá bán và chi phí đã đổi ra sao? Một thương hiệu quen ngoài cửa hàng có thể chỉ cho mình thấy một phần hoạt động. Cánh cửa phía sau mới giải thích vì sao kết quả đổi mạnh.",
+  "captionText": "Với người xem ở Việt Nam, bài học có thể dùng ngay là nhìn một thương hiệu qua nhiều lớp. Khi đọc tin một công ty lãi lớn, bạn thử hỏi: họ thực sự bán gì, mảng nào đóng góp, rồi giá bán và chi phí đã đổi ra sao? Một thương hiệu quen ngoài cửa hàng có thể chỉ cho mình thấy một phần hoạt động. Cánh cửa phía sau mới giải thích vì sao kết quả đổi mạnh.",
+  "requestSHA256": "d39c13cdea77450b4d16e301a2c3819b7573517b691cddfe0700ec04c1b4ae3d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.85,
+  "sha256": "5e316331bec1b72e0521fb289d36ae028449c246b72078b9ea09afa1a44b7b84",
+  "wallSeconds": 13.601017800043337,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

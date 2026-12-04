@@ -1,0 +1,61 @@
+{
+  "id": "pexels-13761469",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/drone-footage-of-apartment-buildings-13761469/",
+  "mediaURL": "https://videos.pexels.com/video-files/13761469/13761469-hd_1280_720_30fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "So Kenobi",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "3e8f3b2745dd1bcd62009c2bd0859c0a05435e6984bb5fe067838a1eb959c442",
+    "derivative": "2f8c503bf17eb1af3a1b7e39aeb4abc9e29410f0e600edd3912ffaa9fde38a43"
+  },
+  "rawPath": "raw/pexels-13761469.mp4",
+  "derivativePath": "derivatives/apartments-sunset-13761469-12s.mp4",
+  "actualSubject": "Aerial moving view across modern apartment blocks in warm low-angle sunlight; cars, roads and courtyards visible.",
+  "intendedSubject": "apartments-sunset",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 11.478133333333334,
+    "derivativeDurationSeconds": 11.466666666666667
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 344,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/apartments-sunset-13761469-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.433
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Aerial moving view across modern apartment blocks in warm low-angle sunlight; cars, roads and courtyards visible. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

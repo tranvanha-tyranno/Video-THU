@@ -1,0 +1,34 @@
+[
+  {
+    "id": "6M2025-reviewed",
+    "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202025/GND/N%C4%83m%202025_B%C3%A1o%20c%C3%A1o%20t%C3%A0i%20ch%C3%ADnh%20h%E1%BB%A3p%20nh%E1%BA%A5t%20gi%E1%BB%AFa%20ni%C3%AAn%20%C4%91%E1%BB%99%20so%C3%A1t%20x%C3%A9t.pdf",
+    "final_url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202025/GND/N%C4%83m%202025_B%C3%A1o%20c%C3%A1o%20t%C3%A0i%20ch%C3%ADnh%20h%E1%BB%A3p%20nh%E1%BA%A5t%20gi%E1%BB%AFa%20ni%C3%AAn%20%C4%91%E1%BB%99%20so%C3%A1t%20x%C3%A9t.pdf",
+    "file": "6M2025-reviewed.pdf",
+    "sha256": "875a5d91d7b655f52725d062791c9e20def09e663f04517bae148e0ab038099f",
+    "pages": 121
+  },
+  {
+    "id": "FY2025-audited",
+    "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202025/2025_Bao%20cao%20tai%20chinh%20hop%20nhat%20kiem%20toan.pdf",
+    "final_url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202025/2025_Bao%20cao%20tai%20chinh%20hop%20nhat%20kiem%20toan.pdf",
+    "file": "FY2025-audited.pdf",
+    "sha256": "e4eed8cd0695b5856e973144ea0c990b5bb083165942522ef67711314a53cc2c",
+    "pages": 126
+  },
+  {
+    "id": "9M2026-consolidated",
+    "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202026/Q3/Bao%20cao%20tai%20chinh%20hop%20nhat%20giua%20nien%20do_Q3.2026.pdf",
+    "final_url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202026/Q3/Bao%20cao%20tai%20chinh%20hop%20nhat%20giua%20nien%20do_Q3.2026.pdf",
+    "file": "9M2026-consolidated.pdf",
+    "sha256": "6f5cc35374d525fbae0a6bd901c7c220102aa29a91de94e1923d905b12f5e264",
+    "pages": 73
+  },
+  {
+    "id": "6M2025-Q2-unreviewed",
+    "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202025/Q2/N%C4%83m%202025_B%C3%A1o%20c%C3%A1o%20t%C3%A0i%20ch%C3%ADnh%20h%E1%BB%A3p%20nh%E1%BA%A5t%20gi%E1%BB%AFa%20ni%C3%AAn%20%C4%91%E1%BB%99%20Qu%C3%BD%202.pdf",
+    "final_url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202025/Q2/N%C4%83m%202025_B%C3%A1o%20c%C3%A1o%20t%C3%A0i%20ch%C3%ADnh%20h%E1%BB%A3p%20nh%E1%BA%A5t%20gi%E1%BB%AFa%20ni%C3%AAn%20%C4%91%E1%BB%99%20Qu%C3%BD%202.pdf",
+    "file": "6M2025-Q2-unreviewed.pdf",
+    "sha256": "25e74cb5018e225395e9e8e21a50610ecaf3b6412eebe3e2e8bb5c2e9c7f36f6",
+    "pages": 69
+  }
+]

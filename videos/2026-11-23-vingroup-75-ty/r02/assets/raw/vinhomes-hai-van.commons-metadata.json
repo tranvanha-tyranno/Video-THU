@@ -1,0 +1,122 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "198114347": {
+        "pageid": 198114347,
+        "ns": 6,
+        "title": "File:Vinhomes Hải Vân Bay.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3074496,
+            "width": 3024,
+            "height": 4032,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg/1920px-Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1920,
+            "thumbheight": 2560,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg/1920px-Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1920,
+              "height": 2560
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vinhomes_H%E1%BA%A3i_V%C3%A2n_Bay.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/198114347",
+            "sha1": "d3e000860d8458c3c2b0be9501a7988701e7be0d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-25 03:35:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vinhomes Hải Vân Bay",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Ecocide|Self-published work|Files with coordinates missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "16.155144",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "108.133683",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Hải Vân Bay xây dựng dưới chân Đèo Hải Vân, Đà Nẵng",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-08-20 17:55:05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:B%C3%A1nhm%E1%BB%B3ch%E1%BA%A3o\" title=\"User:Bánhmỳchảo\">Bánhmỳchảo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

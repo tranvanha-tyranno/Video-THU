@@ -1,0 +1,13 @@
+{
+  "id": "32",
+  "text": "Thứ ba: tiền về có kịp nợ đến không? Đặt tiền sẵn có, lịch thu tiền và lịch trả gốc lãi cạnh nhau. Một số cuối quý không đủ trả lời mọi ngày trong quý sau. Phần chưa biết phải để là chưa biết.",
+  "requestSHA256": "96a83e81408968a34b58bab75587b757b017eeeb105962a5f4a8fb5696ef2673",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 10.58,
+  "sha256": "49e99aefe536d88b6113ee37b6b6ed1fd713181998d781c09ff99bdffa093215",
+  "wallSeconds": 15.270572400069796,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

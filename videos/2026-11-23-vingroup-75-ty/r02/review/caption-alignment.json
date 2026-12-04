@@ -1,0 +1,234 @@
+[
+  {
+    "id": "u01",
+    "ratio": 0.864406779661017,
+    "captionPhraseCount": 5,
+    "matchedTokens": 61,
+    "expectedTokens": 62,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u02",
+    "ratio": 0.9508196721311475,
+    "captionPhraseCount": 5,
+    "matchedTokens": 58,
+    "expectedTokens": 61,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u03",
+    "ratio": 0.9245283018867925,
+    "captionPhraseCount": 5,
+    "matchedTokens": 49,
+    "expectedTokens": 53,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u04",
+    "ratio": 0.8695652173913043,
+    "captionPhraseCount": 5,
+    "matchedTokens": 58,
+    "expectedTokens": 60,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u05",
+    "ratio": 0.7450980392156863,
+    "captionPhraseCount": 4,
+    "matchedTokens": 55,
+    "expectedTokens": 57,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u06",
+    "ratio": 0.7068965517241379,
+    "captionPhraseCount": 5,
+    "matchedTokens": 55,
+    "expectedTokens": 62,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u07",
+    "ratio": 0.9,
+    "captionPhraseCount": 5,
+    "matchedTokens": 54,
+    "expectedTokens": 60,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u08",
+    "ratio": 0.8062015503875969,
+    "captionPhraseCount": 7,
+    "matchedTokens": 65,
+    "expectedTokens": 69,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u09",
+    "ratio": 0.847457627118644,
+    "captionPhraseCount": 5,
+    "matchedTokens": 53,
+    "expectedTokens": 58,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u10",
+    "ratio": 0.8992248062015504,
+    "captionPhraseCount": 6,
+    "matchedTokens": 65,
+    "expectedTokens": 67,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u11",
+    "ratio": 0.8032786885245902,
+    "captionPhraseCount": 4,
+    "matchedTokens": 55,
+    "expectedTokens": 62,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u12",
+    "ratio": 0.8495575221238938,
+    "captionPhraseCount": 5,
+    "matchedTokens": 55,
+    "expectedTokens": 58,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u13",
+    "ratio": 0.8943089430894309,
+    "captionPhraseCount": 5,
+    "matchedTokens": 62,
+    "expectedTokens": 63,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u14",
+    "ratio": 0.9354838709677419,
+    "captionPhraseCount": 5,
+    "matchedTokens": 58,
+    "expectedTokens": 62,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u16",
+    "ratio": 0.9354838709677419,
+    "captionPhraseCount": 7,
+    "matchedTokens": 59,
+    "expectedTokens": 62,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u17",
+    "ratio": 0.75,
+    "captionPhraseCount": 5,
+    "matchedTokens": 50,
+    "expectedTokens": 58,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u18",
+    "ratio": 0.8695652173913043,
+    "captionPhraseCount": 6,
+    "matchedTokens": 64,
+    "expectedTokens": 70,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u19",
+    "ratio": 0.9538461538461539,
+    "captionPhraseCount": 5,
+    "matchedTokens": 62,
+    "expectedTokens": 64,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u20",
+    "ratio": 0.9,
+    "captionPhraseCount": 5,
+    "matchedTokens": 58,
+    "expectedTokens": 61,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u21",
+    "ratio": 0.5142857142857142,
+    "captionPhraseCount": 5,
+    "matchedTokens": 58,
+    "expectedTokens": 63,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u22",
+    "ratio": 0.9333333333333333,
+    "captionPhraseCount": 6,
+    "matchedTokens": 70,
+    "expectedTokens": 75,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u23",
+    "ratio": 0.8484848484848485,
+    "captionPhraseCount": 6,
+    "matchedTokens": 68,
+    "expectedTokens": 70,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u24",
+    "ratio": 0.9605263157894737,
+    "captionPhraseCount": 6,
+    "matchedTokens": 73,
+    "expectedTokens": 76,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u25",
+    "ratio": 0.9552238805970149,
+    "captionPhraseCount": 6,
+    "matchedTokens": 64,
+    "expectedTokens": 67,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u26",
+    "ratio": 0.9285714285714286,
+    "captionPhraseCount": 7,
+    "matchedTokens": 65,
+    "expectedTokens": 70,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u28",
+    "ratio": 0.7586206896551724,
+    "captionPhraseCount": 4,
+    "matchedTokens": 59,
+    "expectedTokens": 64,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u29",
+    "ratio": 0.920863309352518,
+    "captionPhraseCount": 6,
+    "matchedTokens": 70,
+    "expectedTokens": 71,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u30",
+    "ratio": 0.8235294117647058,
+    "captionPhraseCount": 6,
+    "matchedTokens": 62,
+    "expectedTokens": 68,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  },
+  {
+    "id": "u31",
+    "ratio": 0.9272727272727272,
+    "captionPhraseCount": 6,
+    "matchedTokens": 51,
+    "expectedTokens": 55,
+    "scope": "ASR diagnostic and neighbor interpolation, not direct listening/phoneme verification"
+  }
+]

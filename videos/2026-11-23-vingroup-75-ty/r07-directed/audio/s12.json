@@ -1,0 +1,15 @@
+{
+  "id": "s12",
+  "captionText": "Thử hình dung một căn hộ đã bàn giao, nhưng khách còn hẹn trả một phần tiền sau. Cùng lúc, hóa đơn nhà thầu đã tới hạn. Trên sổ có thể có lãi; tài khoản lại chưa đủ tiền để trả ngay. Đây là ví dụ minh họa. Mấu chốt nằm ở hai ngày hẹn không trùng nhau.",
+  "text": "Thử hình dung một căn hộ đã bàn giao, nhưng khách còn hẹn trả một phần tiền sau. Cùng lúc, hóa đơn nhà thầu đã tới hạn. Trên sổ có thể có lãi; tài khoản lại chưa đủ tiền để trả ngay. Đây là ví dụ minh họa. Mấu chốt nằm ở hai ngày hẹn không trùng nhau.",
+  "requestSHA256": "e340e240c857190b9baf4fad9544b95b296e3a0611ae9dd97ed7e76a68a0ba33",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.14,
+  "sha256": "269d993f96b390d5dc0f16c15d9a1dcbe693c62d714b92801a4708bf142f00fa",
+  "wallSeconds": 11.249363200040534,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "u28",
+  "captionText": "Và đừng mang con số nửa đầu năm hai nghìn không trăm hai mươi lăm đóng đinh cho hôm nay. Khi mình kiểm tra, đã có báo cáo quý ba năm hai nghìn không trăm hai mươi sáu. Phải đọc lại kỳ mới, tên chỉ tiêu mới và tình trạng soát xét, thay vì lấy số cũ nhân lên để dự đoán tương lai.",
+  "text": "Và đừng mang con số nửa đầu năm hai nghìn không trăm hai mươi lăm đóng đinh cho hôm nay. Khi mình kiểm tra, đã có báo cáo quý ba năm hai nghìn không trăm hai mươi sáu. Phải đọc lại kỳ mới, tên chỉ tiêu mới và tình trạng soát xét, thay vì lấy số cũ nhân lên để dự đoán tương lai.",
+  "requestSHA256": "fc387da345942e8fff5ad2b35570ab1b9149413763bde5a55c595491b8208062",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.0,
+  "sha256": "9e204a05603fe07af44eacdc58dd4776bd702e4a39f1caeabccc9cd40a7666e1",
+  "wallSeconds": 25.254275999963284,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

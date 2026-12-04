@@ -1,0 +1,25 @@
+{
+  "pexelsID": 7593891,
+  "pageURL": "https://www.pexels.com/video/close-up-video-of-a-person-using-calculator-7593891/",
+  "actualSubject": "hand calculation",
+  "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+  "id": "pexels-7593891",
+  "file": "assets/raw/pexels-7593891.mp4",
+  "sha256": "09c4ba309f82164be177a1c85032374d94d4b1867269df24f7592e79c822a850",
+  "bytes": 2423510,
+  "durationSeconds": 11.2,
+  "downloadURL": "https://videos.pexels.com/video-files/7593891/7593891-hd_1280_720_25fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 1.242,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-7593891.jpg"
+  },
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

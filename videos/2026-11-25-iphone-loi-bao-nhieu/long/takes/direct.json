@@ -1,0 +1,27 @@
+{
+  "id": "direct",
+  "kind": "shop",
+  "label": "Giá đã tách thuế",
+  "value": "27,78 triệu",
+  "pose": "14-point-up",
+  "beats": [
+    {
+      "caption": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Apple bán trực tiếp, đây là điểm bắt đầu để minh họa.",
+      "spoken": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Áp pồ bán trực tiếp, đây là điểm bắt đầu để minh họa.",
+      "file": "61eac4a59bfa55d9.wav",
+      "samples": 314880
+    },
+    {
+      "caption": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan.",
+      "spoken": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan.",
+      "file": "e37af7b4bd41bf64.wav",
+      "samples": 207360
+    },
+    {
+      "caption": "Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao.",
+      "spoken": "Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao.",
+      "file": "51afae2d78b9b415.wav",
+      "samples": 288000
+    }
+  ]
+}

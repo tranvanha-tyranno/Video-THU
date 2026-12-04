@@ -1,0 +1,13 @@
+{
+  "id": "06b",
+  "text": "Thuyết minh ba mươi hai tách tiếp: riêng lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ; chi phí phát hành hơn một nghìn không trăm sáu mươi sáu tỷ. Cộng lại mới ra con số trên tiêu đề. Riêng lãi vay bình quân khoảng sáu mươi chín phẩy chín tỷ mỗi ngày. Đây là chi phí sử dụng vốn, khác với lợi nhuận kiếm được.",
+  "requestSHA256": "b889793a3b2558508f5ef90c279bfdaa12ca3d775fb4e037cfcd4ebc8b076fdd",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.87,
+  "sha256": "79db97ea4fd3e3a39808bc9279933586757250f7b2920f2957d442ba62d3c71a",
+  "wallSeconds": 18.435521900071763,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

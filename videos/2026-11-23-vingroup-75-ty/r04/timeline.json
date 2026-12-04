@@ -1,0 +1,5680 @@
+{
+  "fps": 30,
+  "durationFrames": 13206,
+  "title": "Vingroup: 75 tỷ tiền lãi mỗi ngày — phía sau con số là gì?",
+  "scenes": [
+    {
+      "id": "u01",
+      "chapter": 0,
+      "text": "Lấy chi phí lãi vay và phát hành của Vingroup trong nửa đầu năm hai nghìn không trăm hai mươi lăm chia đều, mỗi ngày là gần bảy mươi sáu tỷ đồng. Nhưng tiền không rời tài khoản theo phép chia ấy. Một bên là lịch tiền về, một bên là lịch phải trả. Hai lịch ấy gặp nhau bằng cách nào?",
+      "visual": "opening",
+      "media": [
+        "entity",
+        "construction"
+      ],
+      "focus": "GẦN 76 TỶ / NGÀY?",
+      "source": "BCTC hợp nhất soát xét 6T2025 · tr.10 · phép tính bình quân",
+      "cues": [
+        {
+          "text": "nửa đầu năm",
+          "time": 2.84,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "gần bảy mươi sáu",
+          "time": 5.82,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "lịch tiền về",
+          "time": 10.04,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "lịch phải trả",
+          "time": 11.26,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 0.0,
+      "duration": 14.4,
+      "shots": [],
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.657,
+          "text": "Lấy chi phí lãi vay và phát hành của Vingroup trong nửa đầu năm hai nghìn"
+        },
+        {
+          "start": 3.657,
+          "end": 7.44,
+          "text": "không trăm hai mươi lăm chia đều, mỗi ngày là gần bảy mươi sáu tỷ đồng."
+        },
+        {
+          "start": 7.44,
+          "end": 9.58,
+          "text": "Nhưng tiền không rời tài khoản theo phép chia ấy."
+        },
+        {
+          "start": 9.58,
+          "end": 12.28,
+          "text": "Một bên là lịch tiền về, một bên là lịch phải trả."
+        },
+        {
+          "start": 12.28,
+          "end": 14.03,
+          "text": "Hai lịch ấy gặp nhau bằng cách nào?"
+        }
+      ],
+      "sourceKey": "expense",
+      "wordTimes": [
+        0.0,
+        0.3,
+        0.42,
+        0.62,
+        0.84,
+        1.02,
+        1.5,
+        1.7,
+        1.88,
+        2.26,
+        2.64,
+        2.84,
+        3.08,
+        3.2,
+        3.4,
+        3.5285714285714285,
+        3.657142857142857,
+        3.7857142857142856,
+        3.914285714285714,
+        4.042857142857143,
+        4.171428571428571,
+        4.3,
+        4.6,
+        5.1,
+        5.4,
+        5.58,
+        5.82,
+        6.02,
+        6.18,
+        6.34,
+        6.5,
+        6.76,
+        7.44,
+        7.54,
+        7.78,
+        7.94,
+        8.16,
+        8.3,
+        8.56,
+        8.64,
+        8.84,
+        9.0,
+        9.58,
+        9.76,
+        9.9,
+        10.04,
+        10.16,
+        10.36,
+        10.76,
+        10.9,
+        11.16,
+        11.26,
+        11.44,
+        11.56,
+        12.28,
+        12.42,
+        12.62,
+        12.76,
+        13.0,
+        13.18,
+        13.3,
+        13.44
+      ]
+    },
+    {
+      "id": "u02",
+      "chapter": 0,
+      "text": "Bạn có thể thấy một khu đô thị đã thành hình, một nhà máy đang chạy, rồi nghĩ: tài sản nhiều thế thì lo gì. Nhưng tòa nhà có giá trị vẫn không tự biến thành tiền đúng ngày đến hạn. Tiền phải về đúng lúc. Và có tiền trong tài khoản cũng chưa cho biết tiền ấy đến từ đâu.",
+      "visual": "two-clocks",
+      "media": [
+        "entity",
+        "factory",
+        "money"
+      ],
+      "focus": "TÀI SẢN CÓ THỂ CHỜ. NGHĨA VỤ THÌ CÓ HẠN.",
+      "source": "Sơ đồ nguyên lý · không truy vết từng giao dịch của Vingroup",
+      "cues": [
+        {
+          "text": "khu đô thị",
+          "time": 15.24,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "nhà máy",
+          "time": 16.78,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Tiền phải về đúng lúc",
+          "time": 24.200000000000003,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 14.4,
+      "duration": 15.333333333333334,
+      "shots": [],
+      "captions": [
+        {
+          "start": 14.4,
+          "end": 18.6,
+          "text": "Bạn có thể thấy một khu đô thị đã thành hình, một nhà máy đang chạy, rồi nghĩ:"
+        },
+        {
+          "start": 18.6,
+          "end": 20.42,
+          "text": "tài sản nhiều thế thì lo gì."
+        },
+        {
+          "start": 20.42,
+          "end": 24.2,
+          "text": "Nhưng tòa nhà có giá trị vẫn không tự biến thành tiền đúng ngày đến hạn."
+        },
+        {
+          "start": 24.2,
+          "end": 25.5,
+          "text": "Tiền phải về đúng lúc."
+        },
+        {
+          "start": 25.5,
+          "end": 29.36,
+          "text": "Và có tiền trong tài khoản cũng chưa cho biết tiền ấy đến từ đâu."
+        }
+      ],
+      "sourceKey": "mechanism",
+      "wordTimes": [
+        14.4,
+        14.68,
+        14.8,
+        14.92,
+        15.08,
+        15.24,
+        15.42,
+        15.6,
+        15.76,
+        15.96,
+        16.1,
+        16.68,
+        16.78,
+        16.96,
+        17.18,
+        17.3,
+        17.9,
+        17.98,
+        18.6,
+        18.7,
+        18.94,
+        19.1,
+        19.32,
+        19.560000000000002,
+        19.7,
+        20.42,
+        20.61,
+        20.8,
+        20.98,
+        21.22,
+        21.44,
+        21.68,
+        21.86,
+        22.12,
+        22.32,
+        22.54,
+        22.68,
+        22.92,
+        23.12,
+        23.3,
+        23.46,
+        24.200000000000003,
+        24.4,
+        24.560000000000002,
+        24.72,
+        24.9,
+        25.5,
+        25.64,
+        25.8,
+        26.08,
+        26.259999999999998,
+        26.46,
+        26.740000000000002,
+        27.14,
+        27.4,
+        27.560000000000002,
+        27.72,
+        28.3,
+        28.439999999999998,
+        28.62,
+        28.62
+      ]
+    },
+    {
+      "id": "u03",
+      "chapter": 0,
+      "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Mình bắt đầu nhé.",
+      "visual": "host",
+      "focus": "SỰ THẬT ẨN GIẤU",
+      "source": "Kỳ phân tích: 01/01–30/06/2025 · số liệu hợp nhất soát xét",
+      "cues": [
+        {
+          "text": "Mình là Cú Đèn",
+          "time": 29.733333333333334,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "tổng hợp từ nhiều nguồn",
+          "time": 32.733333333333334,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Mình bắt đầu nhé",
+          "time": 40.513333333333335,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 29.733333333333334,
+      "duration": 12.166666666666666,
+      "shots": [],
+      "captions": [
+        {
+          "start": 29.733,
+          "end": 31.693,
+          "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu."
+        },
+        {
+          "start": 31.693,
+          "end": 34.953,
+          "text": "Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng"
+        },
+        {
+          "start": 34.953,
+          "end": 37.373,
+          "text": "bạn góp ý ở phần bình luận giúp mình nhé."
+        },
+        {
+          "start": 37.373,
+          "end": 40.513,
+          "text": "Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư."
+        },
+        {
+          "start": 40.513,
+          "end": 41.543,
+          "text": "Mình bắt đầu nhé."
+        }
+      ],
+      "sourceKey": "scope",
+      "wordTimes": [
+        29.733333333333334,
+        29.933333333333334,
+        30.073333333333334,
+        30.283333333333335,
+        30.493333333333336,
+        30.593333333333334,
+        30.713333333333335,
+        30.853333333333335,
+        31.273333333333333,
+        31.693333333333335,
+        31.793333333333333,
+        31.933333333333334,
+        32.093333333333334,
+        32.25333333333334,
+        32.39333333333333,
+        32.53333333333333,
+        32.733333333333334,
+        33.053333333333335,
+        33.27333333333333,
+        33.413333333333334,
+        33.63333333333333,
+        33.95333333333333,
+        34.35333333333333,
+        34.513333333333335,
+        34.75333333333333,
+        34.95333333333333,
+        35.13333333333333,
+        35.35333333333333,
+        35.53333333333333,
+        35.75333333333333,
+        35.95333333333333,
+        36.093333333333334,
+        36.27333333333333,
+        36.49333333333333,
+        36.93333333333334,
+        37.373333333333335,
+        37.49333333333333,
+        37.653333333333336,
+        37.79333333333334,
+        38.013333333333335,
+        38.21333333333334,
+        38.49333333333333,
+        38.653333333333336,
+        38.93333333333334,
+        39.29333333333334,
+        39.45333333333333,
+        39.63333333333333,
+        39.833333333333336,
+        39.95333333333333,
+        40.513333333333335,
+        40.653333333333336,
+        40.79333333333334,
+        40.79333333333334
+      ]
+    },
+    {
+      "id": "u04",
+      "chapter": 1,
+      "text": "Trước hết, con số bình quân trong tiêu đề thuộc sáu tháng đầu năm hai nghìn không trăm hai mươi lăm. Mình dùng bản hợp nhất đã soát xét. Tức là nhìn cả công ty mẹ và các công ty con trong phạm vi báo cáo, đã loại trừ giao dịch nội bộ, chứ không riêng một nhà máy VinFast.",
+      "visual": "documents",
+      "focus": "6 THÁNG ĐẦU NĂM 2025",
+      "source": "Kỳ phân tích: 01/01–30/06/2025 · số liệu hợp nhất soát xét",
+      "cues": [
+        {
+          "text": "sáu tháng đầu năm",
+          "time": 44.4,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "bản hợp nhất đã soát xét",
+          "time": 47.06,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "không riêng",
+          "time": 54.04,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 41.9,
+      "duration": 14.266666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 41.9,
+          "end": 45.409,
+          "text": "Trước hết, con số bình quân trong tiêu đề thuộc sáu tháng đầu năm hai nghìn"
+        },
+        {
+          "start": 45.409,
+          "end": 46.4,
+          "text": "không trăm hai mươi lăm."
+        },
+        {
+          "start": 46.4,
+          "end": 48.74,
+          "text": "Mình dùng bản hợp nhất đã soát xét."
+        },
+        {
+          "start": 48.74,
+          "end": 52.76,
+          "text": "Tức là nhìn cả công ty mẹ và các công ty con trong phạm vi báo cáo, đã loại"
+        },
+        {
+          "start": 52.76,
+          "end": 55.79,
+          "text": "trừ giao dịch nội bộ, chứ không riêng một nhà máy VinFast."
+        }
+      ],
+      "sourceKey": "scope",
+      "wordTimes": [
+        41.9,
+        42.12,
+        42.6,
+        42.68,
+        42.839999999999996,
+        43.04,
+        43.28,
+        43.46,
+        43.68,
+        43.96,
+        44.4,
+        44.6,
+        44.86,
+        45.0,
+        45.18,
+        45.294285714285714,
+        45.40857142857143,
+        45.52285714285714,
+        45.637142857142855,
+        45.75142857142857,
+        45.86571428571428,
+        46.4,
+        46.8,
+        47.06,
+        47.26,
+        47.44,
+        47.56,
+        47.81,
+        48.06,
+        48.739999999999995,
+        48.86,
+        49.0,
+        49.16,
+        49.3,
+        49.48,
+        49.64,
+        49.9,
+        50.22,
+        50.36,
+        50.54,
+        50.7,
+        50.92,
+        51.16,
+        51.44,
+        51.519999999999996,
+        51.68,
+        52.4,
+        52.5,
+        52.76,
+        52.96,
+        53.14,
+        53.3,
+        53.48,
+        53.76,
+        54.04,
+        54.22,
+        54.54,
+        54.64,
+        54.86,
+        54.86
+      ]
+    },
+    {
+      "id": "u05",
+      "chapter": 1,
+      "text": "Mở trang kết quả kinh doanh, mình gặp dòng chi phí lãi vay và chi phí phát hành: khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng. Chia cho một trăm tám mươi mốt ngày, ra bảy mươi lăm phẩy tám tỷ mỗi ngày. Đây chính là phép chia dựng được con số trên tiêu đề.",
+      "visual": "expense",
+      "focus": "≈ 13.717 TỶ ÷ 181 NGÀY",
+      "source": "BCTC hợp nhất soát xét 6T2025 · tr.10 · phép tính bình quân",
+      "cues": [
+        {
+          "text": "chi phí phát hành",
+          "time": 59.486666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "mười ba nghìn",
+          "time": 60.806666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "bảy mươi lăm phẩy tám",
+          "time": 64.72666666666666,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 56.166666666666664,
+      "duration": 13.433333333333334,
+      "shots": [],
+      "captions": [
+        {
+          "start": 56.467,
+          "end": 60.087,
+          "text": "Mở trang kết quả kinh doanh, mình gặp dòng chi phí lãi vay và chi phí phát"
+        },
+        {
+          "start": 60.087,
+          "end": 62.947,
+          "text": "hành: khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng."
+        },
+        {
+          "start": 62.947,
+          "end": 66.687,
+          "text": "Chia cho một trăm tám mươi mốt ngày, ra bảy mươi lăm phẩy tám tỷ mỗi ngày."
+        },
+        {
+          "start": 66.687,
+          "end": 69.247,
+          "text": "Đây chính là phép chia dựng được con số trên tiêu đề."
+        }
+      ],
+      "sourceKey": "expense",
+      "wordTimes": [
+        56.46666666666666,
+        56.46666666666666,
+        56.666666666666664,
+        56.82666666666666,
+        57.00666666666667,
+        57.18666666666667,
+        57.806666666666665,
+        57.92666666666666,
+        58.14666666666666,
+        58.32666666666667,
+        58.46666666666666,
+        58.666666666666664,
+        58.85666666666666,
+        59.04666666666667,
+        59.486666666666665,
+        59.70666666666666,
+        59.946666666666665,
+        60.086666666666666,
+        60.28666666666666,
+        60.806666666666665,
+        60.98380952380952,
+        61.16095238095238,
+        61.338095238095235,
+        61.51523809523809,
+        61.69238095238095,
+        61.869523809523805,
+        62.04666666666667,
+        62.28666666666666,
+        62.946666666666665,
+        63.06666666666666,
+        63.22666666666667,
+        63.370666666666665,
+        63.51466666666666,
+        63.65866666666666,
+        63.80266666666667,
+        63.946666666666665,
+        64.16666666666666,
+        64.72666666666666,
+        64.91866666666667,
+        65.11066666666666,
+        65.30266666666667,
+        65.49466666666666,
+        65.68666666666667,
+        65.90666666666667,
+        66.04666666666667,
+        66.68666666666667,
+        66.86666666666666,
+        67.06666666666666,
+        67.24666666666667,
+        67.46666666666667,
+        67.62666666666667,
+        67.90666666666667,
+        68.00666666666666,
+        68.16666666666666,
+        68.38666666666667,
+        68.56666666666666,
+        68.76666666666667
+      ]
+    },
+    {
+      "id": "u06",
+      "chapter": 1,
+      "text": "Muốn biết riêng tiền lãi, mình phải tách phần phí ra. Trong thuyết minh, riêng lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ, còn phí phát hành hơn một nghìn tỷ. Chỉ lấy lãi vay thì bình quân khoảng sáu mươi chín phẩy chín tỷ mỗi ngày. Nói gọn thành tiền lãi đã bỏ mất một phần ý nghĩa.",
+      "visual": "breakdown",
+      "focus": "LÃI VAY + PHÍ PHÁT HÀNH",
+      "source": "BCTC hợp nhất soát xét 6T2025 · thuyết minh 32 · tr.80",
+      "cues": [
+        {
+          "text": "riêng lãi vay",
+          "time": 73.24,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "phí phát hành",
+          "time": 75.94,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "sáu mươi chín phẩy chín",
+          "time": 79.32,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 69.6,
+      "duration": 14.8,
+      "shots": [],
+      "captions": [
+        {
+          "start": 69.78,
+          "end": 72.48,
+          "text": "Muốn biết riêng tiền lãi, mình phải tách phần phí ra."
+        },
+        {
+          "start": 72.48,
+          "end": 75.78,
+          "text": "Trong thuyết minh, riêng lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ,"
+        },
+        {
+          "start": 75.78,
+          "end": 77.72,
+          "text": "còn phí phát hành hơn một nghìn tỷ."
+        },
+        {
+          "start": 77.72,
+          "end": 81.18,
+          "text": "Chỉ lấy lãi vay thì bình quân khoảng sáu mươi chín phẩy chín tỷ mỗi ngày."
+        },
+        {
+          "start": 81.18,
+          "end": 84.03,
+          "text": "Nói gọn thành tiền lãi đã bỏ mất một phần ý nghĩa."
+        }
+      ],
+      "sourceKey": "interest",
+      "wordTimes": [
+        69.78,
+        69.78,
+        69.91999999999999,
+        70.19999999999999,
+        70.52,
+        70.83999999999999,
+        70.97999999999999,
+        71.16,
+        71.33999999999999,
+        71.5,
+        71.67999999999999,
+        72.47999999999999,
+        72.73333333333333,
+        72.98666666666666,
+        73.24,
+        73.44,
+        73.64,
+        73.8,
+        74.02,
+        74.17999999999999,
+        74.33999999999999,
+        74.5,
+        74.66,
+        74.82,
+        74.97999999999999,
+        75.14,
+        75.78,
+        75.94,
+        76.17999999999999,
+        76.33999999999999,
+        76.52,
+        76.66,
+        76.85,
+        77.03999999999999,
+        77.72,
+        77.91999999999999,
+        78.07,
+        78.22,
+        78.39999999999999,
+        78.58,
+        78.75999999999999,
+        79.02,
+        79.32,
+        79.49199999999999,
+        79.66399999999999,
+        79.836,
+        80.008,
+        80.17999999999999,
+        80.38,
+        80.52,
+        81.17999999999999,
+        81.41999999999999,
+        81.6,
+        81.74,
+        82.02,
+        82.3,
+        82.58,
+        82.8,
+        82.97999999999999,
+        83.11999999999999,
+        83.28,
+        83.41999999999999
+      ]
+    },
+    {
+      "id": "u07",
+      "chapter": 1,
+      "text": "Cũng đừng hình dung sáng nào tài khoản cũng bị trừ đúng số ấy. Đây là cách chia đều chi phí của nửa năm để dễ hình dung. Còn trả tiền thật thì theo hợp đồng: có ngày chưa trả, có kỳ trả một khoản lớn. Vậy lịch ghi chi phí và lịch chuyển tiền có thể không trùng nhau.",
+      "visual": "calendar",
+      "media": [
+        "report"
+      ],
+      "focus": "BÌNH QUÂN KHÔNG PHẢI LỊCH THANH TOÁN",
+      "source": "MÔ HÌNH MINH HỌA · không phải lịch/dự án cụ thể của Vingroup",
+      "cues": [
+        {
+          "text": "chia đều chi phí",
+          "time": 87.96000000000001,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "theo hợp đồng",
+          "time": 91.96000000000001,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "lịch ghi chi phí",
+          "time": 95.48,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 84.4,
+      "duration": 14.3,
+      "shots": [],
+      "captions": [
+        {
+          "start": 84.4,
+          "end": 87.52,
+          "text": "Cũng đừng hình dung sáng nào tài khoản cũng bị trừ đúng số ấy."
+        },
+        {
+          "start": 87.52,
+          "end": 90.82,
+          "text": "Đây là cách chia đều chi phí của nửa năm để dễ hình dung."
+        },
+        {
+          "start": 90.82,
+          "end": 92.86,
+          "text": "Còn trả tiền thật thì theo hợp đồng:"
+        },
+        {
+          "start": 92.86,
+          "end": 95.34,
+          "text": "có ngày chưa trả, có kỳ trả một khoản lớn."
+        },
+        {
+          "start": 95.34,
+          "end": 98.33,
+          "text": "Vậy lịch ghi chi phí và lịch chuyển tiền có thể không trùng nhau."
+        }
+      ],
+      "sourceKey": "illustration",
+      "wordTimes": [
+        84.4,
+        84.56,
+        84.72,
+        84.86,
+        85.04,
+        85.26,
+        85.44000000000001,
+        85.62,
+        86.04,
+        86.12,
+        86.33000000000001,
+        86.54,
+        86.72,
+        86.88000000000001,
+        87.52000000000001,
+        87.64,
+        87.80000000000001,
+        87.96000000000001,
+        88.26,
+        88.5,
+        88.66000000000001,
+        88.92,
+        89.12,
+        89.36,
+        89.5,
+        89.84,
+        90.06,
+        90.16000000000001,
+        90.82000000000001,
+        91.04,
+        91.26,
+        91.48,
+        91.7,
+        91.96000000000001,
+        92.10000000000001,
+        92.30000000000001,
+        92.86000000000001,
+        92.9,
+        93.12,
+        93.49000000000001,
+        93.86000000000001,
+        93.98,
+        94.16000000000001,
+        94.34,
+        94.44,
+        94.64,
+        95.34,
+        95.48,
+        95.64,
+        95.82000000000001,
+        95.96000000000001,
+        96.2,
+        96.34,
+        96.48,
+        96.72,
+        96.98,
+        97.22,
+        97.36000000000001,
+        97.55000000000001,
+        97.74000000000001
+      ]
+    },
+    {
+      "id": "u08",
+      "chapter": 2,
+      "text": "Vậy đã chuyển ra khỏi tài khoản bao nhiêu? Sang báo cáo dòng tiền, tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ. Chia cùng số ngày, bình quân sáu mươi sáu phẩy tám tỷ. Một bên là chi phí lãi vay kèm phí phát hành; bên kia là tiền lãi đã thanh toán. Chúng khác cả phạm vi lẫn thời điểm.",
+      "visual": "paid",
+      "media": [
+        "money"
+      ],
+      "focus": "TIỀN LÃI ĐÃ TRẢ: 66,8 TỶ / NGÀY",
+      "source": "BCTC hợp nhất soát xét 6T2025 · dòng tiền · tr.12–13",
+      "cues": [
+        {
+          "text": "tiền lãi vay đã trả",
+          "time": 101.86,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "sáu mươi sáu phẩy tám",
+          "time": 106.88,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "khác cả phạm vi",
+          "time": 113.02000000000001,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 98.7,
+      "duration": 16.466666666666665,
+      "shots": [],
+      "captions": [
+        {
+          "start": 98.7,
+          "end": 100.49,
+          "text": "Vậy đã chuyển ra khỏi tài khoản bao nhiêu?"
+        },
+        {
+          "start": 100.49,
+          "end": 104.06,
+          "text": "Sang báo cáo dòng tiền, tiền lãi vay đã trả là khoảng mười hai nghìn không"
+        },
+        {
+          "start": 104.06,
+          "end": 105.14,
+          "text": "trăm tám mươi lăm tỷ."
+        },
+        {
+          "start": 105.14,
+          "end": 108.34,
+          "text": "Chia cùng số ngày, bình quân sáu mươi sáu phẩy tám tỷ."
+        },
+        {
+          "start": 108.34,
+          "end": 110.8,
+          "text": "Một bên là chi phí lãi vay kèm phí phát hành;"
+        },
+        {
+          "start": 110.8,
+          "end": 112.7,
+          "text": "bên kia là tiền lãi đã thanh toán."
+        },
+        {
+          "start": 112.7,
+          "end": 114.8,
+          "text": "Chúng khác cả phạm vi lẫn thời điểm."
+        }
+      ],
+      "sourceKey": "cash",
+      "wordTimes": [
+        98.7,
+        98.87,
+        99.04,
+        99.28,
+        99.44,
+        99.64,
+        99.78,
+        100.0,
+        100.12,
+        100.49000000000001,
+        100.86,
+        100.96000000000001,
+        101.18,
+        101.34,
+        101.86,
+        102.04,
+        102.24000000000001,
+        102.46000000000001,
+        102.82000000000001,
+        103.10000000000001,
+        103.22,
+        103.44,
+        103.595,
+        103.75,
+        103.905,
+        104.06,
+        104.215,
+        104.37,
+        104.525,
+        104.68,
+        105.14,
+        105.60000000000001,
+        105.78,
+        105.96000000000001,
+        106.5,
+        106.66,
+        106.88,
+        107.044,
+        107.208,
+        107.372,
+        107.536,
+        107.7,
+        108.34,
+        108.5,
+        108.68,
+        108.88,
+        109.06,
+        109.34,
+        109.66,
+        109.8,
+        110.08,
+        110.24000000000001,
+        110.42,
+        110.8,
+        110.94,
+        111.24000000000001,
+        111.36,
+        111.56,
+        111.82000000000001,
+        111.9,
+        112.12,
+        112.7,
+        113.02000000000001,
+        113.24000000000001,
+        113.60000000000001,
+        113.88,
+        114.02000000000001,
+        114.16,
+        114.28
+      ]
+    },
+    {
+      "id": "u09",
+      "chapter": 2,
+      "text": "Lấy một ví dụ nhỏ thôi. Lãi tháng sáu đến tháng bảy mới trả, thì tháng sáu đã có chi phí, nhưng tiền chưa đi. Ví dụ này chỉ giải thích lệch thời điểm, không phải lời giải cho toàn bộ chênh lệch của Vingroup. Muốn nối hai số của doanh nghiệp, còn phải đối chiếu từng khoản.",
+      "visual": "timing",
+      "media": [
+        "report"
+      ],
+      "focus": "GHI NHẬN TRƯỚC. THANH TOÁN SAU.",
+      "source": "MÔ HÌNH MINH HỌA · không phải lịch/dự án cụ thể của Vingroup",
+      "cues": [
+        {
+          "text": "tháng sáu",
+          "time": 116.72666666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "tháng bảy",
+          "time": 117.36666666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "đối chiếu từng khoản",
+          "time": 128.30666666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 115.16666666666667,
+      "duration": 14.566666666666666,
+      "shots": [],
+      "captions": [
+        {
+          "start": 115.167,
+          "end": 116.397,
+          "text": "Lấy một ví dụ nhỏ thôi."
+        },
+        {
+          "start": 116.397,
+          "end": 120.407,
+          "text": "Lãi tháng sáu đến tháng bảy mới trả, thì tháng sáu đã có chi phí, nhưng tiền"
+        },
+        {
+          "start": 120.407,
+          "end": 124.127,
+          "text": "chưa đi. Ví dụ này chỉ giải thích lệch thời điểm, không phải lời giải cho"
+        },
+        {
+          "start": 124.127,
+          "end": 126.147,
+          "text": "toàn bộ chênh lệch của Vingroup."
+        },
+        {
+          "start": 126.147,
+          "end": 129.367,
+          "text": "Muốn nối hai số của doanh nghiệp, còn phải đối chiếu từng khoản."
+        }
+      ],
+      "sourceKey": "illustration",
+      "wordTimes": [
+        115.16666666666667,
+        115.38666666666667,
+        115.48666666666666,
+        115.64666666666668,
+        115.80666666666667,
+        116.06666666666668,
+        116.39666666666668,
+        116.72666666666667,
+        116.94666666666667,
+        117.22666666666667,
+        117.36666666666667,
+        117.50666666666667,
+        117.70666666666668,
+        117.86666666666667,
+        118.44666666666667,
+        118.54666666666667,
+        118.68666666666667,
+        118.98666666666666,
+        119.14666666666668,
+        119.30666666666667,
+        119.44666666666667,
+        120.06666666666668,
+        120.16666666666667,
+        120.40666666666667,
+        120.54666666666667,
+        121.24666666666667,
+        121.40666666666667,
+        121.54666666666667,
+        121.70666666666668,
+        121.96666666666667,
+        122.16666666666667,
+        122.31666666666668,
+        122.46666666666667,
+        122.66666666666667,
+        123.18666666666667,
+        123.34666666666666,
+        123.54666666666667,
+        123.70666666666668,
+        123.94666666666667,
+        124.12666666666667,
+        124.44666666666667,
+        124.62666666666667,
+        124.80666666666667,
+        124.98666666666668,
+        125.56666666666668,
+        126.14666666666668,
+        126.38666666666667,
+        126.54666666666667,
+        126.72666666666667,
+        126.98666666666668,
+        127.16666666666667,
+        127.36666666666667,
+        127.98666666666668,
+        128.10666666666668,
+        128.30666666666667,
+        128.44666666666666,
+        128.66666666666669,
+        128.82666666666668
+      ]
+    },
+    {
+      "id": "u10",
+      "chapter": 2,
+      "text": "Còn một phần có thể đang nằm ngay trong công trình. Chi phí vay cho dự án đủ điều kiện được cộng vào giá trị tài sản đang làm, gọi là vốn hóa. Báo cáo ghi khoảng một nghìn một trăm năm mươi ba tỷ trong kỳ. Tiền vay không biến thành miễn phí; chỉ là chi phí chưa đi hết ngay vào kết quả kinh doanh.",
+      "visual": "capital",
+      "media": [
+        "construction",
+        "crane"
+      ],
+      "focus": "1.153 TỶ CHI PHÍ ĐI VAY VỐN HÓA",
+      "source": "BCTC hợp nhất soát xét 6T2025 · thuyết minh 17 · tr.48",
+      "cues": [
+        {
+          "text": "ngay trong công trình",
+          "time": 130.9933333333333,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "vốn hóa",
+          "time": 136.57333333333332,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "một nghìn một trăm năm mươi ba",
+          "time": 138.4333333333333,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 129.73333333333332,
+      "duration": 15.8,
+      "shots": [],
+      "captions": [
+        {
+          "start": 129.733,
+          "end": 132.313,
+          "text": "Còn một phần có thể đang nằm ngay trong công trình."
+        },
+        {
+          "start": 132.313,
+          "end": 136.233,
+          "text": "Chi phí vay cho dự án đủ điều kiện được cộng vào giá trị tài sản đang làm,"
+        },
+        {
+          "start": 136.233,
+          "end": 137.573,
+          "text": "gọi là vốn hóa."
+        },
+        {
+          "start": 137.573,
+          "end": 140.833,
+          "text": "Báo cáo ghi khoảng một nghìn một trăm năm mươi ba tỷ trong kỳ."
+        },
+        {
+          "start": 140.833,
+          "end": 142.393,
+          "text": "Tiền vay không biến thành miễn phí;"
+        },
+        {
+          "start": 142.393,
+          "end": 145.153,
+          "text": "chỉ là chi phí chưa đi hết ngay vào kết quả kinh doanh."
+        }
+      ],
+      "sourceKey": "capital",
+      "wordTimes": [
+        129.73333333333332,
+        129.89333333333332,
+        130.0533333333333,
+        130.2733333333333,
+        130.41333333333333,
+        130.5533333333333,
+        130.73333333333332,
+        130.9933333333333,
+        131.17333333333332,
+        131.35333333333332,
+        131.51333333333332,
+        132.31333333333333,
+        132.3733333333333,
+        132.56333333333333,
+        132.75333333333333,
+        133.09333333333333,
+        133.29333333333332,
+        133.5533333333333,
+        133.7133333333333,
+        133.85333333333332,
+        134.11333333333332,
+        134.29333333333332,
+        134.63333333333333,
+        134.75333333333333,
+        134.9333333333333,
+        135.11333333333332,
+        135.23333333333332,
+        135.45333333333332,
+        135.57333333333332,
+        136.23333333333332,
+        136.4333333333333,
+        136.57333333333332,
+        136.73333333333332,
+        137.57333333333332,
+        137.69333333333333,
+        138.01333333333332,
+        138.17333333333332,
+        138.4333333333333,
+        138.6047619047619,
+        138.77619047619046,
+        138.94761904761904,
+        139.1190476190476,
+        139.29047619047617,
+        139.46190476190475,
+        139.63333333333333,
+        139.83333333333331,
+        139.95333333333332,
+        140.83333333333331,
+        140.9933333333333,
+        141.1533333333333,
+        141.33333333333331,
+        141.4933333333333,
+        141.63333333333333,
+        141.85333333333332,
+        142.39333333333332,
+        142.53333333333333,
+        142.67333333333332,
+        142.85333333333332,
+        143.0933333333333,
+        143.2733333333333,
+        143.45333333333332,
+        143.61333333333332,
+        143.9333333333333,
+        144.07333333333332,
+        144.23333333333332,
+        144.45333333333332,
+        144.5933333333333
+      ]
+    },
+    {
+      "id": "u11",
+      "chapter": 2,
+      "text": "Trước khi lần theo tiền, thử xem kết quả cuối bảng được tạo ra thế nào. Vingroup vẫn lãi sau thuế khoảng bốn nghìn năm trăm bốn mươi tỷ đồng trong kỳ. Chi phí lãi vay đã tham gia vào phép tính này rồi, nên mình không trừ thêm lần nữa. Điều cần tìm là khoản nào làm ra lợi nhuận ấy.",
+      "visual": "profit",
+      "media": [
+        "entity"
+      ],
+      "focus": "LỢI NHUẬN SAU THUẾ ≈ 4.540 TỶ",
+      "source": "BCTC hợp nhất soát xét 6T2025 · kết quả kinh doanh · tr.10",
+      "cues": [
+        {
+          "text": "kết quả cuối bảng",
+          "time": 147.21333333333334,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "bốn nghìn năm trăm bốn mươi",
+          "time": 151.29333333333332,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "không trừ thêm",
+          "time": 156.21333333333334,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 145.53333333333333,
+      "duration": 14.466666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 145.533,
+          "end": 149.543,
+          "text": "Trước khi lần theo tiền, thử xem kết quả cuối bảng được tạo ra thế nào."
+        },
+        {
+          "start": 149.543,
+          "end": 152.853,
+          "text": "Vingroup vẫn lãi sau thuế khoảng bốn nghìn năm trăm bốn mươi tỷ đồng trong"
+        },
+        {
+          "start": 152.853,
+          "end": 156.613,
+          "text": "kỳ. Chi phí lãi vay đã tham gia vào phép tính này rồi, nên mình không trừ"
+        },
+        {
+          "start": 156.613,
+          "end": 159.643,
+          "text": "thêm lần nữa. Điều cần tìm là khoản nào làm ra lợi nhuận ấy."
+        }
+      ],
+      "sourceKey": "profit",
+      "wordTimes": [
+        145.53333333333333,
+        145.79333333333332,
+        145.93333333333334,
+        146.11333333333334,
+        146.23333333333332,
+        146.87333333333333,
+        146.99333333333334,
+        147.21333333333334,
+        147.41333333333333,
+        147.63333333333333,
+        147.81333333333333,
+        148.05333333333334,
+        148.39333333333335,
+        148.69333333333333,
+        148.85333333333332,
+        148.97333333333333,
+        149.54333333333332,
+        150.11333333333334,
+        150.29333333333332,
+        150.47333333333333,
+        150.67333333333332,
+        150.97333333333333,
+        151.29333333333332,
+        151.45,
+        151.60666666666665,
+        151.76333333333332,
+        151.92,
+        152.07666666666665,
+        152.23333333333332,
+        152.57333333333332,
+        152.73333333333332,
+        152.85333333333332,
+        153.57333333333332,
+        153.71333333333334,
+        153.88666666666666,
+        154.06,
+        154.23333333333332,
+        154.45333333333332,
+        154.67333333333335,
+        154.87333333333333,
+        154.99333333333334,
+        155.15333333333334,
+        155.29333333333332,
+        155.45333333333332,
+        155.65333333333334,
+        156.05333333333334,
+        156.21333333333334,
+        156.43333333333334,
+        156.61333333333334,
+        156.77333333333334,
+        156.93333333333334,
+        157.49333333333334,
+        157.57333333333332,
+        157.76333333333332,
+        157.95333333333332,
+        158.14333333333332,
+        158.33333333333334,
+        158.53333333333333,
+        158.71333333333334,
+        158.87333333333333,
+        159.04333333333332,
+        159.21333333333334
+      ]
+    },
+    {
+      "id": "u12",
+      "chapter": 3,
+      "text": "Nhìn lên phía trên, kết quả hoạt động kinh doanh thuần âm khoảng chín nghìn lẻ sáu tỷ đồng. Đây là số hợp nhất đã tính thu nhập và chi phí tài chính, không riêng bán ô tô. Trong khi đó, lợi nhuận khác dương hơn hai mươi nghìn tỷ. Khoản nào đã tạo ra phần chênh ấy?",
+      "visual": "turn",
+      "focus": "LỜI CUỐI BẢNG ĐẾN TỪ ĐÂU?",
+      "source": "BCTC hợp nhất soát xét 6T2025 · kết quả kinh doanh · tr.10",
+      "cues": [
+        {
+          "text": "âm khoảng",
+          "time": 162.32,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "không riêng bán ô tô",
+          "time": 167.1,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "lợi nhuận khác",
+          "time": 169.22,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 160.0,
+      "duration": 14.066666666666666,
+      "shots": [],
+      "captions": [
+        {
+          "start": 160.0,
+          "end": 163.253,
+          "text": "Nhìn lên phía trên, kết quả hoạt động kinh doanh thuần âm khoảng chín nghìn"
+        },
+        {
+          "start": 163.253,
+          "end": 164.5,
+          "text": "lẻ sáu tỷ đồng."
+        },
+        {
+          "start": 164.5,
+          "end": 168.02,
+          "text": "Đây là số hợp nhất đã tính thu nhập và chi phí tài chính, không riêng bán"
+        },
+        {
+          "start": 168.02,
+          "end": 171.78,
+          "text": "ô tô. Trong khi đó, lợi nhuận khác dương hơn hai mươi nghìn tỷ."
+        },
+        {
+          "start": 171.78,
+          "end": 173.7,
+          "text": "Khoản nào đã tạo ra phần chênh ấy?"
+        }
+      ],
+      "sourceKey": "profit",
+      "wordTimes": [
+        160.0,
+        160.24,
+        160.38,
+        160.54,
+        160.74,
+        161.2,
+        161.4,
+        161.52,
+        161.66,
+        161.84,
+        162.06,
+        162.32,
+        162.5,
+        162.76,
+        162.88333333333333,
+        163.25333333333333,
+        163.37666666666667,
+        163.5,
+        163.76,
+        164.5,
+        164.6,
+        164.74,
+        164.88,
+        165.08,
+        165.18,
+        165.4,
+        165.6,
+        165.76,
+        165.98,
+        166.36,
+        166.54,
+        166.74,
+        166.92,
+        167.1,
+        167.6,
+        167.86,
+        168.02,
+        168.14,
+        168.72,
+        168.86,
+        169.02,
+        169.22,
+        169.76,
+        169.9,
+        170.15,
+        170.4,
+        170.58,
+        170.75333333333333,
+        170.92666666666668,
+        171.1,
+        171.78,
+        171.98,
+        172.14,
+        172.28,
+        172.54,
+        172.66,
+        172.66,
+        172.66
+      ]
+    },
+    {
+      "id": "u13",
+      "chapter": 3,
+      "text": "Lật sang thuyết minh ba mươi bốn, có mục thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng. Báo cáo giải thích khoản mục này chủ yếu gồm tài trợ không hoàn lại từ Chủ tịch Hội đồng Quản trị cho công ty VinFast theo thỏa thuận tài trợ vốn. Đó không phải tiền khách mua xe trả tại quầy.",
+      "visual": "support",
+      "media": [
+        "car"
+      ],
+      "focus": "THU NHẬP TỪ TÀI TRỢ: HƠN 23.000 TỶ",
+      "source": "BCTC hợp nhất soát xét 6T2025 · thuyết minh 34 · tr.81",
+      "cues": [
+        {
+          "text": "thuyết minh ba mươi bốn",
+          "time": 174.50666666666666,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "thu nhập từ tài trợ",
+          "time": 175.96666666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "không phải tiền khách",
+          "time": 186.62666666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 174.06666666666666,
+      "duration": 15.2,
+      "shots": [],
+      "captions": [
+        {
+          "start": 174.067,
+          "end": 177.627,
+          "text": "Lật sang thuyết minh ba mươi bốn, có mục thu nhập từ tài trợ hơn hai mươi"
+        },
+        {
+          "start": 177.627,
+          "end": 178.807,
+          "text": "ba nghìn tỷ đồng."
+        },
+        {
+          "start": 178.807,
+          "end": 182.367,
+          "text": "Báo cáo giải thích khoản mục này chủ yếu gồm tài trợ không hoàn lại từ Chủ"
+        },
+        {
+          "start": 182.367,
+          "end": 186.407,
+          "text": "tịch Hội đồng Quản trị cho công ty VinFast theo thỏa thuận tài trợ vốn."
+        },
+        {
+          "start": 186.407,
+          "end": 188.917,
+          "text": "Đó không phải tiền khách mua xe trả tại quầy."
+        }
+      ],
+      "sourceKey": "support",
+      "wordTimes": [
+        174.06666666666666,
+        174.30666666666667,
+        174.50666666666666,
+        174.74666666666667,
+        174.96666666666667,
+        175.1,
+        175.23333333333332,
+        175.36666666666667,
+        175.82666666666665,
+        175.96666666666667,
+        176.10666666666665,
+        176.32666666666665,
+        176.66666666666666,
+        176.86666666666667,
+        177.10666666666665,
+        177.28666666666666,
+        177.45666666666665,
+        177.62666666666667,
+        177.79666666666665,
+        177.96666666666667,
+        178.08666666666667,
+        178.80666666666667,
+        179.00666666666666,
+        179.20666666666665,
+        179.34666666666666,
+        179.50666666666666,
+        179.70666666666665,
+        179.84666666666666,
+        180.06666666666666,
+        180.32666666666665,
+        180.60666666666665,
+        181.02666666666667,
+        181.18666666666667,
+        181.46666666666667,
+        181.62666666666667,
+        181.86666666666667,
+        182.06666666666666,
+        182.22666666666666,
+        182.36666666666667,
+        182.48666666666665,
+        182.64666666666668,
+        182.84666666666666,
+        183.06666666666666,
+        183.32666666666665,
+        183.60666666666665,
+        183.76666666666665,
+        184.08666666666667,
+        184.40666666666667,
+        184.84666666666666,
+        185.10666666666665,
+        185.24666666666667,
+        185.46666666666667,
+        185.64666666666668,
+        186.40666666666667,
+        186.62666666666667,
+        186.82666666666665,
+        186.96666666666667,
+        187.26666666666665,
+        187.52666666666667,
+        187.80666666666667,
+        187.92666666666668,
+        188.16666666666666,
+        188.26666666666665
+      ]
+    },
+    {
+      "id": "u14",
+      "chapter": 3,
+      "text": "Khoản này giúp giải thích lợi nhuận được ghi nhận. Muốn biết kết quả có lặp lại được không, phải nhìn cả nguồn tạo ra nó. Còn đã nhận tiền lúc nào, cuối kỳ còn bao nhiêu và đã dùng vào đâu, riêng dòng thu nhập này chưa cho biết. Nguồn lợi nhuận và lịch tiền về vẫn là hai câu hỏi.",
+      "visual": "sources",
+      "media": [
+        "factory",
+        "customer"
+      ],
+      "focus": "BÁN HÀNG VÀ HỖ TRỢ: HAI NGUỒN KHÁC NHAU",
+      "source": "BCTC hợp nhất soát xét 6T2025 · thuyết minh 34 · tr.81",
+      "cues": [
+        {
+          "text": "lợi nhuận được ghi nhận",
+          "time": 190.16666666666669,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "có lặp lại được không",
+          "time": 192.24666666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "lịch tiền về",
+          "time": 200.8466666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 189.26666666666668,
+      "duration": 13.766666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 189.387,
+          "end": 191.487,
+          "text": "Khoản này giúp giải thích lợi nhuận được ghi nhận."
+        },
+        {
+          "start": 191.487,
+          "end": 195.067,
+          "text": "Muốn biết kết quả có lặp lại được không, phải nhìn cả nguồn tạo ra nó."
+        },
+        {
+          "start": 195.067,
+          "end": 198.607,
+          "text": "Còn đã nhận tiền lúc nào, cuối kỳ còn bao nhiêu và đã dùng vào đâu, riêng"
+        },
+        {
+          "start": 198.607,
+          "end": 199.907,
+          "text": "dòng thu nhập này chưa cho biết."
+        },
+        {
+          "start": 199.907,
+          "end": 202.657,
+          "text": "Nguồn lợi nhuận và lịch tiền về vẫn là hai câu hỏi."
+        }
+      ],
+      "sourceKey": "support",
+      "wordTimes": [
+        189.38666666666668,
+        189.38666666666668,
+        189.58666666666667,
+        189.8466666666667,
+        190.02666666666667,
+        190.16666666666669,
+        190.40666666666667,
+        190.54666666666668,
+        190.74666666666667,
+        190.90666666666667,
+        191.48666666666668,
+        191.68666666666667,
+        191.80666666666667,
+        191.98666666666668,
+        192.24666666666667,
+        192.41666666666669,
+        192.58666666666667,
+        192.70666666666668,
+        192.82666666666668,
+        193.38666666666668,
+        193.4466666666667,
+        193.66666666666669,
+        193.80666666666667,
+        194.08666666666667,
+        194.24666666666667,
+        194.36666666666667,
+        195.0666666666667,
+        195.24666666666667,
+        195.36666666666667,
+        195.58666666666667,
+        195.7266666666667,
+        195.86666666666667,
+        196.40666666666667,
+        196.5066666666667,
+        196.7266666666667,
+        196.86666666666667,
+        197.04666666666668,
+        197.32666666666668,
+        197.46666666666667,
+        197.58666666666667,
+        197.7866666666667,
+        198.08666666666667,
+        198.38666666666668,
+        198.60666666666668,
+        198.80666666666667,
+        198.92666666666668,
+        199.12666666666667,
+        199.2866666666667,
+        199.4466666666667,
+        199.58666666666667,
+        199.9066666666667,
+        200.2266666666667,
+        200.46666666666667,
+        200.66666666666669,
+        200.8466666666667,
+        201.02666666666667,
+        201.24666666666667,
+        201.42666666666668,
+        201.62666666666667,
+        201.80666666666667,
+        201.96666666666667,
+        202.16666666666669
+      ]
+    },
+    {
+      "id": "u16",
+      "chapter": 4,
+      "text": "Vậy lợi nhuận dương có thể chứa khoản hỗ trợ lớn. Còn tiền có về kịp ngày phải trả không? Chị Tằn nhìn hai lịch rồi hỏi: có lãi mà thiếu tiền được à? Cú Đèn trả lời: được chứ, nếu bán chịu mà hóa đơn đến trước. Muốn xem khoảng lệch ấy ở doanh nghiệp, mình cần báo cáo dòng tiền.",
+      "visual": "dialogue",
+      "media": [
+        "report",
+        "money"
+      ],
+      "focus": "LỜI TRÊN SỔ. TIỀN TRONG KÉT.",
+      "source": "MÔ HÌNH MINH HỌA · không phải lịch/dự án cụ thể của Vingroup",
+      "cues": [
+        {
+          "text": "lợi nhuận dương",
+          "time": 203.27333333333334,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Chị Tằn",
+          "time": 207.67333333333332,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "bán chịu",
+          "time": 212.59333333333333,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 203.03333333333333,
+      "duration": 14.766666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 203.033,
+          "end": 205.553,
+          "text": "Vậy lợi nhuận dương có thể chứa khoản hỗ trợ lớn."
+        },
+        {
+          "start": 205.553,
+          "end": 207.673,
+          "text": "Còn tiền có về kịp ngày phải trả không?"
+        },
+        {
+          "start": 207.673,
+          "end": 208.933,
+          "text": "Chị Tằn nhìn hai lịch rồi hỏi:"
+        },
+        {
+          "start": 208.933,
+          "end": 210.933,
+          "text": "có lãi mà thiếu tiền được à?"
+        },
+        {
+          "start": 210.933,
+          "end": 211.853,
+          "text": "Cú Đèn trả lời:"
+        },
+        {
+          "start": 211.853,
+          "end": 214.253,
+          "text": "được chứ, nếu bán chịu mà hóa đơn đến trước."
+        },
+        {
+          "start": 214.253,
+          "end": 217.433,
+          "text": "Muốn xem khoảng lệch ấy ở doanh nghiệp, mình cần báo cáo dòng tiền."
+        }
+      ],
+      "sourceKey": "illustration",
+      "wordTimes": [
+        203.03333333333333,
+        203.27333333333334,
+        203.45333333333332,
+        203.63333333333333,
+        203.89333333333335,
+        204.09333333333333,
+        204.23333333333332,
+        204.45333333333332,
+        204.63333333333333,
+        204.75333333333333,
+        204.87333333333333,
+        205.55333333333334,
+        205.69333333333333,
+        205.97333333333333,
+        206.15333333333334,
+        206.31333333333333,
+        206.57333333333332,
+        206.69333333333333,
+        206.87333333333333,
+        207.09333333333333,
+        207.67333333333332,
+        207.80333333333334,
+        207.93333333333334,
+        208.21333333333334,
+        208.37333333333333,
+        208.53333333333333,
+        208.67333333333332,
+        208.93333333333334,
+        209.25333333333333,
+        209.57333333333332,
+        209.67333333333332,
+        209.83333333333334,
+        210.07333333333332,
+        210.19333333333333,
+        210.93333333333334,
+        211.01333333333332,
+        211.19333333333333,
+        211.39333333333332,
+        211.85333333333332,
+        211.93333333333334,
+        212.15333333333334,
+        212.59333333333333,
+        212.79333333333332,
+        213.03333333333333,
+        213.17333333333335,
+        213.35333333333332,
+        213.55333333333334,
+        213.65333333333334,
+        214.25333333333333,
+        214.41333333333333,
+        214.59333333333333,
+        214.89333333333332,
+        215.09333333333333,
+        215.29333333333332,
+        215.33333333333334,
+        215.53333333333333,
+        215.97333333333333,
+        216.05333333333334,
+        216.21333333333334,
+        216.43333333333334,
+        216.65333333333334,
+        216.79333333333332
+      ]
+    },
+    {
+      "id": "u17",
+      "chapter": 4,
+      "text": "Trong nửa năm đang xét, dòng tiền kinh doanh thuần của Vingroup dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ. Nghe rất khác với cảm giác chỉ nhìn tiền lãi, đúng không? Số này đã trừ lãi vay thực trả và thuế đã nộp. Không được lấy nó trừ lại tiền lãi thêm một lần.",
+      "visual": "cfo",
+      "focus": "DÒNG TIỀN KINH DOANH THUẦN: DƯƠNG",
+      "source": "BCTC hợp nhất soát xét 6T2025 · dòng tiền · tr.12–13",
+      "cues": [
+        {
+          "text": "dương khoảng",
+          "time": 220.96,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "bảy mươi nghìn",
+          "time": 221.70000000000002,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "đã trừ",
+          "time": 227.64000000000001,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 217.8,
+      "duration": 14.7,
+      "shots": [],
+      "captions": [
+        {
+          "start": 217.8,
+          "end": 221.7,
+          "text": "Trong nửa năm đang xét, dòng tiền kinh doanh thuần của Vingroup dương khoảng"
+        },
+        {
+          "start": 221.7,
+          "end": 223.44,
+          "text": "bảy mươi nghìn bảy trăm bốn mươi chín tỷ."
+        },
+        {
+          "start": 223.44,
+          "end": 227.36,
+          "text": "Nghe rất khác với cảm giác chỉ nhìn tiền lãi, đúng không?"
+        },
+        {
+          "start": 227.36,
+          "end": 229.86,
+          "text": "Số này đã trừ lãi vay thực trả và thuế đã nộp."
+        },
+        {
+          "start": 229.86,
+          "end": 232.13,
+          "text": "Không được lấy nó trừ lại tiền lãi thêm một lần."
+        }
+      ],
+      "sourceKey": "cash",
+      "wordTimes": [
+        217.8,
+        217.98000000000002,
+        218.24,
+        218.34,
+        218.66666666666669,
+        218.99333333333334,
+        219.32000000000002,
+        219.5,
+        219.68,
+        219.88000000000002,
+        220.12,
+        220.54000000000002,
+        220.96,
+        221.24,
+        221.70000000000002,
+        221.8775,
+        222.055,
+        222.23250000000002,
+        222.41000000000003,
+        222.5875,
+        222.76500000000001,
+        222.94250000000002,
+        223.12,
+        223.44,
+        224.12,
+        224.24,
+        224.48000000000002,
+        224.82000000000002,
+        225.04000000000002,
+        225.26000000000002,
+        225.42000000000002,
+        225.62,
+        225.78,
+        226.34,
+        226.48000000000002,
+        227.36,
+        227.5,
+        227.64000000000001,
+        227.8,
+        228.02,
+        228.14000000000001,
+        228.26000000000002,
+        228.42000000000002,
+        228.72,
+        229.00500000000002,
+        229.29000000000002,
+        229.57500000000002,
+        229.86,
+        229.98000000000002,
+        230.14000000000001,
+        230.36,
+        230.52,
+        230.76000000000002,
+        231.0,
+        231.14000000000001,
+        231.4,
+        231.54000000000002,
+        231.68
+      ]
+    },
+    {
+      "id": "u18",
+      "chapter": 4,
+      "text": "Nhưng dương tiền không có nghĩa bán hàng lời từng ấy. Trên cùng bảng, tăng các khoản phải trả đóng góp hơn sáu mươi lăm nghìn tỷ vào điều chỉnh dòng tiền. Đọc nôm na: biến động nghĩa vụ thanh toán cũng làm tiền thuần trong kỳ thay đổi. Bảng này chưa nói từng nghĩa vụ sẽ đến hạn hôm nào, càng chưa chứng minh ai đang bị trả chậm.",
+      "visual": "working",
+      "media": [
+        "construction"
+      ],
+      "focus": "VỐN LƯU ĐỘNG CŨNG LÀM TIỀN THAY ĐỔI",
+      "source": "BCTC hợp nhất soát xét 6T2025 · dòng tiền · tr.12–13",
+      "cues": [
+        {
+          "text": "tăng các khoản phải trả",
+          "time": 235.62,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "sáu mươi lăm nghìn",
+          "time": 237.2,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "chưa nói",
+          "time": 244.16,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 232.5,
+      "duration": 16.2,
+      "shots": [],
+      "captions": [
+        {
+          "start": 232.5,
+          "end": 235.0,
+          "text": "Nhưng dương tiền không có nghĩa bán hàng lời từng ấy."
+        },
+        {
+          "start": 235.0,
+          "end": 238.18,
+          "text": "Trên cùng bảng, tăng các khoản phải trả đóng góp hơn sáu mươi lăm nghìn tỷ"
+        },
+        {
+          "start": 238.18,
+          "end": 239.8,
+          "text": "vào điều chỉnh dòng tiền."
+        },
+        {
+          "start": 239.8,
+          "end": 243.08,
+          "text": "Đọc nôm na: biến động nghĩa vụ thanh toán cũng làm tiền thuần trong kỳ thay"
+        },
+        {
+          "start": 243.08,
+          "end": 247.38,
+          "text": "đổi. Bảng này chưa nói từng nghĩa vụ sẽ đến hạn hôm nào, càng chưa chứng minh"
+        },
+        {
+          "start": 247.38,
+          "end": 248.34,
+          "text": "ai đang bị trả chậm."
+        }
+      ],
+      "sourceKey": "cash",
+      "wordTimes": [
+        232.5,
+        232.71,
+        232.92,
+        233.16,
+        233.34,
+        233.5,
+        233.7,
+        233.8,
+        233.98,
+        234.16,
+        234.36,
+        235.0,
+        235.12,
+        235.26,
+        235.62,
+        235.98,
+        236.12,
+        236.38,
+        236.52,
+        236.68,
+        236.84,
+        237.0,
+        237.2,
+        237.38,
+        237.56,
+        237.74,
+        237.92,
+        238.18,
+        238.42,
+        238.58,
+        238.8,
+        239.02,
+        239.8,
+        239.96,
+        240.1,
+        240.62,
+        240.74,
+        240.92,
+        241.12,
+        241.28,
+        241.52,
+        241.74,
+        241.9,
+        242.08,
+        242.3,
+        242.5,
+        242.7,
+        242.92,
+        243.08,
+        243.51,
+        243.94,
+        244.16,
+        244.4,
+        244.58,
+        244.8,
+        244.92,
+        245.1,
+        245.42,
+        245.58,
+        245.74,
+        245.9,
+        246.54,
+        246.7,
+        246.92,
+        247.12,
+        247.38,
+        247.48,
+        247.66,
+        247.82,
+        247.82
+      ]
+    },
+    {
+      "id": "u19",
+      "chapter": 4,
+      "text": "Hãy hình dung một công trình nhận tiền trước, trong khi một phần hóa đơn chưa đến hạn trả. Tài khoản có thể đầy hơn, nhưng công trình vẫn phải giao, hóa đơn vẫn phải thanh toán. Đây là mô hình minh họa, không phải cơ cấu mọi khoản phải trả của Vingroup. Tiền có mặt hôm nay không xóa nghĩa vụ ngày mai.",
+      "visual": "obligation",
+      "media": [
+        "construction",
+        "customer"
+      ],
+      "focus": "TIỀN HÔM NAY. NGHĨA VỤ NGÀY MAI.",
+      "source": "MÔ HÌNH MINH HỌA · không phải lịch/dự án cụ thể của Vingroup",
+      "cues": [
+        {
+          "text": "nhận tiền trước",
+          "time": 249.73999999999998,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "vẫn phải giao",
+          "time": 255.11999999999998,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "nghĩa vụ ngày mai",
+          "time": 263.06,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 248.7,
+      "duration": 15.866666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 248.7,
+          "end": 252.2,
+          "text": "Hãy hình dung một công trình nhận tiền trước, trong khi một phần hóa đơn chưa"
+        },
+        {
+          "start": 252.2,
+          "end": 256.26,
+          "text": "đến hạn trả. Tài khoản có thể đầy hơn, nhưng công trình vẫn phải giao, hóa"
+        },
+        {
+          "start": 256.26,
+          "end": 257.92,
+          "text": "đơn vẫn phải thanh toán."
+        },
+        {
+          "start": 257.92,
+          "end": 261.78,
+          "text": "Đây là mô hình minh họa, không phải cơ cấu mọi khoản phải trả của Vingroup."
+        },
+        {
+          "start": 261.78,
+          "end": 264.19,
+          "text": "Tiền có mặt hôm nay không xóa nghĩa vụ ngày mai."
+        }
+      ],
+      "sourceKey": "illustration",
+      "wordTimes": [
+        248.7,
+        248.85999999999999,
+        249.01999999999998,
+        249.22,
+        249.38,
+        249.54,
+        249.73999999999998,
+        249.94,
+        250.14,
+        250.72,
+        250.88,
+        251.07999999999998,
+        251.29999999999998,
+        251.5,
+        251.73999999999998,
+        251.94,
+        252.2,
+        252.35999999999999,
+        252.51999999999998,
+        253.26,
+        253.42,
+        253.67999999999998,
+        253.79999999999998,
+        253.89999999999998,
+        254.1,
+        254.6,
+        254.7,
+        254.89999999999998,
+        255.11999999999998,
+        255.26,
+        255.48,
+        256.06,
+        256.26,
+        256.46,
+        256.76,
+        256.94,
+        257.14,
+        257.92,
+        258.08,
+        258.24,
+        258.38,
+        258.5,
+        258.86,
+        259.21999999999997,
+        259.32,
+        259.46,
+        259.62,
+        259.8,
+        260.02,
+        260.28,
+        260.42,
+        260.74,
+        261.26,
+        261.78,
+        262.0,
+        262.12,
+        262.3,
+        262.42,
+        262.59999999999997,
+        262.78,
+        263.06,
+        263.24,
+        263.34,
+        263.47999999999996
+      ]
+    },
+    {
+      "id": "u20",
+      "chapter": 4,
+      "text": "Ở phía đầu tư, dòng tiền thuần lại âm khoảng chín mươi ba nghìn tỷ. Trong đó có nhiều hoạt động đầu tư, không chỉ tiền xây một nhà máy. Vậy dòng kinh doanh đang dương vẫn có thể chưa đủ cho toàn bộ số tiền đem đi đầu tư. Chỗ này mới dẫn mình đến ngăn cuối: huy động vốn.",
+      "visual": "investment",
+      "media": [
+        "crane",
+        "factory"
+      ],
+      "focus": "ĐẦU TƯ THUẦN: ÂM KHOẢNG 93.000 TỶ",
+      "source": "BCTC hợp nhất soát xét 6T2025 · dòng tiền · tr.12–13",
+      "cues": [
+        {
+          "text": "phía đầu tư",
+          "time": 264.76666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "chưa đủ",
+          "time": 273.3066666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "huy động vốn",
+          "time": 277.70666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 264.56666666666666,
+      "duration": 14.433333333333334,
+      "shots": [],
+      "captions": [
+        {
+          "start": 264.567,
+          "end": 267.947,
+          "text": "Ở phía đầu tư, dòng tiền thuần lại âm khoảng chín mươi ba nghìn tỷ."
+        },
+        {
+          "start": 267.947,
+          "end": 271.167,
+          "text": "Trong đó có nhiều hoạt động đầu tư, không chỉ tiền xây một nhà máy."
+        },
+        {
+          "start": 271.167,
+          "end": 275.047,
+          "text": "Vậy dòng kinh doanh đang dương vẫn có thể chưa đủ cho toàn bộ số tiền đem"
+        },
+        {
+          "start": 275.047,
+          "end": 277.707,
+          "text": "đi đầu tư. Chỗ này mới dẫn mình đến ngăn cuối:"
+        },
+        {
+          "start": 277.707,
+          "end": 278.627,
+          "text": "huy động vốn."
+        }
+      ],
+      "sourceKey": "cash",
+      "wordTimes": [
+        264.56666666666666,
+        264.76666666666665,
+        264.90666666666664,
+        265.0466666666667,
+        265.6666666666667,
+        265.82666666666665,
+        266.02666666666664,
+        266.24666666666667,
+        266.4266666666667,
+        266.6066666666667,
+        266.82666666666665,
+        266.9816666666667,
+        267.13666666666666,
+        267.2916666666667,
+        267.44666666666666,
+        267.94666666666666,
+        268.02666666666664,
+        268.20666666666665,
+        268.32666666666665,
+        268.4866666666667,
+        268.64666666666665,
+        268.8066666666667,
+        268.96666666666664,
+        269.2266666666667,
+        269.6066666666667,
+        269.8666666666667,
+        270.08666666666664,
+        270.2866666666667,
+        270.40666666666664,
+        270.5466666666667,
+        271.1666666666667,
+        271.4266666666667,
+        271.62666666666667,
+        271.82666666666665,
+        272.0466666666667,
+        272.44666666666666,
+        272.84666666666664,
+        272.9866666666667,
+        273.1666666666667,
+        273.3066666666667,
+        273.52666666666664,
+        273.76666666666665,
+        273.90666666666664,
+        274.1666666666667,
+        274.34666666666664,
+        274.4866666666667,
+        274.8066666666667,
+        275.0466666666667,
+        275.1666666666667,
+        275.3066666666667,
+        275.84666666666664,
+        276.06666666666666,
+        276.18666666666667,
+        276.3666666666667,
+        276.56666666666666,
+        276.7266666666667,
+        276.90666666666664,
+        277.08666666666664,
+        277.70666666666665,
+        277.8066666666667,
+        277.94666666666666
+      ]
+    },
+    {
+      "id": "u21",
+      "chapter": 5,
+      "text": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Đồng thời đã trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Một cửa tiền vào, một cửa tiền ra. Chênh riêng hai cửa này dương khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ.",
+      "visual": "funding",
+      "media": [
+        "money",
+        "report"
+      ],
+      "focus": "VAY MỚI VÀ TRẢ GỐC CÙNG DIỄN RA",
+      "source": "BCTC hợp nhất soát xét 6T2025 · dòng tiền · tr.12–13",
+      "cues": [
+        {
+          "text": "thu từ đi vay",
+          "time": 280.26,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "trả nợ gốc",
+          "time": 284.46,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Chênh riêng",
+          "time": 289.35,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 279.0,
+      "duration": 14.8,
+      "shots": [],
+      "captions": [
+        {
+          "start": 279.0,
+          "end": 282.754,
+          "text": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm"
+        },
+        {
+          "start": 282.754,
+          "end": 284.04,
+          "text": "sáu mươi bảy tỷ."
+        },
+        {
+          "start": 284.04,
+          "end": 287.34,
+          "text": "Đồng thời đã trả nợ gốc khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ."
+        },
+        {
+          "start": 287.34,
+          "end": 289.35,
+          "text": "Một cửa tiền vào, một cửa tiền ra."
+        },
+        {
+          "start": 289.35,
+          "end": 293.43,
+          "text": "Chênh riêng hai cửa này dương khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ."
+        }
+      ],
+      "sourceKey": "financing",
+      "wordTimes": [
+        279.0,
+        279.23,
+        279.46,
+        279.58,
+        279.76,
+        280.04,
+        280.26,
+        280.62,
+        280.82,
+        280.99,
+        281.16,
+        281.48,
+        281.662,
+        281.844,
+        282.026,
+        282.208,
+        282.39,
+        282.572,
+        282.754,
+        282.936,
+        283.118,
+        283.3,
+        284.04,
+        284.14,
+        284.32,
+        284.46,
+        284.63,
+        284.8,
+        284.94,
+        285.32,
+        285.4844444444444,
+        285.6488888888889,
+        285.81333333333333,
+        285.97777777777776,
+        286.14222222222224,
+        286.3066666666667,
+        286.4711111111111,
+        286.6355555555556,
+        286.8,
+        287.34,
+        287.46,
+        287.68,
+        287.8,
+        288.36,
+        288.44,
+        288.74,
+        288.9,
+        289.35,
+        289.8,
+        290.06,
+        290.46,
+        290.76,
+        291.09,
+        291.42,
+        291.68,
+        291.845,
+        292.01,
+        292.175,
+        292.34,
+        292.505,
+        292.67,
+        292.835,
+        293.0
+      ]
+    },
+    {
+      "id": "u22",
+      "chapter": 5,
+      "text": "Vì thế, thấy số dư tiền tăng chưa đủ để nói mọi thứ đều khỏe; cũng không thể thấy vay mới rồi nói doanh nghiệp chỉ biết chất thêm nợ. Phải đặt cả hai phía cạnh nhau. Vay mới bổ sung tiền, đồng thời tạo thêm hạn trả. Bảng tổng hợp chưa chỉ ra khoản vay nào đã đi vào dự án nào. Nó cho thấy hai lịch đang được nối bằng nhiều nguồn vốn.",
+      "visual": "real",
+      "media": [
+        "entity",
+        "crane",
+        "money"
+      ],
+      "focus": "NHẬN THÊM VỐN, NHẬN THÊM NGHĨA VỤ",
+      "source": "Sơ đồ nguyên lý · không truy vết từng giao dịch của Vingroup",
+      "cues": [
+        {
+          "text": "số dư tiền tăng",
+          "time": 294.24,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "cả hai phía",
+          "time": 300.92,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "tạo thêm hạn trả",
+          "time": 303.82,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 293.8,
+      "duration": 17.966666666666665,
+      "shots": [],
+      "captions": [
+        {
+          "start": 293.8,
+          "end": 297.3,
+          "text": "Vì thế, thấy số dư tiền tăng chưa đủ để nói mọi thứ đều khỏe;"
+        },
+        {
+          "start": 297.3,
+          "end": 300.5,
+          "text": "cũng không thể thấy vay mới rồi nói doanh nghiệp chỉ biết chất thêm nợ."
+        },
+        {
+          "start": 300.5,
+          "end": 301.99,
+          "text": "Phải đặt cả hai phía cạnh nhau."
+        },
+        {
+          "start": 301.99,
+          "end": 304.673,
+          "text": "Vay mới bổ sung tiền, đồng thời tạo thêm hạn trả."
+        },
+        {
+          "start": 304.673,
+          "end": 308.4,
+          "text": "Bảng tổng hợp chưa chỉ ra khoản vay nào đã đi vào dự án nào."
+        },
+        {
+          "start": 308.4,
+          "end": 311.4,
+          "text": "Nó cho thấy hai lịch đang được nối bằng nhiều nguồn vốn."
+        }
+      ],
+      "sourceKey": "mechanism",
+      "wordTimes": [
+        293.8,
+        293.98,
+        294.16,
+        294.24,
+        294.46000000000004,
+        294.68,
+        294.92,
+        295.22,
+        295.40000000000003,
+        295.66,
+        295.88,
+        296.04,
+        296.26,
+        296.44,
+        296.64,
+        297.3,
+        297.40000000000003,
+        297.6,
+        297.72,
+        297.89,
+        298.06,
+        298.32,
+        298.72,
+        298.88,
+        299.1,
+        299.28000000000003,
+        299.46000000000004,
+        299.62,
+        299.78000000000003,
+        299.94,
+        300.5,
+        300.72,
+        300.92,
+        301.1,
+        301.28000000000003,
+        301.42,
+        301.56,
+        301.99,
+        302.42,
+        302.6,
+        302.8,
+        302.94,
+        303.54,
+        303.66,
+        303.82,
+        304.02000000000004,
+        304.18,
+        304.34000000000003,
+        304.67333333333335,
+        305.00666666666666,
+        305.34000000000003,
+        305.58,
+        305.74,
+        306.0,
+        306.18,
+        306.37,
+        306.56,
+        306.82,
+        307.18,
+        307.38,
+        307.52000000000004,
+        307.64,
+        307.8,
+        308.40000000000003,
+        308.62,
+        308.74,
+        309.02000000000004,
+        309.44,
+        309.64,
+        309.82,
+        309.98,
+        310.24,
+        310.42,
+        310.6,
+        310.82
+      ]
+    },
+    {
+      "id": "u23",
+      "chapter": 5,
+      "text": "Thử nối từ đầu đến cuối kỳ. Tiền ban đầu khoảng bốn mươi hai nghìn sáu trăm tỷ. Kinh doanh bổ sung, đầu tư lấy ra, tài chính bổ sung thêm, rồi điều chỉnh tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm tỷ. Đó là một cây cầu phải khép kín, chứ không phải chọn một con số đẹp rồi dừng lại.",
+      "visual": "bridge",
+      "focus": "THEO DẤU TIỀN, ĐỪNG CHỌN MỘT DÒNG",
+      "source": "BCTC hợp nhất soát xét 6T2025 · dòng tiền · tr.12–13",
+      "cues": [
+        {
+          "text": "Tiền ban đầu",
+          "time": 313.52666666666664,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Kinh doanh bổ sung",
+          "time": 315.9866666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "đầu tư lấy ra",
+          "time": 316.78666666666663,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "tài chính bổ sung",
+          "time": 318.14666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "điều chỉnh tỷ giá",
+          "time": 319.34666666666664,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Cuối kỳ",
+          "time": 320.34666666666664,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 311.76666666666665,
+      "duration": 16.466666666666665,
+      "shots": [],
+      "captions": [
+        {
+          "start": 311.767,
+          "end": 313.527,
+          "text": "Thử nối từ đầu đến cuối kỳ."
+        },
+        {
+          "start": 313.527,
+          "end": 315.987,
+          "text": "Tiền ban đầu khoảng bốn mươi hai nghìn sáu trăm tỷ."
+        },
+        {
+          "start": 315.987,
+          "end": 319.677,
+          "text": "Kinh doanh bổ sung, đầu tư lấy ra, tài chính bổ sung thêm, rồi điều chỉnh"
+        },
+        {
+          "start": 319.677,
+          "end": 323.127,
+          "text": "tỷ giá. Cuối kỳ, tiền và tương đương tiền gần bảy mươi bốn nghìn tám trăm"
+        },
+        {
+          "start": 323.127,
+          "end": 327.247,
+          "text": "tỷ. Đó là một cây cầu phải khép kín, chứ không phải chọn một con số đẹp rồi"
+        },
+        {
+          "start": 327.247,
+          "end": 327.857,
+          "text": "dừng lại."
+        }
+      ],
+      "sourceKey": "financing",
+      "wordTimes": [
+        311.76666666666665,
+        311.94666666666666,
+        312.16666666666663,
+        312.28666666666663,
+        312.46666666666664,
+        312.64666666666665,
+        312.84666666666664,
+        313.52666666666664,
+        313.66666666666663,
+        313.82666666666665,
+        314.0466666666666,
+        314.3066666666667,
+        314.4533333333333,
+        314.59999999999997,
+        314.74666666666667,
+        314.8933333333333,
+        315.03999999999996,
+        315.18666666666667,
+        315.9866666666667,
+        316.12666666666667,
+        316.40666666666664,
+        316.58666666666664,
+        316.78666666666663,
+        317.1066666666666,
+        317.4266666666667,
+        317.64666666666665,
+        318.14666666666665,
+        318.22666666666663,
+        318.40666666666664,
+        318.64666666666665,
+        318.84666666666664,
+        319.06666666666666,
+        319.34666666666664,
+        319.4866666666667,
+        319.6766666666667,
+        319.8666666666667,
+        320.34666666666664,
+        320.50666666666666,
+        320.96666666666664,
+        321.16666666666663,
+        321.32666666666665,
+        321.4866666666667,
+        321.70666666666665,
+        321.90666666666664,
+        322.08666666666664,
+        322.26,
+        322.43333333333334,
+        322.6066666666666,
+        322.78,
+        322.9533333333333,
+        323.12666666666667,
+        324.00666666666666,
+        324.1066666666666,
+        324.20666666666665,
+        324.32666666666665,
+        324.5466666666666,
+        324.76666666666665,
+        324.9266666666667,
+        325.1066666666666,
+        325.68666666666667,
+        325.82666666666665,
+        325.9866666666667,
+        326.16666666666663,
+        326.4266666666667,
+        326.58666666666664,
+        326.72666666666663,
+        326.88666666666666,
+        327.12666666666667,
+        327.24666666666667,
+        327.4266666666667
+      ]
+    },
+    {
+      "id": "u24",
+      "chapter": 5,
+      "text": "Muốn đọc lịch phải trả, trước hết phải biết đó là nghĩa vụ gì. Không thể lấy tổng nợ phải trả rồi nhân tất cả với một mức lãi suất. Trong đó còn có người mua trả trước, nhà cung cấp và nhiều nghĩa vụ khác. Chúng không tự biến thành cùng một khoản vay ngân hàng. Muốn biết áp lực lãi và gốc, phải đọc đúng hợp đồng, kỳ hạn và tài sản bảo đảm.",
+      "visual": "liabilities",
+      "media": [
+        "customer",
+        "report"
+      ],
+      "focus": "NỢ PHẢI TRẢ RỘNG HƠN NỢ VAY",
+      "source": "BCTC hợp nhất soát xét 6T2025 · bảng cân đối và thuyết minh",
+      "cues": [
+        {
+          "text": "tổng nợ phải trả",
+          "time": 332.0733333333333,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "người mua trả trước",
+          "time": 335.93333333333334,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "kỳ hạn",
+          "time": 344.75333333333333,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 328.23333333333335,
+      "duration": 18.566666666666666,
+      "shots": [],
+      "captions": [
+        {
+          "start": 328.233,
+          "end": 331.493,
+          "text": "Muốn đọc lịch phải trả, trước hết phải biết đó là nghĩa vụ gì."
+        },
+        {
+          "start": 331.493,
+          "end": 335.273,
+          "text": "Không thể lấy tổng nợ phải trả rồi nhân tất cả với một mức lãi suất."
+        },
+        {
+          "start": 335.273,
+          "end": 339.233,
+          "text": "Trong đó còn có người mua trả trước, nhà cung cấp và nhiều nghĩa vụ khác."
+        },
+        {
+          "start": 339.233,
+          "end": 342.093,
+          "text": "Chúng không tự biến thành cùng một khoản vay ngân hàng."
+        },
+        {
+          "start": 342.093,
+          "end": 345.853,
+          "text": "Muốn biết áp lực lãi và gốc, phải đọc đúng hợp đồng, kỳ hạn và tài sản bảo"
+        },
+        {
+          "start": 345.853,
+          "end": 346.433,
+          "text": "đảm."
+        }
+      ],
+      "sourceKey": "balance",
+      "wordTimes": [
+        328.23333333333335,
+        328.3933333333334,
+        328.6333333333333,
+        328.77333333333337,
+        328.91333333333336,
+        329.47333333333336,
+        329.59333333333336,
+        329.75333333333333,
+        329.91333333333336,
+        330.0733333333333,
+        330.33333333333337,
+        330.47333333333336,
+        330.65333333333336,
+        330.81333333333333,
+        331.49333333333334,
+        331.6333333333333,
+        331.83333333333337,
+        332.0733333333333,
+        332.29333333333335,
+        332.47333333333336,
+        332.59333333333336,
+        332.8933333333334,
+        333.05333333333334,
+        333.21333333333337,
+        333.43333333333334,
+        333.67333333333335,
+        334.03333333333336,
+        334.23333333333335,
+        334.37333333333333,
+        334.8233333333333,
+        335.27333333333337,
+        335.41333333333336,
+        335.59333333333336,
+        335.77333333333337,
+        335.93333333333334,
+        336.11333333333334,
+        336.37333333333333,
+        336.61333333333334,
+        337.1933333333333,
+        337.35333333333335,
+        337.5733333333333,
+        337.79333333333335,
+        337.99333333333334,
+        338.17333333333335,
+        338.3933333333334,
+        338.53333333333336,
+        339.23333333333335,
+        339.33333333333337,
+        339.53333333333336,
+        339.71333333333337,
+        339.93333333333334,
+        340.1333333333333,
+        340.53333333333336,
+        340.73333333333335,
+        340.91333333333336,
+        341.09333333333336,
+        341.31333333333333,
+        342.09333333333336,
+        342.27333333333337,
+        342.37333333333333,
+        342.65333333333336,
+        342.79333333333335,
+        343.0733333333333,
+        343.17333333333335,
+        343.37333333333333,
+        343.75333333333333,
+        343.93333333333334,
+        344.11333333333334,
+        344.33333333333337,
+        344.75333333333333,
+        344.87333333333333,
+        345.09333333333336,
+        345.31333333333333,
+        345.49333333333334,
+        345.67333333333335,
+        345.85333333333335
+      ]
+    },
+    {
+      "id": "u25",
+      "chapter": 6,
+      "text": "Đến đây, câu chuyện giống một công trường có hai lịch. Một lịch hẹn khi nào bán, giao và thu được tiền. Lịch kia hẹn khi nào phải trả lãi, trả gốc. Một bên lùi mà bên kia không lùi, doanh nghiệp phải dùng tiền dự phòng, thu xếp vốn khác hoặc thương lượng lại kỳ hạn. Tài sản lớn không tự sửa được khoảng lệch ấy.",
+      "visual": "two-clocks",
+      "media": [
+        "construction",
+        "apartments"
+      ],
+      "focus": "LỊCH THU TIỀN CÓ GẶP LỊCH TRẢ NỢ?",
+      "source": "Sơ đồ nguyên lý · không truy vết từng giao dịch của Vingroup",
+      "cues": [
+        {
+          "text": "hai lịch",
+          "time": 348.6,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Lịch kia",
+          "time": 351.64,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Một bên lùi",
+          "time": 354.12,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 346.8,
+      "duration": 15.933333333333334,
+      "shots": [],
+      "captions": [
+        {
+          "start": 346.8,
+          "end": 349.3,
+          "text": "Đến đây, câu chuyện giống một công trường có hai lịch."
+        },
+        {
+          "start": 349.3,
+          "end": 351.64,
+          "text": "Một lịch hẹn khi nào bán, giao và thu được tiền."
+        },
+        {
+          "start": 351.64,
+          "end": 354.12,
+          "text": "Lịch kia hẹn khi nào phải trả lãi, trả gốc."
+        },
+        {
+          "start": 354.12,
+          "end": 357.56,
+          "text": "Một bên lùi mà bên kia không lùi, doanh nghiệp phải dùng tiền dự phòng, thu"
+        },
+        {
+          "start": 357.56,
+          "end": 359.96,
+          "text": "xếp vốn khác hoặc thương lượng lại kỳ hạn."
+        },
+        {
+          "start": 359.96,
+          "end": 362.38,
+          "text": "Tài sản lớn không tự sửa được khoảng lệch ấy."
+        }
+      ],
+      "sourceKey": "mechanism",
+      "wordTimes": [
+        346.8,
+        347.02000000000004,
+        347.5,
+        347.66,
+        347.8,
+        347.94,
+        348.08,
+        348.26,
+        348.5,
+        348.6,
+        348.76,
+        349.3,
+        349.38,
+        349.52000000000004,
+        349.78000000000003,
+        349.90000000000003,
+        350.08,
+        350.56,
+        350.66,
+        350.78000000000003,
+        350.90000000000003,
+        351.04,
+        351.64,
+        351.76,
+        351.98,
+        352.22,
+        352.34000000000003,
+        352.5,
+        352.64,
+        352.94,
+        353.24,
+        353.46000000000004,
+        354.12,
+        354.22,
+        354.36,
+        354.58,
+        354.68,
+        354.82,
+        355.06,
+        355.2,
+        355.86,
+        355.98,
+        356.18,
+        356.32,
+        356.52000000000004,
+        356.74,
+        356.86,
+        357.46000000000004,
+        357.56,
+        357.84000000000003,
+        358.02000000000004,
+        358.24,
+        358.58,
+        358.74,
+        358.96000000000004,
+        359.12,
+        359.3,
+        359.96000000000004,
+        360.06,
+        360.24,
+        360.48,
+        360.62,
+        360.86,
+        361.16,
+        361.46000000000004,
+        361.64,
+        361.82
+      ]
+    },
+    {
+      "id": "u26",
+      "chapter": 6,
+      "text": "Chị Tằn hỏi tiếp: vậy cứ vay mới trả cũ là nguy hiểm à? Cú Đèn đáp: chưa thể kết luận như thế. Tái cấp vốn có thể kéo dài thời gian cho một dự án. Nhưng nếu vốn mới đắt hơn, khó vay hơn, hoặc tiền bán hàng về chậm hơn dự tính, khoảng đệm sẽ mỏng đi. Điều cần theo dõi là điều kiện có giữ được không.",
+      "visual": "dialogue",
+      "media": [
+        "report"
+      ],
+      "focus": "VỐN MỚI ĐẮT HƠN? TIỀN VỀ CHẬM HƠN?",
+      "source": "Sơ đồ nguyên lý · không truy vết từng giao dịch của Vingroup",
+      "cues": [
+        {
+          "text": "Chị Tằn hỏi",
+          "time": 362.73333333333335,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Tái cấp vốn",
+          "time": 368.03333333333336,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "khoảng đệm",
+          "time": 374.83333333333337,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 362.73333333333335,
+      "duration": 15.966666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 362.733,
+          "end": 363.653,
+          "text": "Chị Tằn hỏi tiếp:"
+        },
+        {
+          "start": 363.653,
+          "end": 365.773,
+          "text": "vậy cứ vay mới trả cũ là nguy hiểm à?"
+        },
+        {
+          "start": 365.773,
+          "end": 368.033,
+          "text": "Cú Đèn đáp: chưa thể kết luận như thế."
+        },
+        {
+          "start": 368.033,
+          "end": 370.733,
+          "text": "Tái cấp vốn có thể kéo dài thời gian cho một dự án."
+        },
+        {
+          "start": 370.733,
+          "end": 374.273,
+          "text": "Nhưng nếu vốn mới đắt hơn, khó vay hơn, hoặc tiền bán hàng về chậm hơn dự"
+        },
+        {
+          "start": 374.273,
+          "end": 376.233,
+          "text": "tính, khoảng đệm sẽ mỏng đi."
+        },
+        {
+          "start": 376.233,
+          "end": 378.323,
+          "text": "Điều cần theo dõi là điều kiện có giữ được không."
+        }
+      ],
+      "sourceKey": "mechanism",
+      "wordTimes": [
+        362.73333333333335,
+        362.87333333333333,
+        363.0133333333333,
+        363.17333333333335,
+        363.65333333333336,
+        363.73333333333335,
+        363.92333333333335,
+        364.11333333333334,
+        364.35333333333335,
+        364.58333333333337,
+        364.81333333333333,
+        364.93333333333334,
+        365.05333333333334,
+        365.29333333333335,
+        365.77333333333337,
+        365.87333333333333,
+        366.05333333333334,
+        366.29333333333335,
+        366.67333333333335,
+        366.85333333333335,
+        367.0133333333333,
+        367.17333333333335,
+        367.29333333333335,
+        368.03333333333336,
+        368.17333333333335,
+        368.35333333333335,
+        368.55333333333334,
+        368.6933333333333,
+        368.83333333333337,
+        369.03333333333336,
+        369.25333333333333,
+        369.41333333333336,
+        369.67333333333335,
+        369.81333333333333,
+        369.9533333333334,
+        370.0733333333333,
+        370.73333333333335,
+        370.97333333333336,
+        371.09333333333336,
+        371.31333333333333,
+        371.43333333333334,
+        371.61333333333334,
+        372.05333333333334,
+        372.2033333333334,
+        372.35333333333335,
+        372.81333333333333,
+        372.97333333333336,
+        373.1933333333333,
+        373.37333333333333,
+        373.5733333333333,
+        373.71333333333337,
+        373.9533333333334,
+        374.09333333333336,
+        374.27333333333337,
+        374.83333333333337,
+        375.02333333333337,
+        375.21333333333337,
+        375.3933333333334,
+        375.61333333333334,
+        376.23333333333335,
+        376.37333333333333,
+        376.5133333333333,
+        376.67333333333335,
+        376.97333333333336,
+        377.05333333333334,
+        377.1933333333333,
+        377.4533333333334,
+        377.59333333333336,
+        377.79333333333335,
+        377.8933333333334
+      ]
+    },
+    {
+      "id": "u28",
+      "chapter": 6,
+      "text": "Và đừng mang con số nửa đầu năm hai nghìn không trăm hai mươi lăm đóng đinh cho hôm nay. Khi mình kiểm tra, đã có báo cáo quý ba năm hai nghìn không trăm hai mươi sáu. Phải đọc lại kỳ mới, tên chỉ tiêu mới và tình trạng soát xét, thay vì lấy số cũ nhân lên để dự đoán tương lai.",
+      "visual": "current",
+      "media": [
+        "report"
+      ],
+      "focus": "SỐ CỦA KỲ NÀO, GIỮ ĐÚNG KỲ ĐÓ",
+      "source": "Đối chiếu kỳ mới: BCTC hợp nhất 9T2026 · chưa soát xét",
+      "cues": [
+        {
+          "text": "đóng đinh cho hôm nay",
+          "time": 381.06,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "báo cáo quý ba",
+          "time": 384.4,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "đọc lại kỳ mới",
+          "time": 387.26,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 378.7,
+      "duration": 14.366666666666667,
+      "shots": [],
+      "captions": [
+        {
+          "start": 378.7,
+          "end": 381.94,
+          "text": "Và đừng mang con số nửa đầu năm hai nghìn không trăm hai mươi lăm đóng đinh"
+        },
+        {
+          "start": 381.94,
+          "end": 386.06,
+          "text": "cho hôm nay. Khi mình kiểm tra, đã có báo cáo quý ba năm hai nghìn không trăm"
+        },
+        {
+          "start": 386.06,
+          "end": 389.88,
+          "text": "hai mươi sáu. Phải đọc lại kỳ mới, tên chỉ tiêu mới và tình trạng soát xét,"
+        },
+        {
+          "start": 389.88,
+          "end": 392.7,
+          "text": "thay vì lấy số cũ nhân lên để dự đoán tương lai."
+        }
+      ],
+      "sourceKey": "current",
+      "wordTimes": [
+        378.7,
+        378.88,
+        379.06,
+        379.26,
+        379.44,
+        379.65999999999997,
+        379.94,
+        380.09999999999997,
+        380.24,
+        380.35714285714283,
+        380.4742857142857,
+        380.59142857142854,
+        380.7085714285714,
+        380.8257142857143,
+        380.9428571428571,
+        381.06,
+        381.5,
+        381.94,
+        382.24,
+        382.42,
+        383.12,
+        383.24,
+        383.36,
+        383.56,
+        384.12,
+        384.28,
+        384.4,
+        384.56,
+        384.82,
+        385.08,
+        385.3,
+        385.42,
+        385.58,
+        385.74,
+        385.9,
+        386.06,
+        386.21999999999997,
+        386.38,
+        386.9,
+        387.26,
+        387.42,
+        387.52,
+        387.71999999999997,
+        388.24,
+        388.36,
+        388.52,
+        388.68,
+        388.92,
+        389.09,
+        389.26,
+        389.44,
+        389.62,
+        389.88,
+        390.28,
+        390.42,
+        390.58,
+        390.74,
+        390.94,
+        391.08,
+        391.46,
+        391.62,
+        391.76,
+        391.96,
+        392.12
+      ]
+    },
+    {
+      "id": "u29",
+      "chapter": 7,
+      "text": "Vậy phía sau con số mở đầu là gì? Trong nửa năm đó, tiền kinh doanh thuần dương, đầu tư thuần âm lớn hơn, hoạt động tài chính bổ sung tiền. Những dòng tổng hợp chưa chỉ ra đồng tiền nào trả từng kỳ lãi. Con số bảy mươi lăm phẩy tám tỷ cho thấy quy mô chi phí ghi nhận. Khả năng xoay tiền vẫn phải đọc bằng hai lịch.",
+      "visual": "recap",
+      "focus": "CHI PHÍ. TIỀN ĐÃ TRẢ. NGUỒN TIỀN.",
+      "source": "BCTC hợp nhất soát xét 6T2025 · tr.10 · phép tính bình quân",
+      "cues": [
+        {
+          "text": "tiền kinh doanh thuần",
+          "time": 396.20666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "hoạt động tài chính",
+          "time": 398.76666666666665,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "hai lịch",
+          "time": 409.3466666666667,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 393.06666666666666,
+      "duration": 17.333333333333332,
+      "shots": [],
+      "captions": [
+        {
+          "start": 393.067,
+          "end": 395.087,
+          "text": "Vậy phía sau con số mở đầu là gì?"
+        },
+        {
+          "start": 395.087,
+          "end": 398.887,
+          "text": "Trong nửa năm đó, tiền kinh doanh thuần dương, đầu tư thuần âm lớn hơn, hoạt"
+        },
+        {
+          "start": 398.887,
+          "end": 400.607,
+          "text": "động tài chính bổ sung tiền."
+        },
+        {
+          "start": 400.607,
+          "end": 404.047,
+          "text": "Những dòng tổng hợp chưa chỉ ra đồng tiền nào trả từng kỳ lãi."
+        },
+        {
+          "start": 404.047,
+          "end": 407.607,
+          "text": "Con số bảy mươi lăm phẩy tám tỷ cho thấy quy mô chi phí ghi nhận."
+        },
+        {
+          "start": 407.607,
+          "end": 410.047,
+          "text": "Khả năng xoay tiền vẫn phải đọc bằng hai lịch."
+        }
+      ],
+      "sourceKey": "expense",
+      "wordTimes": [
+        393.06666666666666,
+        393.32666666666665,
+        393.52666666666664,
+        393.7266666666667,
+        393.88666666666666,
+        394.08666666666664,
+        394.2866666666667,
+        394.38666666666666,
+        394.5466666666667,
+        395.08666666666664,
+        395.20666666666665,
+        395.4266666666667,
+        395.52666666666664,
+        396.20666666666665,
+        396.32666666666665,
+        396.50666666666666,
+        396.7266666666667,
+        396.90666666666664,
+        397.44666666666666,
+        397.5466666666667,
+        397.74666666666667,
+        397.96666666666664,
+        398.08666666666664,
+        398.32666666666665,
+        398.76666666666665,
+        398.88666666666666,
+        399.0466666666667,
+        399.24666666666667,
+        399.46666666666664,
+        399.6666666666667,
+        399.8066666666667,
+        400.6066666666667,
+        400.74666666666667,
+        400.9266666666667,
+        401.14666666666665,
+        401.40666666666664,
+        401.58666666666664,
+        401.82666666666665,
+        402.0466666666667,
+        402.24666666666667,
+        402.50666666666666,
+        402.68666666666667,
+        402.9866666666667,
+        403.20666666666665,
+        403.32666666666665,
+        404.0466666666667,
+        404.1666666666667,
+        404.3666666666667,
+        404.56666666666666,
+        404.76666666666665,
+        404.96666666666664,
+        405.1666666666667,
+        405.3666666666667,
+        405.68666666666667,
+        405.90666666666664,
+        406.1066666666667,
+        406.38666666666666,
+        406.57666666666665,
+        406.76666666666665,
+        406.90666666666664,
+        407.00666666666666,
+        407.6066666666667,
+        407.7266666666667,
+        407.9266666666667,
+        408.14666666666665,
+        408.44666666666666,
+        408.64666666666665,
+        408.84666666666664,
+        409.14666666666665,
+        409.3466666666667,
+        409.5466666666667
+      ]
+    },
+    {
+      "id": "u30",
+      "chapter": 7,
+      "text": "Lần sau đọc một tiêu đề tương tự, bạn thử hỏi ba câu. Một: số này thuộc dòng nào, kỳ nào? Hai: khoản nào tạo ra lợi nhuận, còn hoạt động nào đem tiền thực thu về? Ba: tiền về có kịp lúc nghĩa vụ đến hạn không? Trả lời được ba câu ấy, mình sẽ hiểu hơn rất nhiều so với chỉ sợ một con số lớn.",
+      "visual": "three",
+      "focus": "BA CÂU HỎI ĐỂ ĐỌC SÂU HƠN",
+      "source": "Nguồn và phép tính đầy đủ trong hồ sơ đi kèm · kiểm tra 23/11/2026",
+      "cues": [
+        {
+          "text": "Một:",
+          "time": 413.4,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Hai:",
+          "time": 415.59999999999997,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Ba:",
+          "time": 419.53999999999996,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 410.4,
+      "duration": 16.9,
+      "shots": [],
+      "captions": [
+        {
+          "start": 410.4,
+          "end": 413.4,
+          "text": "Lần sau đọc một tiêu đề tương tự, bạn thử hỏi ba câu."
+        },
+        {
+          "start": 413.4,
+          "end": 415.6,
+          "text": "Một: số này thuộc dòng nào, kỳ nào?"
+        },
+        {
+          "start": 415.6,
+          "end": 419.54,
+          "text": "Hai: khoản nào tạo ra lợi nhuận, còn hoạt động nào đem tiền thực thu về?"
+        },
+        {
+          "start": 419.54,
+          "end": 422.2,
+          "text": "Ba: tiền về có kịp lúc nghĩa vụ đến hạn không?"
+        },
+        {
+          "start": 422.2,
+          "end": 426.36,
+          "text": "Trả lời được ba câu ấy, mình sẽ hiểu hơn rất nhiều so với chỉ sợ một con số"
+        },
+        {
+          "start": 426.36,
+          "end": 426.94,
+          "text": "lớn."
+        }
+      ],
+      "sourceKey": "summary",
+      "wordTimes": [
+        410.4,
+        410.62,
+        410.79999999999995,
+        411.06,
+        411.2,
+        411.34,
+        411.5,
+        411.65999999999997,
+        411.85999999999996,
+        412.2,
+        412.38,
+        412.58,
+        412.76,
+        413.4,
+        413.82,
+        413.9,
+        414.06,
+        414.25,
+        414.44,
+        414.66999999999996,
+        414.9,
+        415.59999999999997,
+        415.98999999999995,
+        416.38,
+        416.58,
+        416.79999999999995,
+        416.91999999999996,
+        417.09999999999997,
+        417.37,
+        417.64,
+        417.82,
+        417.96,
+        418.21999999999997,
+        418.44,
+        418.64,
+        418.76,
+        418.94,
+        419.53999999999996,
+        420.26,
+        420.34,
+        420.46,
+        420.59999999999997,
+        420.82,
+        421.03999999999996,
+        421.23999999999995,
+        421.41999999999996,
+        421.56,
+        421.76,
+        422.2,
+        422.64,
+        422.79999999999995,
+        422.94,
+        423.17999999999995,
+        423.4,
+        423.94,
+        424.14,
+        424.34,
+        424.58,
+        424.73999999999995,
+        424.9,
+        425.17999999999995,
+        425.44,
+        425.56,
+        425.73999999999995,
+        425.96,
+        426.08,
+        426.21999999999997,
+        426.35999999999996
+      ]
+    },
+    {
+      "id": "u31",
+      "chapter": 7,
+      "text": "Nếu phải chọn một trang để đọc tiếp, bạn muốn xem lợi nhuận đến từ đâu, hay lịch trả nợ sắp tới? Kể mình nghe ở bình luận nhé. Bạn có thể đăng ký để cùng mở những báo cáo khác. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "visual": "closing",
+      "media": [
+        "entity"
+      ],
+      "focus": "ĐÈN MÌNH VẪN ĐỂ SÁNG Ở ĐÂY",
+      "source": "Nguồn và phép tính đầy đủ trong hồ sơ đi kèm · kiểm tra 23/11/2026",
+      "cues": [
+        {
+          "text": "lợi nhuận đến từ đâu",
+          "time": 429.68,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "đăng ký",
+          "time": 434.38,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        },
+        {
+          "text": "Đèn mình vẫn để sáng",
+          "time": 436.31,
+          "method": "literal case/punctuation occurrence + ASR token interpolation"
+        }
+      ],
+      "start": 427.3,
+      "duration": 12.9,
+      "shots": [],
+      "captions": [
+        {
+          "start": 427.3,
+          "end": 431.04,
+          "text": "Nếu phải chọn một trang để đọc tiếp, bạn muốn xem lợi nhuận đến từ đâu, hay"
+        },
+        {
+          "start": 431.04,
+          "end": 432.36,
+          "text": "lịch trả nợ sắp tới?"
+        },
+        {
+          "start": 432.36,
+          "end": 434.06,
+          "text": "Kể mình nghe ở bình luận nhé."
+        },
+        {
+          "start": 434.06,
+          "end": 436.31,
+          "text": "Bạn có thể đăng ký để cùng mở những báo cáo khác."
+        },
+        {
+          "start": 436.31,
+          "end": 438.26,
+          "text": "Đèn mình vẫn để sáng ở đây."
+        },
+        {
+          "start": 438.26,
+          "end": 439.84,
+          "text": "Hẹn bạn ở sự thật tiếp theo."
+        }
+      ],
+      "sourceKey": "summary",
+      "wordTimes": [
+        427.3,
+        427.5,
+        427.64,
+        427.84000000000003,
+        428.04,
+        428.3,
+        428.44,
+        428.62,
+        429.18,
+        429.28000000000003,
+        429.48,
+        429.68,
+        429.90000000000003,
+        430.12,
+        430.3,
+        430.44,
+        430.6,
+        431.04,
+        431.22,
+        431.46000000000004,
+        431.62,
+        431.82,
+        432.36,
+        432.5,
+        432.66,
+        432.88,
+        433.02000000000004,
+        433.14,
+        433.6,
+        434.06,
+        434.16,
+        434.26,
+        434.38,
+        434.6,
+        434.8,
+        434.94,
+        435.12,
+        435.38,
+        435.48,
+        435.68,
+        435.88,
+        436.31,
+        436.74,
+        436.92,
+        437.12,
+        437.32,
+        437.56,
+        437.68,
+        438.26,
+        438.44,
+        438.56,
+        438.74,
+        438.88,
+        439.04,
+        439.16
+      ]
+    }
+  ],
+  "chapters": [
+    [
+      "MỞ ĐẦU",
+      "Một con số lớn, nhưng câu hỏi chưa đủ"
+    ],
+    [
+      "PHẦN 1",
+      "Con số 75 tỷ được tính ra sao?"
+    ],
+    [
+      "PHẦN 2",
+      "Chi phí trên sổ khác tiền đã trả"
+    ],
+    [
+      "PHẦN 3",
+      "Khoản lợi nhuận dễ bị đọc lướt"
+    ],
+    [
+      "PHẦN 4",
+      "Tiền kinh doanh có thật đang dương?"
+    ],
+    [
+      "PHẦN 5",
+      "Vốn đang vào bằng những cửa nào?"
+    ],
+    [
+      "PHẦN 6",
+      "Hai lịch hẹn của một công trường"
+    ],
+    [
+      "KẾT",
+      "Ba câu hỏi thay cho một kết luận vội"
+    ]
+  ],
+  "revision": "r04",
+  "transitionFrames": 12,
+  "assets": {
+    "royal-tower": {
+      "id": "royal-tower",
+      "kind": "photo",
+      "file": "royal-tower.jpg",
+      "label": "Royal City · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg",
+      "creator": "Ltn12345",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "8f4416e0665b918fcd74e516c587410f367ea7401a6f9a1ec931f0315b2e425b",
+      "sha256": "a0608069703e195afe0d7839c30694a997c376338a93cd7b2a10a0016d1a5488",
+      "cropPixels": [
+        0,
+        77,
+        1920,
+        1690
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "royal-city": {
+      "id": "royal-city",
+      "kind": "photo",
+      "file": "royal-city.jpg",
+      "label": "Royal City · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg",
+      "creator": "Ltn12345",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "754bc38458c96f86c4510a0c29f65a14145685a0aed46402aef8bf332fa0320e",
+      "sha256": "38105e6975b0b3069486cad6d9a73a6734136ffd7d50d96c57b5a75347485054",
+      "cropPixels": [
+        0,
+        29,
+        1920,
+        878
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "times-city": {
+      "id": "times-city",
+      "kind": "photo",
+      "file": "times-city.jpg",
+      "label": "Times City · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+      "creator": "Nguyen QuocTrung",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+      "sha256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e",
+      "cropPixels": [
+        0,
+        0,
+        1920,
+        1037
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "ocean-bridge": {
+      "id": "ocean-bridge",
+      "kind": "photo",
+      "file": "ocean-bridge.jpg",
+      "label": "Ocean Park 3 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Cau_Dong_Tay_Vinhomes_Ocean_Park_3.jpg",
+      "creator": "Wkpd.donhat89",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "6d6b845c2b8c4a9e5b68737c49187ef265a930d9cc78869248beb74a573c8c5b",
+      "sha256": "a14a8aebc0d97ea834baf3dd3f6477af9bfe4d905cdce24fba7c1e5cbd50b3fa",
+      "cropPixels": [
+        0,
+        768,
+        1920,
+        2227
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "ocean-night": {
+      "id": "ocean-night",
+      "kind": "photo",
+      "file": "ocean-night.jpg",
+      "label": "Ocean Park 3 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Cau_dong_tay_vhm_ocean_park_3.jpg",
+      "creator": "Wkpd.donhat89",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "7cbf127f59e78c0c15549be06a675d9d9f7c1fa2257dce3f7279c8a5c1ae05ae",
+      "sha256": "4e40b0811024ebaaac309be94aa27a1c0f18c54b349ee8423db114e43164d4a3",
+      "cropPixels": [
+        0,
+        96,
+        1920,
+        2064
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "ocean-water": {
+      "id": "ocean-water",
+      "kind": "photo",
+      "file": "ocean-water.jpg",
+      "label": "Ocean Park 3 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:The_grand_voyage_vinhomes_ocean_park_3.jpg",
+      "creator": "Wkpd.donhat89",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "fe59f498e50f30dbbffa6ab2e3dcab044f822323f4ee6495ce38b21de8c5a227",
+      "sha256": "4235d446d69332441a85989498dc1779f503f979a241e5300058774d4522dce2",
+      "cropPixels": [
+        0,
+        26,
+        1920,
+        934
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "vf8-side": {
+      "id": "vf8-side",
+      "kind": "photo",
+      "file": "vf8-side.jpg",
+      "label": "VinFast VF 8 · ảnh tư liệu phần thân xe",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+      "creator": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "3431208c3acac2b43954555bf69de4ea611f5e65284ae1de883b1e01c31366df",
+      "sha256": "6fb05f918e704e133de374d4660dfabde81faf269827ddd5c91f2778a1121d22",
+      "cropPixels": [
+        192,
+        64,
+        1728,
+        629
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "vf8-window": {
+      "id": "vf8-window",
+      "kind": "photo",
+      "file": "vf8-window.jpg",
+      "label": "VinFast VF 8 · ảnh tư liệu phần thân xe",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8568.jpg",
+      "creator": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "962f38e4aa73948ba5780dc25fed6bc354aa1107c52a025d0b36aaca3b80aa19",
+      "sha256": "ee806e5745ed7917e7cabcc62bc94d817ad69da6e21e23c93923912a10c37455",
+      "cropPixels": [
+        384,
+        57,
+        1248,
+        487
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "landmark-dusk": {
+      "id": "landmark-dusk",
+      "kind": "photo",
+      "file": "landmark-dusk.jpg",
+      "label": "Landmark 81 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg",
+      "creator": "Lê Minh Phát",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceSHA256": "25769cd5a1746f20b8228f58c8d86a349b11667de320bf7c98835db189a9d605",
+      "sha256": "38d5ca09acb2737a8577ae2cabbe914d0fefbcaf94c13e1e0b065af7fa717e43",
+      "cropPixels": [
+        0,
+        56,
+        1874,
+        2664
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "central-river": {
+      "id": "central-river",
+      "kind": "photo",
+      "file": "central-river.jpg",
+      "label": "Vinhomes Central Park · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+      "creator": "Christine und Hagen Graf",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceSHA256": "bb7a4e42127bff9e96d4daea04f817e8c5d53cca06f63238c4cf17b78da300c5",
+      "sha256": "91ee4782182dfe45f92c68574075b840e3dd2c9752741815010ac13aad27a7cd",
+      "cropPixels": [
+        0,
+        29,
+        1920,
+        1253
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "landmark-night": {
+      "id": "landmark-night",
+      "kind": "photo",
+      "file": "landmark-night.jpg",
+      "label": "Landmark 81 · ảnh tư liệu",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
+      "creator": "Toanvungtau",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceSHA256": "426f19e40cca5752ad708cffa3bea0910e61f3ca45d64581561f6846de89f1b5",
+      "sha256": "d4ff50415e7737582cdba0af265f5345b2feba8b4d9668e71471f113539bc4ef",
+      "cropPixels": [
+        0,
+        0,
+        1920,
+        1997
+      ],
+      "role": "Actual entity context only; not proof of a financial transaction or current project state."
+    },
+    "factory-work": {
+      "id": "factory-work",
+      "kind": "video",
+      "file": "factory-work.mp4",
+      "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+      "sourceURL": "https://www.pexels.com/video/automated-car-factory-6450803/",
+      "creator": "Engin Altundağ",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "6a399f3d0b8f4bcf91cfbe63d7294aee2add285d8356fd760412f289017b0f4f",
+      "sha256": "8758c189b56a297a1f2d1bb4b6c55712af5839fdcc234701c585a563a0266ede",
+      "sourceStart": 4,
+      "sourceEnd": 8.2,
+      "duration": 4.2,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "build-a": {
+      "id": "build-a",
+      "kind": "video",
+      "file": "build-a.mp4",
+      "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+      "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+      "creator": "James Cheney",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+      "sha256": "708648053cc4bb63066eabc4e88e8e4549ad26cefb5b672e6d64f675f3d9ccba",
+      "sourceStart": 12,
+      "sourceEnd": 18,
+      "duration": 6,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "build-b": {
+      "id": "build-b",
+      "kind": "video",
+      "file": "build-b.mp4",
+      "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+      "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+      "creator": "James Cheney",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+      "sha256": "83249d3a99280747945057b45b94d6a76abec92142df9f625c32fd63a296a43e",
+      "sourceStart": 18,
+      "sourceEnd": 19.9,
+      "duration": 1.9,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "build-c": {
+      "id": "build-c",
+      "kind": "video",
+      "file": "build-c.mp4",
+      "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+      "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+      "creator": "utopia 36",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+      "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1",
+      "sourceStart": 0,
+      "sourceEnd": 5,
+      "duration": 5,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "contract-c": {
+      "id": "contract-c",
+      "kind": "video",
+      "file": "contract-c.mp4",
+      "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+      "sourceURL": "https://www.pexels.com/video/close-up-view-of-people-reading-a-document-7646681/",
+      "creator": "Alena Darmel",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "a177ccd3fa2beb2129c759bb3b69d64d3f5d652d25443f2ad8f19cb09b157ed7",
+      "sha256": "a1f9ff1e575fb9d02196ed0a0e26a942e51eab674a4f207879019332d79dea2e",
+      "sourceStart": 0,
+      "sourceEnd": 5,
+      "duration": 5,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "contract-d": {
+      "id": "contract-d",
+      "kind": "video",
+      "file": "contract-d.mp4",
+      "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+      "sourceURL": "https://www.pexels.com/video/close-up-view-of-people-reading-a-document-7646681/",
+      "creator": "Alena Darmel",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "a177ccd3fa2beb2129c759bb3b69d64d3f5d652d25443f2ad8f19cb09b157ed7",
+      "sha256": "c69346d8a9091bcedef77c3b4fc545d49e4189504ed2fe19d72a0194699434c8",
+      "sourceStart": 5,
+      "sourceEnd": 8.3,
+      "duration": 3.3,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "saigon-a": {
+      "id": "saigon-a",
+      "kind": "video",
+      "file": "saigon-a.mp4",
+      "label": "TP.HCM · tư liệu quay thật",
+      "sourceURL": "https://www.pexels.com/video/view-of-a-city-in-vietnam-3450024/",
+      "creator": "Quang Thịnh",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "f7d275ae4e2d603385c66679074c91f9afbfe48dcf6538e656a02dd869e9fde8",
+      "sha256": "74f477fa3a54c874f38f6c6670057e15bf5788319b9e65083604e5317139c8cd",
+      "sourceStart": 0,
+      "sourceEnd": 5,
+      "duration": 5,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "saigon-b": {
+      "id": "saigon-b",
+      "kind": "video",
+      "file": "saigon-b.mp4",
+      "label": "TP.HCM · tư liệu quay thật",
+      "sourceURL": "https://www.pexels.com/video/view-of-a-city-in-vietnam-3450024/",
+      "creator": "Quang Thịnh",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "f7d275ae4e2d603385c66679074c91f9afbfe48dcf6538e656a02dd869e9fde8",
+      "sha256": "c2044c7f264d01fc8f7014d692896105674255544b6c7871918cc292da6820db",
+      "sourceStart": 5,
+      "sourceEnd": 10.6,
+      "duration": 5.6,
+      "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+    },
+    "calc-a": {
+      "id": "calc-a",
+      "kind": "video",
+      "file": "calc-a.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/close-up-video-of-a-person-using-calculator-7593891/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "09c4ba309f82164be177a1c85032374d94d4b1867269df24f7592e79c822a850",
+      "sha256": "af359f287775d208e7216089f3e12102948a145be03e375a77ae4d9dee874e80",
+      "sourceStart": 0,
+      "sourceEnd": 4.6,
+      "duration": 4.6,
+      "transform": "crop=530:400:166:250,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calc-b": {
+      "id": "calc-b",
+      "kind": "video",
+      "file": "calc-b.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-woman-using-calculator-8298010/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "2cf997250202d35a373d23027f369a05cf9e75ef0bb4e095f688a775c4206cc6",
+      "sha256": "806f8c6adff528cef3e7256120065edf7d763bf2589987429651703d6a4873d2",
+      "sourceStart": 0,
+      "sourceEnd": 5.8,
+      "duration": 5.8,
+      "transform": "crop=986:432:294:0,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calc-c": {
+      "id": "calc-c",
+      "kind": "video",
+      "file": "calc-c.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-woman-using-calculator-8298010/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "2cf997250202d35a373d23027f369a05cf9e75ef0bb4e095f688a775c4206cc6",
+      "sha256": "9a6a7b0f136694099b5dcd7787a3bf3c8ad3562a4b3a044edbf18608acfd63dc",
+      "sourceStart": 5.8,
+      "sourceEnd": 11.3,
+      "duration": 5.5,
+      "transform": "crop=986:432:294:0,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calc-d": {
+      "id": "calc-d",
+      "kind": "video",
+      "file": "calc-d.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/close-up-video-of-a-person-using-calculator-7593891/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "09c4ba309f82164be177a1c85032374d94d4b1867269df24f7592e79c822a850",
+      "sha256": "071fe98a31ca955fa1ee1a4464b9f9186ddab122be78562dc4ee5b681f2df12e",
+      "sourceStart": 4.6,
+      "sourceEnd": 10.8,
+      "duration": 6.2,
+      "transform": "crop=530:400:166:250,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calc-e": {
+      "id": "calc-e",
+      "kind": "video",
+      "file": "calc-e.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-woman-using-calculator-8298010/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "2cf997250202d35a373d23027f369a05cf9e75ef0bb4e095f688a775c4206cc6",
+      "sha256": "ecaba39a2dc13d7a6cefdb2e990a35d14d11392eb1f148d0fba17dd2f48b47de",
+      "sourceStart": 11.3,
+      "sourceEnd": 17.0,
+      "duration": 5.7,
+      "transform": "crop=986:432:294:0,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calc-f": {
+      "id": "calc-f",
+      "kind": "video",
+      "file": "calc-f.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-woman-using-calculator-8298010/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "2cf997250202d35a373d23027f369a05cf9e75ef0bb4e095f688a775c4206cc6",
+      "sha256": "1a141c23fcad4455d6d702122cce5d69c58d7fae93c20e472545cfc04bc1c570",
+      "sourceStart": 17,
+      "sourceEnd": 23.6,
+      "duration": 6.6,
+      "transform": "crop=986:432:294:0,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-a": {
+      "id": "read-a",
+      "kind": "video",
+      "file": "read-a.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "2b1957181efcd289a94f989ac2c1e68aaaa0eea601d27277fd5dd75ad8310325",
+      "sourceStart": 0,
+      "sourceEnd": 5,
+      "duration": 5,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-b": {
+      "id": "read-b",
+      "kind": "video",
+      "file": "read-b.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "83bc381eafeb33848ea692277ae9fe1a68bf763c076413ccaf7bb181783efd2c",
+      "sourceStart": 5,
+      "sourceEnd": 9,
+      "duration": 4,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-c": {
+      "id": "read-c",
+      "kind": "video",
+      "file": "read-c.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "760b6d330b86a4fb466dd423c34846ef580be4cdf7704e67e9243dfb8f785852",
+      "sourceStart": 9,
+      "sourceEnd": 12,
+      "duration": 3,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-d": {
+      "id": "read-d",
+      "kind": "video",
+      "file": "read-d.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "60268e1fd8a87f9c81dce8812ecf5d5a5aa68d3e4dd1f6e5c22e14f9f2362d86",
+      "sourceStart": 12,
+      "sourceEnd": 15,
+      "duration": 3,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-e": {
+      "id": "read-e",
+      "kind": "video",
+      "file": "read-e.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "4bc39330b13c8da2e43d9e7192a05fc523e941b52d961bb809ea53a6db9e4de0",
+      "sourceStart": 15,
+      "sourceEnd": 18,
+      "duration": 3,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-f": {
+      "id": "read-f",
+      "kind": "video",
+      "file": "read-f.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "c967dcdfefd450c17598d903c3a9be5be1d81d659c1a0ba6bd87e8df59309239",
+      "sourceStart": 18,
+      "sourceEnd": 21,
+      "duration": 3,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-g": {
+      "id": "read-g",
+      "kind": "video",
+      "file": "read-g.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "f02f6e9845a5ffd61ac46559ed6e338589de441b430840fab15e49b09044af50",
+      "sourceStart": 21,
+      "sourceEnd": 24,
+      "duration": 3,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "read-h": {
+      "id": "read-h",
+      "kind": "video",
+      "file": "read-h.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-working-with-documents-8298013/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9fc2bb8795f5dccbc090d4d9978ca21f29e415e451c4b3bee0d67bbd67e5d92f",
+      "sha256": "c28ad5b50ecf651a02ec5821d2261e291e26c1e2c2cf52d817b28c9495fd8821",
+      "sourceStart": 24,
+      "sourceEnd": 27,
+      "duration": 3,
+      "transform": "crop=760:360:0:350,",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "keys-a": {
+      "id": "keys-a",
+      "kind": "video",
+      "file": "keys-a.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/people-shaking-hands-7577931/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "1cf660d8721448c2483a91c1cb3302664423354d7e203c6c73c5e5e02e961cf8",
+      "sha256": "ea96e77b2ab4339ac81663ea0b204438ce7f39705b08ef32f1223a3c0f51e70f",
+      "sourceStart": 0,
+      "sourceEnd": 5,
+      "duration": 5,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "keys-b": {
+      "id": "keys-b",
+      "kind": "video",
+      "file": "keys-b.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/people-shaking-hands-7577931/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "1cf660d8721448c2483a91c1cb3302664423354d7e203c6c73c5e5e02e961cf8",
+      "sha256": "fe96e3c6e48b2bc37ebef00e594983df2cdd612646daa59162fea836a5ffee16",
+      "sourceStart": 5,
+      "sourceEnd": 10,
+      "duration": 5,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "handover": {
+      "id": "handover",
+      "kind": "video",
+      "file": "handover.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/man-signing-a-document-7646276/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "f602f7a29ec7852b2d6a429bd71f52638a8c2adb06ae8b6d6ef62671f860e26f",
+      "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1",
+      "sourceStart": 4.3,
+      "sourceEnd": 8.7,
+      "duration": 4.4,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "contract-a": {
+      "id": "contract-a",
+      "kind": "video",
+      "file": "contract-a.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/man-signing-a-document-7646276/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "f602f7a29ec7852b2d6a429bd71f52638a8c2adb06ae8b6d6ef62671f860e26f",
+      "sha256": "b06cd28c393435e0b330ef845f9e45b6b8c13245cd1e04c9e5a2a76c5e28eb08",
+      "sourceStart": 0,
+      "sourceEnd": 2,
+      "duration": 2,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "contract-b": {
+      "id": "contract-b",
+      "kind": "video",
+      "file": "contract-b.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/man-signing-a-document-7646276/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "f602f7a29ec7852b2d6a429bd71f52638a8c2adb06ae8b6d6ef62671f860e26f",
+      "sha256": "33306080d44615619c21fcfb918db62d515a9605606bdb376486cd4557a9305b",
+      "sourceStart": 2,
+      "sourceEnd": 4.3,
+      "duration": 2.3,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calendar-a": {
+      "id": "calendar-a",
+      "kind": "video",
+      "file": "calendar-a.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-marking-on-calendar-9057559/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "0eab2f605c84cca2b530b60749a1a9005d992ba183c239f5edf6ef66fb5daee5",
+      "sha256": "f163f944b4f01685e2a87efa3f4f8f6d45448df687da298fbc5a78d59dd2e1ff",
+      "sourceStart": 0,
+      "sourceEnd": 3,
+      "duration": 3,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calendar-b": {
+      "id": "calendar-b",
+      "kind": "video",
+      "file": "calendar-b.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-marking-on-calendar-9057559/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "0eab2f605c84cca2b530b60749a1a9005d992ba183c239f5edf6ef66fb5daee5",
+      "sha256": "1d50c5a3e2d32ad399c0285873ea5fde17cfa472692fbda3ee9308ed188672d6",
+      "sourceStart": 3,
+      "sourceEnd": 5.6,
+      "duration": 2.6,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calendar-c": {
+      "id": "calendar-c",
+      "kind": "video",
+      "file": "calendar-c.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-marking-on-calendar-9057559/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "0eab2f605c84cca2b530b60749a1a9005d992ba183c239f5edf6ef66fb5daee5",
+      "sha256": "861208336e9eb9697ec5ed44114180b15fe6249dd191233e2cea2c4bf870aa15",
+      "sourceStart": 5.6,
+      "sourceEnd": 8.5,
+      "duration": 2.9,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "calendar-d": {
+      "id": "calendar-d",
+      "kind": "video",
+      "file": "calendar-d.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-marking-on-calendar-9057559/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "0eab2f605c84cca2b530b60749a1a9005d992ba183c239f5edf6ef66fb5daee5",
+      "sha256": "5f6d02a23e35f2648da9d291327af78e424b0d93eb232186ebc00fab315adb4a",
+      "sourceStart": 8.5,
+      "sourceEnd": 11.4,
+      "duration": 2.9,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "phone-a": {
+      "id": "phone-a",
+      "kind": "video",
+      "file": "phone-a.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-calculating-using-a-smart-phone-6927297/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9a83c393bbbeaefc2c6122442e7c2bbc1fcb5b18b9d9febca2b92ce321c86605",
+      "sha256": "0360ffe25f0df4cc8e363c402e2f6f1f59dd24f2548c38e5c0bdda2703189544",
+      "sourceStart": 0,
+      "sourceEnd": 2,
+      "duration": 2,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "phone-c": {
+      "id": "phone-c",
+      "kind": "video",
+      "file": "phone-c.mp4",
+      "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+      "sourceURL": "https://www.pexels.com/video/a-person-calculating-using-a-smart-phone-6927297/",
+      "creator": "See retained Pexels source page",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "rawSHA256": "9a83c393bbbeaefc2c6122442e7c2bbc1fcb5b18b9d9febca2b92ce321c86605",
+      "sha256": "819274051a03267ad72efd2150594a5ec587ea9500eee6f1c3108d4228cf79f0",
+      "sourceStart": 2,
+      "sourceEnd": 4.2,
+      "duration": 2.2,
+      "transform": "",
+      "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+    },
+    "expense": {
+      "id": "expense",
+      "kind": "document",
+      "file": "expense.png",
+      "label": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    "paid": {
+      "id": "paid",
+      "kind": "document",
+      "file": "paid.png",
+      "label": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    "cfo": {
+      "id": "cfo",
+      "kind": "document",
+      "file": "cfo.png",
+      "label": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    "support": {
+      "id": "support",
+      "kind": "document",
+      "file": "support.png",
+      "label": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    "results-page": {
+      "id": "results-page",
+      "kind": "document",
+      "file": "results-page.png",
+      "label": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    "cash-page": {
+      "id": "cash-page",
+      "kind": "document",
+      "file": "cash-page.png",
+      "label": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    "reports": {
+      "id": "reports",
+      "kind": "document",
+      "file": "results-page.png",
+      "label": "Đối chiếu kỳ 6T2025 và quý III/2026"
+    },
+    "bridge": {
+      "id": "bridge",
+      "kind": "graphic",
+      "file": "",
+      "label": "Cầu tiền và tương đương tiền · 6T2025 · tỷ VND"
+    }
+  },
+  "shots": [
+    {
+      "id": "u01-000",
+      "scene": "u01",
+      "startFrame": 0,
+      "endFrame": 129,
+      "asset": "central-river",
+      "overlay": "hero",
+      "phrase": "Lấy chi phí lãi vay và phát hành của Vingroup trong nửa đầu năm hai nghìn không trăm hai mươi lăm chia đều, mỗi ngày là gần bảy mươi sáu tỷ đồng",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u01-001",
+      "scene": "u01",
+      "startFrame": 129,
+      "endFrame": 223,
+      "asset": "calc-a",
+      "overlay": "average",
+      "phrase": "chia đều",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u01-002",
+      "scene": "u01",
+      "startFrame": 223,
+      "endFrame": 283,
+      "asset": "phone-a",
+      "overlay": "recorded",
+      "phrase": "Nhưng tiền",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u01-003",
+      "scene": "u01",
+      "startFrame": 283,
+      "endFrame": 432,
+      "asset": "royal-city",
+      "overlay": "recorded",
+      "phrase": "Nhưng tiền",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u02-004",
+      "scene": "u02",
+      "startFrame": 432,
+      "endFrame": 500,
+      "asset": "times-city",
+      "overlay": "asset",
+      "phrase": "Bạn có thể thấy một khu đô thị đã thành hình, một nhà máy đang chạy, rồi nghĩ: tài sản nhiều thế thì lo gì",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u02-005",
+      "scene": "u02",
+      "startFrame": 500,
+      "endFrame": 613,
+      "asset": "factory-work",
+      "overlay": "asset",
+      "phrase": "một nhà máy",
+      "role": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup"
+    },
+    {
+      "id": "u02-006",
+      "scene": "u02",
+      "startFrame": 613,
+      "endFrame": 765,
+      "asset": "royal-city",
+      "overlay": "due",
+      "phrase": "Nhưng tòa nhà",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u02-007",
+      "scene": "u02",
+      "startFrame": 765,
+      "endFrame": 892,
+      "asset": "ocean-water",
+      "overlay": "origin",
+      "phrase": "Và có tiền",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u03-008",
+      "scene": "u03",
+      "startFrame": 892,
+      "endFrame": 1042,
+      "asset": "read-a",
+      "overlay": "host",
+      "phrase": "Mình là Cú Đèn của Sự Thật Ẩn Giấu",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u03-009",
+      "scene": "u03",
+      "startFrame": 1042,
+      "endFrame": 1121,
+      "asset": "royal-city",
+      "overlay": "host",
+      "phrase": "Mình là Cú Đèn của Sự Thật Ẩn Giấu",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u03-010",
+      "scene": "u03",
+      "startFrame": 1121,
+      "endFrame": 1257,
+      "asset": "royal-tower",
+      "overlay": "scope",
+      "phrase": "Nội dung mang",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u04-011",
+      "scene": "u04",
+      "startFrame": 1257,
+      "endFrame": 1462,
+      "asset": "royal-city",
+      "overlay": "period",
+      "phrase": "Trước hết, con số bình quân trong tiêu đề thuộc sáu tháng đầu năm hai nghìn không trăm hai mươi lăm",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u04-012",
+      "scene": "u04",
+      "startFrame": 1462,
+      "endFrame": 1573,
+      "asset": "times-city",
+      "overlay": "group",
+      "phrase": "Tức là",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u04-013",
+      "scene": "u04",
+      "startFrame": 1573,
+      "endFrame": 1685,
+      "asset": "royal-tower",
+      "overlay": "group",
+      "phrase": "Tức là",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u05-014",
+      "scene": "u05",
+      "startFrame": 1685,
+      "endFrame": 1805,
+      "asset": "expense",
+      "overlay": "evidence",
+      "phrase": "Mở trang kết quả kinh doanh, mình gặp dòng chi phí lãi vay và chi phí phát hành: khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng",
+      "role": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    {
+      "id": "u05-014-return",
+      "scene": "u05",
+      "startFrame": 1805,
+      "endFrame": 1888,
+      "asset": "royal-city",
+      "overlay": "evidence",
+      "phrase": "Mở trang kết quả kinh doanh, mình gặp dòng chi phí lãi vay và chi phí phát hành: khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u05-015",
+      "scene": "u05",
+      "startFrame": 1888,
+      "endFrame": 2062,
+      "asset": "calc-b",
+      "overlay": "average",
+      "phrase": "Chia cho",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u05-016",
+      "scene": "u05",
+      "startFrame": 2062,
+      "endFrame": 2088,
+      "asset": "royal-city",
+      "overlay": "average",
+      "phrase": "Chia cho",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u06-017",
+      "scene": "u06",
+      "startFrame": 2088,
+      "endFrame": 2253,
+      "asset": "calc-c",
+      "overlay": "split",
+      "phrase": "Muốn biết riêng tiền lãi, mình phải tách phần phí ra",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u06-018",
+      "scene": "u06",
+      "startFrame": 2253,
+      "endFrame": 2332,
+      "asset": "royal-city",
+      "overlay": "split",
+      "phrase": "Muốn biết riêng tiền lãi, mình phải tách phần phí ra",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u06-019",
+      "scene": "u06",
+      "startFrame": 2332,
+      "endFrame": 2532,
+      "asset": "royal-tower",
+      "overlay": "interest",
+      "phrase": "Chỉ lấy lãi",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u07-020",
+      "scene": "u07",
+      "startFrame": 2532,
+      "endFrame": 2622,
+      "asset": "calendar-a",
+      "overlay": "timing",
+      "phrase": "Cũng đừng hình dung sáng nào tài khoản cũng bị trừ đúng số ấy",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u07-021",
+      "scene": "u07",
+      "startFrame": 2622,
+      "endFrame": 2786,
+      "asset": "royal-city",
+      "overlay": "timing",
+      "phrase": "Cũng đừng hình dung sáng nào tài khoản cũng bị trừ đúng số ấy",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u07-022",
+      "scene": "u07",
+      "startFrame": 2786,
+      "endFrame": 2961,
+      "asset": "royal-city",
+      "overlay": "timing",
+      "phrase": "có ngày",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u08-023",
+      "scene": "u08",
+      "startFrame": 2961,
+      "endFrame": 3081,
+      "asset": "paid",
+      "overlay": "evidence",
+      "phrase": "Vậy đã chuyển ra khỏi tài khoản bao nhiêu? Sang báo cáo dòng tiền, tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ",
+      "role": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    {
+      "id": "u08-023-return",
+      "scene": "u08",
+      "startFrame": 3081,
+      "endFrame": 3154,
+      "asset": "royal-city",
+      "overlay": "evidence",
+      "phrase": "Vậy đã chuyển ra khỏi tài khoản bao nhiêu? Sang báo cáo dòng tiền, tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u08-024",
+      "scene": "u08",
+      "startFrame": 3154,
+      "endFrame": 3304,
+      "asset": "times-city",
+      "overlay": "paid",
+      "phrase": "Chia cùng",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u08-025",
+      "scene": "u08",
+      "startFrame": 3304,
+      "endFrame": 3455,
+      "asset": "royal-tower",
+      "overlay": "paid",
+      "phrase": "Chia cùng",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u09-026",
+      "scene": "u09",
+      "startFrame": 3455,
+      "endFrame": 3492,
+      "asset": "calendar-b",
+      "overlay": "timing",
+      "phrase": "Lấy một ví dụ nhỏ thôi",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u09-027",
+      "scene": "u09",
+      "startFrame": 3492,
+      "endFrame": 3558,
+      "asset": "phone-c",
+      "overlay": "timing",
+      "phrase": "Lãi tháng sáu",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u09-028",
+      "scene": "u09",
+      "startFrame": 3558,
+      "endFrame": 3637,
+      "asset": "royal-city",
+      "overlay": "timing",
+      "phrase": "Lãi tháng sáu",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u09-029",
+      "scene": "u09",
+      "startFrame": 3637,
+      "endFrame": 3764,
+      "asset": "ocean-bridge",
+      "overlay": "timing",
+      "phrase": "Ví dụ này",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u09-030",
+      "scene": "u09",
+      "startFrame": 3764,
+      "endFrame": 3892,
+      "asset": "royal-tower",
+      "overlay": "timing",
+      "phrase": "Ví dụ này",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u10-031",
+      "scene": "u10",
+      "startFrame": 3892,
+      "endFrame": 4072,
+      "asset": "build-a",
+      "overlay": "capital",
+      "phrase": "Còn một phần có thể đang nằm ngay trong công trình",
+      "role": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup"
+    },
+    {
+      "id": "u10-032",
+      "scene": "u10",
+      "startFrame": 4072,
+      "endFrame": 4225,
+      "asset": "royal-city",
+      "overlay": "capital",
+      "phrase": "Còn một phần có thể đang nằm ngay trong công trình",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u10-033",
+      "scene": "u10",
+      "startFrame": 4225,
+      "endFrame": 4366,
+      "asset": "ocean-water",
+      "overlay": "capital",
+      "phrase": "Tiền vay",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u11-034",
+      "scene": "u11",
+      "startFrame": 4366,
+      "endFrame": 4486,
+      "asset": "read-b",
+      "overlay": "profit",
+      "phrase": "Trước khi lần theo tiền, thử xem kết quả cuối bảng được tạo ra thế nào",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u11-035",
+      "scene": "u11",
+      "startFrame": 4486,
+      "endFrame": 4607,
+      "asset": "royal-city",
+      "overlay": "profit",
+      "phrase": "Trước khi lần theo tiền, thử xem kết quả cuối bảng được tạo ra thế nào",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u11-036",
+      "scene": "u11",
+      "startFrame": 4607,
+      "endFrame": 4727,
+      "asset": "results-page",
+      "overlay": "profit",
+      "phrase": "Chi phí lãi",
+      "role": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    {
+      "id": "u11-036-return",
+      "scene": "u11",
+      "startFrame": 4727,
+      "endFrame": 4800,
+      "asset": "vf8-side",
+      "overlay": "profit",
+      "phrase": "Chi phí lãi",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u12-037",
+      "scene": "u12",
+      "startFrame": 4800,
+      "endFrame": 4931,
+      "asset": "vf8-side",
+      "overlay": "profit-bars",
+      "phrase": "Nhìn lên phía trên, kết quả hoạt động kinh doanh thuần âm khoảng chín nghìn lẻ sáu tỷ đồng",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u12-038",
+      "scene": "u12",
+      "startFrame": 4931,
+      "endFrame": 5062,
+      "asset": "vf8-window",
+      "overlay": "profit-bars",
+      "phrase": "Nhìn lên phía trên, kết quả hoạt động kinh doanh thuần âm khoảng chín nghìn lẻ sáu tỷ đồng",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u12-039",
+      "scene": "u12",
+      "startFrame": 5062,
+      "endFrame": 5222,
+      "asset": "vf8-window",
+      "overlay": "profit-bars",
+      "phrase": "Trong khi",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u13-040",
+      "scene": "u13",
+      "startFrame": 5222,
+      "endFrame": 5342,
+      "asset": "support",
+      "overlay": "support",
+      "phrase": "Lật sang thuyết minh ba mươi bốn, có mục thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng",
+      "role": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    {
+      "id": "u13-040-return",
+      "scene": "u13",
+      "startFrame": 5342,
+      "endFrame": 5364,
+      "asset": "vf8-side",
+      "overlay": "support",
+      "phrase": "Lật sang thuyết minh ba mươi bốn, có mục thu nhập từ tài trợ hơn hai mươi ba nghìn tỷ đồng",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u13-041",
+      "scene": "u13",
+      "startFrame": 5364,
+      "endFrame": 5521,
+      "asset": "vf8-side",
+      "overlay": "support",
+      "phrase": "Báo cáo giải thích",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u13-042",
+      "scene": "u13",
+      "startFrame": 5521,
+      "endFrame": 5678,
+      "asset": "vf8-window",
+      "overlay": "support",
+      "phrase": "Báo cáo giải thích",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u14-043",
+      "scene": "u14",
+      "startFrame": 5678,
+      "endFrame": 5768,
+      "asset": "read-c",
+      "overlay": "income",
+      "phrase": "Khoản này giúp giải thích lợi nhuận được ghi nhận",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u14-044",
+      "scene": "u14",
+      "startFrame": 5768,
+      "endFrame": 5852,
+      "asset": "vf8-side",
+      "overlay": "income",
+      "phrase": "Khoản này giúp giải thích lợi nhuận được ghi nhận",
+      "role": "VinFast VF 8 · ảnh tư liệu phần thân xe"
+    },
+    {
+      "id": "u14-045",
+      "scene": "u14",
+      "startFrame": 5852,
+      "endFrame": 5997,
+      "asset": "calc-d",
+      "overlay": "unknown",
+      "phrase": "Còn đã nhận",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u14-046",
+      "scene": "u14",
+      "startFrame": 5997,
+      "endFrame": 6091,
+      "asset": "central-river",
+      "overlay": "unknown",
+      "phrase": "Nguồn lợi nhuận",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u16-047",
+      "scene": "u16",
+      "startFrame": 6091,
+      "endFrame": 6241,
+      "asset": "keys-a",
+      "overlay": "receivable",
+      "phrase": "Vậy lợi nhuận dương có thể chứa khoản hỗ trợ lớn",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u16-048",
+      "scene": "u16",
+      "startFrame": 6241,
+      "endFrame": 6328,
+      "asset": "times-city",
+      "overlay": "receivable",
+      "phrase": "Vậy lợi nhuận dương có thể chứa khoản hỗ trợ lớn",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u16-049",
+      "scene": "u16",
+      "startFrame": 6328,
+      "endFrame": 6428,
+      "asset": "keys-b",
+      "overlay": "receivable",
+      "phrase": "Cú Đèn trả lời",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u16-050",
+      "scene": "u16",
+      "startFrame": 6428,
+      "endFrame": 6534,
+      "asset": "royal-city",
+      "overlay": "receivable",
+      "phrase": "Muốn xem",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u17-051",
+      "scene": "u17",
+      "startFrame": 6534,
+      "endFrame": 6654,
+      "asset": "cfo",
+      "overlay": "evidence",
+      "phrase": "Trong nửa năm đang xét, dòng tiền kinh doanh thuần của Vingroup dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ",
+      "role": "BCTC hợp nhất soát xét · 6T2025 · đơn vị gốc: triệu VND"
+    },
+    {
+      "id": "u17-051-return",
+      "scene": "u17",
+      "startFrame": 6654,
+      "endFrame": 6703,
+      "asset": "central-river",
+      "overlay": "evidence",
+      "phrase": "Trong nửa năm đang xét, dòng tiền kinh doanh thuần của Vingroup dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u17-052",
+      "scene": "u17",
+      "startFrame": 6703,
+      "endFrame": 6839,
+      "asset": "ocean-night",
+      "overlay": "cfo",
+      "phrase": "Nghe rất khác",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u17-053",
+      "scene": "u17",
+      "startFrame": 6839,
+      "endFrame": 6975,
+      "asset": "royal-tower",
+      "overlay": "cfo",
+      "phrase": "Nghe rất khác",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u18-054",
+      "scene": "u18",
+      "startFrame": 6975,
+      "endFrame": 7065,
+      "asset": "read-d",
+      "overlay": "payable",
+      "phrase": "Nhưng dương tiền không có nghĩa bán hàng lời từng ấy",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u18-055",
+      "scene": "u18",
+      "startFrame": 7065,
+      "endFrame": 7194,
+      "asset": "royal-city",
+      "overlay": "payable",
+      "phrase": "Nhưng dương tiền không có nghĩa bán hàng lời từng ấy",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u18-056",
+      "scene": "u18",
+      "startFrame": 7194,
+      "endFrame": 7305,
+      "asset": "royal-tower",
+      "overlay": "payable",
+      "phrase": "Đọc nôm na",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u18-057",
+      "scene": "u18",
+      "startFrame": 7305,
+      "endFrame": 7395,
+      "asset": "read-e",
+      "overlay": "payable",
+      "phrase": "Bảng này",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u18-058",
+      "scene": "u18",
+      "startFrame": 7395,
+      "endFrame": 7461,
+      "asset": "royal-city",
+      "overlay": "payable",
+      "phrase": "Bảng này",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u19-059",
+      "scene": "u19",
+      "startFrame": 7461,
+      "endFrame": 7518,
+      "asset": "build-b",
+      "overlay": "advance",
+      "phrase": "Hãy hình dung một công trình nhận tiền trước, trong khi một phần hóa đơn chưa đến hạn trả",
+      "role": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup"
+    },
+    {
+      "id": "u19-060",
+      "scene": "u19",
+      "startFrame": 7518,
+      "endFrame": 7598,
+      "asset": "times-city",
+      "overlay": "advance",
+      "phrase": "Hãy hình dung một công trình nhận tiền trước, trong khi một phần hóa đơn chưa đến hạn trả",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u19-061",
+      "scene": "u19",
+      "startFrame": 7598,
+      "endFrame": 7641,
+      "asset": "ocean-water",
+      "overlay": "advance",
+      "phrase": "Tài khoản",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u19-062",
+      "scene": "u19",
+      "startFrame": 7641,
+      "endFrame": 7738,
+      "asset": "handover",
+      "overlay": "advance",
+      "phrase": "công trình vẫn",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u19-063",
+      "scene": "u19",
+      "startFrame": 7738,
+      "endFrame": 7937,
+      "asset": "ocean-bridge",
+      "overlay": "advance",
+      "phrase": "Đây là mô hình",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u20-064",
+      "scene": "u20",
+      "startFrame": 7937,
+      "endFrame": 8038,
+      "asset": "central-river",
+      "overlay": "investment",
+      "phrase": "Ở phía đầu tư, dòng tiền thuần lại âm khoảng chín mươi ba nghìn tỷ",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u20-065",
+      "scene": "u20",
+      "startFrame": 8038,
+      "endFrame": 8135,
+      "asset": "royal-city",
+      "overlay": "investment",
+      "phrase": "Trong đó",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u20-066",
+      "scene": "u20",
+      "startFrame": 8135,
+      "endFrame": 8252,
+      "asset": "ocean-night",
+      "overlay": "investment",
+      "phrase": "Vậy dòng",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u20-067",
+      "scene": "u20",
+      "startFrame": 8252,
+      "endFrame": 8370,
+      "asset": "royal-tower",
+      "overlay": "investment",
+      "phrase": "Vậy dòng",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u21-068",
+      "scene": "u21",
+      "startFrame": 8370,
+      "endFrame": 8430,
+      "asset": "contract-a",
+      "overlay": "flows",
+      "phrase": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u21-069",
+      "scene": "u21",
+      "startFrame": 8430,
+      "endFrame": 8521,
+      "asset": "royal-city",
+      "overlay": "flows",
+      "phrase": "Báo cáo ghi sáu tháng đó thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u21-070",
+      "scene": "u21",
+      "startFrame": 8521,
+      "endFrame": 8590,
+      "asset": "contract-b",
+      "overlay": "flows",
+      "phrase": "Đồng thời",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u21-071",
+      "scene": "u21",
+      "startFrame": 8590,
+      "endFrame": 8680,
+      "asset": "royal-city",
+      "overlay": "flows",
+      "phrase": "Đồng thời",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u21-072",
+      "scene": "u21",
+      "startFrame": 8680,
+      "endFrame": 8814,
+      "asset": "royal-city",
+      "overlay": "flows",
+      "phrase": "Chênh riêng",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u22-073",
+      "scene": "u22",
+      "startFrame": 8814,
+      "endFrame": 8937,
+      "asset": "royal-tower",
+      "overlay": "two-sides",
+      "phrase": "Vì thế, thấy số dư tiền tăng chưa đủ để nói mọi thứ đều khỏe; cũng không thể thấy vay mới rồi nói doanh nghiệp chỉ biết chất thêm nợ",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u22-074",
+      "scene": "u22",
+      "startFrame": 8937,
+      "endFrame": 9060,
+      "asset": "times-city",
+      "overlay": "two-sides",
+      "phrase": "Vì thế, thấy số dư tiền tăng chưa đủ để nói mọi thứ đều khỏe; cũng không thể thấy vay mới rồi nói doanh nghiệp chỉ biết chất thêm nợ",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u22-075",
+      "scene": "u22",
+      "startFrame": 9060,
+      "endFrame": 9140,
+      "asset": "times-city",
+      "overlay": "two-sides",
+      "phrase": "Vay mới",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u22-076",
+      "scene": "u22",
+      "startFrame": 9140,
+      "endFrame": 9246,
+      "asset": "ocean-water",
+      "overlay": "two-sides",
+      "phrase": "Bảng tổng hợp",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u22-077",
+      "scene": "u22",
+      "startFrame": 9246,
+      "endFrame": 9353,
+      "asset": "royal-tower",
+      "overlay": "two-sides",
+      "phrase": "Bảng tổng hợp",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u23-078",
+      "scene": "u23",
+      "startFrame": 9353,
+      "endFrame": 9847,
+      "asset": "bridge",
+      "overlay": "bridge",
+      "phrase": "Thử nối từ đầu đến cuối kỳ",
+      "role": "Cầu tiền và tương đương tiền · 6T2025 · tỷ VND"
+    },
+    {
+      "id": "u24-079",
+      "scene": "u24",
+      "startFrame": 9847,
+      "endFrame": 9937,
+      "asset": "read-f",
+      "overlay": "liability",
+      "phrase": "Muốn đọc lịch phải trả, trước hết phải biết đó là nghĩa vụ gì",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u24-080",
+      "scene": "u24",
+      "startFrame": 9937,
+      "endFrame": 10058,
+      "asset": "times-city",
+      "overlay": "liability",
+      "phrase": "Muốn đọc lịch phải trả, trước hết phải biết đó là nghĩa vụ gì",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u24-081",
+      "scene": "u24",
+      "startFrame": 10058,
+      "endFrame": 10263,
+      "asset": "times-city",
+      "overlay": "liability",
+      "phrase": "Trong đó",
+      "role": "Times City · ảnh tư liệu"
+    },
+    {
+      "id": "u24-082",
+      "scene": "u24",
+      "startFrame": 10263,
+      "endFrame": 10404,
+      "asset": "contract-c",
+      "overlay": "liability",
+      "phrase": "Muốn biết",
+      "role": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup"
+    },
+    {
+      "id": "u25-083",
+      "scene": "u25",
+      "startFrame": 10404,
+      "endFrame": 10549,
+      "asset": "build-c",
+      "overlay": "late",
+      "phrase": "Đến đây, câu chuyện giống một công trường có hai lịch",
+      "role": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup"
+    },
+    {
+      "id": "u25-084",
+      "scene": "u25",
+      "startFrame": 10549,
+      "endFrame": 10624,
+      "asset": "calendar-c",
+      "overlay": "late",
+      "phrase": "Lịch kia",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u25-085",
+      "scene": "u25",
+      "startFrame": 10624,
+      "endFrame": 10753,
+      "asset": "ocean-bridge",
+      "overlay": "late",
+      "phrase": "Một bên",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u25-086",
+      "scene": "u25",
+      "startFrame": 10753,
+      "endFrame": 10882,
+      "asset": "royal-tower",
+      "overlay": "late",
+      "phrase": "Một bên",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u26-087",
+      "scene": "u26",
+      "startFrame": 10882,
+      "endFrame": 10981,
+      "asset": "contract-d",
+      "overlay": "refinance",
+      "phrase": "Chị Tằn hỏi tiếp: vậy cứ vay mới trả cũ là nguy hiểm à? Cú Đèn đáp: chưa thể kết luận như thế",
+      "role": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup"
+    },
+    {
+      "id": "u26-088",
+      "scene": "u26",
+      "startFrame": 10981,
+      "endFrame": 11041,
+      "asset": "royal-city",
+      "overlay": "refinance",
+      "phrase": "Chị Tằn hỏi tiếp: vậy cứ vay mới trả cũ là nguy hiểm à? Cú Đèn đáp: chưa thể kết luận như thế",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u26-089",
+      "scene": "u26",
+      "startFrame": 11041,
+      "endFrame": 11122,
+      "asset": "read-g",
+      "overlay": "refinance",
+      "phrase": "Tái cấp vốn",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u26-090",
+      "scene": "u26",
+      "startFrame": 11122,
+      "endFrame": 11241,
+      "asset": "ocean-night",
+      "overlay": "refinance",
+      "phrase": "Nhưng nếu",
+      "role": "Ocean Park 3 · ảnh tư liệu"
+    },
+    {
+      "id": "u26-091",
+      "scene": "u26",
+      "startFrame": 11241,
+      "endFrame": 11361,
+      "asset": "royal-tower",
+      "overlay": "refinance",
+      "phrase": "Nhưng nếu",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u28-092",
+      "scene": "u28",
+      "startFrame": 11361,
+      "endFrame": 11481,
+      "asset": "reports",
+      "overlay": "period-compare",
+      "phrase": "Và đừng mang con số nửa đầu năm hai nghìn không trăm hai mươi lăm đóng đinh cho hôm nay",
+      "role": "Đối chiếu kỳ 6T2025 và quý III/2026"
+    },
+    {
+      "id": "u28-092-return",
+      "scene": "u28",
+      "startFrame": 11481,
+      "endFrame": 11607,
+      "asset": "royal-city",
+      "overlay": "period-compare",
+      "phrase": "Và đừng mang con số nửa đầu năm hai nghìn không trăm hai mươi lăm đóng đinh cho hôm nay",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u28-093",
+      "scene": "u28",
+      "startFrame": 11607,
+      "endFrame": 11778,
+      "asset": "calc-e",
+      "overlay": "period-compare",
+      "phrase": "Phải đọc lại",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u28-094",
+      "scene": "u28",
+      "startFrame": 11778,
+      "endFrame": 11792,
+      "asset": "royal-city",
+      "overlay": "period-compare",
+      "phrase": "Phải đọc lại",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u29-095",
+      "scene": "u29",
+      "startFrame": 11792,
+      "endFrame": 11942,
+      "asset": "saigon-a",
+      "overlay": "recap",
+      "phrase": "Vậy phía sau con số mở đầu là gì? Trong nửa năm đó, tiền kinh doanh thuần dương, đầu tư thuần âm lớn hơn, hoạt động tài chính bổ sung tiền",
+      "role": "TP.HCM · tư liệu quay thật"
+    },
+    {
+      "id": "u29-096",
+      "scene": "u29",
+      "startFrame": 11942,
+      "endFrame": 12018,
+      "asset": "central-river",
+      "overlay": "recap",
+      "phrase": "Vậy phía sau con số mở đầu là gì? Trong nửa năm đó, tiền kinh doanh thuần dương, đầu tư thuần âm lớn hơn, hoạt động tài chính bổ sung tiền",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u29-097",
+      "scene": "u29",
+      "startFrame": 12018,
+      "endFrame": 12121,
+      "asset": "central-river",
+      "overlay": "recap",
+      "phrase": "Những dòng",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u29-098",
+      "scene": "u29",
+      "startFrame": 12121,
+      "endFrame": 12312,
+      "asset": "landmark-dusk",
+      "overlay": "recap",
+      "phrase": "Con số",
+      "role": "Landmark 81 · ảnh tư liệu"
+    },
+    {
+      "id": "u30-099",
+      "scene": "u30",
+      "startFrame": 12312,
+      "endFrame": 12402,
+      "asset": "read-h",
+      "overlay": "questions",
+      "phrase": "Lần sau đọc một tiêu đề tương tự, bạn thử hỏi ba câu",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u30-100",
+      "scene": "u30",
+      "startFrame": 12402,
+      "endFrame": 12468,
+      "asset": "royal-city",
+      "overlay": "questions",
+      "phrase": "Lần sau đọc một tiêu đề tương tự, bạn thử hỏi ba câu",
+      "role": "Royal City · ảnh tư liệu"
+    },
+    {
+      "id": "u30-101",
+      "scene": "u30",
+      "startFrame": 12468,
+      "endFrame": 12586,
+      "asset": "calc-f",
+      "overlay": "questions",
+      "phrase": "Hai:",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u30-102",
+      "scene": "u30",
+      "startFrame": 12586,
+      "endFrame": 12666,
+      "asset": "calendar-d",
+      "overlay": "questions",
+      "phrase": "Ba:",
+      "role": "Thao tác minh họa · không phải giao dịch Vingroup"
+    },
+    {
+      "id": "u30-103",
+      "scene": "u30",
+      "startFrame": 12666,
+      "endFrame": 12819,
+      "asset": "landmark-night",
+      "overlay": "questions",
+      "phrase": "Trả lời",
+      "role": "Landmark 81 · ảnh tư liệu"
+    },
+    {
+      "id": "u31-104",
+      "scene": "u31",
+      "startFrame": 12819,
+      "endFrame": 12987,
+      "asset": "saigon-b",
+      "overlay": "closing",
+      "phrase": "Nếu phải chọn một trang để đọc tiếp, bạn muốn xem lợi nhuận đến từ đâu, hay lịch trả nợ sắp tới? Kể mình nghe ở bình luận nhé",
+      "role": "TP.HCM · tư liệu quay thật"
+    },
+    {
+      "id": "u31-105",
+      "scene": "u31",
+      "startFrame": 12987,
+      "endFrame": 13022,
+      "asset": "central-river",
+      "overlay": "closing",
+      "phrase": "Nếu phải chọn một trang để đọc tiếp, bạn muốn xem lợi nhuận đến từ đâu, hay lịch trả nợ sắp tới? Kể mình nghe ở bình luận nhé",
+      "role": "Vinhomes Central Park · ảnh tư liệu"
+    },
+    {
+      "id": "u31-106",
+      "scene": "u31",
+      "startFrame": 13022,
+      "endFrame": 13089,
+      "asset": "landmark-night",
+      "overlay": "closing",
+      "phrase": "Bạn có thể",
+      "role": "Landmark 81 · ảnh tư liệu"
+    },
+    {
+      "id": "u31-107",
+      "scene": "u31",
+      "startFrame": 13089,
+      "endFrame": 13206,
+      "asset": "royal-city",
+      "overlay": "closing",
+      "phrase": "Đèn mình",
+      "role": "Royal City · ảnh tư liệu"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "newSelections": [
+    {
+      "id": "pexels-4388349-s012-024",
+      "decode": "passed",
+      "sha256": "passed",
+      "durationSeconds": 12,
+      "frames": 360,
+      "sampledIntervalReview": "passed"
+    },
+    {
+      "id": "construction-process-disjoint-12s",
+      "decode": "passed",
+      "sha256": "passed",
+      "durationSeconds": 12,
+      "frames": 360,
+      "sampledIntervalReview": "passed"
+    }
+  ],
+  "sameRawOverlapCheck": "passed",
+  "usableMovingSeconds": 159.7,
+  "exclusions": {
+    "pexels-7735858": "US-dollar imagery excluded by user: semantic risk with VND narration.",
+    "pexels-7735858-s012-024": "US-dollar imagery excluded by user: semantic risk with VND narration.",
+    "pexels-6450803": "Duplicate factory setup excluded by user."
+  }
+}

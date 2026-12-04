@@ -1,0 +1,12 @@
+{
+  "supersedes": "r09 user-rejected for text load, geographic/entity mismatch, overcrowded simulations",
+  "narration": "Exact r09 final-mix.wav reused; no synthesis or script change",
+  "audioSHA256": "d4356ac3688acd2272ea928ced7185fa60f65171560f9f94cb5f1e78d9e7fdad",
+  "realMediaPolicy": "Only verified entity/location photos from the existing licensed collection; no stock MP4 worksite or foreign handover",
+  "textPolicy": "No burned full-sentence captions, no simultaneous eyebrow+headline+badges+role+state+metadata stack. One short finding or amount; supporting numeric evidence and source retained only when cited. Optional SRT included.",
+  "mechanismPolicy": "Sequential focus on one operation and two core objects; large objects, distinct states, money/account/obligations remain semantically correct. No all-photo workaround.",
+  "status": "local-master-exported-technical-qa-passed-pending-user-feedback",
+  "userApproval": "pending",
+  "deliveryPath": "C:\\Users\\tyranno\\Documents\\output\\Vingroup-r10-it-chu-ro-hinh\\Vingroup-r10-16x9.mp4",
+  "videoSHA256": "c72f5447f3e674115a0f6c2483afc895dc2d70482b9daa982fbec95c05884bfb"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Vingroup: 75 tỷ tiền lãi mỗi ngày — mở báo cáo ra kiểm tra",
+  "centralQuestion": "Con số 75 tỷ/ngày thực sự đo cái gì, và cần đọc thêm những dòng nào để hiểu áp lực tài chính?",
+  "thesis": "Khoảng 75,8 tỷ/ngày là bình quân chi phí lãi vay và phát hành 6T2025; sức chịu đựng phải đọc cùng tiền thực trả, dòng tiền, nguồn tài trợ và lịch đáo hạn.",
+  "durationLimitSeconds": 600,
+  "format": "1920x1080 /30fps",
+  "voice": "ova6-reference-local / VieNeu-TTS3.8.5 v3turbo ONNXfp32",
+  "mascot": "Canonical owl, persistent across entire frame range",
+  "visualPolicy": "OVA6 outlined2D environments, evolving processes, source-document cutaways; no copied reference soundtrack/watermark",
+  "claims": "research/claims.json",
+  "userRequest": "Vingroup Mỗi ngày75tỷ tiền lãi; đọc báo cáo; video dưới10phút",
+  "scope": "New complete local film authorized, no publishing or paid APIs."
+}

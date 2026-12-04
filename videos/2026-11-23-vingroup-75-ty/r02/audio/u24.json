@@ -1,0 +1,15 @@
+{
+  "id": "u24",
+  "captionText": "Muốn đọc lịch phải trả, trước hết phải biết đó là nghĩa vụ gì. Không thể lấy tổng nợ phải trả rồi nhân tất cả với một mức lãi suất. Trong đó còn có người mua trả trước, nhà cung cấp và nhiều nghĩa vụ khác. Chúng không tự biến thành cùng một khoản vay ngân hàng. Muốn biết áp lực lãi và gốc, phải đọc đúng hợp đồng, kỳ hạn và tài sản bảo đảm.",
+  "text": "Muốn đọc lịch phải trả, trước hết phải biết đó là nghĩa vụ gì. Không thể lấy tổng nợ phải trả rồi nhân tất cả với một mức lãi suất. Trong đó còn có người mua trả trước, nhà cung cấp và nhiều nghĩa vụ khác. Chúng không tự biến thành cùng một khoản vay ngân hàng. Muốn biết áp lực lãi và gốc, phải đọc đúng hợp đồng, kỳ hạn và tài sản bảo đảm.",
+  "requestSHA256": "0e39575483df86cca3d5972137058924d797a2703d39e325c9e02eea42ce7d5b",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.2,
+  "sha256": "cd072984c79660aa5d39305c40a6b8b427616d8ae400af3f3b9ee9c0075697f1",
+  "wallSeconds": 25.466217300039716,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

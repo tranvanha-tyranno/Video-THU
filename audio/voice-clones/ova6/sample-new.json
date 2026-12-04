@@ -1,0 +1,17 @@
+{
+  "voice": "ova6-reference-local",
+  "text": "Một cửa hàng đông khách chưa chắc đã có lời. Tiền thuê, tiền điện và tiền công vẫn phải trả mỗi ngày. Vậy điều gì khiến khách quay lại? Giá rẻ chỉ là một phần. Sự tận tâm mới là thứ giúp một cửa hàng đi đường dài.",
+  "sdkVersion": "3.8.5",
+  "model": "v3turbo",
+  "backend": "onnx",
+  "precision": "fp32",
+  "seed": 42,
+  "maxChars": 160,
+  "sampleRate": 48000,
+  "durationSeconds": 11.55,
+  "peak": 0.754364013671875,
+  "wallSeconds": 178.70255609997548,
+  "sha256": "2d96267f33df95b5bbc3b1d934f10fd7d79642d12daf293a46ee493b8b8b0408",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "review": "Synthesis and signal checked; no subjective similarity or user approval claimed."
+}

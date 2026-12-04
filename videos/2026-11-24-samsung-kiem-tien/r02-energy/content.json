@@ -1,0 +1,672 @@
+{
+  "title": "Samsung kiếm tiền thế nào? Vì sao 3 tháng lãi hơn cả một năm?",
+  "question": "Vì sao lãi hoạt động quý I/2026 vượt cả năm 2025?",
+  "thesis": "Phía linh kiện mới kéo cú nhảy: nhu cầu AI, bộ nhớ khan cung, giá bán và sản phẩm giá trị cao.",
+  "scenes": [
+    {
+      "id": "e01",
+      "chapter": 1,
+      "kind": "hook",
+      "title": "Một quý vượt cả năm",
+      "text": "Samsung Electronics lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won chỉ trong quý một năm hai nghìn không trăm hai mươi sáu. Cả năm trước: bốn mươi ba phẩy sáu nghìn tỷ. Hai báo cáo kết quả, cùng ở trang năm, cho thấy sự chênh lệch ấy. Điện thoại bán chạy đến thế sao? Cánh cửa dẫn đến khoản lãi lớn nhất lại nằm phía sau quầy điện thoại.",
+      "poses": [
+        "04-surprised",
+        "05-questioning",
+        "11-point-right"
+      ],
+      "actions": [
+        "Quý một bật vượt mốc năm",
+        "Đối chiếu hai trang báo cáo",
+        "Người mua đặt máy lên quầy",
+        "Cửa quầy bật mở dẫn vào linh kiện"
+      ],
+      "shots": [
+        {
+          "phrase": "Samsung Electronics",
+          "action": "Quý một bật vượt mốc năm",
+          "view": "hook"
+        },
+        {
+          "phrase": "Cả năm trước",
+          "action": "Đối chiếu hai trang báo cáo",
+          "view": "source-pair"
+        },
+        {
+          "phrase": "Điện thoại bán chạy",
+          "action": "Người mua đặt máy lên quầy",
+          "view": "shop"
+        },
+        {
+          "phrase": "Cánh cửa",
+          "action": "Cửa quầy bật mở dẫn vào linh kiện",
+          "view": "portal"
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "chapter": 1,
+      "kind": "intro",
+      "title": "Vào phía sau quầy",
+      "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Mình bắt đầu nhé.",
+      "poses": [
+        "12-waving",
+        "01-normal",
+        "14-point-up"
+      ],
+      "actions": [
+        "Cú chào giữa phố đêm",
+        "Điện thoại tách phần lưng",
+        "Theo linh kiện vào xưởng",
+        "Cận bộ nhớ thành cảnh tiếp"
+      ],
+      "shots": [
+        {
+          "phrase": "Mình là Cú Đèn",
+          "action": "Cú chào giữa phố đêm",
+          "view": "host"
+        },
+        {
+          "phrase": "Đây là thông tin",
+          "action": "Điện thoại tách phần lưng",
+          "view": "explode"
+        },
+        {
+          "phrase": "chỗ nào chưa đúng",
+          "action": "Theo linh kiện vào xưởng",
+          "view": "factory"
+        },
+        {
+          "phrase": "Mình bắt đầu",
+          "action": "Cận bộ nhớ thành cảnh tiếp",
+          "view": "chip-close"
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "chapter": 1,
+      "kind": "shop",
+      "title": "Tiền đến từ hai phía",
+      "text": "Anh Lương mua một chiếc máy, Samsung có tiền từ thiết bị hoàn chỉnh. Ti vi, đồ gia dụng cũng đi theo phía này. Nhưng một khách hàng khác chẳng cần chiếc điện thoại nào. Họ đặt mua linh kiện để làm thiết bị và hệ thống của chính họ. Cùng một hãng, hai phía khách hàng.",
+      "poses": [
+        "01-normal",
+        "05-questioning",
+        "11-point-right"
+      ],
+      "actions": [
+        "Thẻ chạm, máy sang tay người mua",
+        "Ba thiết bị chuyển tới các nhà",
+        "Đơn doanh nghiệp đẩy vào xưởng",
+        "Khay chip giao cho khách doanh nghiệp"
+      ],
+      "shots": [
+        {
+          "phrase": "Anh Lương",
+          "action": "Thẻ chạm, máy sang tay người mua",
+          "view": "purchase"
+        },
+        {
+          "phrase": "Ti vi",
+          "action": "Ba thiết bị chuyển tới các nhà",
+          "view": "devices"
+        },
+        {
+          "phrase": "Nhưng một khách hàng",
+          "action": "Đơn doanh nghiệp đẩy vào xưởng",
+          "view": "order-in"
+        },
+        {
+          "phrase": "Họ đặt mua linh kiện",
+          "action": "Khay chip giao cho khách doanh nghiệp",
+          "view": "deliver"
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "chapter": 1,
+      "kind": "ds",
+      "title": "Khoản lãi ở phía nào?",
+      "text": "Và quý này, phía sau kéo rất mạnh. Trang sáu tài liệu kết quả quý một của Samsung ghi mảng bán dẫn lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. So với năm mươi bảy phẩy hai của toàn công ty, nó chiếm gần hết bức tranh. Muốn tìm động cơ, mình phải nhìn vào linh kiện.",
+      "poses": [
+        "14-point-up",
+        "16-confident",
+        "11-point-right"
+      ],
+      "actions": [
+        "Bán dẫn chiếm phần lớn lợi nhuận hoạt động",
+        "Trang nguồn trượt vào, đóng khung53,7",
+        "Phần bán dẫn lấp phần lớn thanh lợi nhuận",
+        "Camera theo khay bộ nhớ"
+      ],
+      "shots": [
+        {
+          "phrase": "Và quý này",
+          "action": "Bán dẫn chiếm phần lớn lợi nhuận hoạt động",
+          "view": "engine"
+        },
+        {
+          "phrase": "Trang sáu",
+          "action": "Trang nguồn trượt vào, đóng khung53,7",
+          "view": "evidence-ds"
+        },
+        {
+          "phrase": "So với",
+          "action": "Phần bán dẫn lấp phần lớn thanh lợi nhuận",
+          "view": "share"
+        },
+        {
+          "phrase": "Muốn tìm động cơ",
+          "action": "Camera theo khay bộ nhớ",
+          "view": "chip-close"
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "chapter": 2,
+      "kind": "mx",
+      "title": "Điện thoại chưa phải câu trả lời",
+      "text": "Trong khi đó, điện thoại và mạng viễn thông gộp lại lãi hoạt động hai phẩy tám nghìn tỷ won, ở trang mười cùng tài liệu. Quầy điện thoại vẫn làm ra tiền. Nhưng nếu chỉ đếm máy bán được, mình sẽ tìm sai chỗ tạo cú nhảy. Samsung cho biết bộ nhớ đạt kết quả kỷ lục trong quý này.",
+      "poses": [
+        "05-questioning",
+        "14-point-up",
+        "06-idea"
+      ],
+      "actions": [
+        "Trang10, đóng khung2,8",
+        "Người bán nhận thanh toán",
+        "Điện thoại nhường trung tâm cho khay chip",
+        "Khay bộ nhớ vào hệ thống"
+      ],
+      "shots": [
+        {
+          "phrase": "Trong khi đó",
+          "action": "Trang10, đóng khung2,8",
+          "view": "evidence-mx"
+        },
+        {
+          "phrase": "Quầy điện thoại",
+          "action": "Người bán nhận thanh toán",
+          "view": "purchase"
+        },
+        {
+          "phrase": "Nhưng nếu",
+          "action": "Điện thoại nhường trung tâm cho khay chip",
+          "view": "portal"
+        },
+        {
+          "phrase": "Samsung cho biết",
+          "action": "Khay bộ nhớ vào hệ thống",
+          "view": "rack"
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "chapter": 2,
+      "kind": "ai",
+      "title": "AI kéo nhu cầu bộ nhớ",
+      "text": "Samsung nêu nhu cầu AI là một động lực. Phòng máy cần bộ xử lý mạnh, nhưng bộ xử lý không làm việc một mình. Dữ liệu phải được đưa đến liên tục. Thử nhìn người thợ này: máy đã sẵn sàng mà nguyên liệu cứ đến nhỏ giọt. Đứng chờ là phí cả cỗ máy. Với hệ thống AI, bộ nhớ và đường truyền dữ liệu cũng quan trọng như vậy.",
+      "poses": [
+        "06-idea",
+        "05-questioning",
+        "14-point-up"
+      ],
+      "actions": [
+        "Cắt hành động phòng máy thật",
+        "Kỹ thuật viên gắn khay vào máy chủ",
+        "Dữ liệu đi vào bộ xử lý",
+        "Bộ xử lý dừng do hàng chờ hẹp"
+      ],
+      "shots": [
+        {
+          "phrase": "Samsung nêu",
+          "action": "Cắt hành động phòng máy thật",
+          "view": "media-room"
+        },
+        {
+          "phrase": "Phòng máy cần",
+          "action": "Kỹ thuật viên gắn khay vào máy chủ",
+          "view": "rack"
+        },
+        {
+          "phrase": "Dữ liệu phải",
+          "action": "Dữ liệu đi vào bộ xử lý",
+          "view": "feed"
+        },
+        {
+          "phrase": "Thử nhìn",
+          "action": "Bộ xử lý dừng do hàng chờ hẹp",
+          "view": "bottleneck"
+        },
+        {
+          "phrase": "Đứng chờ",
+          "action": "Công việc mắc ở cổ chai",
+          "view": "bottleneck"
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "chapter": 2,
+      "kind": "hbm",
+      "title": "Bộ nhớ theo kịp cỗ máy",
+      "text": "Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều dữ liệu thật nhanh. HBM xếp chồng các lớp bộ nhớ và nối chúng với nhau. Dữ liệu đến kịp, bộ xử lý bớt phải chờ. Samsung bán bộ nhớ cho nhu cầu ấy, cùng những loại dùng trong máy chủ và thiết bị khác. Không phải toàn bộ khoản lãi bán dẫn đều đến từ riêng HBM.",
+      "poses": [
+        "14-point-up",
+        "06-idea",
+        "16-confident"
+      ],
+      "actions": [
+        "Đổi góc cận đường cấp dữ liệu",
+        "Các lớp ghép và nối xuyên tầng",
+        "Mở bốn đường, tác vụ hoàn thành",
+        "Khay bộ nhớ đi tới nhiều khách"
+      ],
+      "shots": [
+        {
+          "phrase": "Vì thế",
+          "action": "Đổi góc cận đường cấp dữ liệu",
+          "view": "feed"
+        },
+        {
+          "phrase": "HBM xếp chồng",
+          "action": "Các lớp ghép và nối xuyên tầng",
+          "view": "stack"
+        },
+        {
+          "phrase": "Dữ liệu đến kịp",
+          "action": "Mở bốn đường, tác vụ hoàn thành",
+          "view": "bandwidth"
+        },
+        {
+          "phrase": "Samsung bán",
+          "action": "Khay bộ nhớ đi tới nhiều khách",
+          "view": "deliver"
+        },
+        {
+          "phrase": "Không phải toàn bộ",
+          "action": "Trở lại các loại linh kiện trong xưởng",
+          "view": "chip-close"
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "chapter": 2,
+      "kind": "orders",
+      "title": "Đơn tăng, hàng chưa kịp",
+      "text": "Nhưng nhu cầu tăng không có nghĩa ngày mai đã có đủ hàng. Ba khay phù hợp, bốn người muốn mua. Ba khay giao hết, người thứ tư vẫn chờ. Khi khách cần mà hàng chưa tăng kịp, người bán có vị thế tốt hơn về giá. Samsung cũng nêu giá bán thuận lợi trong kết quả quý này.",
+      "poses": [
+        "05-questioning",
+        "04-surprised",
+        "14-point-up"
+      ],
+      "actions": [
+        "Đơn dồn tới xưởng",
+        "Ba chip đối diện bốn đơn",
+        "Ba lần chuyển tới đúng bàn tay",
+        "Kho hết, khách cuối giữ đơn chờ"
+      ],
+      "shots": [
+        {
+          "phrase": "Nhưng nhu cầu",
+          "action": "Đơn dồn tới xưởng",
+          "view": "order-in"
+        },
+        {
+          "phrase": "Ba khay phù hợp",
+          "action": "Ba chip đối diện bốn đơn",
+          "view": "shortage"
+        },
+        {
+          "phrase": "Ba khay giao hết",
+          "action": "Ba lần chuyển tới đúng bàn tay",
+          "view": "three-deliveries"
+        },
+        {
+          "phrase": "người thứ tư",
+          "action": "Kho hết, khách cuối giữ đơn chờ",
+          "view": "waiting"
+        },
+        {
+          "phrase": "Khi khách cần",
+          "action": "Giá nhích lên bên lô có thể giao",
+          "view": "price-power"
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "chapter": 3,
+      "kind": "margin",
+      "title": "Giá nhích, lãi bật",
+      "text": "Giá nhích lên thì lãi nhích tương ứng thôi à? Chưa chắc, bạn xem phép tính giả định này. Cùng một lô hàng, bán được một trăm, chi phí tám mươi, còn hai mươi. Giờ vẫn lô ấy, bán được một trăm hai mươi, chi phí giữ tám mươi. Phần còn lại thành bốn mươi. Doanh thu tăng hai mươi phần trăm, phần lãi tăng gấp đôi.",
+      "poses": [
+        "05-questioning",
+        "14-point-up",
+        "04-surprised"
+      ],
+      "actions": [
+        "Người mua hỏi, khay hàng giữ nguyên",
+        "Một trăm tách thành80chi phí và20lãi",
+        "Thêm20tiền vào cùng lượng hàng",
+        "20biến thành40 bằng phần tăng thêm"
+      ],
+      "shots": [
+        {
+          "phrase": "Giá nhích",
+          "action": "Người mua hỏi, khay hàng giữ nguyên",
+          "view": "margin-question"
+        },
+        {
+          "phrase": "Cùng một lô",
+          "action": "Một trăm tách thành80chi phí và20lãi",
+          "view": "margin-base"
+        },
+        {
+          "phrase": "Giờ vẫn lô ấy",
+          "action": "Thêm20tiền vào cùng lượng hàng",
+          "view": "margin-raise"
+        },
+        {
+          "phrase": "Phần còn lại",
+          "action": "20biến thành40 bằng phần tăng thêm",
+          "view": "margin-result"
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "chapter": 3,
+      "kind": "cost",
+      "title": "Phần lãi không tự tăng mãi",
+      "text": "Chị Tằn kéo hóa đơn lại: còn tiền điện, vật liệu và sản xuất thì sao? Đúng, nếu chi phí cũng tăng, phần lãi sẽ co lại. Samsung còn phải chọn bán loại sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao hơn có thể cải thiện kết quả, nhưng làm sản phẩm khó hơn cũng tốn kém hơn. ",
+      "poses": [
+        "05-questioning",
+        "07-worried",
+        "14-point-up"
+      ],
+      "actions": [
+        "Hóa đơn trượt vào, nhân vật đỡ lấy",
+        "Chi phí lấy bớt tiền từ ngăn lãi",
+        "Chuyển một vị trí sang bộ nhớ xếp tầng",
+        "Khay giá trị cao giao tới khách"
+      ],
+      "shots": [
+        {
+          "phrase": "Chị Tằn",
+          "action": "Hóa đơn trượt vào, nhân vật đỡ lấy",
+          "view": "bill"
+        },
+        {
+          "phrase": "Đúng, nếu",
+          "action": "Chi phí lấy bớt tiền từ ngăn lãi",
+          "view": "cost-rise"
+        },
+        {
+          "phrase": "Samsung còn phải",
+          "action": "Chuyển một vị trí sang bộ nhớ xếp tầng",
+          "view": "mix"
+        },
+        {
+          "phrase": "Bán được nhiều",
+          "action": "Khay giá trị cao giao tới khách",
+          "view": "deliver"
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "chapter": 3,
+      "kind": "factory",
+      "title": "Sao không làm thêm ngay?",
+      "text": "Vậy cứ xây thêm xưởng là xong? Nút tăng sản lượng không dễ bấm như thế. Cần nhà xưởng, thiết bị và quy trình chạy ổn định. Làm ra rồi còn phải kiểm tra. Khay đạt đi tiếp, khay chưa đạt phải xử lý. Tiền đầu tư hôm nay chưa lập tức biến thành lô hàng tốt giao được ngày mai.",
+      "poses": [
+        "05-questioning",
+        "07-worried",
+        "14-point-up"
+      ],
+      "actions": [
+        "Người bấm nút nhưng khay chưa xuất hiện",
+        "Thiết bị được lắp vào dây chuyền",
+        "Cắt kiểm linh kiện thật",
+        "Đầu dò chạm, khay tách hai nhánh"
+      ],
+      "shots": [
+        {
+          "phrase": "Vậy cứ",
+          "action": "Người bấm nút nhưng khay chưa xuất hiện",
+          "view": "button"
+        },
+        {
+          "phrase": "Cần nhà xưởng",
+          "action": "Thiết bị được lắp vào dây chuyền",
+          "view": "build"
+        },
+        {
+          "phrase": "Làm ra rồi",
+          "action": "Cắt kiểm linh kiện thật",
+          "view": "media-board"
+        },
+        {
+          "phrase": "Khay đạt",
+          "action": "Đầu dò chạm, khay tách hai nhánh",
+          "view": "test"
+        },
+        {
+          "phrase": "Tiền đầu tư",
+          "action": "Lịch đổi, hàng tốt mới tới đầu ra",
+          "view": "factory"
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "chapter": 3,
+      "kind": "customer",
+      "title": "Khách chấp nhận mới giao",
+      "text": "Còn khách hàng cũng cần đúng loại phù hợp với hệ thống của họ. Kỹ thuật viên lắp linh kiện, chạy kiểm tra, khách xác nhận rồi mới nhận hàng. Có công nghệ chưa có nghĩa giao được hàng ngay; sản phẩm còn phải phù hợp với khách.",
+      "poses": [
+        "07-worried",
+        "14-point-up",
+        "16-confident"
+      ],
+      "actions": [
+        "Khách đưa yêu cầu vào bàn kiểm",
+        "Linh kiện vào khe, chạy thử",
+        "Dấu xác nhận và hàng sang tay",
+        "Theo hàng từ xưởng tới khách"
+      ],
+      "shots": [
+        {
+          "phrase": "Còn khách hàng",
+          "action": "Khách đưa yêu cầu vào bàn kiểm",
+          "view": "spec"
+        },
+        {
+          "phrase": "Kỹ thuật viên",
+          "action": "Linh kiện vào khe, chạy thử",
+          "view": "install"
+        },
+        {
+          "phrase": "khách xác nhận",
+          "action": "Dấu xác nhận và hàng sang tay",
+          "view": "accept"
+        },
+        {
+          "phrase": "Có công nghệ",
+          "action": "Theo hàng từ xưởng tới khách",
+          "view": "deliver"
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "chapter": 4,
+      "kind": "cycle",
+      "title": "Khi lợi thế đổi chiều",
+      "text": "Nếu nguồn cung tăng hoặc khách mua chậm lại, cán cân có thể đổi. Trong tình huống minh họa, cũng bốn người mua lúc nãy, giờ hàng đầy hơn mà ba đơn bị rút. Giá có thể chịu áp lực, phần lãi cũng vậy. Một quý thắng lớn không phải lời hứa cho mọi quý về sau.",
+      "poses": [
+        "07-worried",
+        "05-questioning",
+        "09-angry"
+      ],
+      "actions": [
+        "Kho được bổ sung hàng",
+        "Một dây chuyền khác hoàn thành lô",
+        "Ba đơn rút, hàng nằm lại",
+        "Giá và ngăn lãi hạ xuống"
+      ],
+      "shots": [
+        {
+          "phrase": "Nếu nguồn cung",
+          "action": "Kho được bổ sung hàng",
+          "view": "restock"
+        },
+        {
+          "phrase": "Trong tình huống",
+          "action": "Một dây chuyền khác hoàn thành lô",
+          "view": "factory"
+        },
+        {
+          "phrase": "cũng bốn người",
+          "action": "Ba đơn rút, hàng nằm lại",
+          "view": "withdraw"
+        },
+        {
+          "phrase": "Giá có thể",
+          "action": "Giá và ngăn lãi hạ xuống",
+          "view": "cycle-drop"
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "chapter": 4,
+      "kind": "update",
+      "title": "Cập nhật tới quý ba",
+      "text": "Và câu chuyện đã đi tiếp. Công bố quý ba năm hai nghìn không trăm hai mươi sáu ghi lãi hoạt động một trăm lẻ bảy phẩy bốn nghìn tỷ won, tại trang năm tài liệu kết quả. Đó là kết quả đã công bố. Còn chuyện sau đó phải nhìn lại đơn hàng, giá bán và khả năng giao hàng, chứ không kéo thẳng một đường đi lên.",
+      "poses": [
+        "14-point-up",
+        "04-surprised",
+        "07-worried"
+      ],
+      "actions": [
+        "Lịch quý1lật sang quý3",
+        "Trang thật107,4 với khung số",
+        "Mốc kết quả dừng ở quý đã công bố",
+        "Đơn, giá và khay hàng quay lại"
+      ],
+      "shots": [
+        {
+          "phrase": "Và câu chuyện",
+          "action": "Lịch quý1lật sang quý3",
+          "view": "calendar"
+        },
+        {
+          "phrase": "Công bố quý ba",
+          "action": "Trang thật107,4 với khung số",
+          "view": "evidence-latest"
+        },
+        {
+          "phrase": "Đó là kết quả",
+          "action": "Mốc kết quả dừng ở quý đã công bố",
+          "view": "latest-result"
+        },
+        {
+          "phrase": "Còn chuyện sau",
+          "action": "Đơn, giá và khay hàng quay lại",
+          "view": "levers"
+        }
+      ]
+    },
+    {
+      "id": "e15",
+      "chapter": 4,
+      "kind": "payoff",
+      "title": "Mở đúng cánh cửa",
+      "text": "Vậy vì sao ba tháng vượt cả một năm? Điện thoại là thứ mình thấy mỗi ngày, nhưng trong quý đang xét, mảng bán dẫn mới kéo phần lãi lớn nhất. Nhu cầu AI, nguồn cung chưa theo kịp, giá và sản phẩm giá trị cao cùng tạo lực đẩy. Lần sau đọc tin một hãng lãi lớn, bạn thử mở cánh cửa phía sau: họ thực sự đang bán thứ gì?",
+      "poses": [
+        "06-idea",
+        "16-confident",
+        "11-point-right"
+      ],
+      "actions": [
+        "Quay lại quầy ban đầu, mở cửa sau",
+        "Máy bán lẻ sang tay, sau cửa là khay chip",
+        "Chip kéo phần lớn thanh lợi nhuận",
+        "Ba hành động nối thành lực đẩy"
+      ],
+      "shots": [
+        {
+          "phrase": "Vậy vì sao",
+          "action": "Quay lại quầy ban đầu, mở cửa sau",
+          "view": "portal"
+        },
+        {
+          "phrase": "Điện thoại là",
+          "action": "Máy bán lẻ sang tay, sau cửa là khay chip",
+          "view": "purchase"
+        },
+        {
+          "phrase": "mảng bán dẫn",
+          "action": "Chip kéo phần lớn thanh lợi nhuận",
+          "view": "share"
+        },
+        {
+          "phrase": "Nhu cầu AI",
+          "action": "Ba hành động nối thành lực đẩy",
+          "view": "payoff"
+        },
+        {
+          "phrase": "Lần sau",
+          "action": "Người mua nhìn lại thứ trong tay",
+          "view": "shop"
+        }
+      ]
+    },
+    {
+      "id": "e16",
+      "chapter": 4,
+      "kind": "outro",
+      "title": "Hẹn bạn tập sau",
+      "text": "Bạn từng nghĩ điện thoại hay bộ nhớ mới là động cơ kiếm lãi của Samsung? Kể mình nghe ở bình luận nhé. Nếu thích cùng Cú Đèn mở những cánh cửa như vậy, bạn có thể đăng ký kênh. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "poses": [
+        "05-questioning",
+        "12-waving",
+        "12-waving"
+      ],
+      "actions": [
+        "Hai vật quay về bên Cú Đèn",
+        "Cú mời xem tập tiếp, cửa sổ phố sáng",
+        "Giữ bối cảnh, lời ngắn trước kết",
+        "Đèn sáng, câu kết trọn vẹn"
+      ],
+      "shots": [
+        {
+          "phrase": "Bạn từng nghĩ",
+          "action": "Hai vật quay về bên Cú Đèn",
+          "view": "host"
+        },
+        {
+          "phrase": "Nếu thích",
+          "action": "Cú mời xem tập tiếp, cửa sổ phố sáng",
+          "view": "host"
+        },
+        {
+          "phrase": "Nội dung",
+          "action": "Giữ bối cảnh, lời ngắn trước kết",
+          "view": "host"
+        },
+        {
+          "phrase": "Đèn mình",
+          "action": "Đèn sáng, câu kết trọn vẹn",
+          "view": "end"
+        }
+      ]
+    }
+  ]
+}

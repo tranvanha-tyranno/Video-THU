@@ -1,0 +1,70 @@
+{
+  "phone": {
+    "file": "media/phone.mp4",
+    "kind": "video",
+    "sourceURL": "https://www.pexels.com/video/person-using-a-smartphone-5592670/",
+    "creator": "Thirdman",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "checkedOn": "2026-11-24",
+    "sourceSHA256": "7e8c03cef03319e8bb79a7a6ef66b3d644df339d34b335af2b331d3940c72c72",
+    "sha256": "ba394d939f98a3bbb3ce606712f9c99b875e2d87033eba9420447324cd9665fa",
+    "crop": "scale=1920:1080",
+    "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+  },
+  "room": {
+    "file": "media/room.mp4",
+    "kind": "video",
+    "sourceURL": "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "creator": "ALL IZ Well",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "checkedOn": "2026-11-24",
+    "sourceSHA256": "a5b58393bebe28787d075d230347e0706686974d4b2bc9c4ca8a3d8f90b805b9",
+    "sha256": "d228835d596beca0ec1ef3f4efaf0f3ff0ff696ad5cccb2aaddcf0338ccc504b",
+    "crop": "crop=2500:1406:1200:0,scale=1920:1080",
+    "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+  },
+  "cables": {
+    "file": "media/cables.mp4",
+    "kind": "video",
+    "sourceURL": "https://www.pexels.com/video/blue-colored-cables-1085656/",
+    "creator": "Dima Krivoy",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "checkedOn": "2026-11-24",
+    "sourceSHA256": "cad30123977d318d0cba1f5573fa41f2083458615f5a6d55975ede0aa46f8765",
+    "sha256": "05dea18eefe9a50dd7aab0a65dfd5d4a5e18916f61ec1724470d194d721d1e4b",
+    "crop": "crop=3000:1400:0:0,scale=1920:1080",
+    "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+  },
+  "board": {
+    "file": "media/board.mp4",
+    "kind": "video",
+    "sourceURL": "https://www.pexels.com/video/circuit-board-undder-magnifying-lens-2376866/",
+    "creator": "Video Kickstarter",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "checkedOn": "2026-11-24",
+    "sourceSHA256": "c24cb385f7bafbe17a6a84c73e050350cd45e4acda150e783d9a9681ca70da68",
+    "sha256": "199a7178c760c8c4f1c41a061b8cb1b0d7ef2e7a5c659feaf0a0691e79971ae0",
+    "crop": "scale=1920:1080",
+    "scope": "Generic illustrative action; not a Samsung facility, employee or transaction."
+  },
+  "samsung-camera": {
+    "file": "media/samsung-camera.jpg",
+    "kind": "photo",
+    "sourceURL": "https://www.pexels.com/photo/close-up-of-a-samsung-smartphone-in-hand-30466750/",
+    "creator": "Imad Clicks",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "sourceSHA256": "1b441976bdec9c3659c7e1d6db9c756e5b28bed5fa6f73ece502c4a4ec7d0b08",
+    "crop": [
+      1634,
+      990,
+      3168,
+      3403
+    ],
+    "scope": "Actual Samsung phone detail, not a claim of model/year/current sales. Brand text excluded by crop."
+  }
+}

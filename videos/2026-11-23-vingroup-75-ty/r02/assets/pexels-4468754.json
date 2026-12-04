@@ -1,0 +1,60 @@
+{
+  "id": "pexels-4468754",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/pedestal-shot-of-a-car-manufacturing-facility-4468754/",
+  "mediaURL": "https://videos.pexels.com/video-files/4468754/4468754-hd_1280_720_24fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Engin Altundağ",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "f1398c988099588ddf4874f50bb8f34cc90a1821931abdf3ad22a8d122238274",
+    "derivative": "34fadcfb93d44b70382ca59f32922b713007c082070931037a593f0104ebee60"
+  },
+  "rawPath": "raw/pexels-4468754.mp4",
+  "derivativePath": "derivatives/auto-factory-wide-4468754-12s.mp4",
+  "actualSubject": "Industrial robots weld and move around bare car body shells; sparks at approximately 2 seconds. Same factory setup as pexels-6450803.",
+  "intendedSubject": "auto-factory-wide",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale.",
+    "Not VinFast. These two factory clips depict substantially the same setup; prefer alternatives rather than counting them as distinct locations."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 9.083333333333334,
+    "derivativeDurationSeconds": 9.1
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 273,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/auto-factory-wide-4468754-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      9.067
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Industrial robots weld and move around bare car body shells; sparks at approximately 2 seconds. Same factory setup as pexels-6450803. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

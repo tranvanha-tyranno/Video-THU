@@ -1,0 +1,27 @@
+[
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-hybrid/index.tsx",
+    "snapshot": "videos\\2026-11-23-vingroup-75-ty\\r05-hybrid-study\\source\\index.tsx",
+    "sha256": "ab2001ef48d493eb46750212d5cdf85804d03d4e4f844a297243d09900902525"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/vingroup-hybrid-entry.tsx",
+    "snapshot": "videos\\2026-11-23-vingroup-75-ty\\r05-hybrid-study\\source\\vingroup-hybrid-entry.tsx",
+    "sha256": "cc7a1c176dfef7979553ee0845ffb7b528e5d48f93186bcce2a376bc61a8e9bf"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/scripts/render-vingroup-hybrid-study.mjs",
+    "snapshot": "videos\\2026-11-23-vingroup-75-ty\\r05-hybrid-study\\source\\render-vingroup-hybrid-study.mjs",
+    "sha256": "e2ee1cda84fe0c845e15628720cdccbf5cdcd755b60b021b42272cecce442fd6"
+  },
+  {
+    "file": "workflows/reference-video/vingroup_hybrid_study_qa.py",
+    "snapshot": "videos\\2026-11-23-vingroup-75-ty\\r05-hybrid-study\\source\\vingroup_hybrid_study_qa.py",
+    "sha256": "c7a12f5aa2400893ba4cd50ab2e7bfdb7913990b6626966c8de9169fc2b6dd18"
+  },
+  {
+    "file": "workflows/reference-video/cinematic/src/reference-ova6/HYBRID-PRODUCTION.md",
+    "snapshot": "videos\\2026-11-23-vingroup-75-ty\\r05-hybrid-study\\source\\HYBRID-PRODUCTION.md",
+    "sha256": "545c24735a9e3948c55adfd0b6e233e6aa6461228f76398f7725598b55cc9265"
+  }
+]

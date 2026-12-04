@@ -1,0 +1,374 @@
+{
+  "audioSHA256": "bdb6403ee233fba32b83d829c071094bd1bfcbcb94847763eac0df475d2b976c",
+  "text": "Chị tàn kéo hoa đơn lại, còn tiền điện, vật liệu và sản xuất tìm sao. Đúng, nếu chi phi cũng tăng, phần lại sẽ cò lại. Samsung còn phải chọn bán loại sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao hơn, có thể cải thiện kết quả. Nhưng làm sản phẩm khó hơn cũng tốn kém hơn.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.2,
+      "text": " Chị",
+      "probability": 0.7183658182621002
+    },
+    {
+      "start": 0.2,
+      "end": 0.3,
+      "text": " tàn",
+      "probability": 0.6576595157384872
+    },
+    {
+      "start": 0.3,
+      "end": 0.5,
+      "text": " kéo",
+      "probability": 0.8460308313369751
+    },
+    {
+      "start": 0.5,
+      "end": 0.66,
+      "text": " hoa",
+      "probability": 0.9261206984519958
+    },
+    {
+      "start": 0.66,
+      "end": 0.78,
+      "text": " đơn",
+      "probability": 0.9899936616420746
+    },
+    {
+      "start": 0.78,
+      "end": 0.98,
+      "text": " lại,",
+      "probability": 0.8911619186401367
+    },
+    {
+      "start": 1.2,
+      "end": 1.32,
+      "text": " còn",
+      "probability": 0.9831281900405884
+    },
+    {
+      "start": 1.32,
+      "end": 1.52,
+      "text": " tiền",
+      "probability": 0.9777267575263977
+    },
+    {
+      "start": 1.52,
+      "end": 1.74,
+      "text": " điện,",
+      "probability": 0.9864572882652283
+    },
+    {
+      "start": 1.96,
+      "end": 2.06,
+      "text": " vật",
+      "probability": 0.9727463126182556
+    },
+    {
+      "start": 2.06,
+      "end": 2.32,
+      "text": " liệu",
+      "probability": 0.9769707918167114
+    },
+    {
+      "start": 2.32,
+      "end": 2.46,
+      "text": " và",
+      "probability": 0.9411736130714417
+    },
+    {
+      "start": 2.46,
+      "end": 2.6,
+      "text": " sản",
+      "probability": 0.9931583404541016
+    },
+    {
+      "start": 2.6,
+      "end": 2.78,
+      "text": " xuất",
+      "probability": 0.99161496758461
+    },
+    {
+      "start": 2.78,
+      "end": 2.94,
+      "text": " tìm",
+      "probability": 0.7432834903399149
+    },
+    {
+      "start": 2.94,
+      "end": 3.06,
+      "text": " sao.",
+      "probability": 0.9574906229972839
+    },
+    {
+      "start": 3.56,
+      "end": 3.76,
+      "text": " Đúng,",
+      "probability": 0.9920827746391296
+    },
+    {
+      "start": 4.14,
+      "end": 4.34,
+      "text": " nếu",
+      "probability": 0.9964494705200195
+    },
+    {
+      "start": 4.34,
+      "end": 4.5,
+      "text": " chi",
+      "probability": 0.4417368173599243
+    },
+    {
+      "start": 4.5,
+      "end": 4.68,
+      "text": " phi",
+      "probability": 0.7886444330215454
+    },
+    {
+      "start": 4.68,
+      "end": 4.86,
+      "text": " cũng",
+      "probability": 0.9957701563835144
+    },
+    {
+      "start": 4.86,
+      "end": 5.12,
+      "text": " tăng,",
+      "probability": 0.9836828708648682
+    },
+    {
+      "start": 5.38,
+      "end": 5.48,
+      "text": " phần",
+      "probability": 0.9447947442531586
+    },
+    {
+      "start": 5.48,
+      "end": 5.66,
+      "text": " lại",
+      "probability": 0.7402970790863037
+    },
+    {
+      "start": 5.66,
+      "end": 5.82,
+      "text": " sẽ",
+      "probability": 0.9924864768981934
+    },
+    {
+      "start": 5.82,
+      "end": 6.06,
+      "text": " cò",
+      "probability": 0.6451098918914795
+    },
+    {
+      "start": 6.06,
+      "end": 6.22,
+      "text": " lại.",
+      "probability": 0.9910045862197876
+    },
+    {
+      "start": 6.68,
+      "end": 7.0,
+      "text": " Samsung",
+      "probability": 0.9945665597915649
+    },
+    {
+      "start": 7.0,
+      "end": 7.34,
+      "text": " còn",
+      "probability": 0.9842727184295654
+    },
+    {
+      "start": 7.34,
+      "end": 7.52,
+      "text": " phải",
+      "probability": 0.9975776076316833
+    },
+    {
+      "start": 7.52,
+      "end": 7.66,
+      "text": " chọn",
+      "probability": 0.7851083278656006
+    },
+    {
+      "start": 7.66,
+      "end": 7.86,
+      "text": " bán",
+      "probability": 0.975767970085144
+    },
+    {
+      "start": 7.86,
+      "end": 8.04,
+      "text": " loại",
+      "probability": 0.9793367087841034
+    },
+    {
+      "start": 8.04,
+      "end": 8.18,
+      "text": " sản",
+      "probability": 0.9856890439987183
+    },
+    {
+      "start": 8.18,
+      "end": 8.34,
+      "text": " phẩm",
+      "probability": 0.9719873865445455
+    },
+    {
+      "start": 8.34,
+      "end": 8.48,
+      "text": " nào.",
+      "probability": 0.9988553524017334
+    },
+    {
+      "start": 8.98,
+      "end": 9.16,
+      "text": " Bán",
+      "probability": 0.9853625297546387
+    },
+    {
+      "start": 9.16,
+      "end": 9.3,
+      "text": " được",
+      "probability": 0.9979405999183655
+    },
+    {
+      "start": 9.3,
+      "end": 9.5,
+      "text": " nhiều",
+      "probability": 0.9978492259979248
+    },
+    {
+      "start": 9.5,
+      "end": 9.76,
+      "text": " bộ",
+      "probability": 0.985210120677948
+    },
+    {
+      "start": 9.76,
+      "end": 9.98,
+      "text": " nhớ",
+      "probability": 0.9694046974182129
+    },
+    {
+      "start": 9.98,
+      "end": 10.18,
+      "text": " giá",
+      "probability": 0.8740206062793732
+    },
+    {
+      "start": 10.18,
+      "end": 10.34,
+      "text": " trị",
+      "probability": 0.9823153614997864
+    },
+    {
+      "start": 10.34,
+      "end": 10.62,
+      "text": " cao",
+      "probability": 0.9871569275856018
+    },
+    {
+      "start": 10.62,
+      "end": 10.8,
+      "text": " hơn,",
+      "probability": 0.999574601650238
+    },
+    {
+      "start": 11.08,
+      "end": 11.22,
+      "text": " có",
+      "probability": 0.997846245765686
+    },
+    {
+      "start": 11.22,
+      "end": 11.34,
+      "text": " thể",
+      "probability": 0.9989726543426514
+    },
+    {
+      "start": 11.34,
+      "end": 11.54,
+      "text": " cải",
+      "probability": 0.958126425743103
+    },
+    {
+      "start": 11.54,
+      "end": 11.74,
+      "text": " thiện",
+      "probability": 0.9577435553073883
+    },
+    {
+      "start": 11.74,
+      "end": 11.92,
+      "text": " kết",
+      "probability": 0.9938273131847382
+    },
+    {
+      "start": 11.92,
+      "end": 12.2,
+      "text": " quả.",
+      "probability": 0.9954563975334167
+    },
+    {
+      "start": 12.56,
+      "end": 12.74,
+      "text": " Nhưng",
+      "probability": 0.9911141991615295
+    },
+    {
+      "start": 12.74,
+      "end": 12.88,
+      "text": " làm",
+      "probability": 0.9874100089073181
+    },
+    {
+      "start": 12.88,
+      "end": 13.12,
+      "text": " sản",
+      "probability": 0.9940705597400665
+    },
+    {
+      "start": 13.12,
+      "end": 13.34,
+      "text": " phẩm",
+      "probability": 0.99947057167689
+    },
+    {
+      "start": 13.34,
+      "end": 13.54,
+      "text": " khó",
+      "probability": 0.9911154806613922
+    },
+    {
+      "start": 13.54,
+      "end": 13.78,
+      "text": " hơn",
+      "probability": 0.9993454813957214
+    },
+    {
+      "start": 13.78,
+      "end": 14.06,
+      "text": " cũng",
+      "probability": 0.7303121089935303
+    },
+    {
+      "start": 14.06,
+      "end": 14.28,
+      "text": " tốn",
+      "probability": 0.9749429821968079
+    },
+    {
+      "start": 14.28,
+      "end": 14.48,
+      "text": " kém",
+      "probability": 0.9455174505710602
+    },
+    {
+      "start": 14.48,
+      "end": 14.66,
+      "text": " hơn.",
+      "probability": 0.9981340765953064
+    }
+  ],
+  "tokenSimilarity": 0.9016393442622951,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

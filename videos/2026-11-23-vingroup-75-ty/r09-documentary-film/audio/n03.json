@@ -1,0 +1,15 @@
+{
+  "id": "n03",
+  "captionText": "Ở trang mười của báo cáo, chi phí lãi vay và phí phát hành cả kỳ khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng. Chia cho một trăm tám mươi mốt ngày, được khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Phép chia làm con số lớn dễ hình dung hơn. Nhưng nó chưa nói ngày nào ngân hàng thu tiền, hay khoản nào đến hạn trước.",
+  "text": "Ở trang mười của báo cáo, chi phí lãi vay và phí phát hành cả kỳ khoảng mười ba nghìn bảy trăm mười bảy tỷ đồng. Chia cho một trăm tám mươi mốt ngày, được khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Phép chia làm con số lớn dễ hình dung hơn. Nhưng nó chưa nói ngày nào ngân hàng thu tiền, hay khoản nào đến hạn trước.",
+  "requestSHA256": "75504484981f4c00fe00f78549ac47454f4bd211d9cf35b5d2c4435e8e7d982d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.19,
+  "sha256": "596a7759204a6e7080cd012523244e86128d8673c3b6a55a3bd96cad5e8be90f",
+  "wallSeconds": 12.225750599987805,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

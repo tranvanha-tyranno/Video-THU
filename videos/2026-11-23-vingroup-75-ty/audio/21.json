@@ -1,0 +1,13 @@
+{
+  "id": "21",
+  "text": "Ghép ba ngăn lại: đầu kỳ khoảng bốn mươi hai nghìn năm trăm tám mươi hai tỷ tiền và tương đương tiền. Cộng dòng kinh doanh, trừ phần đầu tư ròng, cộng dòng tài chính, rồi điều chỉnh tỷ giá. Cuối kỳ còn khoảng bảy mươi bốn nghìn bảy trăm sáu mươi tỷ. Các dòng phải nối được với nhau như thế.",
+  "requestSHA256": "2301ada6acee29461b4c50436123356787d7b1ca02c7c03abd88a563f6c11268",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.56,
+  "sha256": "718c1862d088ac822b76464d8e936aea7fff24e6181f057bba69976fb9b68a0c",
+  "wallSeconds": 16.50549090001732,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

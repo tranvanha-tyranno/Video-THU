@@ -1,0 +1,482 @@
+{
+  "audioSHA256": "b9fa4c7ef6b4157436b082faf3890e6c223322c9e72542522d4112e7299206ff",
+  "text": "Có một chỗ dật dễ nhầm, DS là cả mang bán dẫn, gồm bộ nhớ và các hoạt động khác. Con số của DS không phải lợi nhuận riêng của một loại chip. Samsung cho biết, bộ nhớ lập kết quả kỷ lục nhờ như cầu sản phẩm giá trị cao và giá bán thuật lợi. Đó là hướng giải thích mình sẽ theo không biến một dòng lợi nhuận của cả mang thành lợi nhuận riêng của HPM.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.12,
+      "text": " Có",
+      "probability": 0.9118989109992981
+    },
+    {
+      "start": 0.12,
+      "end": 0.28,
+      "text": " một",
+      "probability": 0.798263669013977
+    },
+    {
+      "start": 0.28,
+      "end": 0.5,
+      "text": " chỗ",
+      "probability": 0.9338598847389221
+    },
+    {
+      "start": 0.5,
+      "end": 0.66,
+      "text": " dật",
+      "probability": 0.7980810403823853
+    },
+    {
+      "start": 0.66,
+      "end": 0.82,
+      "text": " dễ",
+      "probability": 0.7837143540382385
+    },
+    {
+      "start": 0.82,
+      "end": 1.08,
+      "text": " nhầm,",
+      "probability": 0.9453200101852417
+    },
+    {
+      "start": 1.32,
+      "end": 1.58,
+      "text": " DS",
+      "probability": 0.5042169690132141
+    },
+    {
+      "start": 1.58,
+      "end": 1.88,
+      "text": " là",
+      "probability": 0.9862067103385925
+    },
+    {
+      "start": 1.88,
+      "end": 2.04,
+      "text": " cả",
+      "probability": 0.920342206954956
+    },
+    {
+      "start": 2.04,
+      "end": 2.2,
+      "text": " mang",
+      "probability": 0.44000089168548584
+    },
+    {
+      "start": 2.2,
+      "end": 2.46,
+      "text": " bán",
+      "probability": 0.8115507960319519
+    },
+    {
+      "start": 2.46,
+      "end": 2.68,
+      "text": " dẫn,",
+      "probability": 0.9144205749034882
+    },
+    {
+      "start": 3.02,
+      "end": 3.2,
+      "text": " gồm",
+      "probability": 0.9679933587710062
+    },
+    {
+      "start": 3.2,
+      "end": 3.36,
+      "text": " bộ",
+      "probability": 0.9855886995792389
+    },
+    {
+      "start": 3.36,
+      "end": 3.68,
+      "text": " nhớ",
+      "probability": 0.9881707429885864
+    },
+    {
+      "start": 3.68,
+      "end": 3.82,
+      "text": " và",
+      "probability": 0.9801172614097595
+    },
+    {
+      "start": 3.82,
+      "end": 3.92,
+      "text": " các",
+      "probability": 0.992567777633667
+    },
+    {
+      "start": 3.92,
+      "end": 4.04,
+      "text": " hoạt",
+      "probability": 0.9797184765338898
+    },
+    {
+      "start": 4.04,
+      "end": 4.2,
+      "text": " động",
+      "probability": 0.9986182451248169
+    },
+    {
+      "start": 4.2,
+      "end": 4.42,
+      "text": " khác.",
+      "probability": 0.9991347193717957
+    },
+    {
+      "start": 4.82,
+      "end": 4.94,
+      "text": " Con",
+      "probability": 0.7273713946342468
+    },
+    {
+      "start": 4.94,
+      "end": 5.16,
+      "text": " số",
+      "probability": 0.9993122816085815
+    },
+    {
+      "start": 5.16,
+      "end": 5.32,
+      "text": " của",
+      "probability": 0.9796240329742432
+    },
+    {
+      "start": 5.32,
+      "end": 5.62,
+      "text": " DS",
+      "probability": 0.9913318157196045
+    },
+    {
+      "start": 5.62,
+      "end": 5.96,
+      "text": " không",
+      "probability": 0.9896640181541443
+    },
+    {
+      "start": 5.96,
+      "end": 6.14,
+      "text": " phải",
+      "probability": 0.9995725750923157
+    },
+    {
+      "start": 6.14,
+      "end": 6.32,
+      "text": " lợi",
+      "probability": 0.9744152426719666
+    },
+    {
+      "start": 6.32,
+      "end": 6.5,
+      "text": " nhuận",
+      "probability": 0.8059496680895487
+    },
+    {
+      "start": 6.5,
+      "end": 6.76,
+      "text": " riêng",
+      "probability": 0.968299150466919
+    },
+    {
+      "start": 6.76,
+      "end": 6.9,
+      "text": " của",
+      "probability": 0.9899437427520752
+    },
+    {
+      "start": 6.9,
+      "end": 7.0,
+      "text": " một",
+      "probability": 0.985268771648407
+    },
+    {
+      "start": 7.0,
+      "end": 7.22,
+      "text": " loại",
+      "probability": 0.9929872453212738
+    },
+    {
+      "start": 7.22,
+      "end": 7.38,
+      "text": " chip.",
+      "probability": 0.6265076398849487
+    },
+    {
+      "start": 7.84,
+      "end": 8.16,
+      "text": " Samsung",
+      "probability": 0.8444904088973999
+    },
+    {
+      "start": 8.16,
+      "end": 8.42,
+      "text": " cho",
+      "probability": 0.9967551827430725
+    },
+    {
+      "start": 8.42,
+      "end": 8.6,
+      "text": " biết,",
+      "probability": 0.997680127620697
+    },
+    {
+      "start": 8.92,
+      "end": 9.1,
+      "text": " bộ",
+      "probability": 0.9671913385391235
+    },
+    {
+      "start": 9.1,
+      "end": 9.3,
+      "text": " nhớ",
+      "probability": 0.9990437924861908
+    },
+    {
+      "start": 9.3,
+      "end": 9.44,
+      "text": " lập",
+      "probability": 0.9833053946495056
+    },
+    {
+      "start": 9.44,
+      "end": 9.6,
+      "text": " kết",
+      "probability": 0.9871232807636261
+    },
+    {
+      "start": 9.6,
+      "end": 9.8,
+      "text": " quả",
+      "probability": 0.9657076299190521
+    },
+    {
+      "start": 9.8,
+      "end": 10.0,
+      "text": " kỷ",
+      "probability": 0.7611425419648489
+    },
+    {
+      "start": 10.0,
+      "end": 10.18,
+      "text": " lục",
+      "probability": 0.9779998064041138
+    },
+    {
+      "start": 10.18,
+      "end": 10.68,
+      "text": " nhờ",
+      "probability": 0.8166944980621338
+    },
+    {
+      "start": 10.68,
+      "end": 10.8,
+      "text": " như",
+      "probability": 0.5129955410957336
+    },
+    {
+      "start": 10.8,
+      "end": 11.0,
+      "text": " cầu",
+      "probability": 0.7401041388511658
+    },
+    {
+      "start": 11.0,
+      "end": 11.18,
+      "text": " sản",
+      "probability": 0.9827615022659302
+    },
+    {
+      "start": 11.18,
+      "end": 11.4,
+      "text": " phẩm",
+      "probability": 0.9982125560442606
+    },
+    {
+      "start": 11.4,
+      "end": 11.58,
+      "text": " giá",
+      "probability": 0.9774696230888367
+    },
+    {
+      "start": 11.58,
+      "end": 11.78,
+      "text": " trị",
+      "probability": 0.9725945293903351
+    },
+    {
+      "start": 11.78,
+      "end": 12.1,
+      "text": " cao",
+      "probability": 0.9883429408073425
+    },
+    {
+      "start": 12.1,
+      "end": 12.58,
+      "text": " và",
+      "probability": 0.9804900288581848
+    },
+    {
+      "start": 12.58,
+      "end": 12.86,
+      "text": " giá",
+      "probability": 0.9050300121307373
+    },
+    {
+      "start": 12.86,
+      "end": 13.0,
+      "text": " bán",
+      "probability": 0.9904564023017883
+    },
+    {
+      "start": 13.0,
+      "end": 13.16,
+      "text": " thuật",
+      "probability": 0.9509815871715546
+    },
+    {
+      "start": 13.16,
+      "end": 13.4,
+      "text": " lợi.",
+      "probability": 0.9821690718332926
+    },
+    {
+      "start": 13.72,
+      "end": 14.02,
+      "text": " Đó",
+      "probability": 0.9914290308952332
+    },
+    {
+      "start": 14.02,
+      "end": 14.18,
+      "text": " là",
+      "probability": 0.9938653111457825
+    },
+    {
+      "start": 14.18,
+      "end": 14.4,
+      "text": " hướng",
+      "probability": 0.9949662486712137
+    },
+    {
+      "start": 14.4,
+      "end": 14.58,
+      "text": " giải",
+      "probability": 0.9942554235458374
+    },
+    {
+      "start": 14.58,
+      "end": 14.78,
+      "text": " thích",
+      "probability": 0.9980792999267578
+    },
+    {
+      "start": 14.78,
+      "end": 14.9,
+      "text": " mình",
+      "probability": 0.993436872959137
+    },
+    {
+      "start": 14.9,
+      "end": 15.1,
+      "text": " sẽ",
+      "probability": 0.99625563621521
+    },
+    {
+      "start": 15.1,
+      "end": 15.36,
+      "text": " theo",
+      "probability": 0.9967353940010071
+    },
+    {
+      "start": 15.36,
+      "end": 15.94,
+      "text": " không",
+      "probability": 0.3786202371120453
+    },
+    {
+      "start": 15.94,
+      "end": 16.16,
+      "text": " biến",
+      "probability": 0.8848006725311279
+    },
+    {
+      "start": 16.16,
+      "end": 16.28,
+      "text": " một",
+      "probability": 0.9479671716690063
+    },
+    {
+      "start": 16.28,
+      "end": 16.46,
+      "text": " dòng",
+      "probability": 0.687631756067276
+    },
+    {
+      "start": 16.46,
+      "end": 16.66,
+      "text": " lợi",
+      "probability": 0.9981075723965963
+    },
+    {
+      "start": 16.66,
+      "end": 16.84,
+      "text": " nhuận",
+      "probability": 0.9889106551806132
+    },
+    {
+      "start": 16.84,
+      "end": 17.0,
+      "text": " của",
+      "probability": 0.9982681274414062
+    },
+    {
+      "start": 17.0,
+      "end": 17.2,
+      "text": " cả",
+      "probability": 0.9277910590171814
+    },
+    {
+      "start": 17.2,
+      "end": 17.44,
+      "text": " mang",
+      "probability": 0.6683769822120667
+    },
+    {
+      "start": 17.44,
+      "end": 17.56,
+      "text": " thành",
+      "probability": 0.9947988986968994
+    },
+    {
+      "start": 17.56,
+      "end": 17.8,
+      "text": " lợi",
+      "probability": 0.9982590277989706
+    },
+    {
+      "start": 17.8,
+      "end": 17.98,
+      "text": " nhuận",
+      "probability": 0.994450032711029
+    },
+    {
+      "start": 17.98,
+      "end": 18.3,
+      "text": " riêng",
+      "probability": 0.9990039269129435
+    },
+    {
+      "start": 18.3,
+      "end": 18.64,
+      "text": " của",
+      "probability": 0.9972547888755798
+    },
+    {
+      "start": 18.64,
+      "end": 19.12,
+      "text": " HPM.",
+      "probability": 0.6533204764127731
+    }
+  ],
+  "tokenSimilarity": 0.9240506329113924,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

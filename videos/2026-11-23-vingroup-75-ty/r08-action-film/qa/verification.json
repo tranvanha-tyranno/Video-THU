@@ -1,0 +1,325 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r08-action-film\\exports\\Vingroup-r08-16x9.mp4",
+  "sha256": "1b8113cb95b30aae2270670dde1d55939c2d6bfee629dc9ec8501a104a0252c7",
+  "durationSeconds": 351.3,
+  "decodedFrames": 10539,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "aspect": "16:9 only",
+  "mascotFramesChecked": 10539,
+  "mascotPoseFrames": {
+    "04-surprised": 875,
+    "14-point-up": 2149,
+    "05-questioning": 1043,
+    "12-waving": 338,
+    "11-point-right": 1591,
+    "06-idea": 1984,
+    "15-shrugging": 583,
+    "13-point-left": 375,
+    "07-worried": 1163,
+    "16-confident": 257,
+    "02-happy": 181
+  },
+  "mascotRGBErrorMedian": 14.639029892837,
+  "mascotRGBErrorP99": 20.4522131147541,
+  "audioCorrelationToExactMix": 0.9997140003671001,
+  "mixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+  "r07MixSHA256": "164ec2a1c8652fde1dc4778e6f29592bb95dd0bcb42bf0d626d6b2f4567d93d4",
+  "loudness": {
+    "stereo": {
+      "input_i": "-16.06",
+      "input_tp": "-5.25",
+      "input_lra": "1.70",
+      "input_thresh": "-26.41",
+      "output_i": "-16.00",
+      "output_tp": "-5.24",
+      "output_lra": "1.60",
+      "output_thresh": "-26.35",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.00"
+    },
+    "mono": {
+      "input_i": "-16.06",
+      "input_tp": "-5.25",
+      "input_lra": "1.70",
+      "input_thresh": "-26.41",
+      "output_i": "-16.00",
+      "output_tp": "-5.24",
+      "output_lra": "1.60",
+      "output_thresh": "-26.35",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.00"
+    }
+  },
+  "nearFrozenCandidates": [
+    {
+      "start": 0.1,
+      "end": 2.9,
+      "duration": 2.8
+    },
+    {
+      "start": 16.1,
+      "end": 18.0,
+      "duration": 1.8999999999999986
+    },
+    {
+      "start": 19.8,
+      "end": 21.0,
+      "duration": 1.1999999999999993
+    },
+    {
+      "start": 21.1,
+      "end": 23.3,
+      "duration": 2.1999999999999993
+    },
+    {
+      "start": 24.5,
+      "end": 25.3,
+      "duration": 0.8000000000000007
+    },
+    {
+      "start": 30.2,
+      "end": 32.3,
+      "duration": 2.099999999999998
+    },
+    {
+      "start": 35.9,
+      "end": 36.7,
+      "duration": 0.8000000000000043
+    },
+    {
+      "start": 36.8,
+      "end": 37.8,
+      "duration": 1.0
+    },
+    {
+      "start": 40.5,
+      "end": 42.5,
+      "duration": 2.0
+    },
+    {
+      "start": 47.9,
+      "end": 48.8,
+      "duration": 0.8999999999999986
+    },
+    {
+      "start": 48.9,
+      "end": 53.4,
+      "duration": 4.5
+    },
+    {
+      "start": 58.8,
+      "end": 60.1,
+      "duration": 1.3000000000000043
+    },
+    {
+      "start": 60.6,
+      "end": 61.7,
+      "duration": 1.1000000000000014
+    },
+    {
+      "start": 61.8,
+      "end": 63.0,
+      "duration": 1.2000000000000028
+    },
+    {
+      "start": 68.2,
+      "end": 69.0,
+      "duration": 0.7999999999999972
+    },
+    {
+      "start": 70.4,
+      "end": 71.9,
+      "duration": 1.5
+    },
+    {
+      "start": 72.9,
+      "end": 75.2,
+      "duration": 2.299999999999997
+    },
+    {
+      "start": 90.0,
+      "end": 91.4,
+      "duration": 1.4000000000000057
+    },
+    {
+      "start": 100.6,
+      "end": 102.9,
+      "duration": 2.3000000000000114
+    },
+    {
+      "start": 108.2,
+      "end": 110.0,
+      "duration": 1.7999999999999972
+    },
+    {
+      "start": 110.5,
+      "end": 112.8,
+      "duration": 2.299999999999997
+    },
+    {
+      "start": 113.8,
+      "end": 115.8,
+      "duration": 2.0
+    },
+    {
+      "start": 120.7,
+      "end": 122.0,
+      "duration": 1.2999999999999972
+    },
+    {
+      "start": 125.3,
+      "end": 127.4,
+      "duration": 2.1000000000000085
+    },
+    {
+      "start": 127.7,
+      "end": 130.0,
+      "duration": 2.299999999999997
+    },
+    {
+      "start": 131.1,
+      "end": 134.9,
+      "duration": 3.8000000000000114
+    },
+    {
+      "start": 140.2,
+      "end": 141.0,
+      "duration": 0.8000000000000114
+    },
+    {
+      "start": 147.6,
+      "end": 148.5,
+      "duration": 0.9000000000000057
+    },
+    {
+      "start": 167.2,
+      "end": 168.3,
+      "duration": 1.1000000000000227
+    },
+    {
+      "start": 169.5,
+      "end": 173.2,
+      "duration": 3.6999999999999886
+    },
+    {
+      "start": 182.9,
+      "end": 187.8,
+      "duration": 4.900000000000006
+    },
+    {
+      "start": 213.7,
+      "end": 214.9,
+      "duration": 1.200000000000017
+    },
+    {
+      "start": 215.4,
+      "end": 217.3,
+      "duration": 1.9000000000000057
+    },
+    {
+      "start": 227.6,
+      "end": 228.4,
+      "duration": 0.8000000000000114
+    },
+    {
+      "start": 228.8,
+      "end": 231.6,
+      "duration": 2.799999999999983
+    },
+    {
+      "start": 232.3,
+      "end": 233.4,
+      "duration": 1.0999999999999943
+    },
+    {
+      "start": 233.9,
+      "end": 235.0,
+      "duration": 1.0999999999999943
+    },
+    {
+      "start": 257.7,
+      "end": 259.5,
+      "duration": 1.8000000000000114
+    },
+    {
+      "start": 260.0,
+      "end": 262.0,
+      "duration": 2.0
+    },
+    {
+      "start": 266.8,
+      "end": 267.6,
+      "duration": 0.8000000000000114
+    },
+    {
+      "start": 268.6,
+      "end": 271.2,
+      "duration": 2.599999999999966
+    },
+    {
+      "start": 272.9,
+      "end": 274.1,
+      "duration": 1.2000000000000455
+    },
+    {
+      "start": 284.4,
+      "end": 285.6,
+      "duration": 1.2000000000000455
+    },
+    {
+      "start": 301.5,
+      "end": 303.0,
+      "duration": 1.5
+    },
+    {
+      "start": 305.0,
+      "end": 305.8,
+      "duration": 0.8000000000000114
+    },
+    {
+      "start": 305.9,
+      "end": 311.0,
+      "duration": 5.100000000000023
+    },
+    {
+      "start": 311.1,
+      "end": 314.1,
+      "duration": 3.0
+    },
+    {
+      "start": 315.0,
+      "end": 315.9,
+      "duration": 0.8999999999999773
+    },
+    {
+      "start": 317.4,
+      "end": 319.1,
+      "duration": 1.7000000000000455
+    },
+    {
+      "start": 337.3,
+      "end": 338.2,
+      "duration": 0.8999999999999773
+    },
+    {
+      "start": 339.3,
+      "end": 341.3,
+      "duration": 2.0
+    },
+    {
+      "start": 342.7,
+      "end": 343.5,
+      "duration": 0.8000000000000114
+    },
+    {
+      "start": 350.3,
+      "end": 351.2,
+      "duration": 0.8999999999999773
+    }
+  ],
+  "minimumLumaStd": 22.643066763295018,
+  "scope": "Full decode/audio/mascot diagnostics and native sampled shot frames. Action-region motion deltas do not establish semantic quality or aesthetic/user approval; every long suspect hold requires actual review.",
+  "userApproval": "pending"
+}

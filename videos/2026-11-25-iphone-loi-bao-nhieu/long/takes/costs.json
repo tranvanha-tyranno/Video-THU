@@ -1,0 +1,27 @@
+{
+  "id": "costs",
+  "kind": "costs",
+  "label": "",
+  "value": "",
+  "pose": "06-idea",
+  "beats": [
+    {
+      "caption": "Quay lại trang hai mươi bảy báo cáo Apple. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động.",
+      "spoken": "Quay lại trang hai mươi bảy báo cáo Áp pồ. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động.",
+      "file": "b7b696499c0f62af.wav",
+      "samples": 238080
+    },
+    {
+      "caption": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu.",
+      "spoken": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu.",
+      "file": "5c465696c1b71092.wav",
+      "samples": 418560
+    },
+    {
+      "caption": "Đó là chi phí của toàn Apple. Mình chưa có cách chia con số đó cho từng chiếc iPhone.",
+      "spoken": "Đó là chi phí của toàn Áp pồ. Mình chưa có cách chia con số đó cho từng chiếc ai phôn.",
+      "file": "1525a43dd2c20b38.wav",
+      "samples": 234240
+    }
+  ]
+}

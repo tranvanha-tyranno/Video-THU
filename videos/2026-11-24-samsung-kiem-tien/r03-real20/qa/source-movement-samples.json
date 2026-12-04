@@ -1,0 +1,122 @@
+[
+  {
+    "id": "live01",
+    "sourceStart": 10.0,
+    "sourceEnd": 11.8,
+    "firstLastMeanDifference": 13.363136574074074
+  },
+  {
+    "id": "live02",
+    "sourceStart": 2.0,
+    "sourceEnd": 2.8,
+    "firstLastMeanDifference": 39.16981738683128
+  },
+  {
+    "id": "live03",
+    "sourceStart": 9.0,
+    "sourceEnd": 10.766666666666666,
+    "firstLastMeanDifference": 32.60175540123457
+  },
+  {
+    "id": "live04",
+    "sourceStart": 1.0,
+    "sourceEnd": 3.533333333333333,
+    "firstLastMeanDifference": 18.669383359053498
+  },
+  {
+    "id": "live05",
+    "sourceStart": 5.0,
+    "sourceEnd": 7.566666666666666,
+    "firstLastMeanDifference": 17.78759966563786
+  },
+  {
+    "id": "live06",
+    "sourceStart": 12.0,
+    "sourceEnd": 17.3,
+    "firstLastMeanDifference": 21.073704346707817
+  },
+  {
+    "id": "live07",
+    "sourceStart": 1.0,
+    "sourceEnd": 3.5,
+    "firstLastMeanDifference": 23.99778163580247
+  },
+  {
+    "id": "live08",
+    "sourceStart": 2.5,
+    "sourceEnd": 6.033333333333333,
+    "firstLastMeanDifference": 45.29611947016461
+  },
+  {
+    "id": "live09",
+    "sourceStart": 2.0,
+    "sourceEnd": 3.9,
+    "firstLastMeanDifference": 1.845019933127572
+  },
+  {
+    "id": "live10",
+    "sourceStart": 11.0,
+    "sourceEnd": 11.833333333333334,
+    "firstLastMeanDifference": 24.572402263374485
+  },
+  {
+    "id": "live11",
+    "sourceStart": 9.0,
+    "sourceEnd": 11.1,
+    "firstLastMeanDifference": 2.5659239969135803
+  },
+  {
+    "id": "live12",
+    "sourceStart": 18.0,
+    "sourceEnd": 20.233333333333334,
+    "firstLastMeanDifference": 29.236448688271604
+  },
+  {
+    "id": "live13",
+    "sourceStart": 2.0,
+    "sourceEnd": 3.466666666666667,
+    "firstLastMeanDifference": 40.9141428755144
+  },
+  {
+    "id": "live14",
+    "sourceStart": 5.0,
+    "sourceEnd": 7.933333333333334,
+    "firstLastMeanDifference": 13.753070344650206
+  },
+  {
+    "id": "live15",
+    "sourceStart": 6.2,
+    "sourceEnd": 7.300000000000001,
+    "firstLastMeanDifference": 45.981819058641975
+  },
+  {
+    "id": "live16",
+    "sourceStart": 10.5,
+    "sourceEnd": 13.1,
+    "firstLastMeanDifference": 14.383696630658436
+  },
+  {
+    "id": "live17",
+    "sourceStart": 24.0,
+    "sourceEnd": 26.2,
+    "firstLastMeanDifference": 24.884436085390945
+  },
+  {
+    "id": "live18",
+    "sourceStart": 13.5,
+    "sourceEnd": 15.6,
+    "firstLastMeanDifference": 10.02686149691358
+  },
+  {
+    "id": "live19",
+    "sourceStart": 15.6,
+    "sourceEnd": 18.833333333333332,
+    "firstLastMeanDifference": 17.055378729423868
+  },
+  {
+    "id": "live20",
+    "sourceStart": 18.0,
+    "sourceEnd": 21.9,
+    "firstLastMeanDifference": 16.469891332304528
+  }
+]

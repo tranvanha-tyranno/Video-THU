@@ -1,0 +1,15 @@
+{
+  "id": "u12",
+  "captionText": "Nhìn lên phía trên, kết quả hoạt động kinh doanh thuần âm khoảng chín nghìn lẻ sáu tỷ đồng. Đây là số hợp nhất đã tính thu nhập và chi phí tài chính, không riêng bán ô tô. Trong khi đó, lợi nhuận khác dương hơn hai mươi nghìn tỷ. Khoản nào đã tạo ra phần chênh ấy?",
+  "text": "Nhìn lên phía trên, kết quả hoạt động kinh doanh thuần âm khoảng chín nghìn lẻ sáu tỷ đồng. Đây là số hợp nhất đã tính thu nhập và chi phí tài chính, không riêng bán ô tô. Trong khi đó, lợi nhuận khác dương hơn hai mươi nghìn tỷ. Khoản nào đã tạo ra phần chênh ấy?",
+  "requestSHA256": "7f44b915eefc13a59ff3aa082232a54b2bb88fc2449132881b5d23b83c09d616",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.7,
+  "sha256": "b0077185941219eb7e84f7db355ff98372baf0d18ae83a720e14ce86e51a9024",
+  "wallSeconds": 16.661641400074586,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

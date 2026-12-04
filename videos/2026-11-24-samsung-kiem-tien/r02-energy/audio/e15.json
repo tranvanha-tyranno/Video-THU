@@ -1,0 +1,15 @@
+{
+  "id": "e15",
+  "text": "Vậy vì sao ba tháng vượt cả một năm? Điện thoại là thứ mình thấy mỗi ngày, nhưng trong quý đang xét, mảng bán dẫn mới kéo phần lãi lớn nhất. Nhu cầu AI, nguồn cung chưa theo kịp, giá và sản phẩm giá trị cao cùng tạo lực đẩy. Lần sau đọc tin một hãng lãi lớn, bạn thử mở cánh cửa phía sau: họ thực sự đang bán thứ gì?",
+  "captionText": "Vậy vì sao ba tháng vượt cả một năm? Điện thoại là thứ mình thấy mỗi ngày, nhưng trong quý đang xét, mảng bán dẫn mới kéo phần lãi lớn nhất. Nhu cầu AI, nguồn cung chưa theo kịp, giá và sản phẩm giá trị cao cùng tạo lực đẩy. Lần sau đọc tin một hãng lãi lớn, bạn thử mở cánh cửa phía sau: họ thực sự đang bán thứ gì?",
+  "requestSHA256": "928c12f762a13516a891305b4437fd7207bb5b6eab847507e813ec8981866d3f",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.89,
+  "sha256": "67f2936cc09c99041aede19bf009b64d842e1e63ebaa76a29664ace19009d5a8",
+  "wallSeconds": 23.390982499928214,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

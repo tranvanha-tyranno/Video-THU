@@ -1,0 +1,62 @@
+[
+  {
+    "file": "research/2026_1Q_conference_eng.pdf",
+    "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_1Q_conference_eng.pdf",
+    "sha256": "33140e1501207e19741efa7220b9cd39a4f68ba288854b526ab26a6a17e1db83",
+    "bytes": 3189361
+  },
+  {
+    "file": "research/2025_4Q_conference_eng.pdf",
+    "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_conference_eng.pdf",
+    "sha256": "3d6e2e12d3a28376ad93833b01429d3bb1bd306eadb866c890f463ec116b0325",
+    "bytes": 2373240
+  },
+  {
+    "file": "research/2026_3Q_conference_eng.pdf",
+    "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_conference_eng.pdf",
+    "sha256": "f3b09471a839eee5b0360ef9ecf9cd62ec75910174758a13a86562975fc7e241",
+    "bytes": 2043086
+  },
+  {
+    "file": "research/2026_Q1_reviewed.pdf",
+    "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_all.pdf",
+    "sha256": "79ebff77d3484d1dd0fa3ed1b33c2089a2088ddb192f757575ffb6abf7f3b2ed",
+    "bytes": 1859219
+  },
+  {
+    "file": "research/2025_audited.pdf",
+    "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter04_all.pdf",
+    "sha256": "533412fef907b699c3ce52e060a5717c25acbbc598de5a001b3a0dc9577a3574",
+    "bytes": 1453824
+  },
+  {
+    "file": "research/2026_Q3_reviewed_ko.pdf",
+    "url": "https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter03_all.pdf",
+    "sha256": "f4abca54b383dc21408fbc806e1a164d31bec81e807c96994aebd3ec0b545a01",
+    "bytes": 464630
+  },
+  {
+    "file": "assets/originals/server.mp4",
+    "url": "https://videos.pexels.com/video-files/7140928/7140928-uhd_3840_2160_24fps.mp4",
+    "sha256": "868a229245f1350e4231ea016c8969918d5d784cde3d99577ed03a0807000c17",
+    "bytes": 26407412
+  },
+  {
+    "file": "assets/originals/board.mp4",
+    "url": "https://videos.pexels.com/video-files/2376866/2376866-hd_1920_1080_24fps.mp4",
+    "sha256": "c24cb385f7bafbe17a6a84c73e050350cd45e4acda150e783d9a9681ca70da68",
+    "bytes": 8110405
+  },
+  {
+    "file": "assets/originals/samsung-phone.jpg",
+    "url": "https://images.pexels.com/photos/30466737/pexels-photo-30466737.jpeg",
+    "sha256": "d257797c3458a8ebdee445ad5916b0aeaffe821756deb290fa750864a896fc79",
+    "bytes": 3172055
+  },
+  {
+    "file": "assets/originals/samsung-phone-2.jpg",
+    "url": "https://images.pexels.com/photos/30466750/pexels-photo-30466750.jpeg",
+    "sha256": "1b441976bdec9c3659c7e1d6db9c756e5b28bed5fa6f73ece502c4a4ec7d0b08",
+    "bytes": 1051307
+  }
+]

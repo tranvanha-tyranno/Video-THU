@@ -1,0 +1,15 @@
+{
+  "id": "e16",
+  "text": "Bạn từng nghĩ điện thoại hay bộ nhớ mới là động cơ kiếm lãi của Sam-sung? Kể mình nghe ở bình luận nhé. Nếu thích cùng Cú Đèn mở những cánh cửa như vậy, bạn có thể đăng ký kênh. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "captionText": "Bạn từng nghĩ điện thoại hay bộ nhớ mới là động cơ kiếm lãi của Samsung? Kể mình nghe ở bình luận nhé. Nếu thích cùng Cú Đèn mở những cánh cửa như vậy, bạn có thể đăng ký kênh. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "requestSHA256": "eb93eda371e468a7381f96a3eda166d2799c94b2d51c6983ab3099a9cf731704",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.93,
+  "sha256": "fdb7c4da638e0de1fef7c7b16ef393de3cdb7f2eae6cb32ad4e75c93725888a5",
+  "wallSeconds": 21.9534910999937,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,40 @@
+{
+  "pexelsID": "4388349",
+  "pageURL": "https://www.pexels.com/video/a-drone-video-over-a-coastal-city-4388349/",
+  "creator": "Đình Luật",
+  "intendedSubject": "vietnam-coastal-city",
+  "dimensions": [
+    "1280_720",
+    "1920_1080",
+    "3840_2160"
+  ],
+  "fps": [
+    25,
+    30,
+    24,
+    50,
+    60,
+    29,
+    23
+  ],
+  "id": "pexels-4388349",
+  "file": "raw/pexels-4388349.mp4",
+  "sha256": "f31e3b78e4922d25e0ea4d4e790a2c9506ac32787a210efac12f1b1731b905b7",
+  "bytes": 11743828,
+  "durationSeconds": 33.22,
+  "downloadURL": "https://videos.pexels.com/video-files/4388349/4388349-hd_1280_720_50fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 2.529,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-4388349.jpg"
+  },
+  "sourceRole": "Illustrative Vietnam city footage; does not establish current conditions, group operations or funding.",
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

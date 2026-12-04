@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "hook",
+    "seconds": 7.233333333333333,
+    "script": "Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản. Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Apple giữ lại bao nhiêu sau khi trừ giá vốn? Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.",
+    "asr": "Bạn cầm chức iPhone, nhìn hóa đơn rồi thấy 30 triệu đồng vừa rơi tay khoản. Mình hỏi 1 câu rất cụ thể, trong 30 triệu đó, áp bổ giữ lại bao nhiêu sau khi chứ giá vốn? Mình sẽ theo chương máy từ quầy bán hàng vào tận trang báo cáo để team xem có thể tính được đến đâu."
+  },
+  {
+    "scene": "vat",
+    "seconds": 57.9,
+    "script": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám. Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám. Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.",
+    "asr": "Dạ sử giá trước thuế là 100 đồng, cộng tám đồng thuế thì bạn trả 108. Hoa đơn 30 triệu, đã là số ở cuối phép cộng đó, muốn đi ngược mình lấy 30 triệu chia trong 1,08. Kết quả sắp xì 27 triệu 780.000 đồng, phần còn lại khoảng 2 triệu 220.000 là thuế."
+  },
+  {
+    "scene": "revenue",
+    "seconds": 151.83333333333334,
+    "script": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng iPhone, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu. Apple ghi doanh thu iPhone khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la. Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.",
+    "asr": "Mở trang 26 báo cáo năm tải chính 2026, tim rộng iPhone rồi nhìn cột năm 2026. Apple ghi doanh thu iPhone khoảng 254 tỷ USD, bảng gốc dùng đơn vị triệu USD. Doanh thu ấy gom nhiều đời máy, cấu hình và thị trưởng, câu hỏi mình đang cầm trên tay chỉ hỏi về một trước."
+  },
+  {
+    "scene": "margin",
+    "seconds": 188.06666666666666,
+    "script": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Products và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm. Nhóm sản phẩm ở đây có iPhone, máy Mac, iPad, thiết bị đeo, đồ gia dụng và phụ kiện. Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.",
+    "asr": "Trang 27 là chỗ cần nhìn ở mục tỷ lệ Lãi Gột, Dòng P, Gió Đất và Cột năm 2026 giao nhau tại 39,3%. Ngóm sản phẩm ở đây có iPhone, máy Mark, iPad, thiết bị đào, đồ ra dụng và phụ kiện. Nói theo cách dễ hình dùng, mỗi 100 đồng doanh thu sản phẩm để lại bình quân 39 đồng 3 tiền Lãi Gột."
+  },
+  {
+    "scene": "multiply",
+    "seconds": 246.23333333333332,
+    "script": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm. Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp. Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.",
+    "asr": "Giờ mình đặt 2 màu dấy cạnh nhau. Màu thứ nhất là khoảng 27,78 triệu đồng trước thuế, màu kia ghi 39,3%. Lấy số tiền trước thuế nhân tỷ lệ này mình ra khoảng 10 triệu 900.000 đồng lãi gộp. Điều kiện của Phép Nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo."
+  },
+  {
+    "scene": "channel",
+    "seconds": 335.43333333333334,
+    "script": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai. Apple cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại. Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của iPhone bán qua đại lý ở Việt Nam.",
+    "asr": "Báo cáo năm tài chính 2026, nếu ngay phần kênh phân phối ở Trang Hai, Apple cho biết khoảng 60% tổng doanh thu thuần đi qua các kênh giãn tiếp như nhà mạng và nhà bán lại. Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của iPhone bán qua đại lý ở Việt Nam."
+  },
+  {
+    "scene": "costs",
+    "seconds": 390.06666666666666,
+    "script": "Quay lại trang hai mươi bảy báo cáo Apple. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động. Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu. Đó là chi phí của toàn Apple. Mình chưa có cách chia con số đó cho từng chiếc iPhone.",
+    "asr": "Quay lại trang 27 báo cáo Apple, ngay dưới phần lãi gột là các khoản chi phí hoạt động. Công ty Gizia Nghìn Kiều gô phát triển cùng với bán hàng, Quản lý và điều hành trung tổng 2 giòng khoảng 75,5 tỷ USD trong năm tài chính 2026. Đó là chi phí của toàn Apple. Mình chưa có cách chia còn số đó cho từng chiếc iPhone."
+  },
+  {
+    "scene": "services",
+    "seconds": 447.96666666666664,
+    "script": "Ở cùng trang đó, bạn còn thấy dòng Services, tức dịch vụ. Biên lãi gộp FY hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm. Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác. Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.",
+    "asr": "Ở cung trang đó bạn còn thấy dòng sơ vịt ức dịch vụ biến lãi gộp năm tài chính 2026 của nhóm này làm 76,2% Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác. Nếu sau khi mua máy bạn trả tiền dùng một gói lưu chữ, tiền thuê bao có lịch riêng và có giả vốn dịch vụ riêng."
+  },
+  {
+    "scene": "recap",
+    "seconds": 504.56666666666666,
+    "script": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng. Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng. Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.",
+    "asr": "Quay về thể giá 30 triệu, già định mua trực tiếp, tách thuê 8% thì còn khoảng 27,7-8 triệu đồng. Dùng mức 39,3% của nhóm sản phẩm, phép tính cho lãi gộc minh hoa khoảng 10 triệu 900.000 đồng. Với máy mua quà đại lý cần biết thêm giả hãng bán, với lại rong riêng theo máy, báo cáo công khai chưa đủ để tính."
+  }
+]

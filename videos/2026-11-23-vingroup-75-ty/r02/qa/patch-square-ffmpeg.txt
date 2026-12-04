@@ -1,0 +1,249 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-upgrade\square-picture-full.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:07:20.20, start: 0.000000, bitrate: 1582 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 1580 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #1, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u01.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:14.40, start: 0.000000, bitrate: 2793 kb/s
+  Stream #1:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 2790 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #2, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u02.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:15.33, start: 0.000000, bitrate: 1267 kb/s
+  Stream #2:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 1264 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #3, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u10.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:15.80, start: 0.000000, bitrate: 2430 kb/s
+  Stream #3:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 2427 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #4, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u12.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:14.07, start: 0.000000, bitrate: 153 kb/s
+  Stream #4:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 149 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #5, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u14.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:13.77, start: 0.000000, bitrate: 361 kb/s
+  Stream #5:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 357 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #6, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u18.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:16.20, start: 0.000000, bitrate: 734 kb/s
+  Stream #6:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 731 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #7, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u19.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:15.87, start: 0.000000, bitrate: 193 kb/s
+  Stream #7:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 190 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #8, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u20.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:14.43, start: 0.000000, bitrate: 2897 kb/s
+  Stream #8:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 2893 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #9, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u22.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:17.97, start: 0.000000, bitrate: 199 kb/s
+  Stream #9:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 196 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #10, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u26.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:15.97, start: 0.000000, bitrate: 179 kb/s
+  Stream #10:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 175 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #11, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u29.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:17.33, start: 0.000000, bitrate: 1269 kb/s
+  Stream #11:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 1265 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Input #12, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-patch\square-proof-u30.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.542
+  Duration: 00:00:16.90, start: 0.000000, bitrate: 1622 kb/s
+  Stream #12:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], 1619 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+      Side data:
+        ICC Profile
+Stream mapping:
+  Stream #0:0 (h264) -> overlay
+  Stream #1:0 (h264) -> setpts:default
+  Stream #2:0 (h264) -> setpts:default
+  Stream #3:0 (h264) -> setpts:default
+  Stream #4:0 (h264) -> setpts:default
+  Stream #5:0 (h264) -> setpts:default
+  Stream #6:0 (h264) -> setpts:default
+  Stream #7:0 (h264) -> setpts:default
+  Stream #8:0 (h264) -> setpts:default
+  Stream #9:0 (h264) -> setpts:default
+  Stream #10:0 (h264) -> setpts:default
+  Stream #11:0 (h264) -> setpts:default
+  Stream #12:0 (h264) -> setpts:default
+  overlay:default -> Stream #0:0 (libx264)
+Press [q] to stop, [?] for help
+[swscaler @ 0000016dd75bdc80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd75cac80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd75d7c40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd75e4c40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd75f1c00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd75fec00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd760bbc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd7618bc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd7626d40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd7634f00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd76430c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd7651280] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016dd765f400] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 0000016dc1ca1280] using SAR=1/1
+[libx264 @ 0000016dc1ca1280] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000016dc1ca1280] profile High, level 3.2, 4:2:0, 8-bit
+[libx264 @ 0000016dc1ca1280] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=4 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'C:\Users\tyranno\Documents\Project\Video-THU\videos\2026-11-23-vingroup-75-ty\r02\renderer-upgrade\square-picture-patched.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.542
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(pc, bt470bg/unknown/unknown, progressive), 1080x1080 [SAR 1:1 DAR 1:1], q=2-31, 30 fps, 15360 tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        ICC Profile
+        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    frame=   28 fps= 27 q=24.0 size=     512KiB time=00:00:00.86 bitrate=4840.0kbits/s speed=0.841x    frame=   56 fps= 36 q=24.0 size=    1280KiB time=00:00:01.80 bitrate=5825.6kbits/s speed=1.17x    frame=   90 fps= 44 q=24.0 size=    1792KiB time=00:00:02.93 bitrate=5004.7kbits/s speed=1.42x    frame=  121 fps= 47 q=24.0 size=    2304KiB time=00:00:03.96 bitrate=4758.3kbits/s speed=1.54x    frame=  147 fps= 48 q=24.0 size=    2560KiB time=00:00:04.83 bitrate=4339.0kbits/s speed=1.57x    frame=  170 fps= 47 q=24.0 size=    2816KiB time=00:00:05.60 bitrate=4119.5kbits/s speed=1.56x    frame=  193 fps= 47 q=24.0 size=    3072KiB time=00:00:06.36 bitrate=3952.8kbits/s speed=1.54x    frame=  213 fps= 46 q=24.0 size=    3328KiB time=00:00:07.03 bitrate=3876.3kbits/s speed=1.52x    frame=  221 fps= 43 q=24.0 size=    3328KiB time=00:00:07.30 bitrate=3734.7kbits/s speed=1.42x    frame=  238 fps= 42 q=24.0 size=    3584KiB time=00:00:07.86 bitrate=3732.3kbits/s speed=1.39x    frame=  255 fps= 41 q=24.0 size=    3840KiB time=00:00:08.43 bitrate=3730.2kbits/s speed=1.36x    frame=  303 fps= 45 q=24.0 size=    4096KiB time=00:00:10.03 bitrate=3344.3kbits/s speed= 1.5x    frame=  384 fps= 53 q=24.0 size=    4096KiB time=00:00:12.73 bitrate=2635.2kbits/s speed=1.77x    frame=  442 fps= 57 q=24.0 size=    4352KiB time=00:00:14.66 bitrate=2430.8kbits/s speed= 1.9x    frame=  457 fps= 55 q=24.0 size=    4608KiB time=00:00:15.16 bitrate=2489.0kbits/s speed=1.84x    frame=  472 fps= 54 q=24.0 size=    5120KiB time=00:00:15.66 bitrate=2677.2kbits/s speed=1.79x    frame=  490 fps= 53 q=24.0 size=    5376KiB time=00:00:16.26 bitrate=2707.4kbits/s speed=1.75x    frame=  504 fps= 51 q=24.0 size=    5632KiB time=00:00:16.73 bitrate=2757.2kbits/s speed=1.71x    frame=  534 fps= 52 q=24.0 size=    5888KiB time=00:00:17.73 bitrate=2720.0kbits/s speed=1.72x    frame=  606 fps= 56 q=24.0 size=    5888KiB time=00:00:20.13 bitrate=2395.8kbits/s speed=1.86x    frame=  662 fps= 58 q=24.0 size=    6144KiB time=00:00:22.00 bitrate=2287.8kbits/s speed=1.94x    frame=  727 fps= 61 q=24.0 size=    6144KiB time=00:00:24.16 bitrate=2082.7kbits/s speed=2.04x    frame=  806 fps= 65 q=24.0 size=    6144KiB time=00:00:26.80 bitrate=1878.1kbits/s speed=2.17x    frame=  883 fps= 69 q=24.0 size=    6144KiB time=00:00:29.36 bitrate=1713.9kbits/s speed=2.28x    frame=  949 fps= 71 q=24.0 size=    6400KiB time=00:00:31.56 bitrate=1660.9kbits/s speed=2.36x    frame= 1022 fps= 73 q=24.0 size=    6400KiB time=00:00:34.00 bitrate=1542.0kbits/s speed=2.44x    frame= 1115 fps= 77 q=24.0 size=    6400KiB time=00:00:37.10 bitrate=1413.2kbits/s speed=2.57x    frame= 1161 fps= 78 q=24.0 size=    6400KiB time=00:00:38.63 bitrate=1357.1kbits/s speed=2.58x    frame= 1244 fps= 80 q=24.0 size=    6400KiB time=00:00:41.40 bitrate=1266.4kbits/s speed=2.68x    frame= 1319 fps= 83 q=24.0 size=    6400KiB time=00:00:43.90 bitrate=1194.3kbits/s speed=2.75x    frame= 1415 fps= 86 q=24.0 size=    6656KiB time=00:00:47.10 bitrate=1157.7kbits/s speed=2.86x    frame= 1511 fps= 89 q=24.0 size=    6656KiB time=00:00:50.30 bitrate=1084.0kbits/s speed=2.96x    frame= 1613 fps= 92 q=24.0 size=    6656KiB time=00:00:53.70 bitrate=1015.4kbits/s speed=3.06x    frame= 1700 fps= 94 q=24.0 size=    6656KiB time=00:00:56.60 bitrate= 963.4kbits/s speed=3.14x    frame= 1791 fps= 96 q=24.0 size=    6656KiB time=00:00:59.63 bitrate= 914.4kbits/s speed=3.21x    frame= 1869 fps= 98 q=24.0 size=    6912KiB time=00:01:02.23 bitrate= 909.9kbits/s speed=3.26x    frame= 1945 fps= 99 q=24.0 size=    6912KiB time=00:01:04.76 bitrate= 874.3kbits/s speed=3.31x    frame= 2034 fps=101 q=24.0 size=    6912KiB time=00:01:07.73 bitrate= 836.0kbits/s speed=3.37x    frame= 2133 fps=103 q=24.0 size=    6912KiB time=00:01:11.03 bitrate= 797.1kbits/s speed=3.44x    frame= 2221 fps=105 q=24.0 size=    7168KiB time=00:01:13.96 bitrate= 793.9kbits/s speed= 3.5x    frame= 2321 fps=107 q=24.0 size=    7168KiB time=00:01:17.30 bitrate= 759.6kbits/s speed=3.57x    frame= 2416 fps=109 q=24.0 size=    7168KiB time=00:01:20.46 bitrate= 729.8kbits/s speed=3.63x    frame= 2509 fps=111 q=24.0 size=    7168KiB time=00:01:23.56 bitrate= 702.7kbits/s speed=3.68x    frame= 2551 fps=110 q=24.0 size=    7424KiB time=00:01:24.96 bitrate= 715.8kbits/s speed=3.66x    frame= 2579 fps=109 q=24.0 size=    7680KiB time=00:01:25.90 bitrate= 732.4kbits/s speed=3.62x    frame= 2597 fps=107 q=24.0 size=    7680KiB time=00:01:26.50 bitrate= 727.3kbits/s speed=3.57x    frame= 2623 fps=106 q=24.0 size=    7936KiB time=00:01:27.36 bitrate= 744.1kbits/s speed=3.53x    frame= 2643 fps=105 q=24.0 size=    8192KiB time=00:01:28.03 bitrate= 762.3kbits/s speed=3.49x    frame= 2665 fps=103 q=24.0 size=    8192KiB time=00:01:28.76 bitrate= 756.0kbits/s speed=3.44x    frame= 2681 fps=102 q=24.0 size=    8192KiB time=00:01:29.30 bitrate= 751.5kbits/s speed= 3.4x    frame= 2703 fps=101 q=24.0 size=    8448KiB time=00:01:30.03 bitrate= 768.7kbits/s speed=3.36x    frame= 2715 fps= 99 q=24.0 size=    8448KiB time=00:01:30.43 bitrate= 765.3kbits/s speed=3.31x    frame= 2731 fps= 98 q=24.0 size=    8704KiB time=00:01:30.96 bitrate= 783.8kbits/s speed=3.27x    frame= 2751 fps= 97 q=24.0 size=    8704KiB time=00:01:31.63 bitrate= 778.1kbits/s speed=3.23x    frame= 2763 fps= 96 q=24.0 size=    8960KiB time=00:01:32.03 bitrate= 797.5kbits/s speed=3.19x    frame= 2812 fps= 96 q=24.0 size=    8960KiB time=00:01:33.66 bitrate= 783.6kbits/s speed=3.19x    frame= 2899 fps= 97 q=24.0 size=    8960KiB time=00:01:36.56 bitrate= 760.1kbits/s speed=3.23x    frame= 2962 fps= 97 q=24.0 size=    8960KiB time=00:01:38.66 bitrate= 743.9kbits/s speed=3.24x    frame= 2989 fps= 97 q=24.0 size=    9472KiB time=00:01:39.56 bitrate= 779.3kbits/s speed=3.22x    frame= 3008 fps= 96 q=24.0 size=    9472KiB time=00:01:40.20 bitrate= 774.4kbits/s speed=3.19x    frame= 3028 fps= 95 q=24.0 size=    9728KiB time=00:01:40.86 bitrate= 790.1kbits/s speed=3.16x    frame= 3057 fps= 94 q=24.0 size=    9984KiB time=00:01:41.83 bitrate= 803.2kbits/s speed=3.14x    frame= 3076 fps= 93 q=24.0 size=    9984KiB time=00:01:42.46 bitrate= 798.2kbits/s speed=3.11x    frame= 3099 fps= 92 q=24.0 size=   10240KiB time=00:01:43.23 bitrate= 812.6kbits/s speed=3.08x    frame= 3124 fps= 92 q=24.0 size=   10496KiB time=00:01:44.06 bitrate= 826.2kbits/s speed=3.06x    frame= 3142 fps= 91 q=24.0 size=   10496KiB time=00:01:44.66 bitrate= 821.5kbits/s speed=3.03x    frame= 3171 fps= 90 q=24.0 size=   10752KiB time=00:01:45.63 bitrate= 833.8kbits/s speed=3.01x    frame= 3196 fps= 90 q=24.0 size=   11008KiB time=00:01:46.46 bitrate= 847.0kbits/s speed=2.99x    frame= 3240 fps= 90 q=24.0 size=   11264KiB time=00:01:47.93 bitrate= 854.9kbits/s speed=2.99x    frame= 3327 fps= 91 q=24.0 size=   11264KiB time=00:01:50.83 bitrate= 832.6kbits/s speed=3.03x    frame= 3388 fps= 91 q=24.0 size=   11264KiB time=00:01:52.86 bitrate= 817.6kbits/s speed=3.04x    frame= 3455 fps= 92 q=24.0 size=   11264KiB time=00:01:55.10 bitrate= 801.7kbits/s speed=3.06x    frame= 3476 fps= 91 q=24.0 size=   11520KiB time=00:01:55.80 bitrate= 815.0kbits/s speed=3.03x    frame= 3494 fps= 90 q=24.0 size=   11776KiB time=00:01:56.40 bitrate= 828.8kbits/s speed=3.01x    frame= 3508 fps= 90 q=24.0 size=   11776KiB time=00:01:56.86 bitrate= 825.5kbits/s speed=2.98x    frame= 3528 fps= 89 q=24.0 size=   11776KiB time=00:01:57.53 bitrate= 820.8kbits/s speed=2.96x    frame= 3543 fps= 88 q=24.0 size=   12032KiB time=00:01:58.03 bitrate= 835.1kbits/s speed=2.93x    frame= 3559 fps= 87 q=24.0 size=   12032KiB time=00:01:58.56 bitrate= 831.3kbits/s speed=2.91x    frame= 3612 fps= 88 q=24.0 size=   12032KiB time=00:02:00.33 bitrate= 819.1kbits/s speed=2.92x    frame= 3686 fps= 88 q=24.0 size=   12288KiB time=00:02:02.80 bitrate= 819.7kbits/s speed=2.94x    frame= 3735 fps= 88 q=24.0 size=   12288KiB time=00:02:04.43 bitrate= 809.0kbits/s speed=2.94x    frame= 3799 fps= 89 q=24.0 size=   12288KiB time=00:02:06.56 bitrate= 795.3kbits/s speed=2.96x    frame= 3876 fps= 89 q=24.0 size=   12288KiB time=00:02:09.13 bitrate= 779.5kbits/s speed=2.98x    frame= 3905 fps= 89 q=24.0 size=   12544KiB time=00:02:10.10 bitrate= 789.9kbits/s speed=2.97x    frame= 3919 fps= 88 q=24.0 size=   12800KiB time=00:02:10.56 bitrate= 803.1kbits/s speed=2.94x    frame= 3939 fps= 88 q=24.0 size=   13056KiB time=00:02:11.23 bitrate= 815.0kbits/s speed=2.93x    frame= 3959 fps= 87 q=24.0 size=   13312KiB time=00:02:11.90 bitrate= 826.8kbits/s speed=2.91x    frame= 3975 fps= 87 q=24.0 size=   13568KiB time=00:02:12.43 bitrate= 839.3kbits/s speed=2.89x    frame= 3995 fps= 86 q=24.0 size=   13568KiB time=00:02:13.10 bitrate= 835.1kbits/s speed=2.87x    frame= 4012 fps= 86 q=24.0 size=   13824KiB time=00:02:13.66 bitrate= 847.2kbits/s speed=2.85x    frame= 4033 fps= 85 q=24.0 size=   14080KiB time=00:02:14.36 bitrate= 858.4kbits/s speed=2.83x    frame= 4048 fps= 84 q=24.0 size=   14336KiB time=00:02:14.86 bitrate= 870.8kbits/s speed=2.81x    frame= 4072 fps= 84 q=24.0 size=   14336KiB time=00:02:15.66 bitrate= 865.7kbits/s speed= 2.8x    frame= 4096 fps= 84 q=24.0 size=   14592KiB time=00:02:16.46 bitrate= 876.0kbits/s speed=2.79x    frame= 4120 fps= 83 q=24.0 size=   14848KiB time=00:02:17.26 bitrate= 886.1kbits/s speed=2.77x    frame= 4139 fps= 83 q=24.0 size=   15104KiB time=00:02:17.90 bitrate= 897.3kbits/s speed=2.76x    frame= 4161 fps= 82 q=24.0 size=   15360KiB time=00:02:18.63 bitrate= 907.6kbits/s speed=2.74x    frame= 4187 fps= 82 q=24.0 size=   15616KiB time=00:02:19.50 bitrate= 917.0kbits/s speed=2.73x    frame= 4211 fps= 82 q=24.0 size=   15872KiB time=00:02:20.30 bitrate= 926.8kbits/s speed=2.72x    frame= 4234 fps= 81 q=24.0 size=   16128KiB time=00:02:21.06 bitrate= 936.6kbits/s speed=2.71x    frame= 4285 fps= 81 q=24.0 size=   16128KiB time=00:02:22.76 bitrate= 925.4kbits/s speed=2.71x    frame= 4370 fps= 82 q=24.0 size=   16384KiB time=00:02:25.60 bitrate= 921.8kbits/s speed=2.74x    frame= 4409 fps= 82 q=24.0 size=   17152KiB time=00:02:26.90 bitrate= 956.5kbits/s speed=2.74x    frame= 4430 fps= 82 q=24.0 size=   17408KiB time=00:02:27.60 bitrate= 966.2kbits/s speed=2.73x    frame= 4452 fps= 81 q=24.0 size=   17920KiB time=00:02:28.33 bitrate= 989.7kbits/s speed=2.71x    frame= 4483 fps= 81 q=24.0 size=   18432KiB time=00:02:29.36 bitrate=1010.9kbits/s speed=2.71x    frame= 4522 fps= 81 q=24.0 size=   18944KiB time=00:02:30.66 bitrate=1030.0kbits/s speed= 2.7x    frame= 4610 fps= 82 q=24.0 size=   18944KiB time=00:02:33.60 bitrate=1010.3kbits/s speed=2.73x    frame= 4706 fps= 83 q=24.0 size=   18944KiB time=00:02:36.80 bitrate= 989.7kbits/s speed=2.76x    frame= 4797 fps= 84 q=24.0 size=   18944KiB time=00:02:39.83 bitrate= 970.9kbits/s speed=2.79x    frame= 4887 fps= 85 q=24.0 size=   19200KiB time=00:02:42.83 bitrate= 965.9kbits/s speed=2.82x    frame= 4972 fps= 85 q=24.0 size=   19200KiB time=00:02:45.66 bitrate= 949.4kbits/s speed=2.84x    frame= 5055 fps= 86 q=24.0 size=   19200KiB time=00:02:48.43 bitrate= 933.8kbits/s speed=2.87x    frame= 5140 fps= 87 q=24.0 size=   19200KiB time=00:02:51.26 bitrate= 918.4kbits/s speed=2.89x    frame= 5222 fps= 87 q=24.0 size=   19200KiB time=00:02:54.00 bitrate= 903.9kbits/s speed=2.91x    frame= 5269 fps= 87 q=24.0 size=   19456KiB time=00:02:55.56 bitrate= 907.8kbits/s speed=2.91x    frame= 5300 fps= 87 q=24.0 size=   19456KiB time=00:02:56.60 bitrate= 902.5kbits/s speed= 2.9x    frame= 5345 fps= 87 q=24.0 size=   19712KiB time=00:02:58.10 bitrate= 906.7kbits/s speed= 2.9x    frame= 5386 fps= 87 q=24.0 size=   19712KiB time=00:02:59.46 bitrate= 899.8kbits/s speed= 2.9x    frame= 5466 fps= 88 q=24.0 size=   19712KiB time=00:03:02.13 bitrate= 886.6kbits/s speed=2.92x    frame= 5547 fps= 88 q=24.0 size=   19712KiB time=00:03:04.83 bitrate= 873.7kbits/s speed=2.94x    frame= 5630 fps= 89 q=24.0 size=   19712KiB time=00:03:07.60 bitrate= 860.8kbits/s speed=2.96x    frame= 5691 fps= 89 q=24.0 size=   19968KiB time=00:03:09.63 bitrate= 862.6kbits/s speed=2.97x    frame= 5715 fps= 89 q=24.0 size=   19968KiB time=00:03:10.43 bitrate= 859.0kbits/s speed=2.95x    frame= 5745 fps= 88 q=24.0 size=   19968KiB time=00:03:11.43 bitrate= 854.5kbits/s speed=2.95x    frame= 5779 fps= 88 q=24.0 size=   20224KiB time=00:03:12.56 bitrate= 860.4kbits/s speed=2.94x    frame= 5872 fps= 89 q=24.0 size=   20224KiB time=00:03:15.66 bitrate= 846.7kbits/s speed=2.96x    frame= 5954 fps= 89 q=24.0 size=   20224KiB time=00:03:18.40 bitrate= 835.1kbits/s speed=2.98x    frame= 6033 fps= 90 q=24.0 size=   20480KiB time=00:03:21.03 bitrate= 834.6kbits/s speed=   3x    frame= 6097 fps= 90 q=24.0 size=   20480KiB time=00:03:23.16 bitrate= 825.8kbits/s speed=3.01x    frame= 6123 fps= 90 q=24.0 size=   20480KiB time=00:03:24.03 bitrate= 822.3kbits/s speed=   3x    frame= 6149 fps= 90 q=24.0 size=   20736KiB time=00:03:24.90 bitrate= 829.0kbits/s speed=2.99x    frame= 6173 fps= 89 q=24.0 size=   20992KiB time=00:03:25.70 bitrate= 836.0kbits/s speed=2.98x    frame= 6193 fps= 89 q=24.0 size=   20992KiB time=00:03:26.36 bitrate= 833.3kbits/s speed=2.96x    frame= 6211 fps= 89 q=24.0 size=   21248KiB time=00:03:26.96 bitrate= 841.0kbits/s speed=2.95x    frame= 6229 fps= 88 q=24.0 size=   21248KiB time=00:03:27.56 bitrate= 838.6kbits/s speed=2.94x    frame= 6251 fps= 88 q=24.0 size=   21504KiB time=00:03:28.30 bitrate= 845.7kbits/s speed=2.93x    frame= 6271 fps= 87 q=24.0 size=   21760KiB time=00:03:28.96 bitrate= 853.0kbits/s speed=2.91x    frame= 6342 fps= 88 q=24.0 size=   21760KiB time=00:03:31.33 bitrate= 843.5kbits/s speed=2.93x    frame= 6408 fps= 88 q=24.0 size=   21760KiB time=00:03:33.53 bitrate= 834.8kbits/s speed=2.94x    frame= 6489 fps= 89 q=24.0 size=   21760KiB time=00:03:36.23 bitrate= 824.4kbits/s speed=2.95x    frame= 6580 fps= 89 q=24.0 size=   22016KiB time=00:03:39.26 bitrate= 822.5kbits/s speed=2.97x    frame= 6668 fps= 90 q=24.0 size=   22016KiB time=00:03:42.20 bitrate= 811.7kbits/s speed=2.99x    frame= 6758 fps= 90 q=24.0 size=   22016KiB time=00:03:45.20 bitrate= 800.9kbits/s speed=3.01x    frame= 6845 fps= 91 q=24.0 size=   22272KiB time=00:03:48.10 bitrate= 799.9kbits/s speed=3.03x    frame= 6930 fps= 91 q=24.0 size=   22272KiB time=00:03:50.93 bitrate= 790.1kbits/s speed=3.05x    frame= 6979 fps= 91 q=24.0 size=   22272KiB time=00:03:52.56 bitrate= 784.5kbits/s speed=3.05x    frame= 7002 fps= 91 q=24.0 size=   22528KiB time=00:03:53.33 bitrate= 790.9kbits/s speed=3.04x    frame= 7022 fps= 91 q=24.0 size=   22528KiB time=00:03:54.00 bitrate= 788.7kbits/s speed=3.02x    frame= 7044 fps= 90 q=24.0 size=   22784KiB time=00:03:54.73 bitrate= 795.1kbits/s speed=3.01x    frame= 7058 fps= 90 q=24.0 size=   22784KiB time=00:03:55.20 bitrate= 793.6kbits/s speed=   3x    frame= 7085 fps= 90 q=24.0 size=   23040KiB time=00:03:56.10 bitrate= 799.4kbits/s speed=2.99x    frame= 7113 fps= 90 q=24.0 size=   23040KiB time=00:03:57.03 bitrate= 796.3kbits/s speed=2.98x    frame= 7135 fps= 89 q=24.0 size=   23296KiB time=00:03:57.76 bitrate= 802.6kbits/s speed=2.97x    frame= 7172 fps= 89 q=24.0 size=   23296KiB time=00:03:59.00 bitrate= 798.5kbits/s speed=2.97x    frame= 7251 fps= 90 q=24.0 size=   23296KiB time=00:04:01.63 bitrate= 789.8kbits/s speed=2.98x    frame= 7319 fps= 90 q=24.0 size=   23552KiB time=00:04:03.90 bitrate= 791.1kbits/s speed=2.99x    frame= 7380 fps= 90 q=24.0 size=   23552KiB time=00:04:05.93 bitrate= 784.5kbits/s speed=   3x    frame= 7456 fps= 90 q=24.0 size=   23552KiB time=00:04:08.46 bitrate= 776.5kbits/s speed=3.01x    frame= 7543 fps= 91 q=24.0 size=   23552KiB time=00:04:11.36 bitrate= 767.6kbits/s speed=3.03x    frame= 7626 fps= 91 q=24.0 size=   23552KiB time=00:04:14.13 bitrate= 759.2kbits/s speed=3.04x    frame= 7711 fps= 92 q=24.0 size=   23552KiB time=00:04:16.96 bitrate= 750.8kbits/s speed=3.06x    frame= 7795 fps= 92 q=24.0 size=   23808KiB time=00:04:19.76 bitrate= 750.8kbits/s speed=3.07x    frame= 7877 fps= 93 q=24.0 size=   23808KiB time=00:04:22.50 bitrate= 743.0kbits/s speed=3.08x    frame= 7938 fps= 93 q=24.0 size=   23808KiB time=00:04:24.53 bitrate= 737.3kbits/s speed=3.09x    frame= 7956 fps= 92 q=24.0 size=   24320KiB time=00:04:25.13 bitrate= 751.4kbits/s speed=3.08x    frame= 7968 fps= 92 q=24.0 size=   24320KiB time=00:04:25.53 bitrate= 750.3kbits/s speed=3.06x    frame= 7980 fps= 92 q=24.0 size=   24320KiB time=00:04:25.93 bitrate= 749.2kbits/s speed=3.05x    frame= 7995 fps= 91 q=24.0 size=   24576KiB time=00:04:26.43 bitrate= 755.6kbits/s speed=3.04x    frame= 8007 fps= 91 q=24.0 size=   24832KiB time=00:04:26.83 bitrate= 762.4kbits/s speed=3.03x    frame= 8020 fps= 90 q=24.0 size=   24832KiB time=00:04:27.26 bitrate= 761.1kbits/s speed=3.01x    frame= 8035 fps= 90 q=24.0 size=   25088KiB time=00:04:27.76 bitrate= 767.5kbits/s speed=   3x    frame= 8049 fps= 90 q=24.0 size=   25344KiB time=00:04:28.23 bitrate= 774.0kbits/s speed=2.99x    frame= 8058 fps= 89 q=24.0 size=   25344KiB time=00:04:28.53 bitrate= 773.2kbits/s speed=2.97x    frame= 8075 fps= 89 q=24.0 size=   25600KiB time=00:04:29.10 bitrate= 779.3kbits/s speed=2.96x    frame= 8093 fps= 89 q=24.0 size=   25600KiB time=00:04:29.70 bitrate= 777.6kbits/s speed=2.95x    frame= 8106 fps= 88 q=24.0 size=   25856KiB time=00:04:30.13 bitrate= 784.1kbits/s speed=2.94x    frame= 8121 fps= 88 q=24.0 size=   25856KiB time=00:04:30.63 bitrate= 782.7kbits/s speed=2.93x    frame= 8134 fps= 88 q=24.0 size=   26112KiB time=00:04:31.06 bitrate= 789.1kbits/s speed=2.92x    frame= 8146 fps= 87 q=24.0 size=   26112KiB time=00:04:31.46 bitrate= 788.0kbits/s speed=2.91x    frame= 8158 fps= 87 q=24.0 size=   26368KiB time=00:04:31.86 bitrate= 794.5kbits/s speed= 2.9x    frame= 8174 fps= 87 q=24.0 size=   26624KiB time=00:04:32.40 bitrate= 800.7kbits/s speed=2.89x    frame= 8196 fps= 86 q=24.0 size=   26880KiB time=00:04:33.13 bitrate= 806.2kbits/s speed=2.88x    frame= 8215 fps= 86 q=24.0 size=   27136KiB time=00:04:33.76 bitrate= 812.0kbits/s speed=2.87x    frame= 8230 fps= 86 q=24.0 size=   27136KiB time=00:04:34.26 bitrate= 810.5kbits/s speed=2.86x    frame= 8250 fps= 86 q=24.0 size=   27392KiB time=00:04:34.93 bitrate= 816.2kbits/s speed=2.85x    frame= 8266 fps= 85 q=24.0 size=   27648KiB time=00:04:35.46 bitrate= 822.2kbits/s speed=2.84x    frame= 8281 fps= 85 q=24.0 size=   27648KiB time=00:04:35.96 bitrate= 820.7kbits/s speed=2.83x    frame= 8310 fps= 85 q=24.0 size=   27904KiB time=00:04:36.93 bitrate= 825.4kbits/s speed=2.83x    frame= 8370 fps= 85 q=24.0 size=   27904KiB time=00:04:38.93 bitrate= 819.5kbits/s speed=2.83x    frame= 8392 fps= 85 q=24.0 size=   28160KiB time=00:04:39.66 bitrate= 824.9kbits/s speed=2.82x    frame= 8415 fps= 85 q=24.0 size=   28416KiB time=00:04:40.43 bitrate= 830.1kbits/s speed=2.82x    frame= 8443 fps= 84 q=24.0 size=   28672KiB time=00:04:41.36 bitrate= 834.8kbits/s speed=2.81x    frame= 8472 fps= 84 q=24.0 size=   28928KiB time=00:04:42.33 bitrate= 839.4kbits/s speed=2.81x    frame= 8496 fps= 84 q=24.0 size=   29184KiB time=00:04:43.13 bitrate= 844.4kbits/s speed= 2.8x    frame= 8526 fps= 84 q=24.0 size=   29440KiB time=00:04:44.13 bitrate= 848.8kbits/s speed= 2.8x    frame= 8586 fps= 84 q=24.0 size=   29696KiB time=00:04:46.13 bitrate= 850.2kbits/s speed= 2.8x    frame= 8662 fps= 84 q=24.0 size=   29696KiB time=00:04:48.66 bitrate= 842.7kbits/s speed=2.81x    frame= 8755 fps= 85 q=24.0 size=   29696KiB time=00:04:51.76 bitrate= 833.8kbits/s speed=2.83x    frame= 8830 fps= 85 q=24.0 size=   29952KiB time=00:04:54.26 bitrate= 833.8kbits/s speed=2.84x    frame= 8904 fps= 85 q=24.0 size=   29952KiB time=00:04:56.73 bitrate= 826.9kbits/s speed=2.85x    frame= 8974 fps= 86 q=24.0 size=   29952KiB time=00:04:59.06 bitrate= 820.4kbits/s speed=2.86x    frame= 9037 fps= 86 q=24.0 size=   29952KiB time=00:05:01.16 bitrate= 814.7kbits/s speed=2.86x    frame= 9101 fps= 86 q=24.0 size=   29952KiB time=00:05:03.30 bitrate= 809.0kbits/s speed=2.87x    frame= 9180 fps= 86 q=24.0 size=   29952KiB time=00:05:05.93 bitrate= 802.0kbits/s speed=2.88x    frame= 9261 fps= 87 q=24.0 size=   30208KiB time=00:05:08.63 bitrate= 801.8kbits/s speed=2.89x    frame= 9340 fps= 87 q=24.0 size=   30208KiB time=00:05:11.26 bitrate= 795.0kbits/s speed= 2.9x    frame= 9442 fps= 88 q=24.0 size=   30208KiB time=00:05:14.66 bitrate= 786.4kbits/s speed=2.92x    frame= 9521 fps= 88 q=24.0 size=   30208KiB time=00:05:17.30 bitrate= 779.9kbits/s speed=2.93x    frame= 9602 fps= 88 q=24.0 size=   30464KiB time=00:05:20.00 bitrate= 779.9kbits/s speed=2.94x    frame= 9686 fps= 89 q=24.0 size=   30464KiB time=00:05:22.80 bitrate= 773.1kbits/s speed=2.95x    frame= 9760 fps= 89 q=24.0 size=   30464KiB time=00:05:25.26 bitrate= 767.3kbits/s speed=2.96x    frame= 9832 fps= 89 q=24.0 size=   30464KiB time=00:05:27.66 bitrate= 761.6kbits/s speed=2.97x    frame= 9868 fps= 89 q=24.0 size=   30720KiB time=00:05:28.86 bitrate= 765.2kbits/s speed=2.97x    frame= 9895 fps= 89 q=24.0 size=   30720KiB time=00:05:29.76 bitrate= 763.1kbits/s speed=2.96x    frame= 9922 fps= 89 q=24.0 size=   30720KiB time=00:05:30.66 bitrate= 761.1kbits/s speed=2.95x    frame= 9945 fps= 88 q=24.0 size=   30720KiB time=00:05:31.43 bitrate= 759.3kbits/s speed=2.95x    frame= 9970 fps= 88 q=24.0 size=   30976KiB time=00:05:32.26 bitrate= 763.7kbits/s speed=2.94x    frame=10033 fps= 88 q=24.0 size=   30976KiB time=00:05:34.36 bitrate= 758.9kbits/s speed=2.95x    frame=10106 fps= 89 q=24.0 size=   30976KiB time=00:05:36.80 bitrate= 753.4kbits/s speed=2.95x    frame=10183 fps= 89 q=24.0 size=   30976KiB time=00:05:39.36 bitrate= 747.7kbits/s speed=2.96x    frame=10282 fps= 89 q=24.0 size=   30976KiB time=00:05:42.66 bitrate= 740.5kbits/s speed=2.98x    frame=10356 fps= 90 q=24.0 size=   31232KiB time=00:05:45.13 bitrate= 741.3kbits/s speed=2.99x    frame=10409 fps= 90 q=24.0 size=   31488KiB time=00:05:46.90 bitrate= 743.6kbits/s speed=2.99x    frame=10423 fps= 89 q=24.0 size=   31744KiB time=00:05:47.36 bitrate= 748.6kbits/s speed=2.98x    frame=10431 fps= 89 q=24.0 size=   31744KiB time=00:05:47.63 bitrate= 748.1kbits/s speed=2.97x    frame=10443 fps= 89 q=24.0 size=   32000KiB time=00:05:48.03 bitrate= 753.2kbits/s speed=2.96x    frame=10455 fps= 89 q=24.0 size=   32256KiB time=00:05:48.43 bitrate= 758.4kbits/s speed=2.95x    frame=10475 fps= 88 q=24.0 size=   32512KiB time=00:05:49.10 bitrate= 762.9kbits/s speed=2.94x    frame=10495 fps= 88 q=24.0 size=   32768KiB time=00:05:49.76 bitrate= 767.5kbits/s speed=2.94x    frame=10508 fps= 88 q=24.0 size=   32768KiB time=00:05:50.20 bitrate= 766.5kbits/s speed=2.93x    frame=10524 fps= 88 q=24.0 size=   33024KiB time=00:05:50.73 bitrate= 771.3kbits/s speed=2.92x    frame=10544 fps= 87 q=24.0 size=   33280KiB time=00:05:51.40 bitrate= 775.8kbits/s speed=2.91x    frame=10564 fps= 87 q=24.0 size=   33536KiB time=00:05:52.06 bitrate= 780.3kbits/s speed= 2.9x    frame=10584 fps= 87 q=24.0 size=   33792KiB time=00:05:52.73 bitrate= 784.8kbits/s speed= 2.9x    frame=10604 fps= 87 q=24.0 size=   34048KiB time=00:05:53.40 bitrate= 789.3kbits/s speed=2.89x    frame=10623 fps= 87 q=24.0 size=   34304KiB time=00:05:54.03 bitrate= 793.8kbits/s speed=2.88x    frame=10632 fps= 86 q=24.0 size=   34304KiB time=00:05:54.33 bitrate= 793.1kbits/s speed=2.87x    frame=10647 fps= 86 q=24.0 size=   34560KiB time=00:05:54.83 bitrate= 797.9kbits/s speed=2.87x    frame=10672 fps= 86 q=24.0 size=   35072KiB time=00:05:55.66 bitrate= 807.8kbits/s speed=2.86x    frame=10692 fps= 86 q=24.0 size=   35328KiB time=00:05:56.33 bitrate= 812.2kbits/s speed=2.85x    frame=10712 fps= 85 q=24.0 size=   35584KiB time=00:05:57.00 bitrate= 816.5kbits/s speed=2.85x    frame=10724 fps= 85 q=24.0 size=   35584KiB time=00:05:57.40 bitrate= 815.6kbits/s speed=2.84x    frame=10736 fps= 85 q=24.0 size=   35840KiB time=00:05:57.80 bitrate= 820.6kbits/s speed=2.83x    frame=10747 fps= 85 q=24.0 size=   35840KiB time=00:05:58.16 bitrate= 819.7kbits/s speed=2.82x    frame=10815 fps= 85 q=24.0 size=   35840KiB time=00:06:00.43 bitrate= 814.6kbits/s speed=2.83x    frame=10891 fps= 85 q=24.0 size=   36096KiB time=00:06:02.96 bitrate= 814.7kbits/s speed=2.84x    frame=10956 fps= 85 q=24.0 size=   36096KiB time=00:06:05.13 bitrate= 809.8kbits/s speed=2.84x    frame=11019 fps= 85 q=24.0 size=   36096KiB time=00:06:07.23 bitrate= 805.2kbits/s speed=2.85x    frame=11085 fps= 86 q=24.0 size=   36096KiB time=00:06:09.43 bitrate= 800.4kbits/s speed=2.85x    frame=11143 fps= 86 q=24.0 size=   36096KiB time=00:06:11.36 bitrate= 796.2kbits/s speed=2.86x    frame=11211 fps= 86 q=24.0 size=   36352KiB time=00:06:13.63 bitrate= 797.0kbits/s speed=2.86x    frame=11288 fps= 86 q=24.0 size=   36352KiB time=00:06:16.20 bitrate= 791.6kbits/s speed=2.87x    frame=11369 fps= 86 q=24.0 size=   36352KiB time=00:06:18.90 bitrate= 785.9kbits/s speed=2.88x    frame=11458 fps= 87 q=24.0 size=   36352KiB time=00:06:21.86 bitrate= 779.8kbits/s speed=2.89x    frame=11544 fps= 87 q=24.0 size=   36352KiB time=00:06:24.73 bitrate= 774.0kbits/s speed= 2.9x    frame=11637 fps= 87 q=24.0 size=   36608KiB time=00:06:27.80 bitrate= 773.3kbits/s speed=2.91x    frame=11728 fps= 88 q=24.0 size=   36608KiB time=00:06:30.86 bitrate= 767.3kbits/s speed=2.93x    frame=11792 fps= 88 q=24.0 size=   36608KiB time=00:06:33.00 bitrate= 763.1kbits/s speed=2.93x    frame=11813 fps= 88 q=24.0 size=   36864KiB time=00:06:33.70 bitrate= 767.1kbits/s speed=2.92x    frame=11831 fps= 88 q=24.0 size=   36864KiB time=00:06:34.30 bitrate= 765.9kbits/s speed=2.92x    frame=11843 fps= 87 q=24.0 size=   37120KiB time=00:06:34.70 bitrate= 770.4kbits/s speed=2.91x    frame=11865 fps= 87 q=24.0 size=   37120KiB time=00:06:35.43 bitrate= 769.0kbits/s speed= 2.9x    frame=11885 fps= 87 q=24.0 size=   37376KiB time=00:06:36.10 bitrate= 773.0kbits/s speed= 2.9x    frame=11897 fps= 87 q=24.0 size=   37376KiB time=00:06:36.50 bitrate= 772.2kbits/s speed=2.89x    frame=11913 fps= 87 q=24.0 size=   37632KiB time=00:06:37.03 bitrate= 776.5kbits/s speed=2.88x    frame=11933 fps= 86 q=24.0 size=   37632KiB time=00:06:37.70 bitrate= 775.2kbits/s speed=2.88x    frame=11953 fps= 86 q=24.0 size=   37888KiB time=00:06:38.36 bitrate= 779.1kbits/s speed=2.87x    frame=11969 fps= 86 q=24.0 size=   37888KiB time=00:06:38.90 bitrate= 778.1kbits/s speed=2.86x    frame=11981 fps= 86 q=24.0 size=   37888KiB time=00:06:39.30 bitrate= 777.3kbits/s speed=2.86x    frame=11997 fps= 86 q=24.0 size=   38144KiB time=00:06:39.83 bitrate= 781.5kbits/s speed=2.85x    frame=12017 fps= 85 q=24.0 size=   38144KiB time=00:06:40.50 bitrate= 780.2kbits/s speed=2.84x    frame=12038 fps= 85 q=24.0 size=   38400KiB time=00:06:41.20 bitrate= 784.1kbits/s speed=2.84x    frame=12063 fps= 85 q=24.0 size=   38656KiB time=00:06:42.03 bitrate= 787.7kbits/s speed=2.83x    frame=12086 fps= 85 q=24.0 size=   38912KiB time=00:06:42.80 bitrate= 791.4kbits/s speed=2.83x    frame=12107 fps= 85 q=24.0 size=   38912KiB time=00:06:43.50 bitrate= 790.0kbits/s speed=2.82x    frame=12157 fps= 85 q=24.0 size=   39168KiB time=00:06:45.16 bitrate= 791.9kbits/s speed=2.83x    frame=12244 fps= 85 q=24.0 size=   39168KiB time=00:06:48.06 bitrate= 786.3kbits/s speed=2.84x    frame=12312 fps= 85 q=24.0 size=   39168KiB time=00:06:50.33 bitrate= 782.0kbits/s speed=2.84x    frame=12347 fps= 85 q=24.0 size=   39424KiB time=00:06:51.50 bitrate= 784.8kbits/s speed=2.84x    frame=12384 fps= 85 q=24.0 size=   39680KiB time=00:06:52.73 bitrate= 787.6kbits/s speed=2.84x    frame=12405 fps= 85 q=24.0 size=   39680KiB time=00:06:53.43 bitrate= 786.2kbits/s speed=2.83x    frame=12439 fps= 85 q=24.0 size=   39680KiB time=00:06:54.56 bitrate= 784.1kbits/s speed=2.83x    frame=12477 fps= 85 q=24.0 size=   39936KiB time=00:06:55.83 bitrate= 786.7kbits/s speed=2.83x    frame=12499 fps= 85 q=24.0 size=   40192KiB time=00:06:56.56 bitrate= 790.4kbits/s speed=2.82x    frame=12512 fps= 85 q=24.0 size=   40192KiB time=00:06:57.00 bitrate= 789.6kbits/s speed=2.82x    frame=12524 fps= 84 q=24.0 size=   40448KiB time=00:06:57.40 bitrate= 793.8kbits/s speed=2.81x    frame=12536 fps= 84 q=24.0 size=   40448KiB time=00:06:57.80 bitrate= 793.1kbits/s speed= 2.8x    frame=12551 fps= 84 q=24.0 size=   40704KiB time=00:06:58.30 bitrate= 797.1kbits/s speed= 2.8x    frame=12560 fps= 84 q=24.0 size=   40960KiB time=00:06:58.60 bitrate= 801.6kbits/s speed=2.79x    frame=12572 fps= 83 q=24.0 size=   40960KiB time=00:06:59.00 bitrate= 800.8kbits/s speed=2.78x    frame=12584 fps= 83 q=24.0 size=   41216KiB time=00:06:59.40 bitrate= 805.1kbits/s speed=2.78x    frame=12595 fps= 83 q=24.0 size=   41216KiB time=00:06:59.76 bitrate= 804.4kbits/s speed=2.77x    frame=12604 fps= 83 q=24.0 size=   41472KiB time=00:07:00.06 bitrate= 808.8kbits/s speed=2.76x    frame=12616 fps= 83 q=24.0 size=   41472KiB time=00:07:00.46 bitrate= 808.0kbits/s speed=2.75x    frame=12628 fps= 82 q=24.0 size=   41728KiB time=00:07:00.86 bitrate= 812.2kbits/s speed=2.75x    frame=12640 fps= 82 q=24.0 size=   41728KiB time=00:07:01.26 bitrate= 811.4kbits/s speed=2.74x    frame=12654 fps= 82 q=24.0 size=   41984KiB time=00:07:01.73 bitrate= 815.5kbits/s speed=2.73x    frame=12665 fps= 82 q=24.0 size=   41984KiB time=00:07:02.10 bitrate= 814.8kbits/s speed=2.73x    frame=12730 fps= 82 q=24.0 size=   41984KiB time=00:07:04.26 bitrate= 810.7kbits/s speed=2.73x    frame=12810 fps= 82 q=24.0 size=   41984KiB time=00:07:06.93 bitrate= 805.6kbits/s speed=2.74x    frame=12837 fps= 82 q=24.0 size=   42496KiB time=00:07:07.83 bitrate= 813.7kbits/s speed=2.74x    frame=12862 fps= 82 q=24.0 size=   42752KiB time=00:07:08.66 bitrate= 817.0kbits/s speed=2.73x    frame=12879 fps= 82 q=24.0 size=   43008KiB time=00:07:09.23 bitrate= 820.8kbits/s speed=2.73x    frame=12906 fps= 82 q=24.0 size=   43520KiB time=00:07:10.13 bitrate= 828.9kbits/s speed=2.73x    frame=12926 fps= 82 q=24.0 size=   43776KiB time=00:07:10.80 bitrate= 832.4kbits/s speed=2.72x    frame=12955 fps= 82 q=24.0 size=   44032KiB time=00:07:11.76 bitrate= 835.4kbits/s speed=2.72x    frame=12986 fps= 81 q=24.0 size=   44288KiB time=00:07:12.80 bitrate= 838.3kbits/s speed=2.72x    frame=13007 fps= 81 q=24.0 size=   44544KiB time=00:07:13.50 bitrate= 841.8kbits/s speed=2.71x    frame=13034 fps= 81 q=24.0 size=   44800KiB time=00:07:14.40 bitrate= 844.8kbits/s speed=2.71x    frame=13065 fps= 81 q=24.0 size=   45312KiB time=00:07:15.43 bitrate= 852.5kbits/s speed=2.71x    frame=13089 fps= 81 q=24.0 size=   45824KiB time=00:07:16.23 bitrate= 860.5kbits/s speed= 2.7x    frame=13117 fps= 81 q=24.0 size=   46080KiB time=00:07:17.16 bitrate= 863.5kbits/s speed= 2.7x    frame=13134 fps= 81 q=24.0 size=   46336KiB time=00:07:17.73 bitrate= 867.2kbits/s speed=2.69x    frame=13154 fps= 81 q=24.0 size=   46336KiB time=00:07:18.40 bitrate= 865.8kbits/s speed=2.69x    frame=13186 fps= 81 q=24.0 size=   46592KiB time=N/A bitrate=N/A speed=N/A    [mp4 @ 0000016dc17d6800] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000016dc119bec0] video:46817KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.330281%
+frame=13206 fps= 81 q=-1.0 Lsize=   46972KiB time=00:07:20.13 bitrate= 874.3kbits/s speed=2.69x    
+[libx264 @ 0000016dc1ca1280] frame I:61    Avg QP: 6.46  size: 89703
+[libx264 @ 0000016dc1ca1280] frame P:3703  Avg QP:12.63  size:  9077
+[libx264 @ 0000016dc1ca1280] frame B:9442  Avg QP:12.79  size:   938
+[libx264 @ 0000016dc1ca1280] consecutive B-frames:  3.0%  4.5%  1.3% 91.1%
+[libx264 @ 0000016dc1ca1280] mb I  I16..4: 68.3% 21.9%  9.8%
+[libx264 @ 0000016dc1ca1280] mb P  I16..4:  0.7%  2.2%  0.2%  P16..4:  6.9%  3.2%  2.6%  0.0%  0.0%    skip:84.3%
+[libx264 @ 0000016dc1ca1280] mb B  I16..4:  0.1%  0.3%  0.0%  B16..8:  2.9%  0.9%  0.1%  direct: 1.2%  skip:94.5%  L0:46.7% L1:43.7% BI: 9.6%
+[libx264 @ 0000016dc1ca1280] 8x8 transform intra:56.3% inter:74.1%
+[libx264 @ 0000016dc1ca1280] coded y,uvDC,uvAC intra: 38.0% 40.0% 12.1% inter: 2.5% 3.1% 0.3%
+[libx264 @ 0000016dc1ca1280] i16 v,h,dc,p: 62% 24%  6%  8%
+[libx264 @ 0000016dc1ca1280] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 31% 29%  2%  2%  2%  3%  2%  3%
+[libx264 @ 0000016dc1ca1280] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 27% 15%  3%  5%  6%  5%  4%  5%
+[libx264 @ 0000016dc1ca1280] i8c dc,h,v,p: 53% 29% 15%  3%
+[libx264 @ 0000016dc1ca1280] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0000016dc1ca1280] ref P L0: 75.4% 24.6%
+[libx264 @ 0000016dc1ca1280] ref B L0: 82.6% 17.4%
+[libx264 @ 0000016dc1ca1280] ref B L1: 95.8%  4.2%
+[libx264 @ 0000016dc1ca1280] kb/s:871.24

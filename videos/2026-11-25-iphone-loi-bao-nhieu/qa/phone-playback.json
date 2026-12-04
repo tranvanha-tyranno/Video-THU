@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hook",
+    "targetStart": 6.033333333333333,
+    "targetEnd": 9.766666666666666,
+    "firstTime": 6.066667,
+    "lastTime": 9.766667,
+    "presentedCallbacks": 112,
+    "phoneWidth": 360
+  },
+  {
+    "id": "retail",
+    "targetStart": 45.333333333333336,
+    "targetEnd": 50.800000000000004,
+    "firstTime": 45.366667,
+    "lastTime": 50.8,
+    "presentedCallbacks": 164,
+    "phoneWidth": 360
+  },
+  {
+    "id": "cost",
+    "targetStart": 54.266666666666666,
+    "targetEnd": 58.3,
+    "firstTime": 54.3,
+    "lastTime": 58.3,
+    "presentedCallbacks": 121,
+    "phoneWidth": 360
+  },
+  {
+    "id": "answer",
+    "targetStart": 66.2,
+    "targetEnd": 69.43333333333334,
+    "firstTime": 66.233333,
+    "lastTime": 69.433333,
+    "presentedCallbacks": 97,
+    "phoneWidth": 360
+  }
+]

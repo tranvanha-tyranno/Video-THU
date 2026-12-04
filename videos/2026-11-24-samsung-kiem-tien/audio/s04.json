@@ -1,0 +1,15 @@
+{
+  "id": "s04",
+  "text": "Anh Lương bước vào cửa hàng, chọn điện thoại, thanh toán rồi mang máy về. Đó là con đường kiếm tiền dễ nhìn thấy nhất. Sam-sung còn bán ti vi, đồ gia dụng và những thiết bị khác. Nhưng giá bán của chiếc máy phải trang trải linh kiện, sản xuất, vận chuyển, bán hàng và nhiều chi phí nữa. Cửa hàng đông khách chưa cho mình biết phần lãi cuối cùng lớn bao nhiêu.",
+  "captionText": "Anh Lương bước vào cửa hàng, chọn điện thoại, thanh toán rồi mang máy về. Đó là con đường kiếm tiền dễ nhìn thấy nhất. Samsung còn bán ti vi, đồ gia dụng và những thiết bị khác. Nhưng giá bán của chiếc máy phải trang trải linh kiện, sản xuất, vận chuyển, bán hàng và nhiều chi phí nữa. Cửa hàng đông khách chưa cho mình biết phần lãi cuối cùng lớn bao nhiêu.",
+  "requestSHA256": "f4cb3bc14fee5b0702767563565b3ca8f47aa9c1a1ecc7f0a26a25684d04e585",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.01,
+  "sha256": "e4f7c4e2d00e9f0ab2eea04ffc883414d5713c164bd35409d219d472c36464ca",
+  "wallSeconds": 11.50992890005,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

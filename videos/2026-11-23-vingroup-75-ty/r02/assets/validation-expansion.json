@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "id": "pexels-7735858",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-9991145",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-14059249",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-8731467",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-5240899",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-7646681",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-13761469",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-6450803",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-4468754",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "pexels-14335821",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed prior preparation; unchanged hash"
+    },
+    {
+      "id": "vinfast-vfe34",
+      "hashes": "passed",
+      "identityReview": "source-identification-consistent-with-pixels"
+    },
+    {
+      "id": "vinfast-vf8",
+      "hashes": "passed",
+      "identityReview": "source-identification-consistent-with-pixels"
+    },
+    {
+      "id": "vingroup-times-city",
+      "hashes": "passed",
+      "identityReview": "source-identification-consistent-with-pixels"
+    },
+    {
+      "id": "vinhomes-central-park",
+      "hashes": "passed",
+      "identityReview": "source-identification-consistent-with-pixels"
+    },
+    {
+      "id": "vinhomes-hai-van",
+      "hashes": "passed",
+      "identityReview": "source-attributed-project; visual-project-identity-unverified"
+    },
+    {
+      "id": "vinfast-vf6-hanoi",
+      "hashes": "passed",
+      "identityReview": "source-identification-consistent-with-pixels"
+    },
+    {
+      "id": "pexels-7735858-s012-024",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed this expansion"
+    },
+    {
+      "id": "pexels-8731467-s012-024",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed this expansion"
+    },
+    {
+      "id": "pexels-14059249-s012-024",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed this expansion"
+    },
+    {
+      "id": "pexels-4388349",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed this expansion"
+    },
+    {
+      "id": "pexels-3450024",
+      "hashes": "passed",
+      "fullDerivativeDecode": "passed this expansion"
+    }
+  ],
+  "sameRawOverlapCheck": "passed",
+  "counts": {
+    "movingClips": 15,
+    "selectedPhotographs": 6
+  },
+  "coverage": {
+    "filmReferenceDurationSeconds": 450,
+    "minimumMovingSeconds": 135,
+    "grossSelectedMovingSeconds": 168.1,
+    "conservativeSelectedMovingSeconds": 159.7,
+    "conservativeMovingPercent": 35.49,
+    "movingAlonePercent": 37.36,
+    "excludedFromConservativeCount": [
+      "pexels-6450803"
+    ],
+    "exclusionReason": "Factory asset 6450803 depicts substantially the same setup as 4468754; no new factory footage was added.",
+    "meetsAvailableMovingMinimum": true,
+    "illustrativePlan": "Use 150–159.7s from the conservative pool for 33.3–35.5% moving coverage of approximately 450s, without counting photographs. Parent controls placement.",
+    "actualTimelineCoverage": "Not measured; prepared intervals are available files, not a claim that parent has already placed them.",
+    "limits": "Reused raws use strictly disjoint [start,end) intervals. Different time intervals can still depict the same subject/location. No repetition or synthetic extension was added."
+  }
+}

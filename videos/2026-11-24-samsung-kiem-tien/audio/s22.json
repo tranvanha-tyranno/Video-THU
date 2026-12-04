@@ -1,0 +1,15 @@
+{
+  "id": "s22",
+  "text": "Nghe đến hàng khan và giá cao, bạn có thể hỏi: sao không mở máy làm thật nhiều? Trong sản xuất bán dẫn, tăng năng lực không giống bật thêm một chiếc bếp. Nhà xưởng, thiết bị, con người và quy trình phải cùng đáp ứng. Một kế hoạch đầu tư cần thời gian trước khi thành những lô hàng có thể giao. Cánh cửa xưởng phía sau quầy vì thế không mở rộng chỉ bằng một cái bấm nút.",
+  "captionText": "Nghe đến hàng khan và giá cao, bạn có thể hỏi: sao không mở máy làm thật nhiều? Trong sản xuất bán dẫn, tăng năng lực không giống bật thêm một chiếc bếp. Nhà xưởng, thiết bị, con người và quy trình phải cùng đáp ứng. Một kế hoạch đầu tư cần thời gian trước khi thành những lô hàng có thể giao. Cánh cửa xưởng phía sau quầy vì thế không mở rộng chỉ bằng một cái bấm nút.",
+  "requestSHA256": "d05103c9ed666280a224944e067f92462e315a604838138f1be9b39cf44f305d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.31,
+  "sha256": "7d1ed15f8403c3b02de72892e6a7033678b0c5497c7598b45341aedd99e9ebda",
+  "wallSeconds": 14.496576300007291,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

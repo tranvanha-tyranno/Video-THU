@@ -1,0 +1,172 @@
+[
+  {
+    "scene": "hook",
+    "file": "01-hook.mp4",
+    "from": 7.233333333333333,
+    "to": 11.733333333333333,
+    "presented": 136,
+    "first": 7.166667,
+    "last": 11.766667,
+    "width": 400
+  },
+  {
+    "scene": "receipt",
+    "file": "02-receipt.mp4",
+    "from": 49.93333333333333,
+    "to": 55.233333333333334,
+    "presented": 163,
+    "first": 49.866667,
+    "last": 55.266667,
+    "width": 400
+  },
+  {
+    "scene": "direct",
+    "file": "03-direct.mp4",
+    "from": 83.2,
+    "to": 89.76666666666667,
+    "presented": 200,
+    "first": 83.133333,
+    "last": 89.766667,
+    "width": 400
+  },
+  {
+    "scene": "supply",
+    "file": "04-supply.mp4",
+    "from": 99.63333333333334,
+    "to": 106.83333333333333,
+    "presented": 220,
+    "first": 99.566667,
+    "last": 106.866667,
+    "width": 400
+  },
+  {
+    "scene": "assembly",
+    "file": "05-assembly.mp4",
+    "from": 114.1,
+    "to": 121.76666666666667,
+    "presented": 233,
+    "first": 114.033333,
+    "last": 121.766667,
+    "width": 400
+  },
+  {
+    "scene": "logistics",
+    "file": "06-logistics.mp4",
+    "from": 133.16666666666666,
+    "to": 137.33333333333334,
+    "presented": 129,
+    "first": 133.1,
+    "last": 137.366667,
+    "width": 400
+  },
+  {
+    "scene": "logistics",
+    "file": "07-logistics.mp4",
+    "from": 137.33333333333334,
+    "to": 143.4,
+    "presented": 185,
+    "first": 137.266667,
+    "last": 143.4,
+    "width": 400
+  },
+  {
+    "scene": "retail",
+    "file": "08-retail.mp4",
+    "from": 300.53333333333336,
+    "to": 307.4,
+    "presented": 209,
+    "first": 300.466667,
+    "last": 307.4,
+    "width": 400
+  },
+  {
+    "scene": "twoBills",
+    "file": "09-twoBills.mp4",
+    "from": 317.6333333333333,
+    "to": 323.3333333333333,
+    "presented": 175,
+    "first": 317.566667,
+    "last": 323.366667,
+    "width": 400
+  },
+  {
+    "scene": "twoBills",
+    "file": "10-twoBills.mp4",
+    "from": 324.3,
+    "to": 329.4,
+    "presented": 156,
+    "first": 324.233333,
+    "last": 329.4,
+    "width": 400
+  },
+  {
+    "scene": "markdown",
+    "file": "11-markdown.mp4",
+    "from": 353.8333333333333,
+    "to": 360.93333333333334,
+    "presented": 217,
+    "first": 353.766667,
+    "last": 360.966667,
+    "width": 400
+  },
+  {
+    "scene": "risk",
+    "file": "12-risk.mp4",
+    "from": 372.1,
+    "to": 379.1333333333333,
+    "presented": 215,
+    "first": 372.033333,
+    "last": 379.166667,
+    "width": 400
+  },
+  {
+    "scene": "risk",
+    "file": "13-risk.mp4",
+    "from": 379.1333333333333,
+    "to": 385.56666666666666,
+    "presented": 196,
+    "first": 379.066667,
+    "last": 385.566667,
+    "width": 400
+  },
+  {
+    "scene": "rd",
+    "file": "14-rd.mp4",
+    "from": 410.03333333333336,
+    "to": 416.3666666666667,
+    "presented": 193,
+    "first": 409.966667,
+    "last": 416.366667,
+    "width": 400
+  },
+  {
+    "scene": "services",
+    "file": "15-services.mp4",
+    "from": 459.56666666666666,
+    "to": 465.46666666666664,
+    "presented": 180,
+    "first": 459.5,
+    "last": 465.466667,
+    "width": 400
+  },
+  {
+    "scene": "calendar",
+    "file": "16-calendar.mp4",
+    "from": 466.5,
+    "to": 473.1,
+    "presented": 201,
+    "first": 466.433333,
+    "last": 473.1,
+    "width": 400
+  },
+  {
+    "scene": "recap",
+    "file": "17-recap.mp4",
+    "from": 504.56666666666666,
+    "to": 512.0333333333333,
+    "presented": 228,
+    "first": 504.5,
+    "last": 512.066667,
+    "width": 400
+  }
+]

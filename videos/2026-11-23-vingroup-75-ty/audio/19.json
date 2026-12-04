@@ -1,0 +1,13 @@
+{
+  "id": "19",
+  "text": "Tưởng tượng một công trình nhận tiền trước, trong khi một phần hóa đơn thi công chưa đến hạn. Tiền trong tài khoản có thể tăng, nhưng công trình vẫn phải hoàn thành và nhà thầu vẫn phải được trả. Đây là ví dụ minh họa cơ chế vốn lưu động. Không phải kết luận rằng toàn bộ khoản phải trả của tập đoàn chỉ đến từ một nguồn.",
+  "requestSHA256": "bfb12164457c4963bde1fec878c75e35cccb2ec7d72f71f40bca65bb486b1de1",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.46,
+  "sha256": "80e5abca4078ddfc362cd9bb924b75c4386780954850de58c37a788cae71db92",
+  "wallSeconds": 22.899158499902114,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

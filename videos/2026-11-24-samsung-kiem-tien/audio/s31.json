@@ -1,0 +1,15 @@
+{
+  "id": "s31",
+  "text": "Trong quý đang xét, bạn từng nghĩ Sam-sung kiếm khoản lãi lớn nhất từ điện thoại, hay đã nghĩ đến bộ nhớ? Kể mình nghe ở phần bình luận nhé. Nếu muốn cùng Cú Đèn mở thêm những cánh cửa phía sau các thương hiệu quen thuộc, bạn có thể đăng ký kênh. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "captionText": "Trong quý đang xét, bạn từng nghĩ Samsung kiếm khoản lãi lớn nhất từ điện thoại, hay đã nghĩ đến bộ nhớ? Kể mình nghe ở phần bình luận nhé. Nếu muốn cùng Cú Đèn mở thêm những cánh cửa phía sau các thương hiệu quen thuộc, bạn có thể đăng ký kênh. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "requestSHA256": "69809aeff04e5babc681cf4f3d1a6a1ee735be37463d17726fe8d641a4dee4ea",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.83,
+  "sha256": "c905dcebe60e418368820548591e9292ed112e58129ce250a018e47fc4f44393",
+  "wallSeconds": 12.886850400012918,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

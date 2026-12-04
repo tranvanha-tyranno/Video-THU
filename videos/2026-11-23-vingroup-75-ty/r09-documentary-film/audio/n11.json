@@ -1,0 +1,15 @@
+{
+  "id": "n11",
+  "captionText": "Quay lại báo cáo thật, trang mười: lợi nhuận sau thuế hợp nhất của Vingroup trong kỳ vẫn dương. Nhưng câu chuyện căn hộ nhắc mình rằng có lãi chưa trả lời được tiền đang ở đâu. Còn một câu nữa: lợi nhuận đến từ hoạt động nào? Một tập đoàn có nhiều nguồn thu; nhìn mỗi dòng cuối sẽ bỏ qua những phần rất khác nhau bên trong kết quả ấy.",
+  "text": "Quay lại báo cáo thật, trang mười: lợi nhuận sau thuế hợp nhất của Vin-grúp trong kỳ vẫn dương. Nhưng câu chuyện căn hộ nhắc mình rằng có lãi chưa trả lời được tiền đang ở đâu. Còn một câu nữa: lợi nhuận đến từ hoạt động nào? Một tập đoàn có nhiều nguồn thu; nhìn mỗi dòng cuối sẽ bỏ qua những phần rất khác nhau bên trong kết quả ấy.",
+  "requestSHA256": "e243c4ace44ae4b976f40a4c64d29f3181c3d9e78e41fcb4983fc568a279bf28",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.25,
+  "sha256": "cf6aafebf3642ba0fecd40ff22ba005f3e93f408b6bfcbc398336f3f88397f3b",
+  "wallSeconds": 13.386619299999438,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

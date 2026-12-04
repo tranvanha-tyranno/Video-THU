@@ -1,0 +1,15 @@
+{
+  "id": "n19",
+  "captionText": "Lần sau gặp một tiêu đề tiền lãi mỗi ngày, bạn thử hỏi: đang nói kỳ nào, đó là chi phí hay tiền đã trả, và nguồn tiền có về kịp hạn không? Với câu chuyện này, bạn thấy chỗ nào dễ nhầm nhất? Kể mình nghe ở bình luận, và đăng ký nếu muốn cùng đọc tiếp. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "text": "Lần sau gặp một tiêu đề tiền lãi mỗi ngày, bạn thử hỏi: đang nói kỳ nào, đó là chi phí hay tiền đã trả, và nguồn tiền có về kịp hạn không? Với câu chuyện này, bạn thấy chỗ nào dễ nhầm nhất? Kể mình nghe ở bình luận, và đăng ký nếu muốn cùng đọc tiếp. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "requestSHA256": "57eb327e01146ce630c49d534f6b6cac6e80432c5b057bee3e8d33d334a7d7cd",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.13,
+  "sha256": "8b76e838b46120157d9443ffdc51aac82ce542268a0926c13a3d031d603d5d33",
+  "wallSeconds": 14.382062899996527,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

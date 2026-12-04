@@ -1,0 +1,27 @@
+{
+  "id": "variants",
+  "kind": "balance",
+  "label": "Hai phép thử",
+  "value": "30% · 45%",
+  "pose": "16-confident",
+  "beats": [
+    {
+      "caption": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu.",
+      "spoken": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu.",
+      "file": "1c87b65b2484776f.wav",
+      "samples": 222720
+    },
+    {
+      "caption": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu.",
+      "spoken": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu.",
+      "file": "415af8b77a90b5f0.wav",
+      "samples": 314880
+    },
+    {
+      "caption": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác.",
+      "spoken": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác.",
+      "file": "9028e455e4fed448.wav",
+      "samples": 218880
+    }
+  ]
+}

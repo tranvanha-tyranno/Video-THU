@@ -1,0 +1,13 @@
+{
+  "id": "25",
+  "text": "Hai doanh nghiệp có cùng số nợ vẫn có thể chịu áp lực rất khác. Một bên phải trả phần lớn trong vài tháng tới, bên kia có thời gian nhiều năm. Nếu tiền về sau mà nợ đến trước, khoảng trống phải được bù bằng tiền sẵn có, bán tài sản, huy động vốn hoặc tái cấp vốn.",
+  "requestSHA256": "47cdce8b87417d73a821f7ecbc0d1abaf5fdbae13cb271511decf55263294dff",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.94,
+  "sha256": "ba41c38d8a5b57bd7f9cc3401a6b2e8f68fefc150547b866584500cb4d4f2f87",
+  "wallSeconds": 20.141570399980992,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

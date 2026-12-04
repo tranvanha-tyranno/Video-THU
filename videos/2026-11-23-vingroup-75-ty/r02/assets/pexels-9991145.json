@@ -1,0 +1,61 @@
+{
+  "id": "pexels-9991145",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+  "mediaURL": "https://videos.pexels.com/video-files/9991145/9991145-hd_1280_720_24fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "James Cheney",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+    "derivative": "75c76c11d1ae14da4839925f435737171f9bdcb6bb03acc0707a6f7136e728b9"
+  },
+  "rawPath": "raw/pexels-9991145.mp4",
+  "derivativePath": "derivatives/construction-workers-9991145-12s.mp4",
+  "actualSubject": "Silhouetted workers guide a suspended steel beam beside a crane and elevated boom lift; visible beam movement.",
+  "intendedSubject": "construction-workers",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/construction-workers-9991145-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Silhouetted workers guide a suspended steel beam beside a crane and elevated boom lift; visible beam movement. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  }
+}

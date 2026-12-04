@@ -1,0 +1,380 @@
+{
+  "audioSHA256": "6c40513315af144054851c609eb9e2d7459d096ab780d5368fe2bd57b2a707f7",
+  "text": "Để lúc mình kiểm tra nguồn, đã có báo cáo quý 3 năm 2026. Đây là báo cáo quý không có xoát xét độc lập đi kèm. Nguyễn kế chiến tháng, giọng trí phí y vầy ghi hơn 28 .830 tỷ. Khác kỳ và cách trình bày, nên không so ngang máy móc, càng không áp số kỳ cũ cho hôm nay.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.16,
+      "text": " Để",
+      "probability": 0.860203742980957
+    },
+    {
+      "start": 0.16,
+      "end": 0.38,
+      "text": " lúc",
+      "probability": 0.9916035532951355
+    },
+    {
+      "start": 0.38,
+      "end": 0.54,
+      "text": " mình",
+      "probability": 0.9526180624961853
+    },
+    {
+      "start": 0.54,
+      "end": 0.72,
+      "text": " kiểm",
+      "probability": 0.9679255485534668
+    },
+    {
+      "start": 0.72,
+      "end": 0.92,
+      "text": " tra",
+      "probability": 0.9033287763595581
+    },
+    {
+      "start": 0.92,
+      "end": 1.22,
+      "text": " nguồn,",
+      "probability": 0.9338036924600601
+    },
+    {
+      "start": 1.44,
+      "end": 1.58,
+      "text": " đã",
+      "probability": 0.9916653037071228
+    },
+    {
+      "start": 1.58,
+      "end": 1.78,
+      "text": " có",
+      "probability": 0.9985539317131042
+    },
+    {
+      "start": 1.78,
+      "end": 1.96,
+      "text": " báo",
+      "probability": 0.7540211379528046
+    },
+    {
+      "start": 1.96,
+      "end": 2.22,
+      "text": " cáo",
+      "probability": 0.8832709491252899
+    },
+    {
+      "start": 2.22,
+      "end": 2.4,
+      "text": " quý",
+      "probability": 0.8389471769332886
+    },
+    {
+      "start": 2.4,
+      "end": 2.6,
+      "text": " 3",
+      "probability": 0.5444611310958862
+    },
+    {
+      "start": 2.6,
+      "end": 2.76,
+      "text": " năm",
+      "probability": 0.9015884399414062
+    },
+    {
+      "start": 2.76,
+      "end": 3.84,
+      "text": " 2026.",
+      "probability": 0.9192629754543304
+    },
+    {
+      "start": 4.3,
+      "end": 4.52,
+      "text": " Đây",
+      "probability": 0.9904093742370605
+    },
+    {
+      "start": 4.52,
+      "end": 4.66,
+      "text": " là",
+      "probability": 0.9994038343429565
+    },
+    {
+      "start": 4.66,
+      "end": 4.84,
+      "text": " báo",
+      "probability": 0.9971120953559875
+    },
+    {
+      "start": 4.84,
+      "end": 5.1,
+      "text": " cáo",
+      "probability": 0.9988307058811188
+    },
+    {
+      "start": 5.1,
+      "end": 5.3,
+      "text": " quý",
+      "probability": 0.9947313368320465
+    },
+    {
+      "start": 5.3,
+      "end": 5.76,
+      "text": " không",
+      "probability": 0.7328611612319946
+    },
+    {
+      "start": 5.76,
+      "end": 5.98,
+      "text": " có",
+      "probability": 0.9920491576194763
+    },
+    {
+      "start": 5.98,
+      "end": 6.18,
+      "text": " xoát",
+      "probability": 0.6191547165314356
+    },
+    {
+      "start": 6.18,
+      "end": 6.4,
+      "text": " xét",
+      "probability": 0.8317961394786835
+    },
+    {
+      "start": 6.4,
+      "end": 6.76,
+      "text": " độc",
+      "probability": 0.9566059410572052
+    },
+    {
+      "start": 6.76,
+      "end": 6.9,
+      "text": " lập",
+      "probability": 0.9764655828475952
+    },
+    {
+      "start": 6.9,
+      "end": 7.06,
+      "text": " đi",
+      "probability": 0.9085395932197571
+    },
+    {
+      "start": 7.06,
+      "end": 7.34,
+      "text": " kèm.",
+      "probability": 0.9076621929804484
+    },
+    {
+      "start": 7.8,
+      "end": 8.08,
+      "text": " Nguyễn",
+      "probability": 0.59665656555444
+    },
+    {
+      "start": 8.08,
+      "end": 8.22,
+      "text": " kế",
+      "probability": 0.8933899998664856
+    },
+    {
+      "start": 8.22,
+      "end": 8.48,
+      "text": " chiến",
+      "probability": 0.6089918911457062
+    },
+    {
+      "start": 8.48,
+      "end": 8.68,
+      "text": " tháng,",
+      "probability": 0.9276884198188782
+    },
+    {
+      "start": 9.06,
+      "end": 9.22,
+      "text": " giọng",
+      "probability": 0.5217782954374949
+    },
+    {
+      "start": 9.22,
+      "end": 9.4,
+      "text": " trí",
+      "probability": 0.5257796943187714
+    },
+    {
+      "start": 9.4,
+      "end": 9.58,
+      "text": " phí",
+      "probability": 0.9501911103725433
+    },
+    {
+      "start": 9.58,
+      "end": 9.7,
+      "text": " y",
+      "probability": 0.5694881677627563
+    },
+    {
+      "start": 9.7,
+      "end": 9.92,
+      "text": " vầy",
+      "probability": 0.6542323331038157
+    },
+    {
+      "start": 9.92,
+      "end": 10.04,
+      "text": " ghi",
+      "probability": 0.9377985596656799
+    },
+    {
+      "start": 10.04,
+      "end": 10.16,
+      "text": " hơn",
+      "probability": 0.9902656674385071
+    },
+    {
+      "start": 10.16,
+      "end": 10.62,
+      "text": " 28",
+      "probability": 0.9695200324058533
+    },
+    {
+      "start": 10.62,
+      "end": 11.7,
+      "text": ".830",
+      "probability": 0.8745421767234802
+    },
+    {
+      "start": 11.7,
+      "end": 11.92,
+      "text": " tỷ.",
+      "probability": 0.8795014222462972
+    },
+    {
+      "start": 12.38,
+      "end": 12.56,
+      "text": " Khác",
+      "probability": 0.7044825851917267
+    },
+    {
+      "start": 12.56,
+      "end": 12.78,
+      "text": " kỳ",
+      "probability": 0.9089342951774597
+    },
+    {
+      "start": 12.78,
+      "end": 12.9,
+      "text": " và",
+      "probability": 0.9456349015235901
+    },
+    {
+      "start": 12.9,
+      "end": 13.04,
+      "text": " cách",
+      "probability": 0.9688290357589722
+    },
+    {
+      "start": 13.04,
+      "end": 13.22,
+      "text": " trình",
+      "probability": 0.6829022765159607
+    },
+    {
+      "start": 13.22,
+      "end": 13.46,
+      "text": " bày,",
+      "probability": 0.6249204277992249
+    },
+    {
+      "start": 13.7,
+      "end": 13.84,
+      "text": " nên",
+      "probability": 0.9570969343185425
+    },
+    {
+      "start": 13.84,
+      "end": 14.04,
+      "text": " không",
+      "probability": 0.9830787181854248
+    },
+    {
+      "start": 14.04,
+      "end": 14.26,
+      "text": " so",
+      "probability": 0.7125570178031921
+    },
+    {
+      "start": 14.26,
+      "end": 14.5,
+      "text": " ngang",
+      "probability": 0.9230523109436035
+    },
+    {
+      "start": 14.5,
+      "end": 14.66,
+      "text": " máy",
+      "probability": 0.9880686104297638
+    },
+    {
+      "start": 14.66,
+      "end": 14.84,
+      "text": " móc,",
+      "probability": 0.9794118702411652
+    },
+    {
+      "start": 15.2,
+      "end": 15.36,
+      "text": " càng",
+      "probability": 0.9845390021800995
+    },
+    {
+      "start": 15.36,
+      "end": 15.54,
+      "text": " không",
+      "probability": 0.9943769574165344
+    },
+    {
+      "start": 15.54,
+      "end": 15.76,
+      "text": " áp",
+      "probability": 0.9890159368515015
+    },
+    {
+      "start": 15.76,
+      "end": 15.86,
+      "text": " số",
+      "probability": 0.9405139088630676
+    },
+    {
+      "start": 15.86,
+      "end": 16.1,
+      "text": " kỳ",
+      "probability": 0.9124654332796732
+    },
+    {
+      "start": 16.1,
+      "end": 16.3,
+      "text": " cũ",
+      "probability": 0.8982469141483307
+    },
+    {
+      "start": 16.3,
+      "end": 16.4,
+      "text": " cho",
+      "probability": 0.9693650603294373
+    },
+    {
+      "start": 16.4,
+      "end": 16.56,
+      "text": " hôm",
+      "probability": 0.9917401671409607
+    },
+    {
+      "start": 16.56,
+      "end": 16.7,
+      "text": " nay.",
+      "probability": 0.9917187690734863
+    }
+  ],
+  "tokenSimilarity": 0.7352941176470589,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

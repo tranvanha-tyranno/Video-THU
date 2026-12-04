@@ -1,0 +1,42 @@
+[
+  {
+    "path": "inherited-design-primitives.tsx",
+    "sha256": "1d266ad88928319fd0debb4d055f72afa7963712c6068839d0ad80c64ab5dd9b"
+  },
+  {
+    "path": "render-vingroup-action-film.mjs",
+    "sha256": "57262a1e071b0bac914b5cc39f911f2e5a69b3f5fa009b587dd2fcde9b9e815f"
+  },
+  {
+    "path": "vingroup-action-film-entry.tsx",
+    "sha256": "1fcad88ef7bd91f7e85893be8abfea171e5b91ff04387db0f1904a278500975d"
+  },
+  {
+    "path": "VINGROUP_ACTION_FILM.md",
+    "sha256": "942c3a0a38e4dc61c371da46945e2363c471f6eacff10175252652c421732cc3"
+  },
+  {
+    "path": "vingroup_action_film.py",
+    "sha256": "bb349c2a6e705f9aa8c116c56e075266582bb4ffb4d9852807574596511846e2"
+  },
+  {
+    "path": "vingroup_action_qa.py",
+    "sha256": "1551586f5006cef19df3640a537d017b5398130713e1264d93f796a4983f1074"
+  },
+  {
+    "path": "vingroup-action-film/actions.tsx",
+    "sha256": "8c11791ce38a19b1f576a41881af61dbeb2dad1379fbd551bc57f9bc78bdc1fb"
+  },
+  {
+    "path": "vingroup-action-film/core.tsx",
+    "sha256": "317a88c3feedcdc9059853ed9558bce49a75a8e91b6328e953a05da5e555528b"
+  },
+  {
+    "path": "vingroup-action-film/index.tsx",
+    "sha256": "bf47babf0a549e93f7bffb552b5be0ad296b07a05ab97be84ea2d6eaaf620727"
+  },
+  {
+    "path": "vingroup-action-film/report.tsx",
+    "sha256": "70de93ae69d85d7c848700924f0f6613ae128edf3ef150d0ac82480df83d5dfb"
+  }
+]

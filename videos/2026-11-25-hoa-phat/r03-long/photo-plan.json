@@ -1,0 +1,153 @@
+{
+  "status": "target only; not an exported film",
+  "fps": 30,
+  "totalFrames": 17550,
+  "photoFrames": 3510,
+  "photoSeconds": 117.0,
+  "shots": [
+    {
+      "id": "P01",
+      "startFrame": 540,
+      "endFrame": 780,
+      "seconds": 8,
+      "subject": "điểm nhìn toàn khu",
+      "line": "Trong chuyến thăm Dung Quất năm 2024, nhà đầu tư đứng ở điểm quan sát để nhìn toàn khu liên hợp.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/d40ba1a1-2da6-421b-81fa-59e1cf4872c3.jpg",
+      "bytesAdvertised": 165950,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P02",
+      "startFrame": 1470,
+      "endFrame": 1770,
+      "seconds": 10,
+      "subject": "đoàn tại cảng chuyên dùng",
+      "line": "Đoàn dừng ở cảng chuyên dùng Hòa Phát Dung Quất. Bức ảnh ghi lại điểm dừng của chuyến đi, không phải một lô hàng đang giao.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/z5290110229235-556dff2455e7ba3f10bf44cb5bc137ab.jpg",
+      "bytesAdvertised": 658515,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P03",
+      "startFrame": 3180,
+      "endFrame": 3480,
+      "seconds": 10,
+      "subject": "ảnh sản phẩm đi kèm kết quả 9T2026",
+      "line": "Đây là ảnh Hòa Phát dùng khi công bố kết quả chín tháng, ở phần nói về thép cuộn cán nóng.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/sau-9-thang-hoa-phat-dat-23-746-ty-dong-loi-nhuan-sau-thue-vuot-8-ke-hoach-nam.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/10/hrc-anh-6t.jpg",
+      "bytesAdvertised": 1855414,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P04",
+      "startFrame": 4350,
+      "endFrame": 4590,
+      "seconds": 8,
+      "subject": "đoàn tại nhà máy cán QSP",
+      "line": "Ở nhà máy cán QSP, đoàn tham quan được nhìn tận nơi thiết bị của Hòa Phát Dung Quất.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/3f5ed5c6-00db-4a3a-9678-a2e08bc0c426.jpg",
+      "bytesAdvertised": 382326,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P05",
+      "startFrame": 5100,
+      "endFrame": 5370,
+      "seconds": 9,
+      "subject": "đoàn bên dây chuyền HRC",
+      "line": "Điểm dừng tiếp theo là dây chuyền sản xuất thép cuộn cán nóng. Từ đây mới ra thứ mình đang theo dấu: cuộn thép.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/eb1b28e2-5084-4368-94e7-88b962f3af7e.jpg",
+      "bytesAdvertised": 286658,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P06",
+      "startFrame": 5910,
+      "endFrame": 6180,
+      "seconds": 9,
+      "subject": "tư liệu mốc phôi tấm",
+      "line": "Trong tư liệu về buổi chạy dây chuyền năm 2020, Hòa Phát ghi lại mốc ra tấm phôi đầu tiên. Phôi tấm đi trước cuộn thành phẩm.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/hanh-trinh-toi-cot-moc-3-trieu-tan-hrc-cua-thep-hoa-phat-dung-quat.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/12/picture3.png",
+      "bytesAdvertised": 854686,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P07",
+      "startFrame": 6750,
+      "endFrame": 7050,
+      "seconds": 10,
+      "subject": "tư liệu mốc cuộn đầu",
+      "line": "Cũng trong ngày đó, Hòa Phát Dung Quất ghi nhận cuộn thép cán nóng đầu tiên. Hai mốc sản xuất này không phải hai lần bán hàng.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/hanh-trinh-toi-cot-moc-3-trieu-tan-hrc-cua-thep-hoa-phat-dung-quat.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/12/picture4.png",
+      "bytesAdvertised": 874892,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P08",
+      "startFrame": 8310,
+      "endFrame": 8640,
+      "seconds": 11,
+      "subject": "trao đổi với kỹ sư",
+      "line": "Trở lại chuyến thăm năm 2024. Các nhà đầu tư trao đổi với kỹ sư Hòa Phát về dây chuyền. Ảnh không nói hợp đồng kế tiếp bán với giá nào.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/53a1377f-3688-4f45-89f8-7e241719502b.jpg",
+      "bytesAdvertised": 243160,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P09",
+      "startFrame": 10050,
+      "endFrame": 10350,
+      "seconds": 10,
+      "subject": "mốc HRC lịch sử, không phải số kỳ 2026",
+      "line": "Trong tư liệu tháng mười hai năm 2021, Thép Hòa Phát Dung Quất ghi lại dấu mốc sản xuất HRC cùng những người có mặt.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/hanh-trinh-toi-cot-moc-3-trieu-tan-hrc-cua-thep-hoa-phat-dung-quat.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/12/picture11.png",
+      "bytesAdvertised": 955240,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P10",
+      "startFrame": 11670,
+      "endFrame": 12000,
+      "seconds": 11,
+      "subject": "nhà đầu tư trao đổi",
+      "line": "Tại buổi gặp của Hòa Phát, nhà đầu tư đặt câu hỏi trực tiếp. Mình không gán cho người trong ảnh một dự báo hay quyết định mua bán cụ thể.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/0d9da85d-32eb-49de-9cb4-297d27434dca-1.jpg",
+      "bytesAdvertised": 194106,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P11",
+      "startFrame": 13800,
+      "endFrame": 14130,
+      "seconds": 11,
+      "subject": "đoàn bên cuộn HRC đầu tiên",
+      "line": "Đây là đoàn tham quan chụp hình bên cuộn HRC đầu tiên của Hòa Phát. Một dấu mốc sản xuất có thể nhìn thấy; giá trị các cuộn chưa làm ra thì phải ước tính.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/77a9e8a3-4205-4a82-993f-01243e5c631d.jpg",
+      "bytesAdvertised": 410662,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    },
+    {
+      "id": "P12",
+      "startFrame": 16200,
+      "endFrame": 16500,
+      "seconds": 10,
+      "subject": "ảnh lưu niệm cùng ban lãnh đạo",
+      "line": "Kết thúc chuyến thăm, đoàn nhà đầu tư chụp ảnh cùng ban lãnh đạo Hòa Phát. Mình biết họ đã gặp nhau, không biết ai mua hay bán HPG sau đó.",
+      "article": "https://www.hoaphat.com.vn/tin-tuc/du-an-dung-quat-2-du-kien-hoan-thanh-hang-muc-dau-tien-vao-cuoi-2024.html",
+      "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/123456.png",
+      "bytesAdvertised": 1383640,
+      "status": "candidate: verify pixels, logo and reuse rights before final"
+    }
+  ]
+}

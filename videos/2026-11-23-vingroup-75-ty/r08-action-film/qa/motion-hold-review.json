@@ -1,0 +1,479 @@
+[
+  {
+    "start": 0.1,
+    "end": 2.9,
+    "duration": 2.8,
+    "scene": "s01",
+    "shot": "s01-01",
+    "mode": "city",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 16.1,
+    "end": 18.0,
+    "duration": 1.8999999999999986,
+    "scene": "s02",
+    "shot": "s02-01",
+    "mode": "city",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 19.8,
+    "end": 21.0,
+    "duration": 1.1999999999999993,
+    "scene": "s02",
+    "shot": "s02-02",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 21.1,
+    "end": 23.3,
+    "duration": 2.1999999999999993,
+    "scene": "s02",
+    "shot": "s02-03",
+    "mode": "period",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 24.5,
+    "end": 25.3,
+    "duration": 0.8000000000000007,
+    "scene": "s02",
+    "shot": "s02-04",
+    "mode": "inspect",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 30.2,
+    "end": 32.3,
+    "duration": 2.099999999999998,
+    "scene": "s03",
+    "shot": "s03-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 35.9,
+    "end": 36.7,
+    "duration": 0.8000000000000043,
+    "scene": "s03",
+    "shot": "s03-03",
+    "mode": "period",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 36.8,
+    "end": 37.8,
+    "duration": 1.0,
+    "scene": "s03",
+    "shot": "s03-03",
+    "mode": "period",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 40.5,
+    "end": 42.5,
+    "duration": 2.0,
+    "scene": "s04",
+    "shot": "s04-01",
+    "mode": "calendar",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 47.9,
+    "end": 48.8,
+    "duration": 0.8999999999999986,
+    "scene": "s04",
+    "shot": "s04-04",
+    "mode": "calendar-pay",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 48.9,
+    "end": 53.4,
+    "duration": 4.5,
+    "scene": "s04",
+    "shot": "s04-04",
+    "mode": "calendar-pay",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 58.8,
+    "end": 60.1,
+    "duration": 1.3000000000000043,
+    "scene": "s05",
+    "shot": "s05-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 60.6,
+    "end": 61.7,
+    "duration": 1.1000000000000014,
+    "scene": "s05",
+    "shot": "s05-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 61.8,
+    "end": 63.0,
+    "duration": 1.2000000000000028,
+    "scene": "s05",
+    "shot": "s05-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 68.2,
+    "end": 69.0,
+    "duration": 0.7999999999999972,
+    "scene": "s06",
+    "shot": "s06-01",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 70.4,
+    "end": 71.9,
+    "duration": 1.5,
+    "scene": "s06",
+    "shot": "s06-01",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 72.9,
+    "end": 75.2,
+    "duration": 2.299999999999997,
+    "scene": "s06",
+    "shot": "s06-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 90.0,
+    "end": 91.4,
+    "duration": 1.4000000000000057,
+    "scene": "s07",
+    "shot": "s07-05",
+    "mode": "scope",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 100.6,
+    "end": 102.9,
+    "duration": 2.3000000000000114,
+    "scene": "s08",
+    "shot": "s08-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 108.2,
+    "end": 110.0,
+    "duration": 1.7999999999999972,
+    "scene": "s09",
+    "shot": "s09-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 110.5,
+    "end": 112.8,
+    "duration": 2.299999999999997,
+    "scene": "s09",
+    "shot": "s09-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 113.8,
+    "end": 115.8,
+    "duration": 2.0,
+    "scene": "s09",
+    "shot": "s09-02",
+    "mode": "report-other",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 120.7,
+    "end": 122.0,
+    "duration": 1.2999999999999972,
+    "scene": "s09",
+    "shot": "s09-04",
+    "mode": "group",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 125.3,
+    "end": 127.4,
+    "duration": 2.1000000000000085,
+    "scene": "s10",
+    "shot": "s10-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 127.7,
+    "end": 130.0,
+    "duration": 2.299999999999997,
+    "scene": "s10",
+    "shot": "s10-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 131.1,
+    "end": 134.9,
+    "duration": 3.8000000000000114,
+    "scene": "s10",
+    "shot": "s10-02",
+    "mode": "report-note",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 140.2,
+    "end": 141.0,
+    "duration": 0.8000000000000114,
+    "scene": "s11",
+    "shot": "s11-01",
+    "mode": "ledger",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 147.6,
+    "end": 148.5,
+    "duration": 0.9000000000000057,
+    "scene": "s11",
+    "shot": "s11-04",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 167.2,
+    "end": 168.3,
+    "duration": 1.1000000000000227,
+    "scene": "s13",
+    "shot": "s13-01",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 169.5,
+    "end": 173.2,
+    "duration": 3.6999999999999886,
+    "scene": "s13",
+    "shot": "s13-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 182.9,
+    "end": 187.8,
+    "duration": 4.900000000000006,
+    "scene": "s14",
+    "shot": "s14-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 213.7,
+    "end": 214.9,
+    "duration": 1.200000000000017,
+    "scene": "s16",
+    "shot": "s16-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 215.4,
+    "end": 217.3,
+    "duration": 1.9000000000000057,
+    "scene": "s16",
+    "shot": "s16-02",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 227.6,
+    "end": 228.4,
+    "duration": 0.8000000000000114,
+    "scene": "s17",
+    "shot": "s17-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 228.8,
+    "end": 231.6,
+    "duration": 2.799999999999983,
+    "scene": "s17",
+    "shot": "s17-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 232.3,
+    "end": 233.4,
+    "duration": 1.0999999999999943,
+    "scene": "s17",
+    "shot": "s17-02",
+    "mode": "report-other",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 233.9,
+    "end": 235.0,
+    "duration": 1.0999999999999943,
+    "scene": "s17",
+    "shot": "s17-02",
+    "mode": "report-other",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 257.7,
+    "end": 259.5,
+    "duration": 1.8000000000000114,
+    "scene": "s19",
+    "shot": "s19-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 260.0,
+    "end": 262.0,
+    "duration": 2.0,
+    "scene": "s19",
+    "shot": "s19-01",
+    "mode": "report",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 266.8,
+    "end": 267.6,
+    "duration": 0.8000000000000114,
+    "scene": "s19",
+    "shot": "s19-02",
+    "mode": "waterfall",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 268.6,
+    "end": 271.2,
+    "duration": 2.599999999999966,
+    "scene": "s19",
+    "shot": "s19-03",
+    "mode": "report-other",
+    "reviewNote": "Actual source cell/note read. Source/period/unit stays present; hold is for evidence legibility."
+  },
+  {
+    "start": 272.9,
+    "end": 274.1,
+    "duration": 1.2000000000000455,
+    "scene": "s19",
+    "shot": "s19-04",
+    "mode": "waterfall",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 284.4,
+    "end": 285.6,
+    "duration": 1.2000000000000455,
+    "scene": "s20",
+    "shot": "s20-04",
+    "mode": "reserve",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 301.5,
+    "end": 303.0,
+    "duration": 1.5,
+    "scene": "s21",
+    "shot": "s21-04",
+    "mode": "loan-conditions",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 305.0,
+    "end": 305.8,
+    "duration": 0.8000000000000114,
+    "scene": "s21",
+    "shot": "s21-05",
+    "mode": "reserve",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 305.9,
+    "end": 311.0,
+    "duration": 5.100000000000023,
+    "scene": "s22",
+    "shot": "s22-01",
+    "mode": "period",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 311.1,
+    "end": 314.1,
+    "duration": 3.0,
+    "scene": "s22",
+    "shot": "s22-02",
+    "mode": "calendar-pay",
+    "reviewNote": "Opening/scope/date/contract read. The underline alone is not being counted as a causal action; this is a deliberate informational hold."
+  },
+  {
+    "start": 315.0,
+    "end": 315.9,
+    "duration": 0.8999999999999773,
+    "scene": "s22",
+    "shot": "s22-03",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 317.4,
+    "end": 319.1,
+    "duration": 1.7000000000000455,
+    "scene": "s22",
+    "shot": "s22-03",
+    "mode": "open-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 337.3,
+    "end": 338.2,
+    "duration": 0.8999999999999773,
+    "scene": "s23",
+    "shot": "s23-06",
+    "mode": "recap-cost",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 339.3,
+    "end": 341.3,
+    "duration": 2.0,
+    "scene": "s23",
+    "shot": "s23-08",
+    "mode": "recap-time",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 342.7,
+    "end": 343.5,
+    "duration": 0.8000000000000114,
+    "scene": "s24",
+    "shot": "s24-01",
+    "mode": "outro-report",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  },
+  {
+    "start": 350.3,
+    "end": 351.2,
+    "duration": 0.8999999999999773,
+    "scene": "s24",
+    "shot": "s24-04",
+    "mode": "outro-lamp",
+    "reviewNote": "Short settled state/read after the named operation, before next action/cut; inspect actual shot samples for meaning rather than accepting the metric."
+  }
+]

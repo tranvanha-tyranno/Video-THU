@@ -1,0 +1,45 @@
+{
+  "id": "vinfast-factory-vines",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:NewOne_-_VinES_Dinh_Vu_Cat_Hai.jpg",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/NewOne_-_VinES_Dinh_Vu_Cat_Hai.jpg/1920px-NewOne_-_VinES_Dinh_Vu_Cat_Hai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creator": "Newone",
+  "attribution": "Newone",
+  "title": "NewOne - VinES Dinh Vu Cat Hai.jpg",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "1bd1182f406f3ad91c8f166b84fca8d4b791a61c61e2fb95d831db8ab1868ea7",
+    "derivative": "0c30b808c242e46da62c3c06302105809eb8a18e4759ef796c155626f22502a0"
+  },
+  "rawPath": "raw/vinfast-factory-vines.jpg",
+  "derivativePath": "derivatives/vinfast-factory-vines-fit.jpg",
+  "actualSubject": "Biển hiệu VinES tại trụ sở thuộc nhà máy VinFast tại Đình Vũ - Cát Hải",
+  "period": {
+    "value": "2022-09-29 10:48:08",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": ",",
+    "basis": "Commons geolocation where supplied; otherwise description only"
+  },
+  "metadataPath": "raw/vinfast-factory-vines.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+  ],
+  "derivative": {
+    "width": 1440,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": false,
+    "continuousWatching": false,
+    "listened": false
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NewOne_-_VinES_Dinh_Vu_Cat_Hai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429)."
+}

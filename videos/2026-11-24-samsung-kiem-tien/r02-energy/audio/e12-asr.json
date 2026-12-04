@@ -1,0 +1,296 @@
+{
+  "audioSHA256": "3dbd2698514b853dc8b214a077be8376c4ad0df2917af849be966f0182222005",
+  "text": "Còn khách hàng cũng cần đúng loại phù hợp với hệ thống của họ. Kỹ thuật viên lắp linh tiện, chạy kiểm tra, khách xác nhận rồi mới nhận hàng. Có công nghệ chưa có nghĩa giao được hàng ngay, sản phẩm còn phải phù hợp với khách.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.16,
+      "text": " Còn",
+      "probability": 0.9163556098937988
+    },
+    {
+      "start": 0.16,
+      "end": 0.34,
+      "text": " khách",
+      "probability": 0.994316965341568
+    },
+    {
+      "start": 0.34,
+      "end": 0.52,
+      "text": " hàng",
+      "probability": 0.9995043277740479
+    },
+    {
+      "start": 0.52,
+      "end": 0.74,
+      "text": " cũng",
+      "probability": 0.9881911277770996
+    },
+    {
+      "start": 0.74,
+      "end": 0.94,
+      "text": " cần",
+      "probability": 0.9966322779655457
+    },
+    {
+      "start": 0.94,
+      "end": 1.14,
+      "text": " đúng",
+      "probability": 0.987648993730545
+    },
+    {
+      "start": 1.14,
+      "end": 1.34,
+      "text": " loại",
+      "probability": 0.7732981741428375
+    },
+    {
+      "start": 1.34,
+      "end": 1.5,
+      "text": " phù",
+      "probability": 0.9883798360824585
+    },
+    {
+      "start": 1.5,
+      "end": 1.74,
+      "text": " hợp",
+      "probability": 0.9971317251523336
+    },
+    {
+      "start": 1.74,
+      "end": 1.86,
+      "text": " với",
+      "probability": 0.9882947206497192
+    },
+    {
+      "start": 1.86,
+      "end": 2.0,
+      "text": " hệ",
+      "probability": 0.9973079860210419
+    },
+    {
+      "start": 2.0,
+      "end": 2.18,
+      "text": " thống",
+      "probability": 0.9935055673122406
+    },
+    {
+      "start": 2.18,
+      "end": 2.34,
+      "text": " của",
+      "probability": 0.998348593711853
+    },
+    {
+      "start": 2.34,
+      "end": 2.5,
+      "text": " họ.",
+      "probability": 0.9991077780723572
+    },
+    {
+      "start": 2.94,
+      "end": 3.12,
+      "text": " Kỹ",
+      "probability": 0.7019079476594925
+    },
+    {
+      "start": 3.12,
+      "end": 3.28,
+      "text": " thuật",
+      "probability": 0.9482828676700592
+    },
+    {
+      "start": 3.28,
+      "end": 3.52,
+      "text": " viên",
+      "probability": 0.9821371734142303
+    },
+    {
+      "start": 3.52,
+      "end": 3.74,
+      "text": " lắp",
+      "probability": 0.8148793975512186
+    },
+    {
+      "start": 3.74,
+      "end": 3.88,
+      "text": " linh",
+      "probability": 0.7641841471195221
+    },
+    {
+      "start": 3.88,
+      "end": 4.12,
+      "text": " tiện,",
+      "probability": 0.6228817105293274
+    },
+    {
+      "start": 4.38,
+      "end": 4.54,
+      "text": " chạy",
+      "probability": 0.9160569707552592
+    },
+    {
+      "start": 4.54,
+      "end": 4.68,
+      "text": " kiểm",
+      "probability": 0.9694449007511139
+    },
+    {
+      "start": 4.68,
+      "end": 4.94,
+      "text": " tra,",
+      "probability": 0.9944884777069092
+    },
+    {
+      "start": 5.14,
+      "end": 5.3,
+      "text": " khách",
+      "probability": 0.9966718852519989
+    },
+    {
+      "start": 5.3,
+      "end": 5.5,
+      "text": " xác",
+      "probability": 0.7611882984638214
+    },
+    {
+      "start": 5.5,
+      "end": 5.7,
+      "text": " nhận",
+      "probability": 0.9720931947231293
+    },
+    {
+      "start": 5.7,
+      "end": 5.94,
+      "text": " rồi",
+      "probability": 0.7147853970527649
+    },
+    {
+      "start": 5.94,
+      "end": 6.08,
+      "text": " mới",
+      "probability": 0.9996217489242554
+    },
+    {
+      "start": 6.08,
+      "end": 6.24,
+      "text": " nhận",
+      "probability": 0.9937575161457062
+    },
+    {
+      "start": 6.24,
+      "end": 6.46,
+      "text": " hàng.",
+      "probability": 0.9970790147781372
+    },
+    {
+      "start": 6.96,
+      "end": 7.12,
+      "text": " Có",
+      "probability": 0.9756041169166565
+    },
+    {
+      "start": 7.12,
+      "end": 7.3,
+      "text": " công",
+      "probability": 0.9943812489509583
+    },
+    {
+      "start": 7.3,
+      "end": 7.5,
+      "text": " nghệ",
+      "probability": 0.9955595433712006
+    },
+    {
+      "start": 7.5,
+      "end": 7.66,
+      "text": " chưa",
+      "probability": 0.9092715978622437
+    },
+    {
+      "start": 7.66,
+      "end": 7.8,
+      "text": " có",
+      "probability": 0.9958795309066772
+    },
+    {
+      "start": 7.8,
+      "end": 8.04,
+      "text": " nghĩa",
+      "probability": 0.9855066239833832
+    },
+    {
+      "start": 8.04,
+      "end": 8.22,
+      "text": " giao",
+      "probability": 0.6587496548891068
+    },
+    {
+      "start": 8.22,
+      "end": 8.34,
+      "text": " được",
+      "probability": 0.9870237112045288
+    },
+    {
+      "start": 8.34,
+      "end": 8.48,
+      "text": " hàng",
+      "probability": 0.9872829914093018
+    },
+    {
+      "start": 8.48,
+      "end": 8.74,
+      "text": " ngay,",
+      "probability": 0.8664349615573883
+    },
+    {
+      "start": 9.06,
+      "end": 9.26,
+      "text": " sản",
+      "probability": 0.9139280021190643
+    },
+    {
+      "start": 9.26,
+      "end": 9.5,
+      "text": " phẩm",
+      "probability": 0.9941328366597494
+    },
+    {
+      "start": 9.5,
+      "end": 9.64,
+      "text": " còn",
+      "probability": 0.6560841798782349
+    },
+    {
+      "start": 9.64,
+      "end": 9.84,
+      "text": " phải",
+      "probability": 0.993726372718811
+    },
+    {
+      "start": 9.84,
+      "end": 10.02,
+      "text": " phù",
+      "probability": 0.9886996150016785
+    },
+    {
+      "start": 10.02,
+      "end": 10.24,
+      "text": " hợp",
+      "probability": 0.9996589024861654
+    },
+    {
+      "start": 10.24,
+      "end": 10.34,
+      "text": " với",
+      "probability": 0.986364483833313
+    },
+    {
+      "start": 10.34,
+      "end": 10.54,
+      "text": " khách.",
+      "probability": 0.9962856471538544
+    }
+  ],
+  "tokenSimilarity": 0.9791666666666666,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

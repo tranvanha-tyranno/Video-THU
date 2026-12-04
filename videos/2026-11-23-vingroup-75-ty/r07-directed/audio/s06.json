@@ -1,0 +1,15 @@
+{
+  "id": "s06",
+  "captionText": "Muốn biết tiền đã ra thật, mình chuyển sang trang mười hai, báo cáo dòng tiền. Dòng tiền lãi vay đã trả ghi khoảng mười hai nghìn không trăm tám mươi lăm tỷ. Đây là tiền đã thanh toán trong kỳ. Nó khác với dòng chi phí vừa xem, cả về nội dung lẫn thời điểm.",
+  "text": "Muốn biết tiền đã ra thật, mình chuyển sang trang mười hai, báo cáo dòng tiền. Dòng tiền lãi vay đã trả ghi khoảng mười hai nghìn không trăm tám mươi lăm tỷ. Đây là tiền đã thanh toán trong kỳ. Nó khác với dòng chi phí vừa xem, cả về nội dung lẫn thời điểm.",
+  "requestSHA256": "3b7737c8950de3a6615547d9905244f4be56c399ae2e08c953d2057104d4893a",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.2,
+  "sha256": "d30dac440f9e1ac86c2c7343010f978a4b1d683ab3412e4ee4a19558533b81f3",
+  "wallSeconds": 13.674714299966581,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

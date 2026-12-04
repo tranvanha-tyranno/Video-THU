@@ -1,0 +1,15 @@
+{
+  "id": "s20",
+  "captionText": "Quay lại công trình ban nãy. Một lịch hẹn ngày thu tiền; lịch kia hẹn ngày trả lãi và trả gốc. Nếu tiền bán về chậm, nhưng hạn trả không đổi, doanh nghiệp phải dùng tiền dự trữ, tìm nguồn vốn khác, hoặc thương lượng lại kỳ hạn. Một tòa nhà rất có giá trị vẫn không tự trả giúp hóa đơn đến hạn hôm nay.",
+  "text": "Quay lại công trình ban nãy. Một lịch hẹn ngày thu tiền; lịch kia hẹn ngày trả lãi và trả gốc. Nếu tiền bán về chậm, nhưng hạn trả không đổi, doanh nghiệp phải dùng tiền dự trữ, tìm nguồn vốn khác, hoặc thương lượng lại kỳ hạn. Một tòa nhà rất có giá trị vẫn không tự trả giúp hóa đơn đến hạn hôm nay.",
+  "requestSHA256": "13469376c603fda26e6b7337f5afe64c79c68e8d3e483cb7f0a5055a8b670b13",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.54,
+  "sha256": "5b26ca86924e63b2e17fa2c22e3d8675f9d5c34c8f2094d28b26f300fc9be143",
+  "wallSeconds": 15.210947899962775,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

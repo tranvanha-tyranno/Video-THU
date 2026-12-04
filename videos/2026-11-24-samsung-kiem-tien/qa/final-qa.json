@@ -1,0 +1,25 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\exports\\Samsung-kiem-tien-16x9.mp4",
+  "sha256": "f867ad6422f86c47d118c58fd42c6ed8dee4573f8bb47a784c0a89f5c59e9470",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "frames": 15854,
+  "duration": 528.4666666666667,
+  "fullDecode": true,
+  "integratedLUFS": -16.0,
+  "truePeakDBTP": -4.3,
+  "owlPerFrame": {
+    "framesChecked": 15854,
+    "brightOpaquePixelMeanErrorMax": 8.500659942626953,
+    "p99": 8.356765747070312,
+    "framesOver28": 0,
+    "method": "Compare bright opaque interior pixels from the expected pose; not full image/aesthetic review."
+  },
+  "savedReviewFrames": 202,
+  "reviewLimits": [
+    "ASR alignment and sampled frames are not continuous AV listening.",
+    "Source interval/logo visual review is sampled, not exhaustive per-pixel semantic clearance.",
+    "No user aesthetic or subjective voice similarity approval."
+  ]
+}

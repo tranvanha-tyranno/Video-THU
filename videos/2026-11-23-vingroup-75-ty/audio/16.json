@@ -1,0 +1,13 @@
+{
+  "id": "16",
+  "text": "Nhưng có lợi nhuận cũng không có nghĩa toàn bộ lợi nhuận đã nằm trong tài khoản ngân hàng. Bán hàng có thể chưa thu đủ tiền. Chi tiền đầu tư lại không trở thành chi phí hết trong một ngày. Muốn hiểu khả năng xoay tiền, chúng ta phải rời trang lợi nhuận, sang trang dòng tiền.",
+  "requestSHA256": "727da1d305382427ce3f3ef1bee6c7aefa91d75c85ace07f1064d963cccce45f",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.15,
+  "sha256": "490a84cc88b89f862a2477784fa2b2b19f55ec9d6a544a675aa99e6455ead08e",
+  "wallSeconds": 17.23700999992434,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vinfast-vfe34",
+  "kind": "photograph",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VFe34.png",
+  "mediaURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/VinFast_VFe34.png/1920px-VinFast_VFe34.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creator": "Tttrung",
+  "attribution": "Tttrung",
+  "title": "VinFast VFe34.png",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "99692ce1f687e66e6672ac59ea8072500c69f49c096172f160477c7522f00895",
+    "derivative": "fd4ce8af4c0fffa9368d1d1657dba20a7cd526b6ffb7125301ba41c3bd9b62eb"
+  },
+  "rawPath": "raw/vinfast-vfe34.png",
+  "derivativePath": "derivatives/vinfast-vfe34-fit.jpg",
+  "actualSubject": "White VinFast VF e34 at an indoor public display, model badge visible.",
+  "period": {
+    "value": "2022-01-15",
+    "basis": "Commons per-file metadata; uploader supplied, not independently dated"
+  },
+  "location": {
+    "value": null,
+    "basis": "Commons geolocation where supplied; otherwise description only",
+    "description": "Hanoi, Royal City mall — Commons uploader description; not independently geolocated.",
+    "independentlyVerified": false
+  },
+  "metadataPath": "raw/vinfast-vfe34.commons-metadata.json",
+  "limits": [
+    "Historical photograph; does not establish current operations, financial performance or funding.",
+    "Attribution and license link required where license specifies; indicate resize.",
+    "CC BY-SA assets retain share-alike obligations for adaptations; parent must carry credits and applicable license."
+  ],
+  "derivative": {
+    "width": 1466,
+    "height": 1080,
+    "transform": "EXIF orientation; proportional fit within 1920x1080, JPEG conversion; no crop or added watermark"
+  },
+  "inspection": {
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "method": "Opened decoded photo or labeled photo contact sheet; inspected actual pixels",
+    "observations": "White VinFast VF e34 at an indoor public display, model badge visible."
+  },
+  "originalMediaURL": "https://upload.wikimedia.org/wikipedia/commons/7/74/VinFast_VFe34.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "downloadedRendition": "Official Commons 1920px thumbnail rendition; exact downloaded bytes retained, not full-resolution original (original server returned HTTP 429).",
+  "attributionText": "VinFast VFe34.png — Tttrung; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:VinFast_VFe34.png; official Commons thumbnail resized/converted to JPEG.",
+  "selectionStatus": "selected",
+  "identityReview": {
+    "status": "source-identification-consistent-with-pixels",
+    "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+    "selectedFileConfirmed": true,
+    "licenseMetadataConfirmed": true,
+    "rawAndDerivativeHashesConfirmed": true
+  }
+}

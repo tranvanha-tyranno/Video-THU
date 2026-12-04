@@ -1,0 +1,15 @@
+{
+  "id": "u10",
+  "captionText": "Còn một phần có thể đang nằm ngay trong công trình. Chi phí vay cho dự án đủ điều kiện được cộng vào giá trị tài sản đang làm, gọi là vốn hóa. Báo cáo ghi khoảng một nghìn một trăm năm mươi ba tỷ trong kỳ. Tiền vay không biến thành miễn phí; chỉ là chi phí chưa đi hết ngay vào kết quả kinh doanh.",
+  "text": "Còn một phần có thể đang nằm ngay trong công trình. Chi phí vay cho dự án đủ điều kiện được cộng vào giá trị tài sản đang làm, gọi là vốn hóa. Báo cáo ghi khoảng một nghìn một trăm năm mươi ba tỷ trong kỳ. Tiền vay không biến thành miễn phí; chỉ là chi phí chưa đi hết ngay vào kết quả kinh doanh.",
+  "requestSHA256": "81a4f3d9af7220ead230a159c74aa1764201c1c808b685453a9b2f2bdb5e5047",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.42,
+  "sha256": "7986e882d7b91022c75bd1a2deae1f31282c9202233ef01cb3befa40a8ddfcea",
+  "wallSeconds": 21.889607700053602,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

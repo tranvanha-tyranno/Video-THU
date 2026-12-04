@@ -1,0 +1,35 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r05-hybrid-study\\renders\\main-hybrid-study.mp4",
+  "sha256": "fbd7755352d004182c4afd2cf6a6fbc7d1a9fdc4be3058dd389016477df5a2fc",
+  "decodedFrames": 1391,
+  "expectedFrames": 1391,
+  "fps": 30.0,
+  "width": 1920.0,
+  "height": 1080.0,
+  "durationSeconds": 46.36666666666667,
+  "selectedIntervals": [
+    {
+      "scene": "u09",
+      "sourceStartFrame": 3455,
+      "lengthFrames": 437
+    },
+    {
+      "scene": "u19",
+      "sourceStartFrame": 7461,
+      "lengthFrames": 476
+    },
+    {
+      "scene": "u25",
+      "sourceStartFrame": 10404,
+      "lengthFrames": 478
+    }
+  ],
+  "exactSourceMixSHA256": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8",
+  "decodedAACVersusExactSelectedSourceCorrelation": 0.9925691415491836,
+  "owlInnerRegionMeanAbsoluteChangeMax": 1.2773333333333334,
+  "owlScope": "Every decoded frame, fixed inner mascot ROI against first frame; continuity evidence, not logo detection",
+  "bodyMADMedian": 0.0035495495495495495,
+  "bodyMADP95": 0.9630105855855855,
+  "sampledMotionFrames": 178,
+  "warning": "Pixel metrics, source hash and audio correlation do not establish aesthetic approval or listening. Motion samples must actually be inspected; source-film assets were not used in output."
+}

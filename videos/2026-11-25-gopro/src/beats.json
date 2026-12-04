@@ -1,0 +1,1311 @@
+[
+  {
+    "id": "s01",
+    "kind": "open",
+    "title": "Sự thật ẩn giấu",
+    "lines": [
+      {
+        "text": "Sự thật ẩn giấu.",
+        "spoken": "Sự thật ẩn giấu.",
+        "file": "6770f523316ec91d8044.wav",
+        "start": 0.0,
+        "end": 0.9678125
+      },
+      {
+        "text": "Mình là Cú Đèn.",
+        "spoken": "Mình là Cú Đèn.",
+        "file": "deae486190cb92a4e7d5.wav",
+        "start": 1.0478125,
+        "end": 1.9629583333333334
+      },
+      {
+        "text": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+        "spoken": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+        "file": "049138d398658b08a8fb.wav",
+        "start": 2.0429583333333334,
+        "end": 5.7035625
+      }
+    ],
+    "start": 0.0,
+    "end": 5.833333333333333
+  },
+  {
+    "id": "s02",
+    "kind": "market",
+    "title": "10 tỷ đô nằm ở đâu?",
+    "lines": [
+      {
+        "text": "Một chiếc máy quay nhỏ bằng lòng bàn tay từng đưa GoPro lên mức định giá khoảng 10 tỷ đô.",
+        "spoken": "Một chiếc máy quay nhỏ bằng lòng bàn tay từng đưa Gâu Prô lên mức định giá khoảng 10 tỷ đô.",
+        "file": "d35f6ecf0087c0a15ae7.wav",
+        "start": 5.833333333333333,
+        "end": 10.414125
+      },
+      {
+        "text": "Mười hai năm sau, hãng ký một thỏa thuận để bên mua nắm quyền kiểm soát.",
+        "spoken": "Mười hai năm sau, hãng ký một thỏa thuận để bên mua nắm quyền kiểm soát.",
+        "file": "71c6b38040b4aa7e6cfe.wav",
+        "start": 10.494125,
+        "end": 14.072270833333333
+      },
+      {
+        "text": "Nghe như thể ai đó đã tiêu hết một két tiền khổng lồ.",
+        "spoken": "Nghe như thể ai đó đã tiêu hết một két tiền khổng lồ.",
+        "file": "185b5cd6ea1343a09e13.wav",
+        "start": 14.152270833333333,
+        "end": 16.953458333333334
+      },
+      {
+        "text": "Nhưng ngay từ đầu, trong két đâu có 10 tỷ đô.",
+        "spoken": "Nhưng ngay từ đầu, trong két đâu có 10 tỷ đô.",
+        "file": "826d01f16e2ac12e4a0e.wav",
+        "start": 17.033458333333332,
+        "end": 19.578916666666668
+      },
+      {
+        "text": "Vậy thứ gì đã biến mất?",
+        "spoken": "Vậy thứ gì đã biến mất?",
+        "file": "70a3cbd9b70ee730f3ec.wav",
+        "start": 19.658916666666666,
+        "end": 20.86060416666667
+      }
+    ],
+    "start": 5.833333333333333,
+    "end": 21.0
+  },
+  {
+    "id": "s03",
+    "kind": "pov",
+    "title": "Hai tay còn trên tay lái",
+    "lines": [
+      {
+        "text": "Bạn thử hình dung đang đạp xe xuống một con dốc.",
+        "spoken": "Bạn thử hình dung đang đạp xe xuống một con dốc.",
+        "file": "5232005913b0d856a20a.wav",
+        "start": 21.0,
+        "end": 23.416416666666667
+      },
+      {
+        "text": "Khúc cua đến rất nhanh.",
+        "spoken": "Khúc cua đến rất nhanh.",
+        "file": "18eae44301fa636be479.wav",
+        "start": 23.496416666666665,
+        "end": 24.722645833333335
+      },
+      {
+        "text": "Hai tay phải giữ ghi đông, mắt phải nhìn đường.",
+        "spoken": "Hai tay phải giữ ghi đông, mắt phải nhìn đường.",
+        "file": "e8b51feca0c581794b2a.wav",
+        "start": 24.802645833333333,
+        "end": 26.983729166666667
+      },
+      {
+        "text": "Bạn định lấy tay nào ra để quay?",
+        "spoken": "Bạn định lấy tay nào ra để quay?",
+        "file": "77dfef0eb39b608368ef.wav",
+        "start": 27.06372916666667,
+        "end": 28.668520833333332
+      },
+      {
+        "text": "Khi máy đã gắn chắc lên người hoặc lên xe, bạn chỉ việc đi tiếp.",
+        "spoken": "Khi máy đã gắn chắc lên người hoặc lên xe, bạn chỉ việc đi tiếp.",
+        "file": "9f7ec957a25ae42cc7e8.wav",
+        "start": 28.748520833333334,
+        "end": 32.14202083333333
+      },
+      {
+        "text": "Con đường đổi hướng, góc nhìn đổi theo.",
+        "spoken": "Con đường đổi hướng, góc nhìn đổi theo.",
+        "file": "96313e86eb8d9cef1c68.wav",
+        "start": 32.22202083333333,
+        "end": 34.16910416666666
+      },
+      {
+        "text": "Người ở nhà nhìn thấy khúc cua gần như đúng lúc người lái nhìn thấy nó.",
+        "spoken": "Người ở nhà nhìn thấy khúc cua gần như đúng lúc người lái nhìn thấy nó.",
+        "file": "7f9ae2b8d7644ad9ec88.wav",
+        "start": 34.24910416666667,
+        "end": 37.56014583333333
+      }
+    ],
+    "start": 21.0,
+    "end": 37.666666666666664
+  },
+  {
+    "id": "s04",
+    "kind": "pov",
+    "title": "Phía dưới mặt nước",
+    "lines": [
+      {
+        "text": "Xuống dưới mặt nước, câu chuyện còn rõ hơn.",
+        "spoken": "Xuống dưới mặt nước, câu chuyện còn rõ hơn.",
+        "file": "e8d50434ea9264433035.wav",
+        "start": 37.666666666666664,
+        "end": 39.908791666666666
+      },
+      {
+        "text": "Bạn di chuyển tới đâu, chiếc máy mang theo ghi lại khung cảnh tới đó.",
+        "spoken": "Bạn di chuyển tới đâu, chiếc máy mang theo ghi lại khung cảnh tới đó.",
+        "file": "30ab4b549d3735a728fd.wav",
+        "start": 39.988791666666664,
+        "end": 43.157666666666664
+      },
+      {
+        "text": "Chẳng cần một người quay khác bơi lùi trước mặt mình.",
+        "spoken": "Chẳng cần một người quay khác bơi lùi trước mặt mình.",
+        "file": "01d129e2aac9447db3b2.wav",
+        "start": 43.23766666666667,
+        "end": 45.8103125
+      },
+      {
+        "text": "Trước đây người đứng trên bờ có thể quay được bạn từ xa.",
+        "spoken": "Trước đây người đứng trên bờ có thể quay được bạn từ xa.",
+        "file": "3a1516bc41bb0385db5e.wav",
+        "start": 45.8903125,
+        "end": 48.7578125
+      },
+      {
+        "text": "Giờ người xem thấy thứ ở ngay trước mắt bạn.",
+        "spoken": "Giờ người xem thấy thứ ở ngay trước mắt bạn.",
+        "file": "d1d674a6bcaa0121924a.wav",
+        "start": 48.8378125,
+        "end": 50.89604166666667
+      },
+      {
+        "text": "Hai cảnh cùng xảy ra một lúc, nhưng kể hai câu chuyện hẳn khác nhau.",
+        "spoken": "Hai cảnh cùng xảy ra một lúc, nhưng kể hai câu chuyện hẳn khác nhau.",
+        "file": "5a66e67ce2bed435dd36.wav",
+        "start": 50.97604166666667,
+        "end": 54.28758333333333
+      }
+    ],
+    "start": 37.666666666666664,
+    "end": 54.5
+  },
+  {
+    "id": "s05",
+    "kind": "pov",
+    "title": "Ai bán chiếc máy tiếp theo?",
+    "lines": [
+      {
+        "text": "Nhìn người lướt ván diều từ phía trên.",
+        "spoken": "Nhìn người lướt ván diều từ phía trên.",
+        "file": "480ec3d2d83db43c92ef.wav",
+        "start": 54.5,
+        "end": 56.176270833333334
+      },
+      {
+        "text": "Tấm ván đổi hướng, vệt nước trắng vẽ lại đường vừa đi.",
+        "spoken": "Tấm ván đổi hướng, vệt nước trắng vẽ lại đường vừa đi.",
+        "file": "13579c1794fb73145e36.wav",
+        "start": 56.25627083333333,
+        "end": 58.770583333333335
+      },
+      {
+        "text": "Cảnh ấy cho bạn thấy chuyển động mà một người đứng tận trên bờ rất khó theo kịp.",
+        "spoken": "Cảnh ấy cho bạn thấy chuyển động mà một người đứng tận trên bờ rất khó theo kịp.",
+        "file": "aadf03aaf980548de11e.wav",
+        "start": 58.85058333333333,
+        "end": 63.13425
+      },
+      {
+        "text": "Một người mê thể thao quay xong chuyến đi, cắt lấy khúc hay nhất rồi gửi cho bạn bè.",
+        "spoken": "Một người mê thể thao quay xong chuyến đi, cắt lấy khúc hay nhất rồi gửi cho bạn bè.",
+        "file": "7964344f3146f03f35fb.wav",
+        "start": 63.21425,
+        "end": 67.706875
+      },
+      {
+        "text": "Người xem có thể chẳng nhớ tên con đường, nhưng lại hỏi: cậu gắn máy ở đâu mà quay được vậy?",
+        "spoken": "Người xem có thể chẳng nhớ tên con đường, nhưng lại hỏi: cậu gắn máy ở đâu mà quay được vậy?",
+        "file": "0e691c76e9ab8b816ae3.wav",
+        "start": 67.786875,
+        "end": 72.40922916666666
+      },
+      {
+        "text": "Lúc ấy khách hàng vừa làm một việc mà tờ quảng cáo khó làm được.",
+        "spoken": "Lúc ấy khách hàng vừa làm một việc mà tờ quảng cáo khó làm được.",
+        "file": "51af2925fd5ccb2129a8.wav",
+        "start": 72.48922916666666,
+        "end": 75.714
+      },
+      {
+        "text": "Họ cho người khác thấy chiếc máy có ích ra sao, trong một tình huống thật của chính mình.",
+        "spoken": "Họ cho người khác thấy chiếc máy có ích ra sao, trong một tình huống thật của chính mình.",
+        "file": "d057f3fad04f4bb6876e.wav",
+        "start": 75.794,
+        "end": 79.81308333333334
+      }
+    ],
+    "start": 54.5,
+    "end": 80.0
+  },
+  {
+    "id": "s06",
+    "kind": "market",
+    "title": "Giá của kỳ vọng",
+    "lines": [
+      {
+        "text": "Năm 2014, cổ phiếu GoPro bắt đầu giao dịch ở Mỹ.",
+        "spoken": "Năm 2014, cổ phiếu Gâu Prô bắt đầu giao dịch ở Mỹ.",
+        "file": "304b1f2d10e636a718f5.wav",
+        "start": 80.0,
+        "end": 84.08154166666667
+      },
+      {
+        "text": "Đến ngày 22 tháng 10, dữ liệu lịch sử của FinanceCharts ghi nhận vốn hóa của hãng xấp xỉ 10 tỷ đô.",
+        "spoken": "Đến ngày 22 tháng 10, dữ liệu lịch sử của Phai năn Chát ghi nhận vốn hóa của hãng xấp xỉ 10 tỷ đô.",
+        "file": "b3bcbe47200c96db6272.wav",
+        "start": 84.16154166666666,
+        "end": 89.52077083333333
+      },
+      {
+        "text": "Mình lấy một ngày có giá quan sát được, không gọi đó là đỉnh tuyệt đối.",
+        "spoken": "Mình lấy một ngày có giá quan sát được, không gọi đó là đỉnh tuyệt đối.",
+        "file": "630e4c7fcbf3db78ac2d.wav",
+        "start": 89.60077083333333,
+        "end": 93.11658333333334
+      },
+      {
+        "text": "Vốn hóa là giá thị trường của các cổ phần cộng lại.",
+        "spoken": "Vốn hóa là giá thị trường của các cổ phần cộng lại.",
+        "file": "a6ebbb1208114a3829f0.wav",
+        "start": 93.19658333333334,
+        "end": 95.61514583333333
+      },
+      {
+        "text": "Nó có thể đổi ngay chiều nay, dù trong quầy không bán thêm chiếc máy nào.",
+        "spoken": "Nó có thể đổi ngay chiều nay, dù trong quầy không bán thêm chiếc máy nào.",
+        "file": "b7877f3add62460a4dd3.wav",
+        "start": 95.69514583333333,
+        "end": 99.34085416666667
+      }
+    ],
+    "start": 80.0,
+    "end": 99.5
+  },
+  {
+    "id": "s07",
+    "kind": "retail",
+    "title": "Từ một chiếc đến chiếc thứ hai",
+    "lines": [
+      {
+        "text": "Người chưa có máy thấy một đoạn quay dưới nước thì muốn mua chiếc đầu tiên.",
+        "spoken": "Người chưa có máy thấy một đoạn quay dưới nước thì muốn mua chiếc đầu tiên.",
+        "file": "b1e1cb1588654741c49a.wav",
+        "start": 99.5,
+        "end": 103.0608125
+      },
+      {
+        "text": "Nhưng sang mùa hè sau, cũng người đó, cũng chuyến đi ấy, chiếc máy cũ bỏ vào ba lô vẫn quay được.",
+        "spoken": "Nhưng sang mùa hè sau, cũng người đó, cũng chuyến đi ấy, chiếc máy cũ bỏ vào ba lô vẫn quay được.",
+        "file": "0f23ae375237e8ed9a42.wav",
+        "start": 103.1408125,
+        "end": 107.93025
+      },
+      {
+        "text": "Muốn bán chiếc thứ hai, hãng phải đưa ra thứ đáng tiền hơn việc tiếp tục dùng chiếc thứ nhất.",
+        "spoken": "Muốn bán chiếc thứ hai, hãng phải đưa ra thứ đáng tiền hơn việc tiếp tục dùng chiếc thứ nhất.",
+        "file": "568e37788c88a190faea.wav",
+        "start": 108.01025,
+        "end": 112.59245833333334
+      },
+      {
+        "text": "Với người chỉ đi du lịch vài lần mỗi năm, ngưỡng đó có thể khá cao.",
+        "spoken": "Với người chỉ đi du lịch vài lần mỗi năm, ngưỡng đó có thể khá cao.",
+        "file": "c87e445f78f28752adcc.wav",
+        "start": 112.67245833333334,
+        "end": 116.02497916666667
+      }
+    ],
+    "start": 99.5,
+    "end": 116.16666666666667
+  },
+  {
+    "id": "s08",
+    "kind": "retail",
+    "title": "Cửa hàng và chiếc hộp",
+    "lines": [
+      {
+        "text": "Giờ mình theo một chiếc máy vào cửa hàng.",
+        "spoken": "Giờ mình theo một chiếc máy vào cửa hàng.",
+        "file": "296dba6d9917c4ecb0d3.wav",
+        "start": 116.16666666666667,
+        "end": 118.1149375
+      },
+      {
+        "text": "Khi nhà bán lẻ nhận hàng, hãng có thể đã ghi nhận doanh thu theo hợp đồng.",
+        "spoken": "Khi nhà bán lẻ nhận hàng, hãng có thể đã ghi nhận doanh thu theo hợp đồng.",
+        "file": "f159a12483b963bb1bf8.wav",
+        "start": 118.1949375,
+        "end": 121.64095833333333
+      },
+      {
+        "text": "Nhưng chiếc máy vẫn nằm trong hộp, chưa tới tay người quay.",
+        "spoken": "Nhưng chiếc máy vẫn nằm trong hộp, chưa tới tay người quay.",
+        "file": "ec88e0c0a3f9e48fb771.wav",
+        "start": 121.72095833333333,
+        "end": 124.52635416666666
+      },
+      {
+        "text": "Nếu các hộp trên kệ chưa vơi, lần tới cửa hàng sẽ đặt ít đi.",
+        "spoken": "Nếu các hộp trên kệ chưa vơi, lần tới cửa hàng sẽ đặt ít đi.",
+        "file": "8ea233e69a5cd13aad8f.wav",
+        "start": 124.60635416666666,
+        "end": 127.9550625
+      },
+      {
+        "text": "Từ góc nhìn của nhà sản xuất, tín hiệu xấu có thể đến sau cái ngày khách bắt đầu đi ngang quầy mà không mua.",
+        "spoken": "Từ góc nhìn của nhà sản xuất, tín hiệu xấu có thể đến sau cái ngày khách bắt đầu đi ngang quầy mà không mua.",
+        "file": "0c49f767679b3688e6b5.wav",
+        "start": 128.0350625,
+        "end": 133.54402083333332
+      }
+    ],
+    "start": 116.16666666666667,
+    "end": 133.66666666666666
+  },
+  {
+    "id": "s09",
+    "kind": "retail",
+    "title": "Đổi giá, ai chịu?",
+    "lines": [
+      {
+        "text": "Năm 2015, GoPro gặp đúng một tình huống khó xử với HERO4 Session.",
+        "spoken": "Năm 2015, Gâu Prô gặp đúng một tình huống khó xử với Hi rô bốn Se sần.",
+        "file": "76525d0e3028bc66c71e.wav",
+        "start": 133.66666666666666,
+        "end": 139.06310416666668
+      },
+      {
+        "text": "Hãng hạ giá.",
+        "spoken": "Hãng hạ giá.",
+        "file": "86c1a485f523e5b54368.wav",
+        "start": 139.14310416666666,
+        "end": 139.94752083333333
+      },
+      {
+        "text": "Khách mới có lý do nhìn lại chiếc máy nhỏ này.",
+        "spoken": "Khách mới có lý do nhìn lại chiếc máy nhỏ này.",
+        "file": "020cee35e0de41225cf4.wav",
+        "start": 140.02752083333334,
+        "end": 142.19770833333334
+      },
+      {
+        "text": "Còn cửa hàng đã nhập hàng theo giá cũ thì sao?",
+        "spoken": "Còn cửa hàng đã nhập hàng theo giá cũ thì sao?",
+        "file": "a7db2b8c5e56ea84ec83.wav",
+        "start": 142.27770833333332,
+        "end": 144.70314583333334
+      },
+      {
+        "text": "Kết quả quý tư do GoPro công bố ghi khoản điều chỉnh bảo vệ giá liên quan tới lần hạ giá tháng 12 làm doanh thu giảm 21 triệu đô.",
+        "spoken": "Kết quả quý tư do Gâu Prô công bố ghi khoản điều chỉnh bảo vệ giá liên quan tới lần hạ giá tháng 12 làm doanh thu giảm 21 triệu đô.",
+        "file": "b9b19cd4b9b20cfbe827.wav",
+        "start": 144.78314583333332,
+        "end": 152.34108333333333
+      },
+      {
+        "text": "Đây không phải 21 triệu chiếc máy bán thiếu.",
+        "spoken": "Đây không phải 21 triệu chiếc máy bán thiếu.",
+        "file": "5c737886a7f00ae6a3eb.wav",
+        "start": 152.42108333333334,
+        "end": 154.55664583333333
+      }
+    ],
+    "start": 133.66666666666666,
+    "end": 154.66666666666666
+  },
+  {
+    "id": "s10",
+    "kind": "market",
+    "title": "Cả năm và quý cuối",
+    "lines": [
+      {
+        "text": "Hai con số trong cùng một báo cáo nhìn tưởng mâu thuẫn.",
+        "spoken": "Hai con số trong cùng một báo cáo nhìn tưởng mâu thuẫn.",
+        "file": "a81d503a57a22ec36e55.wav",
+        "start": 154.66666666666666,
+        "end": 157.38775
+      },
+      {
+        "text": "Doanh thu cả năm 2015 lên gần 1,62 tỷ đô, cao hơn năm trước.",
+        "spoken": "Doanh thu cả năm 2015 lên gần một phẩy sáu hai tỷ đô, cao hơn năm trước.",
+        "file": "221238bf895f81ef90c6.wav",
+        "start": 157.46775,
+        "end": 161.98189583333334
+      },
+      {
+        "text": "Nhưng riêng quý cuối năm, doanh thu thấp hơn cùng quý năm trước khoảng 31 phần trăm.",
+        "spoken": "Nhưng riêng quý cuối năm, doanh thu thấp hơn cùng quý năm trước khoảng 31 phần trăm.",
+        "file": "f895c6a540993f5bf0b7.wav",
+        "start": 162.06189583333332,
+        "end": 166.3800625
+      },
+      {
+        "text": "Một năm có thể lập thành tích nhờ các quý đầu, trong lúc quầy hàng cuối năm đã nguội.",
+        "spoken": "Một năm có thể lập thành tích nhờ các quý đầu, trong lúc quầy hàng cuối năm đã nguội.",
+        "file": "c3d2656fa456a13d5976.wav",
+        "start": 166.4600625,
+        "end": 170.4136875
+      },
+      {
+        "text": "Nếu chỉ nhìn con số cả năm, bạn sẽ đến muộn đúng một khúc cua.",
+        "spoken": "Nếu chỉ nhìn con số cả năm, bạn sẽ đến muộn đúng một khúc cua.",
+        "file": "013aacb6532c152deaa7.wav",
+        "start": 170.4936875,
+        "end": 173.81085416666667
+      }
+    ],
+    "start": 154.66666666666666,
+    "end": 174.0
+  },
+  {
+    "id": "s11",
+    "kind": "drone",
+    "title": "Đưa máy lên không",
+    "lines": [
+      {
+        "text": "Muốn tạo một góc quay mới, GoPro còn thử đưa máy lên trời.",
+        "spoken": "Muốn tạo một góc quay mới, Gâu Prô còn thử đưa máy lên trời.",
+        "file": "05b877580518f232ab06.wav",
+        "start": 174.0,
+        "end": 177.41397916666668
+      },
+      {
+        "text": "Thay vì gắn máy vào người quay, chiếc máy bay nhỏ Karma mang máy ra xa để nhìn cả người chơi lẫn khoảng không quanh họ.",
+        "spoken": "Thay vì gắn máy vào người quay, chiếc máy bay nhỏ Ca ma mang máy ra xa để nhìn cả người chơi lẫn khoảng không quanh họ.",
+        "file": "eb1cc52cd91cc5fa3311.wav",
+        "start": 177.49397916666666,
+        "end": 183.168875
+      },
+      {
+        "text": "Ý tưởng có lý.",
+        "spoken": "Ý tưởng có lý.",
+        "file": "e3400012823e375e2985.wav",
+        "start": 183.248875,
+        "end": 184.05241666666666
+      },
+      {
+        "text": "Người đã thích góc nhìn từ tay lái có thể cũng muốn một cảnh toàn từ trên cao.",
+        "spoken": "Người đã thích góc nhìn từ tay lái có thể cũng muốn một cảnh toàn từ trên cao.",
+        "file": "d06441ced3154ba18520.wav",
+        "start": 184.13241666666667,
+        "end": 188.2135625
+      },
+      {
+        "text": "Nhưng làm ra máy quay chịu rung và làm ra thiết bị bay an toàn là hai bài toán khác nhau.",
+        "spoken": "Nhưng làm ra máy quay chịu rung và làm ra thiết bị bay an toàn là hai bài toán khác nhau.",
+        "file": "1dab57437c7bae0e087f.wav",
+        "start": 188.2935625,
+        "end": 192.877125
+      }
+    ],
+    "start": 174.0,
+    "end": 193.0
+  },
+  {
+    "id": "s12",
+    "kind": "drone",
+    "title": "Một cái chốt giữ pin",
+    "lines": [
+      {
+        "text": "Tháng 11 năm 2016, GoPro thông báo thu hồi khoảng 2.500 chiếc Karma đã được khách mua.",
+        "spoken": "Tháng 11 năm 2016, Gâu Prô thông báo thu hồi khoảng hai nghìn năm trăm chiếc Ca ma đã được khách mua.",
+        "file": "c87af5ad95299c08d83f.wav",
+        "start": 193.0,
+        "end": 199.04802083333334
+      },
+      {
+        "text": "Một số ít chiếc bị mất điện khi đang hoạt động.",
+        "spoken": "Một số ít chiếc bị mất điện khi đang hoạt động.",
+        "file": "70a09bcd74304b279eb7.wav",
+        "start": 199.12802083333332,
+        "end": 201.307125
+      },
+      {
+        "text": "Hãng cho trả lại máy để nhận đủ tiền.",
+        "spoken": "Hãng cho trả lại máy để nhận đủ tiền.",
+        "file": "96d8853beda2ab917045.wav",
+        "start": 201.387125,
+        "end": 203.68833333333333
+      },
+      {
+        "text": "Khi đưa sản phẩm trở lại, GoPro giải thích chốt giữ pin có vấn đề.",
+        "spoken": "Khi đưa sản phẩm trở lại, Gâu Prô giải thích chốt giữ pin có vấn đề.",
+        "file": "66634eac83a7b11273e7.wav",
+        "start": 203.76833333333335,
+        "end": 207.4404375
+      },
+      {
+        "text": "Chỉ cần pin mất tiếp xúc, chiếc máy quay có thể còn nguyên.",
+        "spoken": "Chỉ cần pin mất tiếp xúc, chiếc máy quay có thể còn nguyên.",
+        "file": "5398011da4d3a9880e7e.wav",
+        "start": 207.5204375,
+        "end": 210.55335416666668
+      },
+      {
+        "text": "Nhưng thứ đang giữ nó trên không thì không còn lực nâng.",
+        "spoken": "Nhưng thứ đang giữ nó trên không thì không còn lực nâng.",
+        "file": "a170c1d3a2479401fb26.wav",
+        "start": 210.63335416666666,
+        "end": 213.439
+      }
+    ],
+    "start": 193.0,
+    "end": 213.66666666666666
+  },
+  {
+    "id": "s13",
+    "kind": "drone",
+    "title": "Sau lần thu hồi",
+    "lines": [
+      {
+        "text": "Với một chiếc máy quay, mất điện làm bạn hụt một đoạn phim.",
+        "spoken": "Với một chiếc máy quay, mất điện làm bạn hụt một đoạn phim.",
+        "file": "e89ee820936bd7d2cbdc.wav",
+        "start": 213.66666666666666,
+        "end": 216.37185416666668
+      },
+      {
+        "text": "Với một thiết bị đang bay, mất điện còn tạo rủi ro cho thứ nằm bên dưới.",
+        "spoken": "Với một thiết bị đang bay, mất điện còn tạo rủi ro cho thứ nằm bên dưới.",
+        "file": "2eb54d52cf3ac5833724.wav",
+        "start": 216.45185416666666,
+        "end": 219.95333333333335
+      },
+      {
+        "text": "Cùng một lỗi, hậu quả đã đổi hẳn.",
+        "spoken": "Cùng một lỗi, hậu quả đã đổi hẳn.",
+        "file": "ac94a532a3cafd3e3e47.wav",
+        "start": 220.03333333333333,
+        "end": 221.86716666666666
+      },
+      {
+        "text": "Thu hồi không chỉ là chuyển tiền ngược về cho khách.",
+        "spoken": "Thu hồi không chỉ là chuyển tiền ngược về cho khách.",
+        "file": "1346b4afa5f137b5ed49.wav",
+        "start": 221.94716666666667,
+        "end": 224.14429166666667
+      },
+      {
+        "text": "Hàng phải quay về, đội kỹ thuật phải sửa, rồi hãng còn phải thuyết phục người mua thử lần nữa.",
+        "spoken": "Hàng phải quay về, đội kỹ thuật phải sửa, rồi hãng còn phải thuyết phục người mua thử lần nữa.",
+        "file": "d18abd0e315961fe63bb.wav",
+        "start": 224.22429166666666,
+        "end": 228.7273125
+      },
+      {
+        "text": "Trong lúc ấy, đối thủ vẫn bán hàng.",
+        "spoken": "Trong lúc ấy, đối thủ vẫn bán hàng.",
+        "file": "49b9cb67cf282ea544c3.wav",
+        "start": 228.8073125,
+        "end": 230.74785416666666
+      }
+    ],
+    "start": 213.66666666666666,
+    "end": 230.83333333333334
+  },
+  {
+    "id": "s14",
+    "kind": "drone",
+    "title": "Một góc nhìn đắt giá",
+    "lines": [
+      {
+        "text": "Nhìn cảnh đường bờ biển trải ra dưới máy quay, bạn sẽ hiểu vì sao hãng muốn đặt cược.",
+        "spoken": "Nhìn cảnh đường bờ biển trải ra dưới máy quay, bạn sẽ hiểu vì sao hãng muốn đặt cược.",
+        "file": "e311cee074060a9cef3d.wav",
+        "start": 230.83333333333334,
+        "end": 235.27810416666668
+      },
+      {
+        "text": "Dưới mặt đất người quay chỉ nhìn ngang.",
+        "spoken": "Dưới mặt đất người quay chỉ nhìn ngang.",
+        "file": "ac39a0d021644f76ede4.wav",
+        "start": 235.35810416666666,
+        "end": 237.07729166666667
+      },
+      {
+        "text": "Khi điểm nhìn nhấc lên, bãi cát và mặt nước hiện ra trong cùng một khung.",
+        "spoken": "Khi điểm nhìn nhấc lên, bãi cát và mặt nước hiện ra trong cùng một khung.",
+        "file": "fb7d8bf28c8fcb342b39.wav",
+        "start": 237.15729166666668,
+        "end": 240.80322916666665
+      },
+      {
+        "text": "Nhưng có được cảnh đẹp chưa trả lời được câu hỏi ai làm ra nó với chi phí thấp hơn.",
+        "spoken": "Nhưng có được cảnh đẹp chưa trả lời được câu hỏi ai làm ra nó với chi phí thấp hơn.",
+        "file": "3ca0dc832f2fbc4bb462.wav",
+        "start": 240.88322916666667,
+        "end": 245.39602083333332
+      },
+      {
+        "text": "Đầu năm 2018, GoPro nói sẽ rời thị trường máy bay không người lái sau khi bán hết lượng Karma còn lại.",
+        "spoken": "Đầu năm 2018, Gâu Prô nói sẽ rời thị trường máy bay không người lái sau khi bán hết lượng Ca ma còn lại.",
+        "file": "16627481bbbd003a038f.wav",
+        "start": 245.47602083333334,
+        "end": 251.18414583333333
+      }
+    ],
+    "start": 230.83333333333334,
+    "end": 251.33333333333334
+  },
+  {
+    "id": "s15",
+    "kind": "phone",
+    "title": "Chiếc máy đã có trong túi",
+    "lines": [
+      {
+        "text": "Trong khi GoPro lo một chiếc máy bay, có một đối thủ chẳng cần bay.",
+        "spoken": "Trong khi Gâu Prô lo một chiếc máy bay, có một đối thủ chẳng cần bay.",
+        "file": "1223b552dade8811e1b4.wav",
+        "start": 251.33333333333334,
+        "end": 255.06745833333332
+      },
+      {
+        "text": "Nó nằm sẵn trong túi người mua.",
+        "spoken": "Nó nằm sẵn trong túi người mua.",
+        "file": "524d2c0535ae064bbb94.wav",
+        "start": 255.14745833333333,
+        "end": 256.81225
+      },
+      {
+        "text": "Bạn gặp bạn bè ở quán, rút điện thoại ra, bấm quay rồi gửi luôn vào nhóm.",
+        "spoken": "Bạn gặp bạn bè ở quán, rút điện thoại ra, bấm quay rồi gửi luôn vào nhóm.",
+        "file": "ceb72e48b6d0f4df3ad5.wav",
+        "start": 256.89225,
+        "end": 260.774125
+      },
+      {
+        "text": "Chiếc điện thoại không nhất thiết quay đẹp hơn ở mọi góc.",
+        "spoken": "Chiếc điện thoại không nhất thiết quay đẹp hơn ở mọi góc.",
+        "file": "060fe8bb486aa7d43af4.wav",
+        "start": 260.854125,
+        "end": 263.47239583333334
+      },
+      {
+        "text": "Nó chỉ cần đủ tốt trong khoảnh khắc này.",
+        "spoken": "Nó chỉ cần đủ tốt trong khoảnh khắc này.",
+        "file": "fcfb9293b24826e361f7.wav",
+        "start": 263.5523958333333,
+        "end": 265.5164375
+      },
+      {
+        "text": "Và để làm đoạn phim ấy, người dùng không phải mua thêm gì cả.",
+        "spoken": "Và để làm đoạn phim ấy, người dùng không phải mua thêm gì cả.",
+        "file": "4bd00b63d65e265b99fd.wav",
+        "start": 265.5964375,
+        "end": 268.47035416666665
+      }
+    ],
+    "start": 251.33333333333334,
+    "end": 268.6666666666667
+  },
+  {
+    "id": "s16",
+    "kind": "pov",
+    "title": "Chiếc điện thoại nào ở đây?",
+    "lines": [
+      {
+        "text": "Quay lại đoạn đường đổ dốc.",
+        "spoken": "Quay lại đoạn đường đổ dốc.",
+        "file": "8026f50b728afa7e4f56.wav",
+        "start": 268.6666666666667,
+        "end": 269.8824583333333
+      },
+      {
+        "text": "Ngay khi người lái ôm cua, lợi thế của chiếc máy gắn cố định lại hiện ra.",
+        "spoken": "Ngay khi người lái ôm cua, lợi thế của chiếc máy gắn cố định lại hiện ra.",
+        "file": "fecf092f7d4135df2962.wav",
+        "start": 269.96245833333336,
+        "end": 273.7253125
+      },
+      {
+        "text": "Không ai muốn vừa cầm điện thoại trên một tay vừa điều khiển chiếc xe trên nền đường xóc.",
+        "spoken": "Không ai muốn vừa cầm điện thoại trên một tay vừa điều khiển chiếc xe trên nền đường xóc.",
+        "file": "162ae723ce842c128f88.wav",
+        "start": 273.8053125,
+        "end": 278.22
+      },
+      {
+        "text": "Xuống nước cũng thế.",
+        "spoken": "Xuống nước cũng thế.",
+        "file": "2bbd4c2015f526434896.wav",
+        "start": 278.3,
+        "end": 279.28445833333336
+      },
+      {
+        "text": "Khi bơi qua rạn san hô, điều đáng giá là mang được mắt nhìn theo mình xuống dưới mặt sóng.",
+        "spoken": "Khi bơi qua rạn san hô, điều đáng giá là mang được mắt nhìn theo mình xuống dưới mặt sóng.",
+        "file": "cb6acc03b039471e4246.wav",
+        "start": 279.36445833333335,
+        "end": 283.47341666666665
+      },
+      {
+        "text": "Vậy nên sẽ sai nếu bảo từ khi điện thoại quay đẹp, GoPro trở thành món đồ vô dụng.",
+        "spoken": "Vậy nên sẽ sai nếu bảo từ khi điện thoại quay đẹp, Gâu Prô trở thành món đồ vô dụng.",
+        "file": "c790a44dbc44cd09f0cf.wav",
+        "start": 283.5534166666667,
+        "end": 287.893125
+      }
+    ],
+    "start": 268.6666666666667,
+    "end": 288.0
+  },
+  {
+    "id": "s17",
+    "kind": "phone",
+    "title": "Cuộc đua sau khi bấm dừng",
+    "lines": [
+      {
+        "text": "Thử nghĩ tới việc xảy ra sau chuyến đi.",
+        "spoken": "Thử nghĩ tới việc xảy ra sau chuyến đi.",
+        "file": "c13cb5d5f2dab7f29f02.wav",
+        "start": 288.0,
+        "end": 290.07641666666666
+      },
+      {
+        "text": "Trong máy có một đoạn đường khá dài.",
+        "spoken": "Trong máy có một đoạn đường khá dài.",
+        "file": "1b626c7e4c297d351485.wav",
+        "start": 290.15641666666664,
+        "end": 291.8955
+      },
+      {
+        "text": "Bạn chỉ muốn gửi đúng khúc cua mình vừa vượt qua.",
+        "spoken": "Bạn chỉ muốn gửi đúng khúc cua mình vừa vượt qua.",
+        "file": "2ce431a7908797f82ed4.wav",
+        "start": 291.9755,
+        "end": 294.29839583333336
+      },
+      {
+        "text": "Còn phải tìm đoạn đó, cắt đầu đuôi, chuyển sang điện thoại rồi gửi đi.",
+        "spoken": "Còn phải tìm đoạn đó, cắt đầu đuôi, chuyển sang điện thoại rồi gửi đi.",
+        "file": "31ffdf206d1997488695.wav",
+        "start": 294.37839583333334,
+        "end": 297.9393125
+      },
+      {
+        "text": "Ai làm ngắn được quãng đường từ thẻ nhớ tới màn hình của người bạn sẽ lấy lại được một phần lợi thế.",
+        "spoken": "Ai làm ngắn được quãng đường từ thẻ nhớ tới màn hình của người bạn sẽ lấy lại được một phần lợi thế.",
+        "file": "c7c5cd560c931564c385.wav",
+        "start": 298.0193125,
+        "end": 302.7558333333333
+      },
+      {
+        "text": "Cuộc cạnh tranh lúc này nằm cả sau khi ống kính đã ngừng quay.",
+        "spoken": "Cuộc cạnh tranh lúc này nằm cả sau khi ống kính đã ngừng quay.",
+        "file": "73cd16b17b7f76eccb7b.wav",
+        "start": 302.8358333333333,
+        "end": 306.01408333333336
+      }
+    ],
+    "start": 288.0,
+    "end": 306.1666666666667
+  },
+  {
+    "id": "s18",
+    "kind": "service",
+    "title": "Thứ bán được lần sau",
+    "lines": [
+      {
+        "text": "Đó là lý do đáng nhìn sang dịch vụ.",
+        "spoken": "Đó là lý do đáng nhìn sang dịch vụ.",
+        "file": "c1d9be2eaa4cca6ae6b6.wav",
+        "start": 306.1666666666667,
+        "end": 307.974375
+      },
+      {
+        "text": "Với những gói phù hợp, người dùng có thể đưa phim lên kho lưu trữ trực tuyến, rồi dùng công cụ của hãng để quản lý và biên tập.",
+        "spoken": "Với những gói phù hợp, người dùng có thể đưa phim lên kho lưu trữ trực tuyến, rồi dùng công cụ của hãng để quản lý và biên tập.",
+        "file": "33a8e85bf048262c4abe.wav",
+        "start": 308.054375,
+        "end": 314.32039583333335
+      },
+      {
+        "text": "Lần sau gặp khách, GoPro không nhất thiết phải thuyết phục họ bỏ chiếc máy đang dùng.",
+        "spoken": "Lần sau gặp khách, Gâu Prô không nhất thiết phải thuyết phục họ bỏ chiếc máy đang dùng.",
+        "file": "56a4e33def07adb54082.wav",
+        "start": 314.40039583333333,
+        "end": 318.75864583333333
+      },
+      {
+        "text": "Hãng có thể hỏi một câu dễ hơn: bạn còn muốn giữ và dùng bộ phim của mình theo cách này không?",
+        "spoken": "Hãng có thể hỏi một câu dễ hơn: bạn còn muốn giữ và dùng bộ phim của mình theo cách này không?",
+        "file": "3892a52bb7c4b46bb582.wav",
+        "start": 318.8386458333333,
+        "end": 323.73660416666667
+      }
+    ],
+    "start": 306.1666666666667,
+    "end": 323.8333333333333
+  },
+  {
+    "id": "s19",
+    "kind": "service",
+    "title": "Hai cột doanh thu",
+    "lines": [
+      {
+        "text": "Mở trang 50 của báo cáo thường niên năm 2025 đã điều chỉnh.",
+        "spoken": "Mở trang 50 của báo cáo thường niên năm 2025 đã điều chỉnh.",
+        "file": "fe310893efaa59ba4ef3.wav",
+        "start": 323.8333333333333,
+        "end": 328.0810416666667
+      },
+      {
+        "text": "Trong bảng doanh thu của GoPro, dòng thuê bao và dịch vụ là khoảng 106,3 triệu đô cho cả năm.",
+        "spoken": "Trong bảng doanh thu của Gâu Prô, dòng thuê bao và dịch vụ là khoảng một trăm lẻ sáu phẩy ba triệu đô cho cả năm.",
+        "file": "7bd4aa0e6e10c8c0a96e.wav",
+        "start": 328.1610416666667,
+        "end": 334.12945833333333
+      },
+      {
+        "text": "Kéo mắt lên dòng phần cứng: khoảng 545,3 triệu đô.",
+        "spoken": "Kéo mắt lên dòng phần cứng: khoảng năm trăm bốn mươi lăm phẩy ba triệu đô.",
+        "file": "3adb617d057cb992c73f.wav",
+        "start": 334.2094583333333,
+        "end": 337.81475
+      },
+      {
+        "text": "Như vậy trong sáu đồng doanh thu, xấp xỉ năm đồng vẫn đến từ phần cứng.",
+        "spoken": "Như vậy trong sáu đồng doanh thu, xấp xỉ năm đồng vẫn đến từ phần cứng.",
+        "file": "e04e9f4e46306ace99ed.wav",
+        "start": 337.89475,
+        "end": 341.7315625
+      },
+      {
+        "text": "Có dịch vụ không đồng nghĩa hãng đã thôi phụ thuộc vào những chiếc hộp.",
+        "spoken": "Có dịch vụ không đồng nghĩa hãng đã thôi phụ thuộc vào những chiếc hộp.",
+        "file": "ecb1e4b961c058c49922.wav",
+        "start": 341.8115625,
+        "end": 345.13216666666665
+      }
+    ],
+    "start": 323.8333333333333,
+    "end": 345.3333333333333
+  },
+  {
+    "id": "s20",
+    "kind": "cash",
+    "title": "Một năm mất đi bao nhiêu?",
+    "lines": [
+      {
+        "text": "Ngay ở trang 50, dòng tổng cho thấy doanh thu từ khoảng 801,5 triệu đô năm 2024 xuống còn 651,5 triệu đô năm 2025.",
+        "spoken": "Ngay ở trang 50, dòng tổng cho thấy doanh thu từ khoảng tám trăm lẻ một phẩy năm triệu đô năm 2024 xuống còn sáu trăm năm mươi mốt phẩy năm triệu đô năm 2025.",
+        "file": "4a4cd670e358630d1bdf.wav",
+        "start": 345.3333333333333,
+        "end": 355.854875
+      },
+      {
+        "text": "Chênh nhau gần 150 triệu đô chỉ sau một năm.",
+        "spoken": "Chênh nhau gần 150 triệu đô chỉ sau một năm.",
+        "file": "4d0184e2b533905c23d3.wav",
+        "start": 355.934875,
+        "end": 358.6638541666667
+      },
+      {
+        "text": "Đặt hai con số cạnh nhau, bạn thấy vì sao thuê bao chưa đủ sức kéo cả hãng.",
+        "spoken": "Đặt hai con số cạnh nhau, bạn thấy vì sao thuê bao chưa đủ sức kéo cả hãng.",
+        "file": "c2d2fb9e320d9f7ee0a6.wav",
+        "start": 358.74385416666667,
+        "end": 362.73827083333333
+      },
+      {
+        "text": "Một dòng doanh thu có thể hữu ích và khá ổn định, nhưng nếu dòng lớn hơn co lại nhanh, tổng cộng vẫn đi xuống.",
+        "spoken": "Một dòng doanh thu có thể hữu ích và khá ổn định, nhưng nếu dòng lớn hơn co lại nhanh, tổng cộng vẫn đi xuống.",
+        "file": "449a599369fc0925fabb.wav",
+        "start": 362.8182708333333,
+        "end": 368.429
+      }
+    ],
+    "start": 345.3333333333333,
+    "end": 368.6666666666667
+  },
+  {
+    "id": "s21",
+    "kind": "retail",
+    "title": "Hàng xuất đi, hàng bán tới tay",
+    "lines": [
+      {
+        "text": "Cũng theo bảng đó, trong năm 2025 GoPro xuất đi khoảng 1,8 triệu máy quay.",
+        "spoken": "Cũng theo bảng đó, trong năm 2025 Gâu Prô xuất đi khoảng một phẩy tám triệu máy quay.",
+        "file": "cdfb49ee3e64c4dc708a.wav",
+        "start": 368.6666666666667,
+        "end": 374.03239583333334
+      },
+      {
+        "text": "Xuất đi là cách công ty đếm máy giao vào các kênh bán, không phải con số đo từng người mua mới.",
+        "spoken": "Xuất đi là cách công ty đếm máy giao vào các kênh bán, không phải con số đo từng người mua mới.",
+        "file": "1f4786957cd92fc2aaad.wav",
+        "start": 374.1123958333333,
+        "end": 378.74497916666667
+      },
+      {
+        "text": "Báo cáo của hãng nêu nhiều nguyên nhân cùng lúc: lịch và cơ cấu sản phẩm, sức mua yếu và cạnh tranh.",
+        "spoken": "Báo cáo của hãng nêu nhiều nguyên nhân cùng lúc: lịch và cơ cấu sản phẩm, sức mua yếu và cạnh tranh.",
+        "file": "fd06a00472586d19efbd.wav",
+        "start": 378.82497916666665,
+        "end": 384.055375
+      },
+      {
+        "text": "Không có cơ sở để khoanh tròn một chiếc điện thoại rồi bảo đó là thủ phạm của toàn bộ phần giảm.",
+        "spoken": "Không có cơ sở để khoanh tròn một chiếc điện thoại rồi bảo đó là thủ phạm của toàn bộ phần giảm.",
+        "file": "2e7322e5f1622f48c886.wav",
+        "start": 384.135375,
+        "end": 388.62625
+      }
+    ],
+    "start": 368.6666666666667,
+    "end": 388.8333333333333
+  },
+  {
+    "id": "s22",
+    "kind": "cash",
+    "title": "Đến ngày phải trả",
+    "lines": [
+      {
+        "text": "Đến đây mình gấp bảng doanh thu lại.",
+        "spoken": "Đến đây mình gấp bảng doanh thu lại.",
+        "file": "fb8ce892e68d39cd1a85.wav",
+        "start": 388.8333333333333,
+        "end": 390.2750208333333
+      },
+      {
+        "text": "Giả sử bạn mở một xưởng: tiền linh kiện phải trả tuần này, còn cửa hàng hẹn thanh toán lô máy vào tháng tới.",
+        "spoken": "Giả sử bạn mở một xưởng: tiền linh kiện phải trả tuần này, còn cửa hàng hẹn thanh toán lô máy vào tháng tới.",
+        "file": "dade3a5f5c79c7954a28.wav",
+        "start": 390.35502083333336,
+        "end": 395.62666666666667
+      },
+      {
+        "text": "Được hẹn trả không giúp bạn trả nhà cung cấp hôm nay.",
+        "spoken": "Được hẹn trả không giúp bạn trả nhà cung cấp hôm nay.",
+        "file": "a81675fa777ff85ab3e4.wav",
+        "start": 395.70666666666665,
+        "end": 398.17316666666665
+      },
+      {
+        "text": "Quay về GoPro, trong báo cáo quý kết thúc tháng 9 năm 2026, hãng cho biết thỏa thuận với một nhà sản xuất đã thay đổi.",
+        "spoken": "Quay về Gâu Prô, trong báo cáo quý kết thúc tháng 9 năm 2026, hãng cho biết thỏa thuận với một nhà sản xuất đã thay đổi.",
+        "file": "14857ad760e9f3d77756.wav",
+        "start": 398.2531666666667,
+        "end": 405.81779166666666
+      },
+      {
+        "text": "Hãng phải mua hàng tồn kho trực tiếp từ nhà cung cấp trước khi sản phẩm được làm ra.",
+        "spoken": "Hãng phải mua hàng tồn kho trực tiếp từ nhà cung cấp trước khi sản phẩm được làm ra.",
+        "file": "445a9317ca4f35224acf.wav",
+        "start": 405.89779166666665,
+        "end": 409.66704166666665
+      }
+    ],
+    "start": 388.8333333333333,
+    "end": 409.8333333333333
+  },
+  {
+    "id": "s23",
+    "kind": "cash",
+    "title": "Tiền ra trước",
+    "lines": [
+      {
+        "text": "Nghĩa là cần tiền sớm hơn trong vòng sản xuất.",
+        "spoken": "Nghĩa là cần tiền sớm hơn trong vòng sản xuất.",
+        "file": "3af86ccecca89bf514e1.wav",
+        "start": 409.8333333333333,
+        "end": 412.0766458333333
+      },
+      {
+        "text": "Linh kiện có thể vẫn đang trên bàn lắp ráp, mà một phần tiền đã rời tay.",
+        "spoken": "Linh kiện có thể vẫn đang trên bàn lắp ráp, mà một phần tiền đã rời tay.",
+        "file": "a22e945deaa1083d146a.wav",
+        "start": 412.15664583333336,
+        "end": 416.017125
+      },
+      {
+        "text": "Bán chậm một nhịp thì thời gian phải tự gánh khoản đó lại dài thêm.",
+        "spoken": "Bán chậm một nhịp thì thời gian phải tự gánh khoản đó lại dài thêm.",
+        "file": "fdb78e7abfe9513344c8.wav",
+        "start": 416.097125,
+        "end": 419.31191666666666
+      },
+      {
+        "text": "Trang 11 báo cáo quý cho biết trong chín tháng đầu năm, hoạt động kinh doanh dùng ròng khoảng 52 triệu rưỡi đô.",
+        "spoken": "Trang 11 báo cáo quý cho biết trong chín tháng đầu năm, hoạt động kinh doanh dùng ròng khoảng 52 triệu rưỡi đô.",
+        "file": "53c655180fcd0d6ef078.wav",
+        "start": 419.39191666666665,
+        "end": 425.17389583333335
+      },
+      {
+        "text": "Đây là dòng tiền thực của cả kỳ, khác với một con số lỗ kế toán.",
+        "spoken": "Đây là dòng tiền thực của cả kỳ, khác với một con số lỗ kế toán.",
+        "file": "186334ef062e6aa9da4c.wav",
+        "start": 425.25389583333333,
+        "end": 429.04964583333333
+      }
+    ],
+    "start": 409.8333333333333,
+    "end": 429.1666666666667
+  },
+  {
+    "id": "s24",
+    "kind": "cash",
+    "title": "Hai mốc chụp số dư",
+    "lines": [
+      {
+        "text": "Cũng tại trang ấy, cuối tháng 9 hãng có khoảng 33 triệu rưỡi đô tiền và tương đương tiền.",
+        "spoken": "Cũng tại trang ấy, cuối tháng 9 hãng có khoảng 33 triệu rưỡi đô tiền và tương đương tiền.",
+        "file": "b016a50ad3dbb5b7993d.wav",
+        "start": 429.1666666666667,
+        "end": 434.14229166666667
+      },
+      {
+        "text": "Đây là số dư ở một ngày.",
+        "spoken": "Đây là số dư ở một ngày.",
+        "file": "4418ca63b317797b0419.wav",
+        "start": 434.22229166666665,
+        "end": 435.6471041666667
+      },
+      {
+        "text": "Đừng trừ thêm khoản đã dùng trong chín tháng khỏi số dư cuối kỳ một lần nữa.",
+        "spoken": "Đừng trừ thêm khoản đã dùng trong chín tháng khỏi số dư cuối kỳ một lần nữa.",
+        "file": "fd20aeea08116d0563cb.wav",
+        "start": 435.72710416666666,
+        "end": 439.8179166666667
+      },
+      {
+        "text": "Và cũng đừng lấy số dư chia máy móc cho mức chi vừa rồi để đoán ngày hết tiền.",
+        "spoken": "Và cũng đừng lấy số dư chia máy móc cho mức chi vừa rồi để đoán ngày hết tiền.",
+        "file": "24eba4339ce2f87834cd.wav",
+        "start": 439.8979166666667,
+        "end": 444.1832083333333
+      },
+      {
+        "text": "Lịch vay, hạn thanh toán và tiến độ thu tiền không chạy đều như đồng hồ.",
+        "spoken": "Lịch vay, hạn thanh toán và tiến độ thu tiền không chạy đều như đồng hồ.",
+        "file": "6414ea0a3c020c0e849c.wav",
+        "start": 444.26320833333335,
+        "end": 448.1531875
+      },
+      {
+        "text": "Điều rõ hơn là hãng không còn nhiều chỗ để sai.",
+        "spoken": "Điều rõ hơn là hãng không còn nhiều chỗ để sai.",
+        "file": "705dcfb7004a4279b9b4.wav",
+        "start": 448.2331875,
+        "end": 450.84979166666665
+      }
+    ],
+    "start": 429.1666666666667,
+    "end": 451.0
+  },
+  {
+    "id": "s25",
+    "kind": "deal",
+    "title": "Ký chưa phải là xong",
+    "lines": [
+      {
+        "text": "Tháng 5 năm 2026, hội đồng quản trị công bố việc xem xét các phương án, trong đó có bán công ty hoặc sáp nhập.",
+        "spoken": "Tháng 5 năm 2026, hội đồng quản trị công bố việc xem xét các phương án, trong đó có bán công ty hoặc sáp nhập.",
+        "file": "efc6c310dcc37799daad.wav",
+        "start": 451.0,
+        "end": 457.90391666666665
+      },
+      {
+        "text": "Ở mốc này mới có quyết định tìm phương án, chưa có chữ ký chuyển giao nào.",
+        "spoken": "Ở mốc này mới có quyết định tìm phương án, chưa có chữ ký chuyển giao nào.",
+        "file": "f6f1c7941cd798188b27.wav",
+        "start": 457.9839166666667,
+        "end": 461.5234791666667
+      },
+      {
+        "text": "Ngày 1 tháng 9, GoPro ký thỏa thuận sáp nhập với Action Acquisition và công ty con của bên đó.",
+        "spoken": "Ngày 1 tháng 9, Gâu Prô ký thỏa thuận sáp nhập với Ác sần Ác quy di sần và công ty con của bên đó.",
+        "file": "071d8f7173220d028506.wav",
+        "start": 461.60347916666666,
+        "end": 467.3963125
+      },
+      {
+        "text": "Văn bản sau đó được sửa ngày 6 tháng 11.",
+        "spoken": "Văn bản sau đó được sửa ngày 6 tháng 11.",
+        "file": "a3b78c7789a793906576.wav",
+        "start": 467.4763125,
+        "end": 469.679125
+      },
+      {
+        "text": "Bây giờ mới có một giao dịch cụ thể để cổ đông cân nhắc.",
+        "spoken": "Bây giờ mới có một giao dịch cụ thể để cổ đông cân nhắc.",
+        "file": "546889155451ae2eb512.wav",
+        "start": 469.759125,
+        "end": 472.734625
+      }
+    ],
+    "start": 451.0,
+    "end": 472.8333333333333
+  },
+  {
+    "id": "s26",
+    "kind": "deal",
+    "title": "Cổ đông sẽ nhận gì?",
+    "lines": [
+      {
+        "text": "Theo hồ sơ gửi cổ đông, nếu thương vụ hoàn tất như thỏa thuận, mỗi cổ phần đủ điều kiện đổi lấy 1,14 đô tiền mặt, kèm một phần mười cổ phần loại A của công ty còn lại sau sáp nhập.",
+        "spoken": "Theo hồ sơ gửi cổ đông, nếu thương vụ hoàn tất như thỏa thuận, mỗi cổ phần đủ điều kiện đổi lấy một phẩy mười bốn đô tiền mặt, kèm một phần mười cổ phần loại A của công ty còn lại sau sáp nhập.",
+        "file": "9d9e14d25b8573fe4413.wav",
+        "start": 472.8333333333333,
+        "end": 482.5884375
+      },
+      {
+        "text": "Phần bằng tiền và phần bằng cổ phiếu là hai thứ khác nhau.",
+        "spoken": "Phần bằng tiền và phần bằng cổ phiếu là hai thứ khác nhau.",
+        "file": "bab6c6adbe21a97ca785.wav",
+        "start": 482.6684375,
+        "end": 485.677375
+      },
+      {
+        "text": "Đừng nhìn riêng khoản tiền mặt rồi nhân lên để gọi đó là toàn bộ giá mua.",
+        "spoken": "Đừng nhìn riêng khoản tiền mặt rồi nhân lên để gọi đó là toàn bộ giá mua.",
+        "file": "f3aee0f3b08cf45ce559.wav",
+        "start": 485.757375,
+        "end": 489.456125
+      },
+      {
+        "text": "Cổ đông cũ còn có một phần lợi ích gắn với tương lai của công ty.",
+        "spoken": "Cổ đông cũ còn có một phần lợi ích gắn với tương lai của công ty.",
+        "file": "e97ead1ba5f1f8e06c04.wav",
+        "start": 489.536125,
+        "end": 492.8761875
+      }
+    ],
+    "start": 472.8333333333333,
+    "end": 493.0
+  },
+  {
+    "id": "s27",
+    "kind": "deal",
+    "title": "Ai cầm quyền kiểm soát?",
+    "lines": [
+      {
+        "text": "Theo cấu trúc dự kiến, bên mua nắm khoảng 90 phần trăm cổ phần loại A của công ty sau sáp nhập, nhóm cổ đông cũ giữ khoảng 10 phần trăm.",
+        "spoken": "Theo cấu trúc dự kiến, bên mua nắm khoảng 90 phần trăm cổ phần loại A của công ty sau sáp nhập, nhóm cổ đông cũ giữ khoảng 10 phần trăm.",
+        "file": "7b2c7f3e84a010ff0ced.wav",
+        "start": 493.0,
+        "end": 500.2092083333333
+      },
+      {
+        "text": "Chiếc máy vẫn có thể mang tên cũ, nhưng người nắm phần lớn quyền sở hữu thay đổi.",
+        "spoken": "Chiếc máy vẫn có thể mang tên cũ, nhưng người nắm phần lớn quyền sở hữu thay đổi.",
+        "file": "c3427139523014b6b611.wav",
+        "start": 500.2892083333333,
+        "end": 504.24189583333333
+      },
+      {
+        "text": "Tính đến ngày 25 tháng 11 năm 2026, tài liệu sơ bộ gửi cổ đông vẫn đặt thỏa thuận ra biểu quyết.",
+        "spoken": "Tính đến ngày 25 tháng 11 năm 2026, tài liệu sơ bộ gửi cổ đông vẫn đặt thỏa thuận ra biểu quyết.",
+        "file": "f3efb7ffc0ce2d113020.wav",
+        "start": 504.3218958333333,
+        "end": 510.554875
+      },
+      {
+        "text": "Nói GoPro đã ký để bán quyền kiểm soát thì có căn cứ.",
+        "spoken": "Nói Gâu Prô đã ký để bán quyền kiểm soát thì có căn cứ.",
+        "file": "1549f809a2334efc0241.wav",
+        "start": 510.634875,
+        "end": 514.109125
+      },
+      {
+        "text": "Nói công ty đã hoàn tất việc đổi chủ thì đi xa hơn hồ sơ.",
+        "spoken": "Nói công ty đã hoàn tất việc đổi chủ thì đi xa hơn hồ sơ.",
+        "file": "0ce01128b7ad30c7ff7a.wav",
+        "start": 514.189125,
+        "end": 517.4266875
+      }
+    ],
+    "start": 493.0,
+    "end": 517.6666666666666
+  },
+  {
+    "id": "s28",
+    "kind": "end",
+    "title": "Thứ gì thực sự sụp đổ?",
+    "lines": [
+      {
+        "text": "Nhớ lại khúc cua đầu phim.",
+        "spoken": "Nhớ lại khúc cua đầu phim.",
+        "file": "e1f5fb80c1d3a8a994b2.wav",
+        "start": 517.6666666666666,
+        "end": 518.9735208333333
+      },
+      {
+        "text": "Người lái vẫn cần cả hai tay.",
+        "spoken": "Người lái vẫn cần cả hai tay.",
+        "file": "0091c1ec5cfe7b097949.wav",
+        "start": 519.0535208333333,
+        "end": 520.4922916666667
+      },
+      {
+        "text": "Góc nhìn mà GoPro giúp ghi lại vẫn đáng giá như trước.",
+        "spoken": "Góc nhìn mà Gâu Prô giúp ghi lại vẫn đáng giá như trước.",
+        "file": "9c750add1a80aa8bdbcd.wav",
+        "start": 520.5722916666666,
+        "end": 523.7456666666667
+      },
+      {
+        "text": "Thứ sụp trước tiên là kỳ vọng chiếc máy này sẽ làm doanh nghiệp lớn mãi theo cùng một cách.",
+        "spoken": "Thứ sụp trước tiên là kỳ vọng chiếc máy này sẽ làm doanh nghiệp lớn mãi theo cùng một cách.",
+        "file": "6fa286199934b15df3f1.wav",
+        "start": 523.8256666666666,
+        "end": 528.6338541666667
+      },
+      {
+        "text": "Lúc khách hàng đầu tiên hỏi mua, hãng đã giải được một bài toán rất thật.",
+        "spoken": "Lúc khách hàng đầu tiên hỏi mua, hãng đã giải được một bài toán rất thật.",
+        "file": "8db56327e20878f0909a.wav",
+        "start": 528.7138541666667,
+        "end": 532.1396041666667
+      },
+      {
+        "text": "Đến lần mua sau, họ có thể dùng lại máy cũ, rút điện thoại ra, hoặc chọn máy khác.",
+        "spoken": "Đến lần mua sau, họ có thể dùng lại máy cũ, rút điện thoại ra, hoặc chọn máy khác.",
+        "file": "c29658a65332792e7b01.wav",
+        "start": 532.2196041666666,
+        "end": 536.6471875
+      },
+      {
+        "text": "Ba quyết định nhỏ ấy cộng lại thành bài toán lớn của cả công ty.",
+        "spoken": "Ba quyết định nhỏ ấy cộng lại thành bài toán lớn của cả công ty.",
+        "file": "07d8c042998cc0719bab.wav",
+        "start": 536.7271875,
+        "end": 539.8577083333333
+      },
+      {
+        "text": "Từ mức vốn hóa khoảng 10 tỷ đô tới bàn đàm phán là khoảng cách giữa thứ người ta từng kỳ vọng và tiền một công ty thực sự có thể tạo ra.",
+        "spoken": "Từ mức vốn hóa khoảng 10 tỷ đô tới bàn đàm phán là khoảng cách giữa thứ người ta từng kỳ vọng và tiền một công ty thực sự có thể tạo ra.",
+        "file": "429a37f01e186652ae98.wav",
+        "start": 539.9377083333334,
+        "end": 547.2099166666667
+      },
+      {
+        "text": "Mình là Cú Đèn.",
+        "spoken": "Mình là Cú Đèn.",
+        "file": "deae486190cb92a4e7d5.wav",
+        "start": 547.2899166666666,
+        "end": 548.2050625
+      },
+      {
+        "text": "Cảm ơn bạn đã xem Sự thật ẩn giấu.",
+        "spoken": "Cảm ơn bạn đã xem Sự thật ẩn giấu.",
+        "file": "7b60d7dafad38c58119d.wav",
+        "start": 548.2850625,
+        "end": 550.2535208333334
+      },
+      {
+        "text": "Hẹn gặp bạn ở tập sau.",
+        "spoken": "Hẹn gặp bạn ở tập sau.",
+        "file": "0a880387aaf8804bfc4d.wav",
+        "start": 550.3335208333333,
+        "end": 551.5967708333334
+      }
+    ],
+    "start": 517.6666666666666,
+    "end": 551.8333333333334
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "frame": 553,
+    "trigger": "Chín tháng năm 2026, tập đoàn lãi sau thuế 23.746 tỷ đồng.",
+    "kind": "page",
+    "seconds": 0.42,
+    "peak": 0.106,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 723,
+    "trigger": "Nhìn sang cột bên phải: cùng kỳ năm trước là 11.627 tỷ.",
+    "kind": "tick",
+    "seconds": 0.14,
+    "peak": 0.114,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 1023,
+    "trigger": "Trang một báo cáo ngày mười tháng mười một của Chứng khoán Á Châu ghi: trong ba tháng, cổ phiếu HPG giảm 5,8%.",
+    "kind": "page",
+    "seconds": 0.42,
+    "peak": 0.102,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 1226,
+    "trigger": "Ngay bên cạnh, trong một tháng, giá lại tăng 6%.",
+    "kind": "tick",
+    "seconds": 0.14,
+    "peak": 0.107,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 1867,
+    "trigger": "Khách nhận hàng, xưởng còn hai đồng lãi gộp.",
+    "kind": "metal",
+    "seconds": 0.42,
+    "peak": 0.147,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 2007,
+    "trigger": "Nhưng nguyên liệu đắt thêm một đồng.",
+    "kind": "metal",
+    "seconds": 0.42,
+    "peak": 0.147,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 2318,
+    "trigger": "Nếu cần sinh lời mười phần trăm, hôm nay bạn có thể trả một trăm đồng.",
+    "kind": "tick",
+    "seconds": 0.14,
+    "peak": 0.111,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 2430,
+    "trigger": "Nếu đòi hai mươi phần trăm, bạn chỉ trả gần chín mươi hai đồng.",
+    "kind": "tick",
+    "seconds": 0.14,
+    "peak": 0.123,
+    "source": "Original procedural Foley: hpg_assets.py"
+  },
+  {
+    "frame": 3261,
+    "trigger": "Đèn mình vẫn để sáng ở đây.",
+    "kind": "lamp",
+    "seconds": 0.14,
+    "peak": 0.101,
+    "source": "Original procedural Foley: hpg_assets.py"
+  }
+]

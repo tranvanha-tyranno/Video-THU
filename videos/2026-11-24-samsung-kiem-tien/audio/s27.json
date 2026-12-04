@@ -1,0 +1,15 @@
+{
+  "id": "s27",
+  "text": "Ngoài giá bán còn có số tiền và công sức cần bỏ ra để giữ năng lực cạnh tranh. Thiết bị, nghiên cứu, vận hành và sản phẩm mới đều cần nguồn lực. Khi đọc một doanh nghiệp, mình muốn nhìn cả kết quả lẫn những điều kiện tạo ra nó. Lãi hoạt động, dòng tiền và đầu tư là những góc khác nhau. Nhìn một con số lớn rồi gọi tất cả là tiền có thể tiêu ngay sẽ dễ hiểu sai.",
+  "captionText": "Ngoài giá bán còn có số tiền và công sức cần bỏ ra để giữ năng lực cạnh tranh. Thiết bị, nghiên cứu, vận hành và sản phẩm mới đều cần nguồn lực. Khi đọc một doanh nghiệp, mình muốn nhìn cả kết quả lẫn những điều kiện tạo ra nó. Lãi hoạt động, dòng tiền và đầu tư là những góc khác nhau. Nhìn một con số lớn rồi gọi tất cả là tiền có thể tiêu ngay sẽ dễ hiểu sai.",
+  "requestSHA256": "0c0827556923e51f5709d12b8a311666e08a6ee0f1564a2e0251b7e96e976ea9",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.82,
+  "sha256": "50100abf8b94486d22d7711e8791a3e56faf2f7e30614ebba3efb4f038464c20",
+  "wallSeconds": 15.331375500070862,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

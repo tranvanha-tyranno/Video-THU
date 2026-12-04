@@ -1,0 +1,77 @@
+{
+  "quarter": {
+    "file": "evidence/quarter.png",
+    "ratio": 2.3684210526315788,
+    "box": [
+      0.3,
+      0.4842105263157895,
+      0.4288888888888889,
+      0.45263157894736844
+    ],
+    "source": "Samsung · 2026 1Q",
+    "page": 5,
+    "unit": "KRW trillion",
+    "label": "QUÝ I/2026 · LÃI HOẠT ĐỘNG",
+    "value": "quarter"
+  },
+  "annual": {
+    "file": "evidence/annual.png",
+    "ratio": 0.7213114754098361,
+    "box": [
+      0.4590909090909091,
+      0.17868852459016393,
+      0.3431818181818182,
+      0.12459016393442623
+    ],
+    "source": "Samsung · 2025 4Q",
+    "page": 5,
+    "unit": "KRW trillion",
+    "label": "CẢ NĂM 2025 · LÃI HOẠT ĐỘNG",
+    "value": "annual"
+  },
+  "latest": {
+    "file": "evidence/latest.png",
+    "ratio": 2.35,
+    "box": [
+      0.2872340425531915,
+      0.45,
+      0.5042553191489362,
+      0.5
+    ],
+    "source": "Samsung · 2026 3Q",
+    "page": 5,
+    "unit": "KRW trillion",
+    "label": "QUÝ III/2026 · LÃI HOẠT ĐỘNG",
+    "value": "latest"
+  },
+  "ds": {
+    "file": "evidence/ds.png",
+    "ratio": 2.3545454545454545,
+    "box": [
+      0.805019305019305,
+      0.4636363636363636,
+      0.1274131274131274,
+      0.18181818181818182
+    ],
+    "source": "Samsung · 2026 1Q",
+    "page": 6,
+    "unit": "KRW trillion · cột Op. Profit",
+    "label": "BÁN DẪN DS · QUÝ I/2026",
+    "value": "ds"
+  },
+  "mx": {
+    "file": "evidence/mx.png",
+    "ratio": 0.6728971962616822,
+    "box": [
+      0.675,
+      0.7850467289719626,
+      0.14166666666666666,
+      0.07663551401869159
+    ],
+    "source": "Samsung · 2026 1Q",
+    "page": 10,
+    "unit": "KRW trillion · OP · 1Q26",
+    "label": "ĐIỆN THOẠI & MẠNG · QUÝ I/2026",
+    "value": "mx"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "fps": 30,
+  "durationFrames": 13206,
+  "durationSeconds": 440.2,
+  "sceneCount": 29,
+  "exactScenesSameAsR04": true,
+  "exactMixSHA256": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8",
+  "approvedProofSceneIds": [
+    "u09",
+    "u19",
+    "u25"
+  ],
+  "newTTS": false,
+  "timeStretch": false
+}

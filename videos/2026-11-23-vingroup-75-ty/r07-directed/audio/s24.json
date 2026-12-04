@@ -1,0 +1,15 @@
+{
+  "id": "s24",
+  "captionText": "Bạn muốn mình mở tiếp phần nào của báo cáo? Kể mình nghe ở bình luận nhé. Bạn có thể đăng ký để cùng đọc những câu chuyện khác. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "text": "Bạn muốn mình mở tiếp phần nào của báo cáo? Kể mình nghe ở bình luận nhé. Bạn có thể đăng ký để cùng đọc những câu chuyện khác. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+  "requestSHA256": "b3481f14be9c8a8090da57e1be1fad1f2967414a3827630e6bea5c3a0405aa0d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 9.63,
+  "sha256": "b5cc2caae8633de4efb186634b2fb8f5489961803bd9282d4d9e0a05563e8924",
+  "wallSeconds": 10.135900599998422,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

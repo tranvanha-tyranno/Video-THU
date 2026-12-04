@@ -1,0 +1,15 @@
+{
+  "id": "u07",
+  "captionText": "Cũng đừng hình dung sáng nào tài khoản cũng bị trừ đúng số ấy. Đây là cách chia đều chi phí của nửa năm để dễ hình dung. Còn trả tiền thật thì theo hợp đồng: có ngày chưa trả, có kỳ trả một khoản lớn. Vậy lịch ghi chi phí và lịch chuyển tiền có thể không trùng nhau.",
+  "text": "Cũng đừng hình dung sáng nào tài khoản cũng bị trừ đúng số ấy. Đây là cách chia đều chi phí của nửa năm để dễ hình dung. Còn trả tiền thật thì theo hợp đồng: có ngày chưa trả, có kỳ trả một khoản lớn. Vậy lịch ghi chi phí và lịch chuyển tiền có thể không trùng nhau.",
+  "requestSHA256": "bf4e6c924fba7c401aac2e5234082aa4f26dc8ac6dfb2f92b8896097ae9377ab",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.93,
+  "sha256": "3b75e83216366293b7490ce424cda4b8d84ed2c1165a770cdd2468634c763b58",
+  "wallSeconds": 14.183942300034687,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

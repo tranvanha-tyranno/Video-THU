@@ -1,0 +1,15 @@
+{
+  "id": "s24",
+  "text": "Khách hàng doanh nghiệp cũng không mua mọi bộ nhớ chỉ vì có sẵn hàng. Sản phẩm phải hợp hệ thống của họ, đáp ứng yêu cầu và được kiểm chứng. Kỹ thuật viên trong cảnh minh họa lắp linh kiện, chạy kiểm tra rồi mới xác nhận. Vì thế, có công nghệ, có năng lực sản xuất và có đơn hàng giao thành công là các mắt xích nối nhau. Bỏ qua một mắt xích sẽ làm câu chuyện trở nên quá dễ.",
+  "captionText": "Khách hàng doanh nghiệp cũng không mua mọi bộ nhớ chỉ vì có sẵn hàng. Sản phẩm phải hợp hệ thống của họ, đáp ứng yêu cầu và được kiểm chứng. Kỹ thuật viên trong cảnh minh họa lắp linh kiện, chạy kiểm tra rồi mới xác nhận. Vì thế, có công nghệ, có năng lực sản xuất và có đơn hàng giao thành công là các mắt xích nối nhau. Bỏ qua một mắt xích sẽ làm câu chuyện trở nên quá dễ.",
+  "requestSHA256": "ab4d23ea3e0468f2366ebc469d8bb3e8aa6f11bf3e82ab4c9c99a4d59bc3c811",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 19.66,
+  "sha256": "c18a772fa0c4dcc25214349023f3ae0f297e196d1177942a86fcb68096151165",
+  "wallSeconds": 15.217055600020103,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

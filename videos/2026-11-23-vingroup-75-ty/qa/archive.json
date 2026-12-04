@@ -1,0 +1,171 @@
+{
+  "final": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\exports\\Vingroup-75-ty-moi-ngay-1080p.mp4",
+  "deliveryCopy": "C:\\Users\\tyranno\\Documents\\output\\Vingroup-75-ty-moi-ngay-1080p.mp4",
+  "sameSHA256": "c5ff98d330c47dcdcceb8b46a77e0f3e6c5a149531eab38223b02edc71efd530",
+  "snapshot": [
+    {
+      "file": "audio\\voice-clones\\ova6\\voice-preset.json",
+      "sha256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1"
+    },
+    {
+      "file": "videos\\2026-11-23-vingroup-75-ty\\content.json",
+      "sha256": "5d3f5610e6776bb4fa4e209363f90111123ea48be5b9b41d28745d30a2516daf"
+    },
+    {
+      "file": "videos\\2026-11-23-vingroup-75-ty\\editorial-map.json",
+      "sha256": "2cce14f33bea9d19f896fc95fe38ee984225afe2c704096c001edbf7c287386f"
+    },
+    {
+      "file": "videos\\2026-11-23-vingroup-75-ty\\timeline.json",
+      "sha256": "43b547381642e897cfa1b050c4bd39d45fbff7063dc7983598a8075ff54436ec"
+    },
+    {
+      "file": "workflows\\reference-video\\vingroup_ova6.py",
+      "sha256": "c64bfb526d614fe9f0b8c4e1a7c310ac62e4b89e505e661543db4a46a28eb599"
+    },
+    {
+      "file": "workflows\\reference-video\\vingroup_ova6_content.py",
+      "sha256": "b707175405b5651fe0c2faa36ea26f73f5019224df1dd6e9c19e296c2ff58a0a"
+    },
+    {
+      "file": "workflows\\reference-video\\vingroup_ova6_qa.py",
+      "sha256": "eb87fcf8358a41e344fcd6299cef0cf2c020daafdcfd3d2840206a5486a11fb7"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\package-lock.json",
+      "sha256": "64af008d58c8b902cc63485a76ccdcd82a14f81d169b296bb5baa8730723f99c"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\scripts\\render-vingroup-ova6.mjs",
+      "sha256": "caf142ee29411d40dfd52df7d7c162cf300038ce700b195c15f248d38089f9b8"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\vingroup-ova6-entry.tsx",
+      "sha256": "adc63cd65713ad85c02af6a0bebc1c5b5a79d0bef254fa20ff581eb0067d01fc"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\01-normal.png",
+      "sha256": "f1c64e08f7372e22ee37701305080a6e8a14a5c9aab03fc53165ee65e3ce2a13"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\02-happy.png",
+      "sha256": "7e24ca71a6c538c063f500f29bedf73f8623e00287aa40e331a565df78a33744"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\03-laughing.png",
+      "sha256": "a813442700d2f9b81aecc4d5ab28290b381e92092b999ad1c18dd158459b3914"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\04-surprised.png",
+      "sha256": "92d10ed826bfc0f99f1b1b3ce16647628fb47a433459c0ac8a76141f1264d8ff"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\05-questioning.png",
+      "sha256": "9ea6842121473291034bc3b53978111d6e4c15dd8a348bf5fef22a4420c5b93f"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\06-idea.png",
+      "sha256": "f8438fae365fa683575e7b49673ab90353cf5ec9672cf7e54e89018ff2f22245"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\07-worried.png",
+      "sha256": "0508d38b9c335aa34a0f4864100969fe687f4d76866bf1f6f1335cfa1e4639b3"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\08-sad.png",
+      "sha256": "f1b6b9da4d1693b43dee49d85e5b0eaa1d6aef4e9cb233175288fc6b490ef4ee"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\09-angry.png",
+      "sha256": "cd713c99a1a500d48dc72c9bbc7722e6b6084e93e377e4e09bc8518bf26e8fc6"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\10-amazed.png",
+      "sha256": "06de71bbc00ce6c3f6d96c1258919ab3325b7f0e67d8cbd1dbfdf733d8d24836"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\11-point-right.png",
+      "sha256": "712b7edad45994bb33cb8827487dca6a7975bdb767b371ff01b3062da406347e"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\12-waving.png",
+      "sha256": "c9c9d14aa021f9fcd6cb20f33e878f123a5e2d545dd4e36bf732b88fa2852505"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\13-point-left.png",
+      "sha256": "c95385c932256bb05dde6548246b30c4e5c67e2e33ff11639e20d7af70983dd4"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\14-point-up.png",
+      "sha256": "c71bb6b4e2f41f588a763674e3fcfb04406d9be02bd4940183b8f6593e8aa35b"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\15-shrugging.png",
+      "sha256": "a9f110f72ad043a297b6a26bbee8efdf842c14bc6bcc05820b94959669659da0"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\16-confident.png",
+      "sha256": "a5251db8ecec3293c9137ed09c9b82ee45c86d130edd719bdd96d32963700b1a"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\17-facepalm.png",
+      "sha256": "72d60ffde98b64f4963277b402f58cbef624d76555c8394f8509dba96ca3efbe"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\18-dizzy.png",
+      "sha256": "6749bde3e102f1b2f7603c3d41f41bce9100aaf513fdbc877eb71a1ee11bb3cf"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\contact-sheet-checker.png",
+      "sha256": "692d4cc9cf2777c8fcd015461ef8329ceaadb702b82410a1ce0791046c78e0cb"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\contact-sheet-navy.png",
+      "sha256": "5eda020568fbdcd558ecc984f24ff30fab8b6a16f8a8aac2f3e37834b31adbe3"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\extract_sprites.py",
+      "sha256": "d400c4a2b23824f0205ed4ac60a4546532d2e869f190ce5bb38236f1a0228e39"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\manifest.json",
+      "sha256": "00cc21f5d7b33bd89df7b52f44e33de259f1fd29854862dd6554c97bc0036e74"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\ORIGINAL.png",
+      "sha256": "d2d8fd70c82947990f7eb7e276e23e88e6fe93a9fbe24327e8df5000808688b3"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\assets\\mascot-owl\\sprites\\README.md",
+      "sha256": "389316993be7826098cbd58a41eaf45e672b2ca0cc0f8e835efe1c9fb526dbd8"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\economy-story\\fonts\\BeVietnamPro-Bold.ttf",
+      "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\economy-story\\fonts\\BeVietnamPro-Regular.ttf",
+      "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\economy-story\\fonts\\BeVietnamPro-SemiBold.ttf",
+      "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\economy-story\\fonts\\OFL.txt",
+      "sha256": "adba7f9c81d62e8b3c6c2ebfd24b1e86b162fcba89995497ec0bf32108ca95e5"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\economy-story\\fonts\\sources.json",
+      "sha256": "e038af01d740930215877250abe9a7552563b72752d5c2cc0424d6330a508c25"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\vingroup-ova6\\art.tsx",
+      "sha256": "96b7f457a00a4b748a525ecdab76f6f284993ac197f6f6caec5b4cad519e84e9"
+    },
+    {
+      "file": "workflows\\reference-video\\cinematic\\src\\vingroup-ova6\\index.tsx",
+      "sha256": "1048ea406f99fad636f8943e2d29f146d46fa4f9699f3fbaa202e5578ed344db"
+    }
+  ]
+}

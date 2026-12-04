@@ -1,0 +1,9 @@
+Bản sửa r10:337,533giây,1920×1080/30fps.
+01:52 — tiền ứng trước vào tài khoản, còn nghĩa vụ giao nhà.
+02:05 — vật tư và hóa đơn kỳsau được tách thành từng bước.
+02:45 — ngày thu lùi, hạn trả giữ nguyên, dự trữ trả hóa đơn.
+04:33 — nguồn tài chính thuần: đúng ô gốc trên báo cáo.
+04:55 — vay trả nhà thầu và ngày trả khoản vay mới.
+
+Phụ đề tùy chọn: Vingroup-phu-de-tuy-chon.srt. Chưa gắn chữ nguyên câu lên hình.
+Báo cáo kỹ thuật ghi rõ decode/audio. Trích frame/ASR không phải nghe/xemAVliên tục. Bản mới chưa được người dùng duyệt.

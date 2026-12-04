@@ -1,4 +1,14 @@
+**Latest Vingroup direction (24/11/2026):** user approved the three-scene hybrid r05 and requested the full film. Current completed local delivery is `videos/2026-11-23-vingroup-75-ty/r06-hybrid-full/exports/`, both16:9and1:1,440.2s. Use [hybrid rules](cinematic/src/reference-ova6/HYBRID-PRODUCTION.md), [operating prompt](OVA_PROJECT_PROMPT.md), `vingroup_hybrid_full.py` and `cinematic/src/vingroup-hybrid-film/`. Exact OVA6audio/captions retained, canonicalowl continuous, no logos. Fullfilm userfeedback remains pending; older r02/r03/r04 are rejected/superseded history. Sources, current verification and bounded review scope are saved in the batch.
+
+>24/11/2026 — Latest Vingroup correction r10: r09 rejected for text load, unrelated foreign stock and crowded models. Follow [VINGROUP_CLARITY_FILM.md](VINGROUP_CLARITY_FILM.md), isolated src/vingroup-clarity-film; exact existing audio,6verified entity-context photos, no stock action footage, no burned full-sentence captions, sequential causal focus. Previous critic/technical closures do not equal user approval.
+
+>24/11/2026 — Vingroup remake r09: latest user requires a balanced combination of real media and substantial native simulations, explicitly rejecting both all-photo and all-model forms. User-supplied OVA context is retained; only16:9, no logos, under10min remain direct overrides. Current workflow: [VINGROUP_DOCUMENTARY_FILM.md](VINGROUP_DOCUMENTARY_FILM.md); content/context: [OVA_PROJECT_PROMPT.md](OVA_PROJECT_PROMPT.md). r08 and photo-led r09 first proofs are rejected history. New local master is not user-approved merely because it renders.
+
 # Explainer production workflows
+
+First complete OVA-6 film: [Vingroup under10minutes](VINGROUP_OVA6.md), with local OVA-6 voice, persistent owl, original2D process scenes and primary financial-statement cutaways. Batch `videos/2026-11-23-vingroup-75-ty/` retains sources, exact takes, timeline, render repairs and final-MP4 verification. Its appearance/voice are pending user feedback; reuse the method and verify each new topic's figures rather than carrying this film's historical numbers forward.
+
+**Latest mandatory reference (23/11/2026):** the user's OVA-6 nail explainer replaces incompatible older visual/narrator defaults. Read the [style bible](cinematic/src/reference-ova6/STYLE-BIBLE.md), [voice direction](cinematic/src/reference-ova6/VOICE-DIRECTION.md) and [19-block evidence study](../../docs/video-references/2026-11-23-ova6-nail/BLOCK-BY-BLOCK.md) first. The user's supplied owl must be visible throughout the current video. The reference study is not a completed voice clone or permission to copy reference branding. Reproduce measurements with `python workflows/reference-video/study_ova6.py prepare`, then `visual`, `audio`, `asr`, and finally `finalize`.
 
 This directory contains reusable Python production, review, repair and research
 tools plus the Remotion source project in `cinematic/`. Selected latest exports,
@@ -138,3 +148,7 @@ Legacy/rejected implementations remain available for history. Technical passes,
 sampled frame inspection, continuous audiovisual review and explicit user
 approval are separate records. Do not promote an old or new preview to approved
 based only on its successful render.
+
+24/11/2026: Vingroup r06 bị từ chối theo6điểm. Quy trình mới: [VINGROUP_DIRECTED.md](VINGROUP_DIRECTED.md); renderer `cinematic/src/vingroup-directed/`, runner `vingroup_directed.py`. r07 xuất16:9/1:1 351,3s, technical QA passed, user feedback pending. Không tự coi là duyệt thẩm mỹ.
+
+24/11/2026 — R07 bị người dùng từ chối vì tái diễn video dạng slide. CHỈ16:9 ngang. Quy trình thay thế: [VINGROUP_ACTION_FILM.md](VINGROUP_ACTION_FILM.md), runner vingroup_action_film.py, renderer cinematic/src/vingroup-action-film/. Giữ exact r07 narration/mix cho lần sửa hình, giữ mọi batch cũ. Không suy aesthetic approval từ QA kỹ thuật.

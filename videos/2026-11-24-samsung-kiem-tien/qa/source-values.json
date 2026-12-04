@@ -1,0 +1,30 @@
+[
+  {
+    "file": "2026_Q1_reviewed.pdf",
+    "page": 8,
+    "rawValue": "57,232,797",
+    "unit": "million KRW",
+    "sha256": "79ebff77d3484d1dd0fa3ed1b33c2089a2088ddb192f757575ffb6abf7f3b2ed"
+  },
+  {
+    "file": "2026_Q1_reviewed.pdf",
+    "page": 63,
+    "rawValue": "53,663,274",
+    "unit": "million KRW",
+    "sha256": "79ebff77d3484d1dd0fa3ed1b33c2089a2088ddb192f757575ffb6abf7f3b2ed"
+  },
+  {
+    "file": "2025_audited.pdf",
+    "page": 9,
+    "rawValue": "43,601,051",
+    "unit": "million KRW",
+    "sha256": "533412fef907b699c3ce52e060a5717c25acbbc598de5a001b3a0dc9577a3574"
+  },
+  {
+    "file": "2026_Q3_reviewed_ko.pdf",
+    "page": 8,
+    "rawValue": "107,440,482",
+    "unit": "million KRW",
+    "sha256": "f4abca54b383dc21408fbc806e1a164d31bec81e807c96994aebd3ec0b545a01"
+  }
+]

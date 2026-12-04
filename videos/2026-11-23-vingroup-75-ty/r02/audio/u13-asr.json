@@ -1,0 +1,368 @@
+{
+  "audioSHA256": "107958d71253e2115de4ccd8542d797902eb371eb91924e5a114a04aa9a61c23",
+  "text": "Lật sang thuyết minh 34 có mục thu nhập từ tài trợ hơn 23 .000 tỷ đồng. Báo cáo giải thích khoản mục này chủ yếu gồm tài trợ không hoàn lại từ chủ tịch hội đồng quản trị cho công ty viện Pháp theo thỏa thuận tài trợ vốn. Đó không phải tiền khách mua xe trả tại quầy.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "text": " Lật",
+      "probability": 0.5861464142799377
+    },
+    {
+      "start": 0.24,
+      "end": 0.44,
+      "text": " sang",
+      "probability": 0.6737938523292542
+    },
+    {
+      "start": 0.44,
+      "end": 0.68,
+      "text": " thuyết",
+      "probability": 0.7122414410114288
+    },
+    {
+      "start": 0.68,
+      "end": 0.9,
+      "text": " minh",
+      "probability": 0.7118463218212128
+    },
+    {
+      "start": 0.9,
+      "end": 1.3,
+      "text": " 34",
+      "probability": 0.9450915455818176
+    },
+    {
+      "start": 1.3,
+      "end": 1.76,
+      "text": " có",
+      "probability": 0.8191068172454834
+    },
+    {
+      "start": 1.76,
+      "end": 1.9,
+      "text": " mục",
+      "probability": 0.9545566141605377
+    },
+    {
+      "start": 1.9,
+      "end": 2.04,
+      "text": " thu",
+      "probability": 0.6708018779754639
+    },
+    {
+      "start": 2.04,
+      "end": 2.26,
+      "text": " nhập",
+      "probability": 0.9946224093437195
+    },
+    {
+      "start": 2.26,
+      "end": 2.6,
+      "text": " từ",
+      "probability": 0.9748280644416809
+    },
+    {
+      "start": 2.6,
+      "end": 2.8,
+      "text": " tài",
+      "probability": 0.9488467574119568
+    },
+    {
+      "start": 2.8,
+      "end": 3.04,
+      "text": " trợ",
+      "probability": 0.9687885642051697
+    },
+    {
+      "start": 3.04,
+      "end": 3.22,
+      "text": " hơn",
+      "probability": 0.998440682888031
+    },
+    {
+      "start": 3.22,
+      "end": 3.64,
+      "text": " 23",
+      "probability": 0.985750675201416
+    },
+    {
+      "start": 3.64,
+      "end": 3.9,
+      "text": ".000",
+      "probability": 0.9267019033432007
+    },
+    {
+      "start": 3.9,
+      "end": 4.02,
+      "text": " tỷ",
+      "probability": 0.8802130023638407
+    },
+    {
+      "start": 4.02,
+      "end": 4.22,
+      "text": " đồng.",
+      "probability": 0.8746129274368286
+    },
+    {
+      "start": 4.74,
+      "end": 4.94,
+      "text": " Báo",
+      "probability": 0.9859573841094971
+    },
+    {
+      "start": 4.94,
+      "end": 5.14,
+      "text": " cáo",
+      "probability": 0.9895771741867065
+    },
+    {
+      "start": 5.14,
+      "end": 5.28,
+      "text": " giải",
+      "probability": 0.9820692539215088
+    },
+    {
+      "start": 5.28,
+      "end": 5.44,
+      "text": " thích",
+      "probability": 0.9939454197883606
+    },
+    {
+      "start": 5.44,
+      "end": 5.64,
+      "text": " khoản",
+      "probability": 0.5073895752429962
+    },
+    {
+      "start": 5.64,
+      "end": 5.78,
+      "text": " mục",
+      "probability": 0.9891627728939056
+    },
+    {
+      "start": 5.78,
+      "end": 6.0,
+      "text": " này",
+      "probability": 0.9855446219444275
+    },
+    {
+      "start": 6.0,
+      "end": 6.26,
+      "text": " chủ",
+      "probability": 0.8192020654678345
+    },
+    {
+      "start": 6.26,
+      "end": 6.54,
+      "text": " yếu",
+      "probability": 0.9909735023975372
+    },
+    {
+      "start": 6.54,
+      "end": 6.96,
+      "text": " gồm",
+      "probability": 0.7706830004851023
+    },
+    {
+      "start": 6.96,
+      "end": 7.12,
+      "text": " tài",
+      "probability": 0.9575688540935516
+    },
+    {
+      "start": 7.12,
+      "end": 7.4,
+      "text": " trợ",
+      "probability": 0.99773308634758
+    },
+    {
+      "start": 7.4,
+      "end": 7.56,
+      "text": " không",
+      "probability": 0.9715706706047058
+    },
+    {
+      "start": 7.56,
+      "end": 7.8,
+      "text": " hoàn",
+      "probability": 0.9612930119037628
+    },
+    {
+      "start": 7.8,
+      "end": 8.0,
+      "text": " lại",
+      "probability": 0.9118373394012451
+    },
+    {
+      "start": 8.0,
+      "end": 8.16,
+      "text": " từ",
+      "probability": 0.9758012294769287
+    },
+    {
+      "start": 8.16,
+      "end": 8.3,
+      "text": " chủ",
+      "probability": 0.675425335764885
+    },
+    {
+      "start": 8.3,
+      "end": 8.42,
+      "text": " tịch",
+      "probability": 0.9351789355278015
+    },
+    {
+      "start": 8.42,
+      "end": 8.58,
+      "text": " hội",
+      "probability": 0.9056094884872437
+    },
+    {
+      "start": 8.58,
+      "end": 8.78,
+      "text": " đồng",
+      "probability": 0.7648206353187561
+    },
+    {
+      "start": 8.78,
+      "end": 9.0,
+      "text": " quản",
+      "probability": 0.8772144913673401
+    },
+    {
+      "start": 9.0,
+      "end": 9.26,
+      "text": " trị",
+      "probability": 0.9661290049552917
+    },
+    {
+      "start": 9.26,
+      "end": 9.54,
+      "text": " cho",
+      "probability": 0.9807587265968323
+    },
+    {
+      "start": 9.54,
+      "end": 9.7,
+      "text": " công",
+      "probability": 0.782642662525177
+    },
+    {
+      "start": 9.7,
+      "end": 9.88,
+      "text": " ty",
+      "probability": 0.9964039325714111
+    },
+    {
+      "start": 9.88,
+      "end": 10.1,
+      "text": " viện",
+      "probability": 0.8055010139942169
+    },
+    {
+      "start": 10.1,
+      "end": 10.34,
+      "text": " Pháp",
+      "probability": 0.8323124349117279
+    },
+    {
+      "start": 10.34,
+      "end": 10.78,
+      "text": " theo",
+      "probability": 0.7913286685943604
+    },
+    {
+      "start": 10.78,
+      "end": 11.04,
+      "text": " thỏa",
+      "probability": 0.8973547220230103
+    },
+    {
+      "start": 11.04,
+      "end": 11.18,
+      "text": " thuận",
+      "probability": 0.9925537705421448
+    },
+    {
+      "start": 11.18,
+      "end": 11.4,
+      "text": " tài",
+      "probability": 0.9300413727760315
+    },
+    {
+      "start": 11.4,
+      "end": 11.58,
+      "text": " trợ",
+      "probability": 0.9923792481422424
+    },
+    {
+      "start": 11.58,
+      "end": 11.82,
+      "text": " vốn.",
+      "probability": 0.9518939554691315
+    },
+    {
+      "start": 12.34,
+      "end": 12.56,
+      "text": " Đó",
+      "probability": 0.9827657639980316
+    },
+    {
+      "start": 12.56,
+      "end": 12.76,
+      "text": " không",
+      "probability": 0.9899863600730896
+    },
+    {
+      "start": 12.76,
+      "end": 12.9,
+      "text": " phải",
+      "probability": 0.9978055357933044
+    },
+    {
+      "start": 12.9,
+      "end": 13.2,
+      "text": " tiền",
+      "probability": 0.9638068675994873
+    },
+    {
+      "start": 13.2,
+      "end": 13.46,
+      "text": " khách",
+      "probability": 0.9936571419239044
+    },
+    {
+      "start": 13.46,
+      "end": 13.74,
+      "text": " mua",
+      "probability": 0.9689309895038605
+    },
+    {
+      "start": 13.74,
+      "end": 13.86,
+      "text": " xe",
+      "probability": 0.9861718118190765
+    },
+    {
+      "start": 13.86,
+      "end": 14.1,
+      "text": " trả",
+      "probability": 0.9048929810523987
+    },
+    {
+      "start": 14.1,
+      "end": 14.2,
+      "text": " tại",
+      "probability": 0.8228116035461426
+    },
+    {
+      "start": 14.2,
+      "end": 14.48,
+      "text": " quầy.",
+      "probability": 0.8419713576634725
+    }
+  ],
+  "tokenSimilarity": 0.8943089430894309,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

@@ -1,0 +1,123 @@
+{
+  "intervalSemantics": "Half-open [start,end) source seconds; adjacency is allowed; no same-raw overlaps.",
+  "sameRawOverlapCheck": "passed",
+  "crossSourceFactoryAlternativeExcluded": [
+    "pexels-6450803"
+  ],
+  "sources": {
+    "raw/pexels-7735858.mp4": [
+      {
+        "id": "pexels-7735858",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      {
+        "id": "pexels-7735858-s012-024",
+        "sourceStartSeconds": 12,
+        "sourceEndSeconds": 24,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-9991145.mp4": [
+      {
+        "id": "pexels-9991145",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-14059249.mp4": [
+      {
+        "id": "pexels-14059249",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      {
+        "id": "pexels-14059249-s012-024",
+        "sourceStartSeconds": 12,
+        "sourceEndSeconds": 24,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-8731467.mp4": [
+      {
+        "id": "pexels-8731467",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      },
+      {
+        "id": "pexels-8731467-s012-024",
+        "sourceStartSeconds": 12,
+        "sourceEndSeconds": 24,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-5240899.mp4": [
+      {
+        "id": "pexels-5240899",
+        "sourceStartSeconds": 8,
+        "sourceEndSeconds": 19.98,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-7646681.mp4": [
+      {
+        "id": "pexels-7646681",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 8.44,
+        "derivativeDurationSeconds": 8.433333333333334
+      }
+    ],
+    "raw/pexels-13761469.mp4": [
+      {
+        "id": "pexels-13761469",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 11.478133333333334,
+        "derivativeDurationSeconds": 11.466666666666667
+      }
+    ],
+    "raw/pexels-6450803.mp4": [
+      {
+        "id": "pexels-6450803",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 8.4,
+        "derivativeDurationSeconds": 8.4
+      }
+    ],
+    "raw/pexels-4468754.mp4": [
+      {
+        "id": "pexels-4468754",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 9.083333333333334,
+        "derivativeDurationSeconds": 9.1
+      }
+    ],
+    "raw/pexels-14335821.mp4": [
+      {
+        "id": "pexels-14335821",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-4388349.mp4": [
+      {
+        "id": "pexels-4388349",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 12,
+        "derivativeDurationSeconds": 12.0
+      }
+    ],
+    "raw/pexels-3450024.mp4": [
+      {
+        "id": "pexels-3450024",
+        "sourceStartSeconds": 0,
+        "sourceEndSeconds": 10.710700000000001,
+        "derivativeDurationSeconds": 10.7
+      }
+    ]
+  }
+}

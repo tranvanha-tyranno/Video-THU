@@ -1,0 +1,11 @@
+{
+  "seconds": {
+    "video": 120.16666666666667,
+    "photo": 279.56666666666666,
+    "document": 24.0,
+    "graphic": 16.466666666666665
+  },
+  "total": 440.2,
+  "realWorldPercent": 90.80720884446465,
+  "note": "Base visual classification. Real photos/videos occupy full world canvas; brief overlays may cover part. Documents/graphics are excluded from real-world coverage. Actual export samples must verify."
+}

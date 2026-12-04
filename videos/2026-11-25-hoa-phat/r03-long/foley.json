@@ -1,0 +1,162 @@
+[
+  {
+    "frame": 8,
+    "action": "lamp",
+    "seconds": 0.6,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Sự thật ẩn giấu."
+  },
+  {
+    "frame": 2029,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Chín tháng năm 2026, tập đoàn lãi sau thuế 23.746 tỷ đồng."
+  },
+  {
+    "frame": 2737,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Gấp hơn hai lần là đúng."
+  },
+  {
+    "frame": 3729,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Con số trên báo cáo gom kết quả của các hoạt động trong phạm vi hợp nhất."
+  },
+  {
+    "frame": 5329,
+    "action": "contact",
+    "seconds": 0.28,
+    "gain": 0.05,
+    "source": "original synthesis",
+    "trigger": "Mỗi lần vật liệu đi qua một công đoạn, trạng thái của nó thay đổi."
+  },
+  {
+    "frame": 6815,
+    "action": "contact",
+    "seconds": 0.28,
+    "gain": 0.05,
+    "source": "original synthesis",
+    "trigger": "Nếu anh Lương dừng câu chuyện tại đây và bảo xưởng đã có lãi, chị Tằn sẽ hỏi ngay: ai mua, mua với giá nào, và chi phí làm ra là bao nhiêu?"
+  },
+  {
+    "frame": 7457,
+    "action": "contact",
+    "seconds": 0.26,
+    "gain": 0.08,
+    "source": "original synthesis",
+    "trigger": "Giả sử xưởng bán một cuộn thép được mười đồng."
+  },
+  {
+    "frame": 7481,
+    "action": "rail",
+    "seconds": 2.0,
+    "gain": 0.034,
+    "source": "original synthesis",
+    "trigger": "Giả sử xưởng bán một cuộn thép được mười đồng."
+  },
+  {
+    "frame": 7569,
+    "action": "contact",
+    "seconds": 0.45,
+    "gain": 0.1,
+    "source": "original synthesis",
+    "trigger": "Khách nhận hàng, xưởng còn hai đồng lãi gộp."
+  },
+  {
+    "frame": 8478,
+    "action": "contact",
+    "seconds": 0.26,
+    "gain": 0.08,
+    "source": "original synthesis",
+    "trigger": "Đến cuộn kế tiếp, khách vẫn chỉ trả mười đồng."
+  },
+  {
+    "frame": 8505,
+    "action": "rail",
+    "seconds": 2.25,
+    "gain": 0.034,
+    "source": "original synthesis",
+    "trigger": "Đến cuộn kế tiếp, khách vẫn chỉ trả mười đồng."
+  },
+  {
+    "frame": 8604,
+    "action": "contact",
+    "seconds": 0.45,
+    "gain": 0.1,
+    "source": "original synthesis",
+    "trigger": "Cũng bán được một cuộn, phần còn lại chỉ bằng một nửa."
+  },
+  {
+    "frame": 9185,
+    "action": "contact",
+    "seconds": 0.28,
+    "gain": 0.05,
+    "source": "original synthesis",
+    "trigger": "Nếu bán hai cuộn thì mỗi cuộn để lại hai đồng, cộng lại là bốn."
+  },
+  {
+    "frame": 10403,
+    "action": "contact",
+    "seconds": 0.28,
+    "gain": 0.05,
+    "source": "original synthesis",
+    "trigger": "Nếu người bán tự cộng cả cuộn đang chờ vào kết quả hôm nay, sang tháng sau anh ấy rất dễ đếm cùng một cuộn thêm lần nữa."
+  },
+  {
+    "frame": 11343,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Trang một báo cáo ngày mười tháng mười một của Chứng khoán Á Châu ghi: trong ba tháng, cổ phiếu HPG giảm 5,8%."
+  },
+  {
+    "frame": 12408,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Hai ô cùng đúng."
+  },
+  {
+    "frame": 12978,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Người nhìn ba tháng đang so đầu quãng dài với cuối quãng dài."
+  },
+  {
+    "frame": 14866,
+    "action": "contact",
+    "seconds": 0.28,
+    "gain": 0.05,
+    "source": "original synthesis",
+    "trigger": "Khoản nhận vẫn vậy."
+  },
+  {
+    "frame": 15397,
+    "action": "paper",
+    "seconds": 0.3,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Họ nâng dự báo lợi nhuận, nhưng dùng lãi suất chiết khấu cao hơn."
+  },
+  {
+    "frame": 17434,
+    "action": "lamp",
+    "seconds": 0.6,
+    "gain": 0.04,
+    "source": "original synthesis",
+    "trigger": "Đèn mình vẫn để sáng ở đây."
+  }
+]

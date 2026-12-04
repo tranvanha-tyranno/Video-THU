@@ -1,0 +1,15 @@
+{
+  "id": "n09",
+  "captionText": "Rồi đến ngày bàn giao. Căn hộ đã xong, khách nhận chìa khóa, nhưng còn một phần tiền hẹn trả sau theo hợp đồng. Trong tình huống minh họa này, bán nhà có thể tạo lợi nhuận mà chưa thu đủ tiền. Cùng lúc, hóa đơn nhà thầu đến hạn. Mọi người đều làm theo thỏa thuận, chủ đầu tư vẫn có thể thiếu tiền để thanh toán ngay.",
+  "text": "Rồi đến ngày bàn giao. Căn hộ đã xong, khách nhận chìa khóa, nhưng còn một phần tiền hẹn trả sau theo hợp đồng. Trong tình huống minh họa này, bán nhà có thể tạo lợi nhuận mà chưa thu đủ tiền. Cùng lúc, hóa đơn nhà thầu đến hạn. Mọi người đều làm theo thỏa thuận, chủ đầu tư vẫn có thể thiếu tiền để thanh toán ngay.",
+  "requestSHA256": "d45bef930304f7136320ab8109d599ffd7403b8033c4bff851a0eb00cb84a9f2",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.61,
+  "sha256": "a5b1b7bc1531029f13171bd264ece5b1292e68dab3c5d204ae400fdebe34c151",
+  "wallSeconds": 12.23575939994771,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

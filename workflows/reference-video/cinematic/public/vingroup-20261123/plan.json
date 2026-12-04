@@ -1,0 +1,1741 @@
+{
+  "title": "Vingroup: 75 tỷ tiền lãi mỗi ngày — mở báo cáo ra kiểm tra",
+  "fps": 30,
+  "durationFrames": 15348,
+  "scenes": [
+    {
+      "id": "01",
+      "chapter": "MỞ BÁO CÁO",
+      "kind": "hero",
+      "bg": "night",
+      "owl": "04-surprised",
+      "title": "75 TỶ MỖI NGÀY?",
+      "sub": "Vingroup · tiền lãi nào?",
+      "text": "Bảy mươi lăm tỷ đồng tiền lãi mỗi ngày. Nghe như một chiếc đồng hồ cứ chạy là tiền lại biến mất. Nhưng nếu lấy ngay con số đó để kết luận Vingroup sắp hết tiền, chúng ta có thể đọc sai cả báo cáo.",
+      "cue": [
+        "Bảy mươi lăm tỷ",
+        "mỗi ngày",
+        "đọc sai"
+      ],
+      "source": "H1-KQKD",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.10 (PDF 13)",
+      "fromFrame": 0,
+      "durationFrames": 318,
+      "audioDuration": 10.26,
+      "cues": [
+        {
+          "phrase": "Bảy mươi lăm tỷ",
+          "seconds": 0.0,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "mỗi ngày",
+          "seconds": 1.04,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đọc sai",
+          "seconds": 8.78,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "chapter": "MỞ BÁO CÁO",
+      "kind": "city",
+      "mode": "group",
+      "bg": "cream",
+      "owl": "05-questioning",
+      "title": "MỘT CON SỐ. BA CÂU HỎI.",
+      "labels": [
+        "Tính từ dòng nào?",
+        "Tiền có thực trả?",
+        "Lấy gì để trả?"
+      ],
+      "text": "Mình sẽ mở báo cáo hợp nhất, tìm đúng dòng tạo ra con số này, rồi đi theo tiền. Tính từ đâu? Đã trả thật bao nhiêu? Doanh nghiệp tạo và huy động tiền bằng cách nào? Ba câu hỏi thôi, nhưng chúng thay đổi cách nhìn.",
+      "cue": [
+        "Tính từ đâu",
+        "trả thật",
+        "tạo và huy động tiền"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 318,
+      "durationFrames": 344,
+      "audioDuration": 11.12,
+      "cues": [
+        {
+          "phrase": "Tính từ đâu",
+          "seconds": 3.86,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "trả thật",
+          "seconds": 5.0,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "tạo và huy động tiền",
+          "seconds": 6.72,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "chapter": "MỞ BÁO CÁO",
+      "kind": "scope",
+      "bg": "night",
+      "owl": "01-normal",
+      "title": "CHỐT KỲ TRƯỚC KHI TÍNH",
+      "labels": [
+        "6 tháng đầu năm 2025",
+        "Báo cáo hợp nhất đã soát xét",
+        "Phân tích báo cáo · không khuyến nghị mua bán"
+      ],
+      "text": "Mốc chính của bài là sáu tháng đầu năm hai nghìn không trăm hai mươi lăm, theo báo cáo hợp nhất đã soát xét. Đây là phân tích cách đọc báo cáo, không phải khuyến nghị mua bán cổ phiếu. Con số của một kỳ cũ cũng không tự trở thành hóa đơn của hôm nay.",
+      "cue": [
+        "sáu tháng đầu năm",
+        "đã soát xét",
+        "không phải khuyến nghị"
+      ],
+      "source": "H1-cover",
+      "sourceLabel": "Kỳ phân tích: 01/01–30/06/2025 · nguồn Vingroup · soát xét 29/08/2025",
+      "fromFrame": 662,
+      "durationFrames": 387,
+      "audioDuration": 12.55,
+      "cues": [
+        {
+          "phrase": "sáu tháng đầu năm",
+          "seconds": 1.18,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đã soát xét",
+          "seconds": 4.26,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "không phải khuyến nghị",
+          "seconds": 6.88,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "chapter": "01 / CON SỐ 75 TỶ",
+      "kind": "evidence",
+      "bg": "cream",
+      "owl": "11-point-right",
+      "title": "DÒ ĐÚNG DÒNG",
+      "image": "expense",
+      "big": "13.716,558",
+      "unit": "tỷ đồng · 6T2025",
+      "labels": [
+        "Chi phí lãi vay VÀ chi phí phát hành"
+      ],
+      "text": "Trong báo cáo kết quả kinh doanh, dòng cần tìm ghi chi phí lãi vay và chi phí phát hành. Giá trị xấp xỉ mười ba nghìn bảy trăm mười bảy tỷ đồng. Báo cáo dùng đơn vị triệu đồng. Đọc nhầm đơn vị là con số lập tức lệch một nghìn lần.",
+      "cue": [
+        "chi phí phát hành",
+        "mười ba nghìn",
+        "đơn vị triệu"
+      ],
+      "source": "H1-KQKD",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.10 (PDF 13)",
+      "fromFrame": 1049,
+      "durationFrames": 394,
+      "audioDuration": 12.81,
+      "cues": [
+        {
+          "phrase": "chi phí phát hành",
+          "seconds": 3.72,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "mười ba nghìn",
+          "seconds": 5.78,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đơn vị triệu",
+          "seconds": 8.66,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "chapter": "01 / CON SỐ 75 TỶ",
+      "kind": "calculator",
+      "bg": "grid",
+      "owl": "14-point-up",
+      "title": "PHÉP CHIA TẠO RA TIÊU ĐỀ",
+      "labels": [
+        "13.716,558 tỷ",
+        "181 ngày",
+        "≈ 75,8 tỷ / ngày"
+      ],
+      "text": "Từ đầu tháng một đến hết tháng sáu năm đó có một trăm tám mươi mốt ngày. Chia tổng chi phí này cho số ngày, kết quả xấp xỉ bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Vậy tiêu đề có một cơ sở số học. Nhưng tên đúng của tử số dài hơn hai chữ tiền lãi.",
+      "cue": [
+        "một trăm tám mươi mốt",
+        "Chia tổng",
+        "bảy mươi lăm phẩy tám"
+      ],
+      "source": "H1-KQKD",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.10 (PDF 13)",
+      "fromFrame": 1443,
+      "durationFrames": 418,
+      "audioDuration": 13.6,
+      "cues": [
+        {
+          "phrase": "một trăm tám mươi mốt",
+          "seconds": 2.26,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "Chia tổng",
+          "seconds": 3.55,
+          "confidenceTokenMatch": 0.5,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "bảy mươi lăm phẩy tám",
+          "seconds": 6.58,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "chapter": "01 / CON SỐ 75 TỶ",
+      "kind": "calendar",
+      "bg": "cream",
+      "owl": "15-shrugging",
+      "title": "BÌNH QUÂN KHÔNG PHẢI LỊCH CHUYỂN TIỀN",
+      "labels": [
+        "181 ngày của kỳ báo cáo",
+        "Lịch thanh toán theo hợp đồng"
+      ],
+      "text": "Đây là số bình quân của cả kỳ. Nó không có nghĩa sáng nào ngân hàng cũng trích đúng bảy mươi lăm phẩy tám tỷ. Một khoản có thể trả lãi theo tháng, khoản khác theo quý. Phép chia giúp mình hình dung quy mô; lịch thanh toán mới cho biết tiền phải trả vào lúc nào.",
+      "cue": [
+        "số bình quân",
+        "theo tháng",
+        "lịch thanh toán"
+      ],
+      "source": "CALC",
+      "sourceLabel": "Phép tính từ BCTC hợp nhất soát xét 6T2025 · 181 ngày · làm tròn",
+      "fromFrame": 1861,
+      "durationFrames": 395,
+      "audioDuration": 12.84,
+      "cues": [
+        {
+          "phrase": "số bình quân",
+          "seconds": 0.34,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "theo tháng",
+          "seconds": 6.5,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "lịch thanh toán",
+          "seconds": 10.14,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "06b",
+      "chapter": "01 / CON SỐ 75 TỶ",
+      "kind": "breakdown",
+      "bg": "grid",
+      "owl": "11-point-right",
+      "title": "TÁCH TIẾP: LÃI VAY VÀ PHÁT HÀNH",
+      "labels": [
+        "12.650,399 tỷ",
+        "1.066,159 tỷ",
+        "13.716,558 tỷ"
+      ],
+      "notes": [
+        "Lãi vay",
+        "Chi phí phát hành",
+        "Cộng hai khoản"
+      ],
+      "text": "Thuyết minh ba mươi hai tách tiếp: riêng lãi vay khoảng mười hai nghìn sáu trăm năm mươi tỷ; chi phí phát hành hơn một nghìn không trăm sáu mươi sáu tỷ. Cộng lại mới ra con số trên tiêu đề. Riêng lãi vay bình quân khoảng sáu mươi chín phẩy chín tỷ mỗi ngày. Đây là chi phí sử dụng vốn, khác với lợi nhuận kiếm được.",
+      "cue": [
+        "riêng lãi vay",
+        "chi phí phát hành",
+        "Cộng lại mới ra"
+      ],
+      "source": "H1-NOTE32",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · TM32, tr.80 (PDF 83)",
+      "fromFrame": 2256,
+      "durationFrames": 486,
+      "audioDuration": 15.87,
+      "cues": [
+        {
+          "phrase": "riêng lãi vay",
+          "seconds": 1.6,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "chi phí phát hành",
+          "seconds": 4.12,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "Cộng lại mới ra",
+          "seconds": 6.82,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "chapter": "02 / CHI PHÍ VÀ TIỀN",
+      "kind": "evidence",
+      "bg": "cream",
+      "owl": "05-questioning",
+      "title": "SANG BÁO CÁO LƯU CHUYỂN TIỀN TỆ",
+      "image": "paid",
+      "big": "12.085,142",
+      "unit": "tỷ đồng · tiền lãi vay đã trả",
+      "text": "Bây giờ đổi trang. Ở báo cáo lưu chuyển tiền tệ, dòng tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ đồng. Nó nhỏ hơn tổng chi phí lãi vay và phát hành. Một dòng ghi nhận chi phí, một dòng theo tiền đã ra.",
+      "cue": [
+        "đổi trang",
+        "đã trả",
+        "ghi nhận chi phí"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 2742,
+      "durationFrames": 364,
+      "audioDuration": 11.79,
+      "cues": [
+        {
+          "phrase": "đổi trang",
+          "seconds": 0.34,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đã trả",
+          "seconds": 3.74,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "ghi nhận chi phí",
+          "seconds": 9.3,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "chapter": "02 / CHI PHÍ VÀ TIỀN",
+      "kind": "compare",
+      "bg": "grid",
+      "owl": "14-point-up",
+      "title": "CÙNG KỲ. KHÁC THƯỚC ĐO.",
+      "labels": [
+        "75,8 tỷ/ngày",
+        "66,8 tỷ/ngày"
+      ],
+      "notes": [
+        "Chi phí lãi vay + phát hành",
+        "Tiền lãi vay đã trả"
+      ],
+      "text": "Nếu cũng chia cho một trăm tám mươi mốt ngày, tiền lãi thực trả bình quân khoảng sáu mươi sáu phẩy tám tỷ mỗi ngày. Hai dòng khác cả phạm vi lẫn thời điểm: dòng chi phí còn gồm chi phí phát hành. Ví dụ sau chỉ giải thích sự lệch thời điểm, chưa đối chiếu hết chênh lệch của tập đoàn.",
+      "cue": [
+        "sáu mươi sáu phẩy tám",
+        "khác cả phạm vi lẫn thời điểm",
+        "dòng chi phí còn gồm chi phí phát hành"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 3106,
+      "durationFrames": 450,
+      "audioDuration": 14.67,
+      "cues": [
+        {
+          "phrase": "sáu mươi sáu phẩy tám",
+          "seconds": 3.88,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "khác cả phạm vi lẫn thời điểm",
+          "seconds": 6.34,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "dòng chi phí còn gồm chi phí phát hành",
+          "seconds": 8.16,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "chapter": "02 / CHI PHÍ VÀ TIỀN",
+      "kind": "timing",
+      "bg": "cream",
+      "owl": "11-point-right",
+      "title": "CÙNG KHOẢN VAY, KHÁC THỜI ĐIỂM",
+      "labels": [
+        "Ghi chi phí",
+        "Đến hạn",
+        "Chuyển tiền"
+      ],
+      "text": "Hãy tưởng tượng một khoản vay tính lãi trong tháng sáu, nhưng đến tháng bảy mới thanh toán. Chi phí đã thuộc kỳ này, còn dòng tiền có thể nằm ở kỳ sau. Theo chiều ngược lại, một khoản trả trong kỳ có thể liên quan đến chi phí ghi nhận trước đó. Đây là ví dụ nguyên lý, không phải lịch trả nợ cụ thể của Vingroup.",
+      "cue": [
+        "tháng sáu",
+        "tháng bảy",
+        "ví dụ nguyên lý"
+      ],
+      "source": "ILLUSTRATION",
+      "sourceLabel": "VÍ DỤ GIẢ ĐỊNH · không phải số liệu hay lịch thanh toán của Vingroup",
+      "fromFrame": 3556,
+      "durationFrames": 498,
+      "audioDuration": 16.26,
+      "cues": [
+        {
+          "phrase": "tháng sáu",
+          "seconds": 1.76,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "tháng bảy",
+          "seconds": 2.84,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "ví dụ nguyên lý",
+          "seconds": 13.08,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "chapter": "02 / CHI PHÍ VÀ TIỀN",
+      "kind": "capital",
+      "bg": "cream",
+      "owl": "06-idea",
+      "title": "CÒN MỘT NGẢ ĐƯỜNG: VỐN HÓA",
+      "labels": [
+        "Vốn vay",
+        "Dự án đang xây",
+        "Giá trị tài sản"
+      ],
+      "text": "Còn một ngả đường nữa: chi phí đi vay có thể được vốn hóa khi đủ điều kiện. Khi ấy, nó đi vào giá trị dự án hoặc tài sản đang hình thành, thay vì đi ngay toàn bộ vào chi phí của kỳ. Thuyết minh mười bảy ghi khoảng một nghìn một trăm năm mươi ba tỷ được vốn hóa trong kỳ. Vì thế, nhìn một dòng chi phí chưa chắc đã thấy hết chi phí đi vay.",
+      "cue": [
+        "vốn hóa",
+        "giá trị dự án",
+        "chưa chắc đã thấy hết"
+      ],
+      "source": "H1-CAP",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · TM3.10 / TM17 · PDF 27 / 51",
+      "fromFrame": 4054,
+      "durationFrames": 535,
+      "audioDuration": 17.49,
+      "cues": [
+        {
+          "phrase": "vốn hóa",
+          "seconds": 2.54,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "giá trị dự án",
+          "seconds": 5.12,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "chưa chắc đã thấy hết",
+          "seconds": 15.52,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "chapter": "02 / CHI PHÍ VÀ TIỀN",
+      "kind": "ledgers",
+      "bg": "grid",
+      "owl": "01-normal",
+      "title": "BA NGĂN CẦN ĐỌC RIÊNG",
+      "labels": [
+        "Chi phí kỳ này",
+        "Tiền đã trả",
+        "Chi phí vốn hóa"
+      ],
+      "text": "Ba ngăn cần để riêng là chi phí trên báo cáo kết quả kinh doanh, tiền đã trả trên lưu chuyển tiền tệ, và chi phí vốn hóa trong thuyết minh. Không lấy ba số bất kỳ rồi cộng lại, vì chúng có thể khác phạm vi và thời điểm. Muốn cộng phải đối chiếu được cách ghi nhận trước.",
+      "cue": [
+        "chi phí",
+        "tiền đã trả",
+        "chi phí vốn hóa"
+      ],
+      "source": "H1-CAP",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · TM3.10 / TM17 · PDF 27 / 51",
+      "fromFrame": 4589,
+      "durationFrames": 423,
+      "audioDuration": 13.77,
+      "cues": [
+        {
+          "phrase": "chi phí",
+          "seconds": 1.58,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "tiền đã trả",
+          "seconds": 3.68,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "chi phí vốn hóa",
+          "seconds": 5.82,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "chapter": "03 / ĐANG ĐỌC AI?",
+      "kind": "group",
+      "bg": "cream",
+      "owl": "05-questioning",
+      "title": "VINGROUP KHÔNG CHỈ LÀ MỘT QUẦY THU NGÂN",
+      "labels": [
+        "Công ty mẹ",
+        "Các công ty con",
+        "Báo cáo HỢP NHẤT"
+      ],
+      "text": "Trước khi hỏi ai gánh khoản lãi này, phải nhớ mình đang đọc báo cáo hợp nhất. Nó bao gồm công ty mẹ và các công ty con thuộc phạm vi hợp nhất, sau khi loại trừ giao dịch nội bộ theo quy định. Không thể mặc nhiên gắn toàn bộ con số ấy cho một nhà máy, một dự án, hay riêng một thương hiệu.",
+      "cue": [
+        "báo cáo hợp nhất",
+        "công ty con",
+        "loại trừ giao dịch nội bộ"
+      ],
+      "source": "H1-cover",
+      "sourceLabel": "Kỳ phân tích: 01/01–30/06/2025 · nguồn Vingroup · soát xét 29/08/2025",
+      "fromFrame": 5012,
+      "durationFrames": 463,
+      "audioDuration": 15.09,
+      "cues": [
+        {
+          "phrase": "báo cáo hợp nhất",
+          "seconds": 3.04,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "công ty con",
+          "seconds": 5.9,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "loại trừ giao dịch nội bộ",
+          "seconds": 8.12,
+          "confidenceTokenMatch": 0.8333333333333334,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "chapter": "03 / ĐANG ĐỌC AI?",
+      "kind": "city",
+      "mode": "borrow",
+      "bg": "night",
+      "owl": "11-point-right",
+      "title": "VỐN ĐI TRƯỚC. KẾT QUẢ ĐẾN SAU.",
+      "labels": [
+        "Nhận vốn",
+        "Xây dựng / sản xuất",
+        "Bán hàng / bàn giao"
+      ],
+      "text": "Với những hoạt động cần đầu tư lớn, vốn thường phải đi trước. Tiền vào đất, công trình, thiết bị và sản xuất trước khi sản phẩm được bán hoặc dự án được bàn giao. Khoản vay nối khoảng cách đó, nhưng đổi lại là nghĩa vụ trả lãi và gốc theo hợp đồng. Vấn đề nằm ở việc hai chiếc lịch có gặp nhau không.",
+      "cue": [
+        "vốn thường phải đi trước",
+        "nghĩa vụ trả lãi",
+        "hai chiếc lịch"
+      ],
+      "source": "MECHANISM",
+      "sourceLabel": "Sơ đồ giải thích nguyên lý · không phải lịch / dòng tiền của một dự án cụ thể",
+      "fromFrame": 5475,
+      "durationFrames": 484,
+      "audioDuration": 15.8,
+      "cues": [
+        {
+          "phrase": "vốn thường phải đi trước",
+          "seconds": 1.86,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "nghĩa vụ trả lãi",
+          "seconds": 10.94,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "hai chiếc lịch",
+          "seconds": 13.96,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "chapter": "03 / ĐANG ĐỌC AI?",
+      "kind": "profit",
+      "bg": "grid",
+      "owl": "07-worried",
+      "title": "ĐỪNG TRỪ LÃI VAY THÊM MỘT LẦN",
+      "labels": [
+        "4.539,802 tỷ",
+        "Lợi nhuận sau thuế · 6T2025"
+      ],
+      "text": "Báo cáo soát xét ghi nhận lợi nhuận sau thuế hợp nhất khoảng bốn nghìn năm trăm bốn mươi tỷ đồng. Nếu lấy lợi nhuận này trừ tiếp hơn mười ba nghìn tỷ chi phí lãi vay và phát hành, mình đã tính chi phí hai lần. Chi phí ghi trên báo cáo kết quả kinh doanh đã tham gia tính lợi nhuận rồi.",
+      "cue": [
+        "lợi nhuận sau thuế",
+        "tính chi phí hai lần",
+        "đã tham gia tính lợi nhuận"
+      ],
+      "source": "H1-KQKD",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.10 (PDF 13)",
+      "fromFrame": 5959,
+      "durationFrames": 441,
+      "audioDuration": 14.35,
+      "cues": [
+        {
+          "phrase": "lợi nhuận sau thuế",
+          "seconds": 1.14,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "tính chi phí hai lần",
+          "seconds": 8.88,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đã tham gia tính lợi nhuận",
+          "seconds": 12.4,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "chapter": "03 / ĐANG ĐỌC AI?",
+      "kind": "split",
+      "bg": "cream",
+      "owl": "15-shrugging",
+      "title": "LỢI NHUẬN KHÔNG THAY ĐƯỢC SỐ DƯ TIỀN",
+      "labels": [
+        "Kết quả kế toán",
+        "Tiền sẵn có"
+      ],
+      "text": "Nhưng có lợi nhuận cũng không có nghĩa toàn bộ lợi nhuận đã nằm trong tài khoản ngân hàng. Bán hàng có thể chưa thu đủ tiền. Chi tiền đầu tư lại không trở thành chi phí hết trong một ngày. Muốn hiểu khả năng xoay tiền, chúng ta phải rời trang lợi nhuận, sang trang dòng tiền.",
+      "cue": [
+        "có lợi nhuận",
+        "chưa thu đủ tiền",
+        "sang trang dòng tiền"
+      ],
+      "source": "MECHANISM",
+      "sourceLabel": "Sơ đồ giải thích nguyên lý · không phải lịch / dòng tiền của một dự án cụ thể",
+      "fromFrame": 6400,
+      "durationFrames": 435,
+      "audioDuration": 14.15,
+      "cues": [
+        {
+          "phrase": "có lợi nhuận",
+          "seconds": 0.22,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "chưa thu đủ tiền",
+          "seconds": 5.24,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "sang trang dòng tiền",
+          "seconds": 12.66,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "evidence",
+      "bg": "cream",
+      "owl": "14-point-up",
+      "title": "DÒNG TIỀN KINH DOANH ĐANG DƯƠNG",
+      "image": "cfo",
+      "big": "+70.748,727",
+      "unit": "tỷ đồng · 6T2025",
+      "text": "Ở bản đã soát xét này, lưu chuyển tiền thuần từ hoạt động kinh doanh dương khoảng bảy mươi nghìn bảy trăm bốn mươi chín tỷ đồng. Đây là dòng tiền thuần sau khi đã trừ tiền lãi vay trả trong kỳ và thuế thu nhập doanh nghiệp đã nộp.",
+      "cue": [
+        "bản đã soát xét",
+        "dương",
+        "sau khi đã trừ tiền lãi vay"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 6835,
+      "durationFrames": 344,
+      "audioDuration": 11.13,
+      "cues": [
+        {
+          "phrase": "bản đã soát xét",
+          "seconds": 0.16,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "dương",
+          "seconds": 3.2,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "sau khi đã trừ tiền lãi vay",
+          "seconds": 7.0,
+          "confidenceTokenMatch": 0.7142857142857143,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "working",
+      "bg": "grid",
+      "owl": "05-questioning",
+      "title": "DƯƠNG TIỀN CHƯA PHẢI TOÀN BỘ LÀ LỜI",
+      "labels": [
+        "+65.255,311 tỷ",
+        "Tăng các khoản phải trả"
+      ],
+      "text": "Tuy vậy, dương tiền không đồng nghĩa kiếm được từng ấy lợi nhuận. Ngay trên bảng, biến động tăng các khoản phải trả đóng góp hơn sáu mươi lăm nghìn tỷ đồng. Dòng tiền kinh doanh bao gồm cả biến động vốn lưu động. Khoản điều chỉnh này giúp dòng tiền thuần tăng, nhưng chưa cho biết từng nghĩa vụ sẽ đến hạn khi nào.",
+      "cue": [
+        "không đồng nghĩa",
+        "tăng các khoản phải trả",
+        "từng nghĩa vụ sẽ đến hạn khi nào"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 7179,
+      "durationFrames": 456,
+      "audioDuration": 14.86,
+      "cues": [
+        {
+          "phrase": "không đồng nghĩa",
+          "seconds": 1.06,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "tăng các khoản phải trả",
+          "seconds": 4.2,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "từng nghĩa vụ sẽ đến hạn khi nào",
+          "seconds": 12.76,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "timing",
+      "bg": "cream",
+      "owl": "06-idea",
+      "title": "TIỀN Ở LẠI HÔM NAY. NGHĨA VỤ CÒN ĐÓ.",
+      "labels": [
+        "Nhận / giữ tiền",
+        "Thực hiện nghĩa vụ",
+        "Thanh toán"
+      ],
+      "text": "Tưởng tượng một công trình nhận tiền trước, trong khi một phần hóa đơn thi công chưa đến hạn. Tiền trong tài khoản có thể tăng, nhưng công trình vẫn phải hoàn thành và nhà thầu vẫn phải được trả. Đây là ví dụ minh họa cơ chế vốn lưu động. Không phải kết luận rằng toàn bộ khoản phải trả của tập đoàn chỉ đến từ một nguồn.",
+      "cue": [
+        "nhận tiền trước",
+        "vẫn phải hoàn thành",
+        "ví dụ minh họa"
+      ],
+      "source": "ILLUSTRATION",
+      "sourceLabel": "VÍ DỤ GIẢ ĐỊNH · không phải số liệu hay lịch thanh toán của Vingroup",
+      "fromFrame": 7635,
+      "durationFrames": 504,
+      "audioDuration": 16.46,
+      "cues": [
+        {
+          "phrase": "nhận tiền trước",
+          "seconds": 0.94,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "vẫn phải hoàn thành",
+          "seconds": 6.64,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "ví dụ minh họa",
+          "seconds": 9.88,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "city",
+      "mode": "build",
+      "bg": "cream",
+      "owl": "11-point-right",
+      "title": "TIỀN CŨNG ĐANG ĐI VÀO ĐẦU TƯ",
+      "labels": [
+        "−93.033,873 tỷ",
+        "Dòng tiền đầu tư thuần · 6T2025"
+      ],
+      "text": "Ở ngăn đầu tư, tiền thuần lại âm khoảng chín mươi ba nghìn không trăm ba mươi bốn tỷ đồng. Dòng này tổng hợp nhiều hoạt động đầu tư, chứ không chỉ xây nhà máy. Nó giải thích vì sao dòng tiền kinh doanh dương vẫn có thể đi cùng nhu cầu huy động thêm vốn.",
+      "cue": [
+        "đầu tư",
+        "âm",
+        "huy động thêm vốn"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 8139,
+      "durationFrames": 377,
+      "audioDuration": 12.22,
+      "cues": [
+        {
+          "phrase": "đầu tư",
+          "seconds": 0.32,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "âm",
+          "seconds": 1.46,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "huy động thêm vốn",
+          "seconds": 11.12,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "waterfall",
+      "bg": "grid",
+      "owl": "14-point-up",
+      "title": "ĐI TỪ TIỀN ĐẦU KỲ ĐẾN CUỐI KỲ",
+      "labels": [
+        "42.582",
+        "+70.749",
+        "−93.034",
+        "+53.904",
+        "+559",
+        "74.760"
+      ],
+      "text": "Ghép ba ngăn lại: đầu kỳ khoảng bốn mươi hai nghìn năm trăm tám mươi hai tỷ tiền và tương đương tiền. Cộng dòng kinh doanh, trừ phần đầu tư ròng, cộng dòng tài chính, rồi điều chỉnh tỷ giá. Cuối kỳ còn khoảng bảy mươi bốn nghìn bảy trăm sáu mươi tỷ. Các dòng phải nối được với nhau như thế.",
+      "cue": [
+        "đầu kỳ",
+        "dòng kinh doanh",
+        "đầu tư ròng",
+        "dòng tài chính",
+        "điều chỉnh tỷ giá",
+        "Cuối kỳ"
+      ],
+      "source": "H1-CF2",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12–13 (PDF 15–16)",
+      "fromFrame": 8516,
+      "durationFrames": 447,
+      "audioDuration": 14.56,
+      "cues": [
+        {
+          "phrase": "đầu kỳ",
+          "seconds": 1.06,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "dòng kinh doanh",
+          "seconds": 5.06,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đầu tư ròng",
+          "seconds": 6.24,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "dòng tài chính",
+          "seconds": 7.26,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "điều chỉnh tỷ giá",
+          "seconds": 8.28,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "Cuối kỳ",
+          "seconds": 9.66,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "funding",
+      "bg": "cream",
+      "owl": "05-questioning",
+      "title": "TIỀN TĂNG, NHƯNG TĂNG BẰNG CÁCH NÀO?",
+      "labels": [
+        "130.466,811 tỷ",
+        "78.157,850 tỷ"
+      ],
+      "notes": [
+        "Tiền thu từ đi vay",
+        "Tiền trả nợ gốc vay"
+      ],
+      "text": "Bây giờ soi ngăn tài chính. Sáu tháng đó, tiền thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Tiền trả nợ gốc vay khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Như vậy, có cả vay mới lẫn trả nợ, chứ không phải chỉ một chiều chất nợ lên.",
+      "cue": [
+        "tiền thu từ đi vay",
+        "trả nợ gốc",
+        "cả vay mới lẫn trả nợ"
+      ],
+      "source": "H1-CF2",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12–13 (PDF 15–16)",
+      "fromFrame": 8963,
+      "durationFrames": 394,
+      "audioDuration": 12.79,
+      "cues": [
+        {
+          "phrase": "tiền thu từ đi vay",
+          "seconds": 2.14,
+          "confidenceTokenMatch": 0.8,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "trả nợ gốc",
+          "seconds": 5.9,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "cả vay mới lẫn trả nợ",
+          "seconds": 9.62,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "chapter": "04 / THEO DẤU TIỀN",
+      "kind": "funding",
+      "bg": "grid",
+      "owl": "01-normal",
+      "title": "NHẬN VỐN KHÔNG PHẢI DOANH THU",
+      "labels": [
+        "≈ 52.309 tỷ",
+        "Chênh lệch hai dòng vay / trả gốc"
+      ],
+      "notes": [
+        "Chưa tính các dòng tài chính khác"
+      ],
+      "text": "Chênh lệch riêng hai dòng này khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ đồng. Đây là tiền tài trợ, không phải doanh thu bán hàng, cũng không phải lợi nhuận. Nhờ vay thêm, số dư tiền có thể tăng. Nhưng đi kèm nó là nghĩa vụ trong tương lai. Vì thế, số dư tiền cần được đọc cùng nguồn tạo ra nó.",
+      "cue": [
+        "Chênh lệch",
+        "không phải doanh thu",
+        "nghĩa vụ trong tương lai"
+      ],
+      "source": "H1-CF2",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12–13 (PDF 15–16)",
+      "fromFrame": 9357,
+      "durationFrames": 455,
+      "audioDuration": 14.82,
+      "cues": [
+        {
+          "phrase": "Chênh lệch",
+          "seconds": 0.34,
+          "confidenceTokenMatch": 0.0,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "không phải doanh thu",
+          "seconds": 4.76,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "nghĩa vụ trong tương lai",
+          "seconds": 10.68,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "chapter": "05 / ĐỌC ÁP LỰC CHO ĐÚNG",
+      "kind": "ledgers",
+      "bg": "cream",
+      "owl": "13-point-left",
+      "title": "NỢ PHẢI TRẢ RỘNG HƠN NỢ VAY",
+      "labels": [
+        "Vay / trái phiếu",
+        "Phải trả nhà cung cấp",
+        "Người mua trả trước"
+      ],
+      "text": "Một lỗi dễ gặp nữa là lấy tổng nợ phải trả, rồi xem tất cả đều đang chịu cùng một mức lãi suất. Nợ phải trả rộng hơn nợ vay: còn có khoản với nhà cung cấp, người mua trả trước và các nghĩa vụ khác. Muốn đo gánh lãi, phải đi vào thuyết minh vay và từng điều khoản, không nhân một tỷ lệ lên cả bảng.",
+      "cue": [
+        "tổng nợ phải trả",
+        "rộng hơn nợ vay",
+        "từng điều khoản"
+      ],
+      "source": "H1-BS",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.8 (PDF 11)",
+      "fromFrame": 9812,
+      "durationFrames": 480,
+      "audioDuration": 15.68,
+      "cues": [
+        {
+          "phrase": "tổng nợ phải trả",
+          "seconds": 1.5,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "rộng hơn nợ vay",
+          "seconds": 6.02,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "từng điều khoản",
+          "seconds": 13.3,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "chapter": "05 / ĐỌC ÁP LỰC CHO ĐÚNG",
+      "kind": "calendar",
+      "bg": "grid",
+      "owl": "07-worried",
+      "title": "CÙNG SỐ NỢ. KHÁC ÁP LỰC.",
+      "labels": [
+        "Đáo hạn dồn gần",
+        "Đáo hạn phân bổ dài"
+      ],
+      "text": "Hai doanh nghiệp có cùng số nợ vẫn có thể chịu áp lực rất khác. Một bên phải trả phần lớn trong vài tháng tới, bên kia có thời gian nhiều năm. Nếu tiền về sau mà nợ đến trước, khoảng trống phải được bù bằng tiền sẵn có, bán tài sản, huy động vốn hoặc tái cấp vốn.",
+      "cue": [
+        "vài tháng tới",
+        "nhiều năm",
+        "tiền về sau"
+      ],
+      "source": "MECHANISM",
+      "sourceLabel": "Sơ đồ giải thích nguyên lý · không phải lịch / dòng tiền của một dự án cụ thể",
+      "fromFrame": 10292,
+      "durationFrames": 428,
+      "audioDuration": 13.94,
+      "cues": [
+        {
+          "phrase": "vài tháng tới",
+          "seconds": 4.62,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "nhiều năm",
+          "seconds": 6.38,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "tiền về sau",
+          "seconds": 7.52,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "chapter": "05 / ĐỌC ÁP LỰC CHO ĐÚNG",
+      "kind": "city",
+      "mode": "deliver",
+      "bg": "cream",
+      "owl": "11-point-right",
+      "title": "TÀI SẢN LỚN KHÔNG TỰ THÀNH TIỀN ĐÚNG HẸN",
+      "labels": [
+        "Công trình",
+        "Hàng tồn kho",
+        "Tiền thanh toán"
+      ],
+      "text": "Một dự án có giá trị lớn không thể tự bước vào ngân hàng để trả lãi. Nó cần hoàn thành điều kiện bán, bàn giao và thu tiền. Thiết bị sản xuất cũng cần tạo ra sản phẩm có người mua. Vì thế, tổng tài sản lớn là một dữ kiện; chuyển được tài sản thành tiền đúng thời điểm là bài toán khác.",
+      "cue": [
+        "giá trị lớn",
+        "bàn giao và thu tiền",
+        "đúng thời điểm"
+      ],
+      "source": "MECHANISM",
+      "sourceLabel": "Sơ đồ giải thích nguyên lý · không phải lịch / dòng tiền của một dự án cụ thể",
+      "fromFrame": 10720,
+      "durationFrames": 467,
+      "audioDuration": 15.22,
+      "cues": [
+        {
+          "phrase": "giá trị lớn",
+          "seconds": 0.7,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "bàn giao và thu tiền",
+          "seconds": 5.3,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đúng thời điểm",
+          "seconds": 13.56,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "chapter": "05 / ĐỌC ÁP LỰC CHO ĐÚNG",
+      "kind": "timing",
+      "bg": "night",
+      "owl": "05-questioning",
+      "title": "TÁI CẤP VỐN LÀ MỘT ĐIỀU KIỆN",
+      "labels": [
+        "Khoản vay đến hạn",
+        "Nguồn vốn thay thế",
+        "Chi phí / điều kiện mới"
+      ],
+      "text": "Tái cấp vốn cũng không tự động là tốt hay xấu. Nó có thể kéo dài kỳ hạn và hỗ trợ đầu tư. Nhưng mức lãi, tài sản bảo đảm và khả năng tiếp cận vốn mới có thể thay đổi. Nhìn thấy doanh nghiệp vay nhiều là điểm bắt đầu để hỏi thêm, chưa phải bằng chứng đủ để dự báo một kết cục.",
+      "cue": [
+        "không tự động",
+        "có thể thay đổi",
+        "hỏi thêm"
+      ],
+      "source": "MECHANISM",
+      "sourceLabel": "Sơ đồ giải thích nguyên lý · không phải lịch / dòng tiền của một dự án cụ thể",
+      "fromFrame": 11187,
+      "durationFrames": 466,
+      "audioDuration": 15.2,
+      "cues": [
+        {
+          "phrase": "không tự động",
+          "seconds": 0.78,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "có thể thay đổi",
+          "seconds": 8.74,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "hỏi thêm",
+          "seconds": 12.08,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "chapter": "05 / ĐỌC ÁP LỰC CHO ĐÚNG",
+      "kind": "stress",
+      "bg": "cream",
+      "owl": "06-idea",
+      "title": "THỬ MỘT MÔ HÌNH NHỎ",
+      "labels": [
+        "Vay 100",
+        "Lãi 10 / năm",
+        "Thu 120 sau 2 năm"
+      ],
+      "text": "Thử một mô hình hoàn toàn giả định, không phải số liệu Vingroup. Tạm bỏ qua các chi phí khác. Dự án vay và đầu tư một trăm, trả mười tiền lãi mỗi năm; gốc trả cuối năm hai, khi thu về một trăm hai mươi. Tổng thu vừa đủ gốc và lãi. Nhưng năm đầu chưa bán được gì thì lấy đâu ra mười để trả?",
+      "cue": [
+        "vay và đầu tư một trăm",
+        "mỗi năm",
+        "thu về một trăm hai mươi",
+        "năm đầu"
+      ],
+      "source": "ILLUSTRATION",
+      "sourceLabel": "VÍ DỤ GIẢ ĐỊNH · không phải số liệu hay lịch thanh toán của Vingroup",
+      "fromFrame": 11653,
+      "durationFrames": 461,
+      "audioDuration": 15.04,
+      "cues": [
+        {
+          "phrase": "vay và đầu tư một trăm",
+          "seconds": 5.28,
+          "confidenceTokenMatch": 0.8333333333333334,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "mỗi năm",
+          "seconds": 7.1,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "thu về một trăm hai mươi",
+          "seconds": 8.92,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "năm đầu",
+          "seconds": 12.1,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "chapter": "05 / ĐỌC ÁP LỰC CHO ĐÚNG",
+      "kind": "stress",
+      "bg": "grid",
+      "owl": "14-point-up",
+      "title": "ĐỦ TỔNG TIỀN, VẪN CÓ THỂ THIẾU ĐÚNG HẠN",
+      "labels": [
+        "Năm 1: lãi đến hạn",
+        "Năm 2: tiền dự án về"
+      ],
+      "text": "Điểm nghẽn không nằm ở phép cộng cuối kỳ, mà ở thời điểm giữa đường. Dự án cần vốn dự phòng hoặc nguồn tiền khác. Nếu đi vay thêm để bù, lại phát sinh chi phí. Rồi còn rủi ro chậm tiến độ hay bán chậm. Đó là lý do mình đọc dòng tiền và lịch nợ cùng nhau, thay vì dùng một tỷ lệ đẹp để thay thế mọi câu hỏi.",
+      "cue": [
+        "thời điểm giữa đường",
+        "vốn dự phòng",
+        "lịch nợ cùng nhau"
+      ],
+      "source": "ILLUSTRATION",
+      "sourceLabel": "VÍ DỤ GIẢ ĐỊNH · không phải số liệu hay lịch thanh toán của Vingroup",
+      "fromFrame": 12114,
+      "durationFrames": 510,
+      "audioDuration": 16.65,
+      "cues": [
+        {
+          "phrase": "thời điểm giữa đường",
+          "seconds": 2.32,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "vốn dự phòng",
+          "seconds": 3.96,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "lịch nợ cùng nhau",
+          "seconds": 12.68,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "chapter": "06 / BA CÂU HỎI ĐỂ TỰ ĐỌC",
+      "kind": "checklist",
+      "bg": "night",
+      "owl": "16-confident",
+      "title": "1. ĐANG ĐO CÁI GÌ?",
+      "labels": [
+        "Chi phí? Tiền thực trả?",
+        "Đúng kỳ? Đúng đơn vị?",
+        "Riêng hay hợp nhất?"
+      ],
+      "text": "Quay lại báo cáo thật, mình giữ ba câu hỏi. Thứ nhất: đang đo cái gì? Chi phí hay tiền đã trả? Cùng kỳ hay khác kỳ? Báo cáo riêng hay hợp nhất? Chỉ cần đổi một trong những thứ đó, phép so sánh có thể không còn cùng nền tảng nữa.",
+      "cue": [
+        "Thứ nhất",
+        "Cùng kỳ",
+        "riêng hay hợp nhất"
+      ],
+      "source": "H1-KQKD",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.10 (PDF 13)",
+      "fromFrame": 12624,
+      "durationFrames": 388,
+      "audioDuration": 12.59,
+      "cues": [
+        {
+          "phrase": "Thứ nhất",
+          "seconds": 2.42,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "Cùng kỳ",
+          "seconds": 5.32,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "riêng hay hợp nhất",
+          "seconds": 6.92,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "chapter": "06 / BA CÂU HỎI ĐỂ TỰ ĐỌC",
+      "kind": "checklist",
+      "bg": "cream",
+      "owl": "11-point-right",
+      "title": "2. TIỀN ĐẾN TỪ ĐÂU?",
+      "labels": [
+        "Hoạt động kinh doanh",
+        "Đầu tư / chuyển nhượng",
+        "Vay / góp vốn"
+      ],
+      "text": "Thứ hai: tiền đến từ đâu? Từ khách hàng và vận hành, từ thu hồi hay chuyển nhượng khoản đầu tư, hay từ vay và góp vốn? Không nguồn nào mặc nhiên là xấu. Nhưng mức độ lặp lại, nghĩa vụ đi kèm và điều kiện để có dòng tiền tiếp theo rất khác nhau.",
+      "cue": [
+        "Từ khách hàng",
+        "chuyển nhượng khoản đầu tư",
+        "vay và góp vốn"
+      ],
+      "source": "H1-CF2",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12–13 (PDF 15–16)",
+      "fromFrame": 13012,
+      "durationFrames": 382,
+      "audioDuration": 12.41,
+      "cues": [
+        {
+          "phrase": "Từ khách hàng",
+          "seconds": 1.58,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "chuyển nhượng khoản đầu tư",
+          "seconds": 3.5,
+          "confidenceTokenMatch": 0.8,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "vay và góp vốn",
+          "seconds": 4.92,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "chapter": "06 / BA CÂU HỎI ĐỂ TỰ ĐỌC",
+      "kind": "checklist",
+      "bg": "grid",
+      "owl": "05-questioning",
+      "title": "3. TIỀN VỀ CÓ KỊP NỢ ĐẾN?",
+      "labels": [
+        "Tiền sẵn có",
+        "Tiền dự kiến về",
+        "Lịch gốc + lãi"
+      ],
+      "text": "Thứ ba: tiền về có kịp nợ đến không? Đặt tiền sẵn có, lịch thu tiền và lịch trả gốc lãi cạnh nhau. Một số cuối quý không đủ trả lời mọi ngày trong quý sau. Phần chưa biết phải để là chưa biết.",
+      "cue": [
+        "tiền sẵn có",
+        "lịch thu tiền",
+        "lịch trả gốc lãi"
+      ],
+      "source": "MECHANISM",
+      "sourceLabel": "Sơ đồ giải thích nguyên lý · không phải lịch / dòng tiền của một dự án cụ thể",
+      "fromFrame": 13394,
+      "durationFrames": 327,
+      "audioDuration": 10.58,
+      "cues": [
+        {
+          "phrase": "tiền sẵn có",
+          "seconds": 2.3,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "lịch thu tiền",
+          "seconds": 3.26,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "lịch trả gốc lãi",
+          "seconds": 3.96,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "chapter": "KẾT / TRỞ LẠI CON SỐ",
+      "kind": "compare",
+      "bg": "cream",
+      "owl": "01-normal",
+      "title": "75,8 VÀ 66,8: HAI DÒNG KHÁC NHAU",
+      "labels": [
+        "75,8 tỷ/ngày",
+        "66,8 tỷ/ngày"
+      ],
+      "notes": [
+        "Chi phí lãi vay + phát hành",
+        "Tiền lãi vay đã trả"
+      ],
+      "text": "Vậy con số mở đầu nói gì? Trong sáu tháng đầu năm hai nghìn không trăm hai mươi lăm, chi phí lãi vay và phát hành bình quân khoảng bảy mươi lăm phẩy tám tỷ mỗi ngày. Còn tiền lãi thực trả bình quân khoảng sáu mươi sáu phẩy tám tỷ. Cả hai đều lớn. Nhưng không thể dùng thay cho nhau.",
+      "cue": [
+        "sáu tháng đầu năm",
+        "bảy mươi lăm phẩy tám",
+        "sáu mươi sáu phẩy tám"
+      ],
+      "source": "H1-CF",
+      "sourceLabel": "Vingroup · Hợp nhất soát xét 6T2025 · tr.12 (PDF 15)",
+      "fromFrame": 13721,
+      "durationFrames": 435,
+      "audioDuration": 14.16,
+      "cues": [
+        {
+          "phrase": "sáu tháng đầu năm",
+          "seconds": 1.98,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "bảy mươi lăm phẩy tám",
+          "seconds": 6.32,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "sáu mươi sáu phẩy tám",
+          "seconds": 10.12,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "chapter": "KẾT / TRỞ LẠI CON SỐ",
+      "kind": "scope",
+      "bg": "night",
+      "owl": "14-point-up",
+      "title": "ĐỪNG BIẾN 6T2025 THÀNH HÔM NAY",
+      "labels": [
+        "Đã có báo cáo quý III/2026",
+        "9T2026: chi phí đi vay 28.830,387 tỷ",
+        "Khác kỳ, khác nhãn · không so ngang"
+      ],
+      "text": "Đến lúc mình kiểm tra nguồn, đã có báo cáo quý ba năm hai nghìn không trăm hai mươi sáu. Đây là báo cáo quý, không có soát xét độc lập đi kèm. Lũy kế chín tháng, dòng chi phí đi vay ghi hơn hai mươi tám nghìn tám trăm ba mươi tỷ. Khác kỳ và cách trình bày, nên không so ngang máy móc, càng không áp số kỳ cũ cho hôm nay.",
+      "cue": [
+        "báo cáo quý ba",
+        "chi phí đi vay",
+        "không so ngang"
+      ],
+      "source": "CURRENT",
+      "sourceLabel": "Vingroup · Hợp nhất 9T2026, chưa soát xét · tr.10 (PDF 12) · khác nhãn/kỳ",
+      "fromFrame": 14156,
+      "durationFrames": 523,
+      "audioDuration": 17.09,
+      "cues": [
+        {
+          "phrase": "báo cáo quý ba",
+          "seconds": 1.78,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "chi phí đi vay",
+          "seconds": 9.093333333333334,
+          "confidenceTokenMatch": 0.25,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "không so ngang",
+          "seconds": 13.84,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "chapter": "KẾT / TRỞ LẠI CON SỐ",
+      "kind": "city",
+      "mode": "repay",
+      "bg": "cream",
+      "owl": "16-confident",
+      "title": "ĐỌC CẢ HAI VẾ CỦA DÒNG TIỀN",
+      "labels": [
+        "Quy mô chi phí",
+        "Khả năng tạo / huy động tiền",
+        "Thời điểm nghĩa vụ"
+      ],
+      "text": "Điều mình muốn nhìn là cả cỗ máy: vốn đến từ đâu, biến thành tài sản gì, thu tiền lúc nào, và nghĩa vụ quay lại vào thời điểm nào.",
+      "cue": [
+        "Điều mình muốn nhìn",
+        "cả cỗ máy",
+        "nghĩa vụ quay lại"
+      ],
+      "source": "SYNTHESIS",
+      "sourceLabel": "Nguồn và phép tính: hồ sơ đi kèm · cập nhật nguồn 23/11/2026",
+      "fromFrame": 14679,
+      "durationFrames": 209,
+      "audioDuration": 6.64,
+      "cues": [
+        {
+          "phrase": "Điều mình muốn nhìn",
+          "seconds": 0.0,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "cả cỗ máy",
+          "seconds": 0.88,
+          "confidenceTokenMatch": 0.6666666666666666,
+          "timingMethod": "full-script-ASR-neighbor-interpolation",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "nghĩa vụ quay lại",
+          "seconds": 4.86,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "chapter": "KẾT / TRỞ LẠI CON SỐ",
+      "kind": "closing",
+      "bg": "night",
+      "owl": "12-waving",
+      "title": "ĐỌC ĐÚNG TRƯỚC KHI KẾT LUẬN",
+      "labels": [
+        "Báo cáo + phép tính ở hồ sơ nguồn",
+        "Bạn muốn đọc doanh nghiệp nào tiếp?"
+      ],
+      "text": "Lần tới gặp một tiêu đề hàng chục tỷ mỗi ngày, bạn hãy hỏi: dòng nào, kỳ nào, và đó là tiền hay chi phí? Mình đã để báo cáo và phép tính trong hồ sơ nguồn. Bạn muốn mình mở báo cáo doanh nghiệp nào tiếp theo? Hãy để lại bình luận, và đăng ký nếu muốn cùng đọc những con số theo cách này.",
+      "cue": [
+        "dòng nào, kỳ nào",
+        "doanh nghiệp nào",
+        "đăng ký"
+      ],
+      "source": "SYNTHESIS",
+      "sourceLabel": "Nguồn và phép tính: hồ sơ đi kèm · cập nhật nguồn 23/11/2026",
+      "fromFrame": 14888,
+      "durationFrames": 460,
+      "audioDuration": 15.01,
+      "cues": [
+        {
+          "phrase": "dòng nào, kỳ nào",
+          "seconds": 3.04,
+          "confidenceTokenMatch": 0.75,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "doanh nghiệp nào",
+          "seconds": 9.58,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        },
+        {
+          "phrase": "đăng ký",
+          "seconds": 12.14,
+          "confidenceTokenMatch": 1.0,
+          "timingMethod": "ASR-local-phrase",
+          "directListeningVerified": false
+        }
+      ]
+    }
+  ],
+  "assetRoot": "vingroup-20261123"
+}

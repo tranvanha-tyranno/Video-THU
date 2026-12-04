@@ -1,0 +1,77 @@
+[
+  {
+    "pexelsID": 10210999,
+    "pageURL": "https://www.pexels.com/video/construction-workers-working-with-concrete-10210999/",
+    "actualSubject": "Workers pouring and leveling concrete; construction operation only; not Vingroup facility or transaction",
+    "id": "pexels-10210999",
+    "file": "assets/raw/pexels-10210999.mp4",
+    "sha256": "9809e6c4a3baf9d1b0870c62f356c2b632fd957279e693d006fd58ef2b4bfd1b",
+    "bytes": 11239580,
+    "durationSeconds": 17.4,
+    "downloadURL": "https://videos.pexels.com/video-files/10210999/10210999-hd_1920_1080_30fps.mp4",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+    "downloadSeconds": 4.714,
+    "inspection": {
+      "status": "pending",
+      "observations": "Contact sheet generated; requires actual visual review.",
+      "allOriginalAudioAuditioned": false,
+      "contactSheet": "research/contact-sheets/pexels-10210999.jpg"
+    },
+    "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+    "usableIntervals": [],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "pexelsID": 14117669,
+    "pageURL": "https://www.pexels.com/video/men-putting-cement-on-the-second-the-floor-14117669/",
+    "actualSubject": "Workers placing concrete on building slab; construction illustration only",
+    "id": "pexels-14117669",
+    "file": "assets/raw/pexels-14117669.mp4",
+    "sha256": "0a4cb7841b482a2168d15fb6a8f9bb235c9e25b90adedd0ae887cf8d802172a9",
+    "bytes": 11363413,
+    "durationSeconds": 30.04,
+    "downloadURL": "https://videos.pexels.com/video-files/14117669/14117669-hd_1280_720_30fps.mp4",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+    "downloadSeconds": 8.26,
+    "inspection": {
+      "status": "pending",
+      "observations": "Contact sheet generated; requires actual visual review.",
+      "allOriginalAudioAuditioned": false,
+      "contactSheet": "research/contact-sheets/pexels-14117669.jpg"
+    },
+    "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+    "usableIntervals": [],
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "pexelsID": 9226321,
+    "pageURL": "https://www.pexels.com/video/time-lapse-of-men-working-at-a-construction-site-9226321/",
+    "actualSubject": "Active construction time lapse; context only, not measured actual speed/progress of Vingroup",
+    "id": "pexels-9226321",
+    "file": "assets/raw/pexels-9226321.mp4",
+    "sha256": "8cd6be88dd28ab6b4de4b1bb8604ff6b1d6b48d6412e45c35f384424307bec6b",
+    "bytes": 9076743,
+    "durationSeconds": 25.4,
+    "downloadURL": "https://videos.pexels.com/video-files/9226321/9226321-hd_1280_720_30fps.mp4",
+    "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+    "licenseURL": "https://www.pexels.com/license/",
+    "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+    "downloadSeconds": 5.932,
+    "inspection": {
+      "status": "pending",
+      "observations": "Contact sheet generated; requires actual visual review.",
+      "allOriginalAudioAuditioned": false,
+      "contactSheet": "research/contact-sheets/pexels-9226321.jpg"
+    },
+    "sourceRole": "illustrative stock; does not identify fictional Hạnh or prove her numbers",
+    "usableIntervals": [],
+    "width": 1280,
+    "height": 720
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "s01",
+  "captionText": "Vingroup: bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Có phải ngày nào cũng chuyển đi từng ấy tiền? Nhưng khoan. Đây là bình quân chi phí lãi vay và phí phát hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm. Chi phí đã ghi vào báo cáo, còn tiền thực trả là chuyện khác. Vậy tiền trả nợ đến từ đâu?",
+  "text": "Vin-grúp: bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Có phải ngày nào cũng chuyển đi từng ấy tiền? Nhưng khoan. Đây là bình quân chi phí lãi vay và phí phát hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm. Chi phí đã ghi vào báo cáo, còn tiền thực trả là chuyện khác. Vậy tiền trả nợ đến từ đâu?",
+  "requestSHA256": "6ed7f12fc20318c6e1129daf925e27cc9fc28d714bcb5a4c04f1906ff140cbd0",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.59,
+  "sha256": "d054a1106a023ee00899a9d81343eaf15484da870956247033dce6eae3bceefc",
+  "wallSeconds": 17.030011900002137,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

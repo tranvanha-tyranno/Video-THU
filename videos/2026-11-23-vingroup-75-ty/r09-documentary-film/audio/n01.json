@@ -1,0 +1,15 @@
+{
+  "id": "n01",
+  "captionText": "Vingroup, bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Đây là bình quân chi phí lãi vay cộng phí phát hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm, tính từ báo cáo hợp nhất đã soát xét, trang mười. Vậy ngày nào cũng phải chuyển từng ấy tiền sao? Muốn hiểu, hãy theo một căn hộ từ lúc xây đến lúc giao chìa khóa.",
+  "text": "Vin-grúp, bảy mươi lăm phẩy tám tỷ đồng mỗi ngày. Đây là bình quân chi phí lãi vay cộng phí phát hành trong nửa đầu năm hai nghìn không trăm hai mươi lăm, tính từ báo cáo hợp nhất đã soát xét, trang mười. Vậy ngày nào cũng phải chuyển từng ấy tiền sao? Muốn hiểu, hãy theo một căn hộ từ lúc xây đến lúc giao chìa khóa.",
+  "requestSHA256": "c507b8a27a108343869b333049e039f05ced375b43f3c0912c69441c3f155525",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.24,
+  "sha256": "b5337e707f5ea86861b5cde4e3fabea764e7a29a9f8ecaed3d3d0a6a38deaf0f",
+  "wallSeconds": 10.710033400100656,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

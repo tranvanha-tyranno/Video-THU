@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 3,
+    "kind": "host",
+    "title": "Cú giới thiệu",
+    "observation": "Phố đêm, trăng, bảng; cú là chủ thể; biểu cảm thay trạng thái.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 2,
+    "start": 3,
+    "end": 12,
+    "kind": "scene",
+    "title": "Trại1975",
+    "observation": "Nhóm người, lều, địa hình; thiết lập nơi và người trước số liệu.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 3,
+    "start": 12,
+    "end": 20,
+    "kind": "data",
+    "title": "Tỷ lệ và quy mô",
+    "observation": "Pie và chồng tiền/tiền rơi; số bổ sung theo lời, không chứng minh nguồn số.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 4,
+    "start": 20,
+    "end": 25,
+    "kind": "real",
+    "title": "Tay làm móng",
+    "observation": "Hành động nghề chiếm cả khung; nối danh từ nail thành việc thật.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 5,
+    "start": 25,
+    "end": 32,
+    "kind": "diagram",
+    "title": "Hai câu hỏi",
+    "observation": "Chai sơn làm vật neo, lần lượt thêm câu hỏi nguồn gốc và hiện tại.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 6,
+    "start": 32,
+    "end": 34,
+    "kind": "host",
+    "title": "Sổ tay",
+    "observation": "Cú dẫn, không gian đêm; định vị câu chuyện.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 7,
+    "start": 34,
+    "end": 44,
+    "kind": "host",
+    "title": "Phạm vi",
+    "observation": "Giữ cảnh cú, thay chữ về nguồn/phạm vi; không dùng intro thương hiệu dài cho phim mới.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 8,
+    "start": 44,
+    "end": 48,
+    "kind": "real",
+    "title": "Máy bay",
+    "observation": "Chuyển động cất cánh thật; cảnh minh họa hiện đại, không xác thực1975.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 9,
+    "start": 48,
+    "end": 54,
+    "kind": "scene",
+    "title": "Trại và người",
+    "observation": "Quay lại trại đã thiết lập, hai nhân vật cụ thể.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 10,
+    "start": 54,
+    "end": 67,
+    "kind": "diagram",
+    "title": "Tippi",
+    "observation": "Silhouette và thông tin; held composition, không phải rig hoạt hình phức tạp.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 11,
+    "start": 67,
+    "end": 74,
+    "kind": "diagram",
+    "title": "Ba nghề",
+    "observation": "Đánh máy→may→móng, từng icon xuất hiện, nghề cuối được nhấn vàng.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 12,
+    "start": 74,
+    "end": 81,
+    "kind": "real",
+    "title": "Chăm sóc móng",
+    "observation": "Cận thao tác bàn tay, dụng cụ, lớp sơn; hiện vật thay khái niệm.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 13,
+    "start": 81,
+    "end": 84,
+    "kind": "scene",
+    "title": "Dạy nghề",
+    "observation": "Nhân vật và bàn trong salon; hành động dạy đặt trong bối cảnh.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 14,
+    "start": 84,
+    "end": 93,
+    "kind": "diagram",
+    "title": "Dusty",
+    "observation": "Silhouette/tên, rồi20người; không gọi là chân dung chính xác.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 15,
+    "start": 93,
+    "end": 101,
+    "kind": "diagram",
+    "title": "Học–giấy phép–việc",
+    "observation": "Danh sách xuất hiện theo ba bước của lời.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 16,
+    "start": 101,
+    "end": 105,
+    "kind": "data",
+    "title": "20–20–20",
+    "observation": "Ba cột lần lượt xuất hiện; cùng mốc bằng nhau tạo payoff.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 17,
+    "start": 105,
+    "end": 108,
+    "kind": "host",
+    "title": "Hạt giống",
+    "observation": "Nền ba số làm mờ, cú được đưa lên lớp trước để chốt.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 18,
+    "start": 108,
+    "end": 124,
+    "kind": "diagram",
+    "title": "Dễ bắt đầu",
+    "observation": "Chai sơn neo một bên; điều kiện thêm dần, không mọi thứ hiện ngay.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 19,
+    "start": 124,
+    "end": 137,
+    "kind": "diagram",
+    "title": "Mạng người",
+    "observation": "Một người→ba nhánh→hàng người; neo người đầu và nối quan hệ qua lời.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 20,
+    "start": 137,
+    "end": 143,
+    "kind": "host",
+    "title": "Tên cơ chế",
+    "observation": "Đổi sang lưới xanh để đặt tên vốn xã hội; cú giải thích sau ví dụ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 21,
+    "start": 143,
+    "end": 153,
+    "kind": "scene",
+    "title": "Chọn nghề trên phố",
+    "observation": "Một nhân vật trước các cửa hàng; câu hỏi được gắn vào thế giới cụ thể.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 22,
+    "start": 153,
+    "end": 157,
+    "kind": "real",
+    "title": "Từ nghề đến cộng đồng",
+    "observation": "Bàn tay trong không gian salon; không dùng footage ngân hàng chung.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 23,
+    "start": 157,
+    "end": 164,
+    "kind": "host",
+    "title": "Cú nối ý",
+    "observation": "Giữ nền salon, làm mờ nền; cú và câu chốt rõ hơn.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 24,
+    "start": 164,
+    "end": 175,
+    "kind": "scene",
+    "title": "Salon cũ",
+    "observation": "Nội thất, gương/ghế, khách; bổ sung đặt lịch/giá cao/ngồi lâu theo lời.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 25,
+    "start": 175,
+    "end": 177,
+    "kind": "scene",
+    "title": "Tiệm nhỏ nhanh rẻ",
+    "observation": "Trở lại phố, xe chạy qua, khái niệm mới gắn cùng loại thế giới.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 26,
+    "start": 177,
+    "end": 184,
+    "kind": "real",
+    "title": "Khu mua sắm",
+    "observation": "Aerial thực cho thấy vị trí và lưu lượng; không chứng minh kinh tế từ bản thân cảnh.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 27,
+    "start": 184,
+    "end": 188,
+    "kind": "host",
+    "title": "Giá rẻ có lỗ?",
+    "observation": "Giữ khu mua sắm mờ phía sau và cho cú hỏi; không wipe bỏ mọi neo.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 28,
+    "start": 188,
+    "end": 193,
+    "kind": "real",
+    "title": "Mâm cơm",
+    "observation": "Một clip thao tác bày món; nhãn giá/khách là giả định so sánh.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 29,
+    "start": 193,
+    "end": 198,
+    "kind": "real",
+    "title": "Cơm bình dân",
+    "observation": "Clip món khác tương ứng mô hình giá khác; quan sát hành động trước tính toán.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 30,
+    "start": 198,
+    "end": 203,
+    "kind": "data",
+    "title": "Tính doanh thu",
+    "observation": "Hai cột cùng gốc, giá×khách→tổng; ghi minh họa; hình tiền trong mẫu không phải lúc nào khớp chữ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 31,
+    "start": 203,
+    "end": 207,
+    "kind": "real",
+    "title": "Khách quay lại",
+    "observation": "Trở về tay làm móng, nối kết quả tính với hoạt động nghề.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 32,
+    "start": 207,
+    "end": 211,
+    "kind": "diagram",
+    "title": "Trước–sau tần suất",
+    "observation": "Một lịch trước, sau đó thêm lịch sau và mũi tên; trạng thái so sánh rõ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 33,
+    "start": 211,
+    "end": 217,
+    "kind": "real",
+    "title": "Khách đa dạng",
+    "observation": "Cảnh khách/thợ trong salon, chủ thể là người đang dùng dịch vụ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 34,
+    "start": 217,
+    "end": 221,
+    "kind": "scene",
+    "title": "Thị trường lớn",
+    "observation": "Phố và nhóm người; thế giới mở rộng thay vì chỉ chữ tăng trưởng.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 35,
+    "start": 221,
+    "end": 232,
+    "kind": "diagram",
+    "title": "Cần gì mở tiệm",
+    "observation": "Cửa hàng neo trái; từng điều kiện được thêm, danh sách có vai trò ở đoạn này.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 36,
+    "start": 232,
+    "end": 236,
+    "kind": "real",
+    "title": "Hệ sinh thái sẵn",
+    "observation": "Người xử lý/thao tác hàng trong không gian thật; clip không tự chứng minh ngôn ngữ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 37,
+    "start": 236,
+    "end": 251,
+    "kind": "diagram",
+    "title": "Hệ sinh thái",
+    "observation": "Cửa hàng ở giữa; trường, phân phối, báo, môi giới nối từng lượt.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 38,
+    "start": 251,
+    "end": 256,
+    "kind": "host",
+    "title": "Gọi người quen",
+    "observation": "Giữ sơ đồ mờ; cú chốt cơ chế giảm chi phí tìm kiếm.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 39,
+    "start": 256,
+    "end": 261,
+    "kind": "real-held",
+    "title": "Làng nghề",
+    "observation": "Ảnh thật/khung giữ về gốm; không đủ bằng chứng gọi footage chuyển động.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 40,
+    "start": 261,
+    "end": 270,
+    "kind": "diagram",
+    "title": "Chuỗi gốm",
+    "observation": "Bình gốm và các vai trò thêm dần; ví dụ quen dẫn tới cơ chế cụm ngành.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 41,
+    "start": 270,
+    "end": 275,
+    "kind": "data",
+    "title": "Làng nghề50bang",
+    "observation": "Mạng điểm mở ra trên vùng bao; cách biểu đạt phạm vi, không là bản đồ địa lý chính xác.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 42,
+    "start": 275,
+    "end": 277,
+    "kind": "host",
+    "title": "Lớn cỡ nào?",
+    "observation": "Mạng điểm mờ, cú hỏi trước phần quy mô.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 43,
+    "start": 277,
+    "end": 287,
+    "kind": "data",
+    "title": "Tỷ lệ",
+    "observation": "Pie giữ bên trái, tỷ lệ địa phương bổ sung bên phải; giữ phạm vi từng số.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 44,
+    "start": 287,
+    "end": 300,
+    "kind": "data",
+    "title": "Hai ước lượng",
+    "observation": "Một cột tiền rồi cột so sánh; không coi hai thống kê khác phạm vi là trực tiếp đồng nhất.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 45,
+    "start": 300,
+    "end": 311,
+    "kind": "diagram",
+    "title": "Vì sao chênh",
+    "observation": "Ba nguyên nhân thêm theo lời; sơ đồ giải giới hạn dữ liệu.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 46,
+    "start": 311,
+    "end": 319,
+    "kind": "data",
+    "title": "Cơ cấu lao động",
+    "observation": "Hai tỷ lệ xuất hiện theo thứ tự; không nhiều chữ thuyết minh quanh số.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 47,
+    "start": 319,
+    "end": 325,
+    "kind": "host",
+    "title": "Nhưng",
+    "observation": "Cú trước hai số mờ chuẩn bị đảo chiều; biểu cảm đóng vai trò ngắt nhịp.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 48,
+    "start": 325,
+    "end": 331,
+    "kind": "data",
+    "title": "Thu nhập thấp",
+    "observation": "Một tỷ lệ lớn, sau đó số đối chiếu; payoff vào điểm bất ngờ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 49,
+    "start": 331,
+    "end": 338,
+    "kind": "diagram",
+    "title": "Lợi thế thành áp lực",
+    "observation": "Mũi tên từ dễ vào nghề; đưa cơ chế ngược lại vào phần sau.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 50,
+    "start": 338,
+    "end": 353,
+    "kind": "scene",
+    "title": "Phố cạnh tranh",
+    "observation": "Cùng phố; tiệm thứ2/3/4 và người chủ thêm vào, không đổi không gian vô cớ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 51,
+    "start": 353,
+    "end": 358,
+    "kind": "data",
+    "title": "Tiệm và khách",
+    "observation": "×4tiệm, số khách không×4; so hai đại lượng cùng khung.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 52,
+    "start": 358,
+    "end": 366,
+    "kind": "scene",
+    "title": "Giảm giá",
+    "observation": "Trở lại phố; giá/biển ưu đãi thay đổi trên chính cửa hàng.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 53,
+    "start": 366,
+    "end": 376,
+    "kind": "diagram",
+    "title": "Chi phí còn",
+    "observation": "Thuê/điện/đồ nghề/lương thêm theo lời; không thể suy lợi nhuận chỉ từ doanh thu.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 54,
+    "start": 376,
+    "end": 379,
+    "kind": "diagram",
+    "title": "Giới hạn lao động",
+    "observation": "Bàn tay và giờ xuất hiện: biến giới hạn thời gian thành vật cụ thể.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 55,
+    "start": 379,
+    "end": 387,
+    "kind": "data",
+    "title": "Đua xuống đáy",
+    "observation": "Đồ thị dốc xuống, cú phản ứng; đường là hình giải thích, không chuỗi dữ liệu kiểm chứng.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 56,
+    "start": 387,
+    "end": 396,
+    "kind": "real",
+    "title": "Báo chí",
+    "observation": "Máy in thật làm hình bối cảnh báo; không là tài liệu gốc của điều tra.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 57,
+    "start": 396,
+    "end": 401,
+    "kind": "scene",
+    "title": "Kiểm tra",
+    "observation": "Bàn làm việc và giấy; môi trường minh họa của câu chuyện.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 58,
+    "start": 401,
+    "end": 408,
+    "kind": "diagram",
+    "title": "Cân hai phía",
+    "observation": "Một cân, hai vế; trục quay là cách mã hóa sự cân nhắc, không số đo pháp lý.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 59,
+    "start": 408,
+    "end": 413,
+    "kind": "diagram",
+    "title": "Ai chịu",
+    "observation": "Giữ cân, bổ sung hệ quả người làm chịu áp lực; cảnh phát triển bằng ý mới.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 60,
+    "start": 413,
+    "end": 417,
+    "kind": "real",
+    "title": "Tiền và gia đình",
+    "observation": "Tay đếmUSD, phù hợp câu đang nói tới Mỹ; không áp vào sốVND của phim mới.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 61,
+    "start": 417,
+    "end": 422,
+    "kind": "diagram",
+    "title": "Tiền trong cộng đồng",
+    "observation": "Ba người/nghề, mũi tên nối vòng theo lời; giữ tác nhân thay vì điểm vô danh.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 62,
+    "start": 422,
+    "end": 428,
+    "kind": "real",
+    "title": "Địa bàn Mỹ",
+    "observation": "Cảnh phố/cây cọ; chỉ là bối cảnh nếu chưa xác minh địa điểm.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 63,
+    "start": 428,
+    "end": 431,
+    "kind": "real",
+    "title": "Về quê",
+    "observation": "Đường phố Việt Nam làm điểm nối địa lý.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 64,
+    "start": 431,
+    "end": 437,
+    "kind": "data",
+    "title": "Kiều hối",
+    "observation": "Hai đầu địa lý+tiền+mũi tên; hướng hình trong mẫu cần kiểm, không sao chép lỗi.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 65,
+    "start": 437,
+    "end": 445,
+    "kind": "diagram",
+    "title": "Trở về bàn tay",
+    "observation": "Bàn tay là callback chủ đề nghề, hạ quy mô số về người.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 66,
+    "start": 445,
+    "end": 451,
+    "kind": "real",
+    "title": "Đóng cửa2020",
+    "observation": "Biển đóng cửa quay thật; cắt tới một vật mang thay đổi điều kiện.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 67,
+    "start": 451,
+    "end": 452,
+    "kind": "host",
+    "title": "Chuyển thời kỳ",
+    "observation": "Không gian đêm ngắn làm cầu nối.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 68,
+    "start": 452,
+    "end": 456,
+    "kind": "scene",
+    "title": "Phố đóng cửa",
+    "observation": "Giữ phố, đổi biển đóng cửa/cho thuê; nghĩa vụ thuê tiếp tục.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 69,
+    "start": 456,
+    "end": 464,
+    "kind": "diagram",
+    "title": "Sản phẩm thay thế",
+    "observation": "Bộ móng dán rồi đồng hồ; lợi ích mới nhìn được bằng vật và thời gian.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 70,
+    "start": 464,
+    "end": 467,
+    "kind": "scene",
+    "title": "Đổi cạnh tranh",
+    "observation": "Trở lại salon và hai nhân vật; cạnh tranh bằng trải nghiệm.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 71,
+    "start": 467,
+    "end": 472,
+    "kind": "real",
+    "title": "Trải nghiệm",
+    "observation": "Cảnh chăm sóc thật cho thấy dịch vụ, không chỉ chữ trải nghiệm.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 72,
+    "start": 472,
+    "end": 478,
+    "kind": "real",
+    "title": "Sẵn lòng trả",
+    "observation": "Cảnh tay làm móng tiếp nối chủ thể; không coi clip chứng minh mức giá.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 73,
+    "start": 478,
+    "end": 483,
+    "kind": "host",
+    "title": "Lý do quay lại",
+    "observation": "Nền thao tác thật mờ, cú chốt lý do trả tiền.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 74,
+    "start": 483,
+    "end": 492,
+    "kind": "scene",
+    "title": "Liên hệ Việt Nam",
+    "observation": "Dãy hàng quán thay đổi nội dung bảng hiệu; không gian lặp giúp khái quát.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 75,
+    "start": 492,
+    "end": 494,
+    "kind": "scene",
+    "title": "Sang nhượng",
+    "observation": "Đổi một bảng hiệu ở cùng dãy phố, cho thấy hệ quả có nơi chốn.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 76,
+    "start": 494,
+    "end": 499,
+    "kind": "host",
+    "title": "Ba câu hỏi",
+    "observation": "Cú và nhân vật người nghe, nêu công cụ tự xét.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 77,
+    "start": 499,
+    "end": 524,
+    "kind": "diagram",
+    "title": "Câu hỏi tăng dần",
+    "observation": "Ba dòng thêm ở các mốc khác nhau; giữ phần đã hỏi để liên kết.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 78,
+    "start": 524,
+    "end": 529,
+    "kind": "data",
+    "title": "Một cái nghề",
+    "observation": "Thesis cuối trên lưới xanh, không chèn thêm chủ đề.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 79,
+    "start": 529,
+    "end": 539,
+    "kind": "scene",
+    "title": "Callback trại",
+    "observation": "Quay về đúng nhóm người/lều khởi đầu; ý nghĩa được khép vòng.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  },
+  {
+    "id": 80,
+    "start": 539,
+    "end": 550.4333333333333,
+    "kind": "host",
+    "title": "CTA",
+    "observation": "Đăng ký/bình luận/kết; giữ đủ câu cuối, không kéo đuôi vô cớ.",
+    "boundaryMethod": "nominal one-Hz reviewed layout-state boundary; refine with transition strips, not claimed exact cut"
+  }
+]

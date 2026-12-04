@@ -1,0 +1,15 @@
+{
+  "id": "n15",
+  "captionText": "Cũng tại trang mười hai, dòng tiền đầu tư thuần âm khoảng chín mươi ba nghìn tỷ đồng. Mức tiền ra này lớn hơn phần kinh doanh bổ sung trong kỳ. Đầu tư ở đây gồm nhiều hoạt động, không chỉ xây nhà trong ví dụ. Vậy để hiểu tiền thay đổi thế nào, còn phải xem một cửa nữa: huy động vốn, đồng thời trả các khoản vốn đã vay.",
+  "text": "Cũng tại trang mười hai, dòng tiền đầu tư thuần âm khoảng chín mươi ba nghìn tỷ đồng. Mức tiền ra này lớn hơn phần kinh doanh bổ sung trong kỳ. Đầu tư ở đây gồm nhiều hoạt động, không chỉ xây nhà trong ví dụ. Vậy để hiểu tiền thay đổi thế nào, còn phải xem một cửa nữa: huy động vốn, đồng thời trả các khoản vốn đã vay.",
+  "requestSHA256": "be1ab2e5ca28c2996d61876964b4499f48b9a8600b5013304f4ef9a0cfd82487",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.05,
+  "sha256": "6458097c0fb151dc989db659eb7d14bf008d2bf1827d6c81d68aaf85dae956c2",
+  "wallSeconds": 12.026354899979196,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

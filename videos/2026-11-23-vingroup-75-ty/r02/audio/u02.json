@@ -1,0 +1,15 @@
+{
+  "id": "u02",
+  "captionText": "Bạn có thể thấy một khu đô thị đã thành hình, một nhà máy đang chạy, rồi nghĩ: tài sản nhiều thế thì lo gì. Nhưng tòa nhà có giá trị vẫn không tự biến thành tiền đúng ngày đến hạn. Tiền phải về đúng lúc. Và có tiền trong tài khoản cũng chưa cho biết tiền ấy đến từ đâu.",
+  "text": "Bạn có thể thấy một khu đô thị đã thành hình, một nhà máy đang chạy, rồi nghĩ: tài sản nhiều thế thì lo gì. Nhưng tòa nhà có giá trị vẫn không tự biến thành tiền đúng ngày đến hạn. Tiền phải về đúng lúc. Và có tiền trong tài khoản cũng chưa cho biết tiền ấy đến từ đâu.",
+  "requestSHA256": "16b4ce9b76af7a924eed0fc4c9dc2d7e512021aab851eb4eac4c856febf277c3",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.96,
+  "sha256": "ae7d29f83ee7502828bdd982195d079f72eb50d0151b2467a854c075d0ddeb50",
+  "wallSeconds": 14.607136799953878,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

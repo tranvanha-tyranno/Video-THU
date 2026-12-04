@@ -1,0 +1,52 @@
+[
+  {
+    "file": "exports\\Vingroup-r03-ro-co-che-16x9.mp4",
+    "sha256": "03c8e1be505faa4a759f65e33f6755c9aea35f530fd2de45905ac124d2641c11",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "decodedFrames": 13206,
+    "durationSeconds": 440.2,
+    "loudness": {
+      "input_i": "-16.08",
+      "input_tp": "-5.28",
+      "input_lra": "1.70",
+      "input_thresh": "-26.32",
+      "output_i": "-15.99",
+      "output_tp": "-5.13",
+      "output_lra": "1.70",
+      "output_thresh": "-26.23",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.01"
+    },
+    "mascotMinOpaqueAgreement": 1.0,
+    "mascotFramesChecked": 13206,
+    "wallSeconds": 55.32728839991614,
+    "scope": "Native full decode, measured MP4 loudness, every-frame mascot-region consistency, sampled visual review; not continuous AV listening or user approval."
+  },
+  {
+    "file": "exports\\Vingroup-r03-ro-co-che-1x1.mp4",
+    "sha256": "45a25bf8a8f555017def29a8391968b27d871b85d58f2b55c3183386ac563936",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30.0,
+    "decodedFrames": 13206,
+    "durationSeconds": 440.2,
+    "loudness": {
+      "input_i": "-16.08",
+      "input_tp": "-5.28",
+      "input_lra": "1.70",
+      "input_thresh": "-26.32",
+      "output_i": "-15.99",
+      "output_tp": "-5.13",
+      "output_lra": "1.70",
+      "output_thresh": "-26.23",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.01"
+    },
+    "mascotMinOpaqueAgreement": 1.0,
+    "mascotFramesChecked": 13206,
+    "wallSeconds": 38.25816510000732,
+    "scope": "Native full decode, measured MP4 loudness, every-frame mascot-region consistency, sampled visual review; not continuous AV listening or user approval."
+  }
+]

@@ -1,0 +1,14 @@
+# GoPro: nguồn lời và phạm vi đối chiếu
+
+Mốc thông tin: 25/11/2026. Bản gốc và SHA-256 của tài liệu đã tải trong `manifest.json`.
+
+| Cảnh | Nguồn và cách đọc |
+| --- | --- |
+| 02, 06, 28 | [FinanceCharts](https://www.financecharts.com/stocks/GPRO/summary/market-cap) ghi ngày 22/10/2014, giá 80,09 USD và vốn hóa 10,074 tỷ USD. Đây là một **quan sát trong ngày**, không phải tuyên bố đỉnh chính xác. Đã đối chiếu bảng qua công cụ tìm kiếm; host trả 403 khi tải trang về. |
+| 09, 10 | [GoPro FY2015](https://s21.q4cdn.com/291350743/files/doc_news/2016/GPRO_News_2016_2_3_General_Releases.pdf), bản lưu `fy15.pdf`, trang PDF 1, 2 và 4. Doanh thu cả năm 1.619.971 nghìn USD, quý IV giảm 31,1% so với cùng kỳ; điều chỉnh bảo vệ giá tháng 12 giảm doanh thu quý 21 triệu USD. |
+| 11–14 | [Thu hồi 8/11/2016](https://investor.gopro.com/press-releases/press-release-details/2016/GoPro-Announces-Karma-Recall-and-Refund-Program/default.aspx); [xác định lỗi chốt pin và khởi bán lại](https://investor.gopro.com/press-releases/press-release-details/2017/GoPros-Karma-Returns/default.aspx); [thông báo rời thị trường](https://investor.gopro.com/press-releases/press-release-details/2018/GoPro-Announces-Preliminary-Fourth-Quarter-2017-Results/default.aspx). Khoảng 2.500 máy đã mua thuộc diện thu hồi, **không phải** tất cả đều mất điện. |
+| 19–21 | [10-K/A năm 2025](https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm), `fy25-amended.pdf`, trang in/PDF 50. Bảng gốc đơn vị nghìn: hardware 545.267; subscription and services 106.275; total 651.542 so với 801.473 năm 2024. Máy xuất đi 1.826 nghìn. Tỷ trọng phần cứng 83,7%, làm tròn năm phần sáu. |
+| 22–24 | [10-Q kỳ 30/09/2026](https://www.sec.gov/Archives/edgar/data/1500435/000150043526000076/gpro-20260930.htm), `q3-26.pdf`, trang in 11, trang PDF 13. Tiền hoạt động sử dụng ròng 52,5 triệu USD trong chín tháng, số dư tiền và tương đương tiền cuối kỳ 33,5 triệu USD; thay đổi cách mua nguyên liệu tại nhà sản xuất làm tăng nhu cầu vốn lưu động. |
+| 25–27 | [GoPro công bố xem xét các phương án](https://investor.gopro.com/press-releases/press-release-details/2026/GoPro-Board-of-Directors-Announces-Review-of-Strategic-Alternatives/default.aspx), [phụ lục sửa đổi](https://www.sec.gov/Archives/edgar/data/1500435/000162828026073371/gpro-20261106.htm), [hồ sơ sơ bộ sửa đổi ngày 23/11](https://www.sec.gov/Archives/edgar/data/1500435/000162828026075498/a2026preliminaryproxystate.htm). Công bố xem xét 11/5; ký 1/9; sửa 6/11. Nếu hoàn tất, mỗi cổ phần đủ điều kiện nhận 1,14 USD tiền mặt cộng 0,1 cổ phần loại A; dự kiến bên mua sở hữu khoảng 90%, cổ đông hiện hữu khoảng 10% cổ phần loại A sau sáp nhập. Chưa coi tài liệu mời biểu quyết là chứng nhận hoàn tất. |
+
+Tình huống người mua, việc lỡ đơn hàng ở quầy và lịch thanh toán giả định minh họa cơ chế, không mô tả một khách hàng hoặc hóa đơn có thật của GoPro.

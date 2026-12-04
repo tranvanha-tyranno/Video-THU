@@ -1,0 +1,336 @@
+[
+  {
+    "id": "hook",
+    "pose": "05-questioning",
+    "fromFrame": 0,
+    "frames": 196,
+    "parts": [
+      {
+        "name": "hook-0-f2c9061fb4.wav",
+        "fromFrame": 0,
+        "frames": 77,
+        "text": "Lãi chín tháng của Hòa Phát tăng hơn gấp đôi."
+      },
+      {
+        "name": "hook-1-3922b3f644.wav",
+        "fromFrame": 81,
+        "frames": 111,
+        "text": "Vậy sao nhìn bảng giá ba tháng, người giữ cổ phiếu vẫn thấy một dấu trừ?"
+      }
+    ]
+  },
+  {
+    "id": "host",
+    "pose": "12-waving",
+    "fromFrame": 196,
+    "frames": 266,
+    "parts": [
+      {
+        "name": "host-0-ea5b5a4be2.wav",
+        "fromFrame": 0,
+        "frames": 63,
+        "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu."
+      },
+      {
+        "name": "host-1-53930cd2bb.wav",
+        "fromFrame": 67,
+        "frames": 159,
+        "text": "Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé."
+      },
+      {
+        "name": "host-2-e9e83d5f08.wav",
+        "fromFrame": 230,
+        "frames": 32,
+        "text": "Mình bắt đầu nhé."
+      }
+    ]
+  },
+  {
+    "id": "profit",
+    "pose": "11-point-right",
+    "fromFrame": 462,
+    "frames": 254,
+    "parts": [
+      {
+        "name": "profit-0-9554217e41.wav",
+        "fromFrame": 0,
+        "frames": 80,
+        "text": "Mở trang ba báo cáo tổng quan quý ba của Hòa Phát."
+      },
+      {
+        "name": "profit-1-a6de5b6205.wav",
+        "fromFrame": 84,
+        "frames": 166,
+        "text": "Chín tháng năm 2026, tập đoàn lãi sau thuế 23.746 tỷ đồng."
+      }
+    ]
+  },
+  {
+    "id": "base",
+    "pose": "11-point-right",
+    "fromFrame": 716,
+    "frames": 259,
+    "parts": [
+      {
+        "name": "base-0-c6a7c333ab.wav",
+        "fromFrame": 0,
+        "frames": 128,
+        "text": "Nhìn sang cột bên phải: cùng kỳ năm trước là 11.627 tỷ."
+      },
+      {
+        "name": "base-1-ad0749231c.wav",
+        "fromFrame": 132,
+        "frames": 51,
+        "text": "Gấp hơn hai lần là đúng."
+      },
+      {
+        "name": "base-2-236175094f.wav",
+        "fromFrame": 187,
+        "frames": 68,
+        "text": "Nhưng tăng gấp đôi không đồng nghĩa lập kỷ lục."
+      }
+    ]
+  },
+  {
+    "id": "three",
+    "pose": "13-point-left",
+    "fromFrame": 975,
+    "frames": 244,
+    "parts": [
+      {
+        "name": "three-0-d04823f5ec.wav",
+        "fromFrame": 0,
+        "frames": 36,
+        "text": "Còn giá thì sao?"
+      },
+      {
+        "name": "three-1-c3dec12fa5.wav",
+        "fromFrame": 40,
+        "frames": 200,
+        "text": "Trang một báo cáo ngày mười tháng mười một của Chứng khoán Á Châu ghi: trong ba tháng, cổ phiếu HPG giảm 5,8%."
+      }
+    ]
+  },
+  {
+    "id": "one",
+    "pose": "13-point-left",
+    "fromFrame": 1219,
+    "frames": 220,
+    "parts": [
+      {
+        "name": "one-0-2dd3ff1113.wav",
+        "fromFrame": 0,
+        "frames": 99,
+        "text": "Ngay bên cạnh, trong một tháng, giá lại tăng 6%."
+      },
+      {
+        "name": "one-1-cb1e721ff6.wav",
+        "fromFrame": 103,
+        "frames": 34,
+        "text": "Hai ô cùng đúng."
+      },
+      {
+        "name": "one-2-e892ca63b6.wav",
+        "fromFrame": 141,
+        "frames": 75,
+        "text": "Đổi điểm xuất phát, dấu trừ đã thành dấu cộng."
+      }
+    ]
+  },
+  {
+    "id": "read",
+    "pose": "05-questioning",
+    "fromFrame": 1439,
+    "frames": 272,
+    "parts": [
+      {
+        "name": "read-0-dee38bd130.wav",
+        "fromFrame": 0,
+        "frames": 53,
+        "text": "Giờ thử ngồi vào chỗ người mua."
+      },
+      {
+        "name": "read-1-4143d86361.wav",
+        "fromFrame": 57,
+        "frames": 82,
+        "text": "Báo cáo cho biết cả tập đoàn đã lãi bao nhiêu."
+      },
+      {
+        "name": "read-2-d44bd264b8.wav",
+        "fromFrame": 143,
+        "frames": 125,
+        "text": "Còn người mua cổ phiếu phải ước tính doanh nghiệp sẽ kiếm được bao nhiêu trong tương lai."
+      }
+    ]
+  },
+  {
+    "id": "sale",
+    "pose": "11-point-right",
+    "fromFrame": 1711,
+    "frames": 201,
+    "parts": [
+      {
+        "name": "sale-0-9785217fa4.wav",
+        "fromFrame": 0,
+        "frames": 75,
+        "text": "Giả sử xưởng bán một cuộn thép được mười đồng."
+      },
+      {
+        "name": "sale-1-68e6d522f1.wav",
+        "fromFrame": 79,
+        "frames": 46,
+        "text": "Làm ra nó hết tám đồng."
+      },
+      {
+        "name": "sale-2-f5b59a1166.wav",
+        "fromFrame": 129,
+        "frames": 68,
+        "text": "Khách nhận hàng, xưởng còn hai đồng lãi gộp."
+      }
+    ]
+  },
+  {
+    "id": "cost",
+    "pose": "07-worried",
+    "fromFrame": 1912,
+    "frames": 226,
+    "parts": [
+      {
+        "name": "cost-0-735a033ff8.wav",
+        "fromFrame": 0,
+        "frames": 77,
+        "text": "Đến cuộn kế tiếp, khách vẫn chỉ trả mười đồng."
+      },
+      {
+        "name": "cost-1-3fe9c32861.wav",
+        "fromFrame": 81,
+        "frames": 48,
+        "text": "Nhưng nguyên liệu đắt thêm một đồng."
+      },
+      {
+        "name": "cost-2-83a3ac4cd8.wav",
+        "fromFrame": 133,
+        "frames": 89,
+        "text": "Cũng bán được một cuộn, phần còn lại chỉ bằng một nửa."
+      }
+    ]
+  },
+  {
+    "id": "discount",
+    "pose": "06-idea",
+    "fromFrame": 2138,
+    "frames": 170,
+    "parts": [
+      {
+        "name": "discount-0-d65b6df83f.wav",
+        "fromFrame": 0,
+        "frames": 92,
+        "text": "Còn một chuyện nữa: phải chờ bao lâu mới nhận được tiền?"
+      },
+      {
+        "name": "discount-1-0fda265f86.wav",
+        "fromFrame": 96,
+        "frames": 70,
+        "text": "Giả sử một năm nữa bạn nhận một trăm mười đồng."
+      }
+    ]
+  },
+  {
+    "id": "rate",
+    "pose": "14-point-up",
+    "fromFrame": 2308,
+    "frames": 253,
+    "parts": [
+      {
+        "name": "rate-0-f3174cd44f.wav",
+        "fromFrame": 0,
+        "frames": 108,
+        "text": "Nếu cần sinh lời mười phần trăm, hôm nay bạn có thể trả một trăm đồng."
+      },
+      {
+        "name": "rate-1-1a1dfa6446.wav",
+        "fromFrame": 112,
+        "frames": 99,
+        "text": "Nếu đòi hai mươi phần trăm, bạn chỉ trả gần chín mươi hai đồng."
+      },
+      {
+        "name": "rate-2-2d4a4e5a04.wav",
+        "fromFrame": 215,
+        "frames": 34,
+        "text": "Khoản nhận vẫn vậy."
+      }
+    ]
+  },
+  {
+    "id": "analyst",
+    "pose": "16-confident",
+    "fromFrame": 2561,
+    "frames": 321,
+    "parts": [
+      {
+        "name": "analyst-0-9ef3b67be1.wav",
+        "fromFrame": 0,
+        "frames": 70,
+        "text": "Trở lại trang một báo cáo của Chứng khoán Á Châu."
+      },
+      {
+        "name": "analyst-1-c78494ca0d.wav",
+        "fromFrame": 74,
+        "frames": 104,
+        "text": "Họ nâng dự báo lợi nhuận, nhưng dùng lãi suất chiết khấu cao hơn."
+      },
+      {
+        "name": "analyst-2-07e1864f23.wav",
+        "fromFrame": 182,
+        "frames": 135,
+        "text": "Vì vậy, giá mục tiêu cuối năm hai nghìn không trăm hai mươi bảy thấp hơn mục tiêu năm trước đó."
+      }
+    ]
+  },
+  {
+    "id": "end",
+    "pose": "06-idea",
+    "fromFrame": 2882,
+    "frames": 259,
+    "parts": [
+      {
+        "name": "end-0-fff3c33b0f.wav",
+        "fromFrame": 0,
+        "frames": 116,
+        "text": "Đó là cách một nhóm phân tích tính giá, không phải lời giải cho từng lệnh bán."
+      },
+      {
+        "name": "end-1-f8b2ab652c.wav",
+        "fromFrame": 120,
+        "frames": 135,
+        "text": "Lần sau thấy tin lãi lớn, bạn thử hỏi: phần lãi nào còn giữ được ở lô hàng tiếp theo?"
+      }
+    ]
+  },
+  {
+    "id": "bye",
+    "pose": "12-waving",
+    "fromFrame": 3141,
+    "frames": 223,
+    "parts": [
+      {
+        "name": "bye-0-b1925c8dd4.wav",
+        "fromFrame": 0,
+        "frames": 104,
+        "text": "Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư."
+      },
+      {
+        "name": "bye-1-f1f0112dab.wav",
+        "fromFrame": 108,
+        "frames": 51,
+        "text": "Đèn mình vẫn để sáng ở đây."
+      },
+      {
+        "name": "bye-2-f1abb04756.wav",
+        "fromFrame": 163,
+        "frames": 56,
+        "text": "Hẹn bạn ở sự thật tiếp theo."
+      }
+    ]
+  }
+]

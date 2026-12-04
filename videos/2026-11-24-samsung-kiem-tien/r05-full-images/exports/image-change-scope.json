@@ -1,0 +1,12 @@
+{
+  "baseSHA256": "d6f3b5ac900d3b05e8b0aa37d443d5b894e55ead6bda85baaa8c6afc9796727c",
+  "totalFrames": 7103,
+  "replacedEvidenceFrames": 809,
+  "untouchedFrames": 6294,
+  "outsideScopePreEncodeIdentical": true,
+  "baseUntouchedSHA256": "ed7463a95310b5009987c0a423101428e46195266450842aa24172802e9ae40a",
+  "outputUntouchedSHA256": "ed7463a95310b5009987c0a423101428e46195266450842aa24172802e9ae40a",
+  "fullImageNoSourceCrop": true,
+  "allPageBoundsInsideSafeArea": true,
+  "scope": "Pre-encode identity only; final compression can change pixels. Every evidence page kept complete at every zoom frame."
+}

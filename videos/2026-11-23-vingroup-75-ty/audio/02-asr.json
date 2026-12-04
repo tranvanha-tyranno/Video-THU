@@ -1,0 +1,290 @@
+{
+  "audioSHA256": "4b186dc9cd0eade59933fd3a3f378a59cff1018993fb6eef83d7c75ea6d37d8c",
+  "text": "Mình sẽ mở báo cáo hợp nhất tìm đúng dòng tạo ra còn số này rồi đi theo tiền. Kính từ đâu đã trả thật bao nhiêu? Doanh nghiệp tạo và huy động tiền bằng cách nào? Ba câu hỏi thôi, nhưng chúng thay đổi cách nhìn.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "text": " Mình",
+      "probability": 0.7184742391109467
+    },
+    {
+      "start": 0.22,
+      "end": 0.36,
+      "text": " sẽ",
+      "probability": 0.9953568577766418
+    },
+    {
+      "start": 0.36,
+      "end": 0.56,
+      "text": " mở",
+      "probability": 0.9923622012138367
+    },
+    {
+      "start": 0.56,
+      "end": 0.68,
+      "text": " báo",
+      "probability": 0.8806571960449219
+    },
+    {
+      "start": 0.68,
+      "end": 0.92,
+      "text": " cáo",
+      "probability": 0.9879390597343445
+    },
+    {
+      "start": 0.92,
+      "end": 1.02,
+      "text": " hợp",
+      "probability": 0.9775030612945557
+    },
+    {
+      "start": 1.02,
+      "end": 1.12,
+      "text": " nhất",
+      "probability": 0.9866154193878174
+    },
+    {
+      "start": 1.12,
+      "end": 1.48,
+      "text": " tìm",
+      "probability": 0.9722384214401245
+    },
+    {
+      "start": 1.48,
+      "end": 1.64,
+      "text": " đúng",
+      "probability": 0.9807646572589874
+    },
+    {
+      "start": 1.64,
+      "end": 1.86,
+      "text": " dòng",
+      "probability": 0.8071157038211823
+    },
+    {
+      "start": 1.86,
+      "end": 2.08,
+      "text": " tạo",
+      "probability": 0.9978354275226593
+    },
+    {
+      "start": 2.08,
+      "end": 2.26,
+      "text": " ra",
+      "probability": 0.992137610912323
+    },
+    {
+      "start": 2.26,
+      "end": 2.42,
+      "text": " còn",
+      "probability": 0.494264155626297
+    },
+    {
+      "start": 2.42,
+      "end": 2.58,
+      "text": " số",
+      "probability": 0.9841931462287903
+    },
+    {
+      "start": 2.58,
+      "end": 2.8,
+      "text": " này",
+      "probability": 0.9876459240913391
+    },
+    {
+      "start": 2.8,
+      "end": 3.16,
+      "text": " rồi",
+      "probability": 0.5305225253105164
+    },
+    {
+      "start": 3.16,
+      "end": 3.34,
+      "text": " đi",
+      "probability": 0.9876570701599121
+    },
+    {
+      "start": 3.34,
+      "end": 3.46,
+      "text": " theo",
+      "probability": 0.9974381923675537
+    },
+    {
+      "start": 3.46,
+      "end": 3.7,
+      "text": " tiền.",
+      "probability": 0.9828925132751465
+    },
+    {
+      "start": 4.14,
+      "end": 4.26,
+      "text": " Kính",
+      "probability": 0.7369745522737503
+    },
+    {
+      "start": 4.26,
+      "end": 4.38,
+      "text": " từ",
+      "probability": 0.7039233446121216
+    },
+    {
+      "start": 4.38,
+      "end": 4.56,
+      "text": " đâu",
+      "probability": 0.9400997757911682
+    },
+    {
+      "start": 4.56,
+      "end": 5.0,
+      "text": " đã",
+      "probability": 0.8237779140472412
+    },
+    {
+      "start": 5.0,
+      "end": 5.32,
+      "text": " trả",
+      "probability": 0.9515986144542694
+    },
+    {
+      "start": 5.32,
+      "end": 5.46,
+      "text": " thật",
+      "probability": 0.9958643615245819
+    },
+    {
+      "start": 5.46,
+      "end": 5.62,
+      "text": " bao",
+      "probability": 0.9991312623023987
+    },
+    {
+      "start": 5.62,
+      "end": 5.86,
+      "text": " nhiêu?",
+      "probability": 0.9979429543018341
+    },
+    {
+      "start": 6.38,
+      "end": 6.58,
+      "text": " Doanh",
+      "probability": 0.7807601690292358
+    },
+    {
+      "start": 6.58,
+      "end": 6.72,
+      "text": " nghiệp",
+      "probability": 0.8540924986203512
+    },
+    {
+      "start": 6.72,
+      "end": 6.98,
+      "text": " tạo",
+      "probability": 0.9925837814807892
+    },
+    {
+      "start": 6.98,
+      "end": 7.1,
+      "text": " và",
+      "probability": 0.9509901404380798
+    },
+    {
+      "start": 7.1,
+      "end": 7.24,
+      "text": " huy",
+      "probability": 0.9514645636081696
+    },
+    {
+      "start": 7.24,
+      "end": 7.36,
+      "text": " động",
+      "probability": 0.9711445569992065
+    },
+    {
+      "start": 7.36,
+      "end": 7.66,
+      "text": " tiền",
+      "probability": 0.9941387176513672
+    },
+    {
+      "start": 7.66,
+      "end": 7.78,
+      "text": " bằng",
+      "probability": 0.9627313613891602
+    },
+    {
+      "start": 7.78,
+      "end": 7.92,
+      "text": " cách",
+      "probability": 0.9996902942657471
+    },
+    {
+      "start": 7.92,
+      "end": 8.14,
+      "text": " nào?",
+      "probability": 0.9997021555900574
+    },
+    {
+      "start": 8.52,
+      "end": 8.7,
+      "text": " Ba",
+      "probability": 0.4241146147251129
+    },
+    {
+      "start": 8.7,
+      "end": 8.92,
+      "text": " câu",
+      "probability": 0.9894161224365234
+    },
+    {
+      "start": 8.92,
+      "end": 9.1,
+      "text": " hỏi",
+      "probability": 0.989073634147644
+    },
+    {
+      "start": 9.1,
+      "end": 9.26,
+      "text": " thôi,",
+      "probability": 0.988436758518219
+    },
+    {
+      "start": 9.58,
+      "end": 9.74,
+      "text": " nhưng",
+      "probability": 0.9832478165626526
+    },
+    {
+      "start": 9.74,
+      "end": 9.98,
+      "text": " chúng",
+      "probability": 0.9727684855461121
+    },
+    {
+      "start": 9.98,
+      "end": 10.22,
+      "text": " thay",
+      "probability": 0.9852449595928192
+    },
+    {
+      "start": 10.22,
+      "end": 10.36,
+      "text": " đổi",
+      "probability": 0.9884576499462128
+    },
+    {
+      "start": 10.36,
+      "end": 10.48,
+      "text": " cách",
+      "probability": 0.9974538683891296
+    },
+    {
+      "start": 10.48,
+      "end": 10.74,
+      "text": " nhìn.",
+      "probability": 0.9978280067443848
+    }
+  ],
+  "tokenSimilarity": 0.9574468085106383,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

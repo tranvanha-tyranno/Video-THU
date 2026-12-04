@@ -1,0 +1,15 @@
+{
+  "id": "s08",
+  "text": "Vậy ở quý đầu năm hai nghìn không trăm hai mươi sáu, động cơ nào đang kéo mạnh? Trong tài liệu kết quả quý một của Sam-sung, trang sáu của tệp, mảng bán dẫn, gọi tắt là đi ét, báo lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. Đặt cạnh mức năm mươi bảy phẩy hai của toàn công ty, bạn sẽ thấy sức nặng của phía linh kiện.",
+  "captionText": "Vậy ở quý đầu năm hai nghìn không trăm hai mươi sáu, động cơ nào đang kéo mạnh? Trong tài liệu kết quả quý một của Samsung, trang sáu của tệp, mảng bán dẫn, gọi tắt là DS, báo lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. Đặt cạnh mức năm mươi bảy phẩy hai của toàn công ty, bạn sẽ thấy sức nặng của phía linh kiện.",
+  "requestSHA256": "80fde038e3d22b0ed2c8f0ae598101a10cda7604011dadfbf678736a6230a4a9",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.68,
+  "sha256": "0f59f6a6c8406bcbd07d6de2b0539dee8d50fc64b955f975062c1c538090084e",
+  "wallSeconds": 13.78142170002684,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

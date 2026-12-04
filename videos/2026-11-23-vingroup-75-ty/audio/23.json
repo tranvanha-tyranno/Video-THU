@@ -1,0 +1,13 @@
+{
+  "id": "23",
+  "text": "Chênh lệch riêng hai dòng này khoảng năm mươi hai nghìn ba trăm lẻ chín tỷ đồng. Đây là tiền tài trợ, không phải doanh thu bán hàng, cũng không phải lợi nhuận. Nhờ vay thêm, số dư tiền có thể tăng. Nhưng đi kèm nó là nghĩa vụ trong tương lai. Vì thế, số dư tiền cần được đọc cùng nguồn tạo ra nó.",
+  "requestSHA256": "d5544fc92ac77f32fa2ea891885982bfc734e192c9bafbdf203fe5ba517b7c03",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.82,
+  "sha256": "088571da022d52380962b7416c43b06e31324844fbf8a23446811bdcfcb0a4d9",
+  "wallSeconds": 15.741009899997152,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

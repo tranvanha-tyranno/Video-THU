@@ -1,0 +1,139 @@
+{
+  "times-city": {
+    "id": "times-city",
+    "kind": "photo",
+    "file": "times-city.jpg",
+    "label": "Times City · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg",
+    "creator": "Nguyen QuocTrung",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "860af3332904dca269c6e3b06b9e654d2ab1a16577984fc3da5a0ca60509332e",
+    "sha256": "72caae7560e697f2ce14a23eb60006c2bb519d23f6c5796c069ed39a1256414e",
+    "cropPixels": [
+      0,
+      0,
+      1920,
+      1037
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state."
+  },
+  "ocean-water": {
+    "id": "ocean-water",
+    "kind": "photo",
+    "file": "ocean-water.jpg",
+    "label": "Ocean Park 3 · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_grand_voyage_vinhomes_ocean_park_3.jpg",
+    "creator": "Wkpd.donhat89",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "fe59f498e50f30dbbffa6ab2e3dcab044f822323f4ee6495ce38b21de8c5a227",
+    "sha256": "4235d446d69332441a85989498dc1779f503f979a241e5300058774d4522dce2",
+    "cropPixels": [
+      0,
+      26,
+      1920,
+      934
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state."
+  },
+  "landmark-dusk": {
+    "id": "landmark-dusk",
+    "kind": "photo",
+    "file": "landmark-dusk.jpg",
+    "label": "Landmark 81 · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019_(cropped).jpg",
+    "creator": "Lê Minh Phát",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "sourceSHA256": "25769cd5a1746f20b8228f58c8d86a349b11667de320bf7c98835db189a9d605",
+    "sha256": "38d5ca09acb2737a8577ae2cabbe914d0fefbcaf94c13e1e0b065af7fa717e43",
+    "cropPixels": [
+      0,
+      56,
+      1874,
+      2664
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state."
+  },
+  "central-river": {
+    "id": "central-river",
+    "kind": "photo",
+    "file": "central-river.jpg",
+    "label": "Vinhomes Central Park · ảnh tư liệu",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+    "creator": "Christine und Hagen Graf",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "sourceSHA256": "bb7a4e42127bff9e96d4daea04f817e8c5d53cca06f63238c4cf17b78da300c5",
+    "sha256": "91ee4782182dfe45f92c68574075b840e3dd2c9752741815010ac13aad27a7cd",
+    "cropPixels": [
+      0,
+      29,
+      1920,
+      1253
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state."
+  },
+  "build-c": {
+    "id": "build-c",
+    "kind": "video",
+    "file": "build-c.mp4",
+    "label": "Hành động minh họa · không phải giao dịch/cơ sở Vingroup",
+    "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+    "creator": "utopia 36",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "rawSHA256": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+    "sha256": "e092998abe9694001fc878019cbdbedbf6c28183edd4b9c9263f26797e9ea9a1",
+    "sourceStart": 0,
+    "sourceEnd": 5,
+    "duration": 5,
+    "provenance": "Retained r02 raw footage, new disjoint selected intervals; source audio excluded."
+  },
+  "handover": {
+    "id": "handover",
+    "kind": "video",
+    "file": "handover.mp4",
+    "label": "Thao tác minh họa · không phải giao dịch Vingroup",
+    "sourceURL": "https://www.pexels.com/video/man-signing-a-document-7646276/",
+    "creator": "See retained Pexels source page",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/license/",
+    "rawSHA256": "f602f7a29ec7852b2d6a429bd71f52638a8c2adb06ae8b6d6ef62671f860e26f",
+    "sha256": "4200c2ff917452e40c8327a6e3e0aa690770afddba366919d3e685d1cf4ce7b1",
+    "sourceStart": 4.3,
+    "sourceEnd": 8.7,
+    "duration": 4.4,
+    "transform": "",
+    "provenance": "Downloaded real moving video, original bytes retained; no loop or generated motion."
+  },
+  "vf8-side-safe": {
+    "id": "vf8-side-safe",
+    "kind": "photo",
+    "file": "vf8-side-safe.jpg",
+    "label": "VinFast VF 8 · ảnh tư liệu phần thân xe",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg",
+    "creator": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceSHA256": "3431208c3acac2b43954555bf69de4ea611f5e65284ae1de883b1e01c31366df",
+    "sha256": "3b3b953bdd5f2decff2e6048f8ab8b0ed4def4196105021855e4ceab19a18544",
+    "cropPixels": [
+      192,
+      64,
+      1728,
+      629
+    ],
+    "role": "Actual entity context only; not proof of a financial transaction or current project state.",
+    "derivedFromFile": "vf8-side.jpg",
+    "derivedFromSHA256": "6fb05f918e704e133de374d4660dfabde81faf269827ddd5c91f2778a1121d22",
+    "additionalCropPixels": [
+      600,
+      80,
+      1536,
+      520
+    ],
+    "reason": "Exclude rear V emblem, VINFAST lettering and background dish wordmark; preserve raw source and prior asset."
+  }
+}

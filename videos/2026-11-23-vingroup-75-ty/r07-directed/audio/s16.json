@@ -1,0 +1,15 @@
+{
+  "id": "s16",
+  "captionText": "Tiếp theo là tiền đầu tư. Vẫn ở trang mười hai, dòng tiền đầu tư thuần âm khoảng chín mươi ba nghìn tỷ. Trong đó có nhiều hoạt động đầu tư, không chỉ xây một nhà máy. Vì thế, tiền kinh doanh đang dương vẫn có thể chưa đủ bù toàn bộ tiền đem đầu tư. Mình cần xem thêm tiền huy động.",
+  "text": "Tiếp theo là tiền đầu tư. Vẫn ở trang mười hai, dòng tiền đầu tư thuần âm khoảng chín mươi ba nghìn tỷ. Trong đó có nhiều hoạt động đầu tư, không chỉ xây một nhà máy. Vì thế, tiền kinh doanh đang dương vẫn có thể chưa đủ bù toàn bộ tiền đem đầu tư. Mình cần xem thêm tiền huy động.",
+  "requestSHA256": "d63b65c5b10439118356c912ed3880f15edceb3ce180ec84673e05cce8249c2b",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.53,
+  "sha256": "9602686465c10d57bcdf4def454c1f7e31f13a6f47cf2869ce56e550cce0a772",
+  "wallSeconds": 14.98383569996804,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,50 @@
+{
+  "repairedScenes": [
+    {
+      "scene": "u02",
+      "firstFrame": 432,
+      "endExclusive": 892,
+      "repairFile": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-repair-u02.mp4",
+      "reason": "Independent/self review: mechanism/readability/identity correction; exact narration preserved"
+    },
+    {
+      "scene": "u18",
+      "firstFrame": 6975,
+      "endExclusive": 7461,
+      "repairFile": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-repair-u18.mp4",
+      "reason": "Independent/self review: mechanism/readability/identity correction; exact narration preserved"
+    },
+    {
+      "scene": "u22",
+      "firstFrame": 8814,
+      "endExclusive": 9353,
+      "repairFile": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-repair-u22.mp4",
+      "reason": "Independent/self review: mechanism/readability/identity correction; exact narration preserved"
+    },
+    {
+      "scene": "u24",
+      "firstFrame": 9847,
+      "endExclusive": 10404,
+      "repairFile": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-repair-u24.mp4",
+      "reason": "Independent/self review: mechanism/readability/identity correction; exact narration preserved"
+    },
+    {
+      "scene": "u26",
+      "firstFrame": 10882,
+      "endExclusive": 11361,
+      "repairFile": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-repair-u26.mp4",
+      "reason": "Independent/self review: mechanism/readability/identity correction; exact narration preserved"
+    },
+    {
+      "scene": "u29",
+      "firstFrame": 11792,
+      "endExclusive": 12312,
+      "repairFile": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-repair-u29.mp4",
+      "reason": "Independent/self review: mechanism/readability/identity correction; exact narration preserved"
+    }
+  ],
+  "source": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\renders\\main-picture-first-pass.mp4",
+  "partTimescale": 90000,
+  "outsideScope": "Original decoded frames reencoded at scene-exact boundaries, no narration/caption/timing changes; H264 pixel noise may differ after reencode",
+  "square": "Full square rerender required because essential-text layout changed across all scenes."
+}

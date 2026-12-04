@@ -1,0 +1,52 @@
+{
+  "originalFilename": "construction-workers-9991145-12s.mp4",
+  "newFilename": "construction-workers-9991145-12s-logo-free-crop.mp4",
+  "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-workers-9991145-12s.mp4",
+  "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-workers-9991145-12s-logo-free-crop.mp4",
+  "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\construction-workers-9991145-12s-logo-free-crop.mp4",
+  "sourceSHA256": "75c76c11d1ae14da4839925f435737171f9bdcb6bb03acc0707a6f7136e728b9",
+  "outputSHA256": "37ffe2a0861fee9eeff3a821a4ff7022073de6be8fe0bc0961d9b25e6d70212d",
+  "cropCoordinatesXYWH": [
+    0,
+    0,
+    1280,
+    620
+  ],
+  "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+  "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+  "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+  "frames": 360,
+  "fps": 30.0,
+  "durationSeconds": 12.0,
+  "inspection": {
+    "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-workers-9991145-12s-logo-free-crop.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.966666666666667
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "result": "No visible recognizable logo/wordmark found in all inspected 1Hz and endpoint samples. This is sampled crop review, not every-frame certification."
+  },
+  "fullDecode": "passed",
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "sourceSegments": null,
+  "sourceURL": "https://www.pexels.com/video/people-working-at-a-construction-site-9991145/",
+  "sourceRawSHA256": "2090dec0bf6514299d2ecb8e6e46cfb2d57fb4a4ddb6250a5aad254d5086d2c4",
+  "publicSHA256": "37ffe2a0861fee9eeff3a821a4ff7022073de6be8fe0bc0961d9b25e6d70212d"
+}

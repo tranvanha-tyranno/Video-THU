@@ -1,0 +1,1050 @@
+[
+  {
+    "frame": 0,
+    "endFrame": 63,
+    "action": "Nhạc hiệu OVA",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -25.68,
+    "narration": ""
+  },
+  {
+    "frame": 16,
+    "endFrame": 79,
+    "action": "Nhạc hiệu OVA",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -26.74,
+    "narration": ""
+  },
+  {
+    "frame": 32,
+    "endFrame": 95,
+    "action": "Nhạc hiệu OVA",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -27.96,
+    "narration": ""
+  },
+  {
+    "frame": 310,
+    "endFrame": 314,
+    "action": "Hands grip and lift a red iPhone from its white tray. The tray clears around 3.4s.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản."
+  },
+  {
+    "frame": 394,
+    "endFrame": 398,
+    "action": "Giá trên hóa đơn",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Apple giữ lại bao nhiêu sau khi trừ giá vốn?"
+  },
+  {
+    "frame": 564,
+    "endFrame": 567,
+    "action": "Giá trên hóa đơn",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu."
+  },
+  {
+    "frame": 730,
+    "endFrame": 742,
+    "action": "Mua trực tiếp · giả định",
+    "source": {
+      "file": "../audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp."
+  },
+  {
+    "frame": 890,
+    "endFrame": 896,
+    "action": "Mua trực tiếp · giả định",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Phép tính mượn biên lãi của cả nhóm sản phẩm Apple, nên nó cho bạn một mốc để hiểu cách tính."
+  },
+  {
+    "frame": 1056,
+    "endFrame": 1059,
+    "action": "Mua trực tiếp · giả định",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau."
+  },
+  {
+    "frame": 1246,
+    "endFrame": 1249,
+    "action": "Tổng thanh toán",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng."
+  },
+  {
+    "frame": 1256,
+    "endFrame": 1259,
+    "action": "Tổng thanh toán",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng."
+  },
+  {
+    "frame": 1340,
+    "endFrame": 1346,
+    "action": "Tổng thanh toán",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Khi Apple bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng."
+  },
+  {
+    "frame": 1561,
+    "endFrame": 1565,
+    "action": "Card approaches from the upper left, touches the terminal and withdraws.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng."
+  },
+  {
+    "frame": 1768,
+    "endFrame": 1771,
+    "action": "Giá trước thuế",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám."
+  },
+  {
+    "frame": 1778,
+    "endFrame": 1781,
+    "action": "Giá trước thuế",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám."
+  },
+  {
+    "frame": 1913,
+    "endFrame": 1919,
+    "action": "Giá trước thuế",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám."
+  },
+  {
+    "frame": 2133,
+    "endFrame": 2137,
+    "action": "Giá trước thuế",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế."
+  },
+  {
+    "frame": 2330,
+    "endFrame": 2342,
+    "action": "Giá đã tách thuế",
+    "source": {
+      "file": "../audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Apple bán trực tiếp, đây là điểm bắt đầu để minh họa."
+  },
+  {
+    "frame": 2531,
+    "endFrame": 2537,
+    "action": "Hands fold a flap into a small carton, then press it closed beside barcode slips.",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan."
+  },
+  {
+    "frame": 2886,
+    "endFrame": 2898,
+    "action": "Màn hình · pin · bo mạch",
+    "source": {
+      "file": "../audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh."
+  },
+  {
+    "frame": 3037,
+    "endFrame": 3040,
+    "action": "A technician works a precision screwdriver inside an already-opened red smartphone, withdraws it and handles the internal board. The source identifies the product as a smartphone.",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính."
+  },
+  {
+    "frame": 3270,
+    "endFrame": 3274,
+    "action": "Màn hình · pin · bo mạch",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện."
+  },
+  {
+    "frame": 3484,
+    "endFrame": 3487,
+    "action": "Đầu tua vít hạ và siết một vít trong vỏ điện thoại mở",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được."
+  },
+  {
+    "frame": 3724,
+    "endFrame": 3727,
+    "action": "Từ linh kiện đến máy",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Apple mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện."
+  },
+  {
+    "frame": 3878,
+    "endFrame": 3882,
+    "action": "Từ linh kiện đến máy",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp."
+  },
+  {
+    "frame": 4046,
+    "endFrame": 4054,
+    "action": "Person pulls red tape across a cardboard seam and presses it down.",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng."
+  },
+  {
+    "frame": 4224,
+    "endFrame": 4232,
+    "action": "Worker checks the FRAGILE carton, grips it and removes it from the shelf.",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo."
+  },
+  {
+    "frame": 4321,
+    "endFrame": 4325,
+    "action": "Máy vào kho",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Apple ghi nhận và khoản giá vốn Apple ghi sổ."
+  },
+  {
+    "frame": 4576,
+    "endFrame": 4582,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng iPhone, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu."
+  },
+  {
+    "frame": 4802,
+    "endFrame": 4805,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Apple ghi doanh thu iPhone khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la."
+  },
+  {
+    "frame": 5143,
+    "endFrame": 5155,
+    "action": "Doanh thu iPhone",
+    "source": {
+      "file": "../audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán iPhone trong cả năm."
+  },
+  {
+    "frame": 5269,
+    "endFrame": 5275,
+    "action": "Doanh thu iPhone",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Apple ghi cho chiếc đó và giá vốn gắn với nó."
+  },
+  {
+    "frame": 5478,
+    "endFrame": 5481,
+    "action": "Doanh thu iPhone",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Hãy thử lật sang ô giá vốn riêng của iPhone. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau."
+  },
+  {
+    "frame": 5663,
+    "endFrame": 5669,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Products và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm."
+  },
+  {
+    "frame": 5944,
+    "endFrame": 5947,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Nhóm sản phẩm ở đây có iPhone, máy Mac, iPad, thiết bị đeo, đồ gia dụng và phụ kiện."
+  },
+  {
+    "frame": 6305,
+    "endFrame": 6309,
+    "action": "Ví dụ hai mặt hàng",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng."
+  },
+  {
+    "frame": 6536,
+    "endFrame": 6544,
+    "action": "Ví dụ hai mặt hàng",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -29.12,
+    "narration": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm."
+  },
+  {
+    "frame": 6688,
+    "endFrame": 6691,
+    "action": "Ví dụ hai mặt hàng",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa."
+  },
+  {
+    "frame": 6849,
+    "endFrame": 6853,
+    "action": "Giỏ hàng đổi",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi."
+  },
+  {
+    "frame": 7042,
+    "endFrame": 7050,
+    "action": "Giỏ hàng đổi",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -29.12,
+    "narration": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ."
+  },
+  {
+    "frame": 7172,
+    "endFrame": 7175,
+    "action": "Giỏ hàng đổi",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Với Apple, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ."
+  },
+  {
+    "frame": 7414,
+    "endFrame": 7426,
+    "action": "Lãi gộp giả định",
+    "source": {
+      "file": "../audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm."
+  },
+  {
+    "frame": 7660,
+    "endFrame": 7666,
+    "action": "Lãi gộp giả định",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp."
+  },
+  {
+    "frame": 7675,
+    "endFrame": 7706,
+    "action": "Kết quả lãi gộp minh họa",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -25.51,
+    "narration": ""
+  },
+  {
+    "frame": 7814,
+    "endFrame": 7817,
+    "action": "Lãi gộp giả định",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo."
+  },
+  {
+    "frame": 7980,
+    "endFrame": 7984,
+    "action": "Giá vốn giả định",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu."
+  },
+  {
+    "frame": 8278,
+    "endFrame": 8286,
+    "action": "Giá vốn giả định",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -29.12,
+    "narration": "Đây là số suy ra từ giả định của mình."
+  },
+  {
+    "frame": 8358,
+    "endFrame": 8361,
+    "action": "Giá vốn giả định",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Muốn biết Apple thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm."
+  },
+  {
+    "frame": 8536,
+    "endFrame": 8540,
+    "action": "Hai phép thử",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu."
+  },
+  {
+    "frame": 8693,
+    "endFrame": 8701,
+    "action": "Hai phép thử",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -29.12,
+    "narration": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu."
+  },
+  {
+    "frame": 8902,
+    "endFrame": 8905,
+    "action": "Hai phép thử",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác."
+  },
+  {
+    "frame": 9047,
+    "endFrame": 9051,
+    "action": "Finger approaches, taps and lifts from a silver iPhone on the table.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc iPhone."
+  },
+  {
+    "frame": 9256,
+    "endFrame": 9260,
+    "action": "Cùng giá người mua",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng."
+  },
+  {
+    "frame": 9419,
+    "endFrame": 9422,
+    "action": "Cùng giá người mua",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Vậy tại sao cùng một thẻ giá, phép tính cho Apple lại phải bắt đầu ở một số khác?"
+  },
+  {
+    "frame": 9630,
+    "endFrame": 9636,
+    "action": "Seller wraps a small object by hand, places it in a carton and closes the flaps.",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn."
+  },
+  {
+    "frame": 9802,
+    "endFrame": 9806,
+    "action": "Cashier extends terminal at the counter and the customer reaches to take it.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy."
+  },
+  {
+    "frame": 9926,
+    "endFrame": 9932,
+    "action": "Hai hóa đơn",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Apple ghi qua kênh phân phối của chiếc máy này."
+  },
+  {
+    "frame": 10084,
+    "endFrame": 10090,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai."
+  },
+  {
+    "frame": 10257,
+    "endFrame": 10260,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Apple cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại."
+  },
+  {
+    "frame": 10657,
+    "endFrame": 10661,
+    "action": "Finger makes repeated small swipes on an older iPhone lying face up on the desk.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ."
+  },
+  {
+    "frame": 11024,
+    "endFrame": 11027,
+    "action": "Giá tại quầy thay đổi",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Apple đã ghi nhận giá nào cho lô hàng."
+  },
+  {
+    "frame": 11308,
+    "endFrame": 11316,
+    "action": "Worker lifts a carton into an empty shelf gap and releases it.",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn."
+  },
+  {
+    "frame": 11450,
+    "endFrame": 11458,
+    "action": "Worker walks the aisle with a handheld tablet, checks the stock and brings the tablet up.",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng."
+  },
+  {
+    "frame": 11636,
+    "endFrame": 11640,
+    "action": "Chiếc máy còn trên kệ",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau."
+  },
+  {
+    "frame": 11723,
+    "endFrame": 11729,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Quay lại trang hai mươi bảy báo cáo Apple. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động."
+  },
+  {
+    "frame": 11898,
+    "endFrame": 11901,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu."
+  },
+  {
+    "frame": 12353,
+    "endFrame": 12356,
+    "action": "Đầu dụng cụ và nhíp chạm bo mạch ở bàn kỹ thuật minh họa",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại."
+  },
+  {
+    "frame": 12516,
+    "endFrame": 12519,
+    "action": "Phát triển qua nhiều đời máy",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ."
+  },
+  {
+    "frame": 12752,
+    "endFrame": 12756,
+    "action": "Phát triển qua nhiều đời máy",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi."
+  },
+  {
+    "frame": 12945,
+    "endFrame": 12951,
+    "action": "Qua sổ chi phí",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động."
+  },
+  {
+    "frame": 13081,
+    "endFrame": 13085,
+    "action": "Qua sổ chi phí",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập."
+  },
+  {
+    "frame": 13227,
+    "endFrame": 13235,
+    "action": "Qua sổ chi phí",
+    "source": {
+      "file": "../audio-assets/close.ogg",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+      "license": "CC0"
+    },
+    "gainDb": -29.12,
+    "narration": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Apple bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có."
+  },
+  {
+    "frame": 13460,
+    "endFrame": 13466,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Ở cùng trang đó, bạn còn thấy dòng Services, tức dịch vụ. Biên lãi gộp FY hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm."
+  },
+  {
+    "frame": 13726,
+    "endFrame": 13729,
+    "action": "Đánh dấu ô trên trang nguồn",
+    "source": {
+      "file": "../audio-assets/click.ogg",
+      "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác."
+  },
+  {
+    "frame": 13840,
+    "endFrame": 13844,
+    "action": "One hand steadies a white-front iPhone while the other touches, lifts at about 15s and returns around 16.5s.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng."
+  },
+  {
+    "frame": 14067,
+    "endFrame": 14071,
+    "action": "One hand steadies a white-front iPhone while the other touches, lifts at about 15s and returns around 16.5s.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Apple phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian."
+  },
+  {
+    "frame": 14323,
+    "endFrame": 14326,
+    "action": "Dịch vụ có lịch riêng",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm."
+  },
+  {
+    "frame": 14450,
+    "endFrame": 14456,
+    "action": "Dịch vụ có lịch riêng",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh."
+  },
+  {
+    "frame": 14610,
+    "endFrame": 14622,
+    "action": "Ba dữ kiện cần kiểm",
+    "source": {
+      "file": "../audio-assets/slide.ogg",
+      "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ."
+  },
+  {
+    "frame": 14781,
+    "endFrame": 14785,
+    "action": "Ba dữ kiện cần kiểm",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?"
+  },
+  {
+    "frame": 14993,
+    "endFrame": 14999,
+    "action": "Ba dữ kiện cần kiểm",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định."
+  },
+  {
+    "frame": 15250,
+    "endFrame": 15254,
+    "action": "One hand steadies a white-front iPhone while the other touches, lifts at about 15s and returns around 16.5s.",
+    "source": {
+      "file": "../audio-assets/tap.ogg",
+      "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+      "license": "CC0"
+    },
+    "gainDb": -25.35,
+    "narration": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng."
+  },
+  {
+    "frame": 15379,
+    "endFrame": 15385,
+    "action": "Mua trực tiếp · giả định",
+    "source": {
+      "file": "../audio-assets/paper.ogg",
+      "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng."
+  },
+  {
+    "frame": 15394,
+    "endFrame": 15425,
+    "action": "Kết quả lãi gộp minh họa",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -25.51,
+    "narration": ""
+  },
+  {
+    "frame": 15588,
+    "endFrame": 15591,
+    "action": "Mua trực tiếp · giả định",
+    "source": {
+      "file": "../audio-assets/key.ogg",
+      "url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license": "CC0"
+    },
+    "gainDb": -26.74,
+    "narration": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính."
+  },
+  {
+    "frame": 15750,
+    "endFrame": 15813,
+    "action": "Nhạc hiệu OVA",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -25.68,
+    "narration": ""
+  },
+  {
+    "frame": 15766,
+    "endFrame": 15829,
+    "action": "Nhạc hiệu OVA",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -26.74,
+    "narration": ""
+  },
+  {
+    "frame": 15782,
+    "endFrame": 15845,
+    "action": "Nhạc hiệu OVA",
+    "source": {
+      "file": "prepare.py",
+      "license": "original"
+    },
+    "gainDb": -27.96,
+    "narration": ""
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "s02",
+  "captionText": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Hôm nay, mình mở báo cáo hợp nhất đã soát xét của Vingroup, cho nửa đầu năm hai nghìn không trăm hai mươi lăm. Mình sẽ chỉ đúng từng dòng số. Đây là chia sẻ cách đọc, không phải lời khuyên đầu tư.",
+  "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Hôm nay, mình mở báo cáo hợp nhất đã soát xét của Vin-grúp, cho nửa đầu năm hai nghìn không trăm hai mươi lăm. Mình sẽ chỉ đúng từng dòng số. Đây là chia sẻ cách đọc, không phải lời khuyên đầu tư.",
+  "requestSHA256": "f74d8a675da809c99b06c15c9ea112262dc03fb73425e72e8090b5d0e0a97259",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 11.96,
+  "sha256": "8b24912bb5a2ab580876ce49b5551ef2659856ed8f36190d2de7dcb27a81134d",
+  "wallSeconds": 12.773649999988265,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

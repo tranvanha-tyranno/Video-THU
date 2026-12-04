@@ -1,0 +1,13 @@
+{
+  "id": "22",
+  "text": "Bây giờ soi ngăn tài chính. Sáu tháng đó, tiền thu từ đi vay khoảng một trăm ba mươi nghìn bốn trăm sáu mươi bảy tỷ. Tiền trả nợ gốc vay khoảng bảy mươi tám nghìn một trăm năm mươi tám tỷ. Như vậy, có cả vay mới lẫn trả nợ, chứ không phải chỉ một chiều chất nợ lên.",
+  "requestSHA256": "b0a8f1eff166fe3083f07605aee124652a27c91a9353e9f1f1269e163177ecf9",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.79,
+  "sha256": "a74cb0876858139d38dc1f59aa9bff2f44a1521a69935b5223c3df519ba14e4f",
+  "wallSeconds": 12.599216199945658,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,103 @@
+{
+  "selectedPhotos": [
+    {
+      "id": "vinfast-vfe34",
+      "status": "selected",
+      "actualSubject": "White VinFast VF e34 at an indoor public display, model badge visible.",
+      "rawPath": "raw/vinfast-vfe34.png",
+      "derivativePath": "derivatives/vinfast-vfe34-fit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Tttrung",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vinfast-vf8",
+      "status": "selected",
+      "actualSubject": "Silver VinFast VF 8 viewed through dealership glass, rear and side visible.",
+      "rawPath": "raw/vinfast-vf8.jpg",
+      "derivativePath": "derivatives/vinfast-vf8-fit.jpg",
+      "license": "CC BY-SA 3.0",
+      "creator": "Mliu92",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vingroup-times-city",
+      "status": "selected",
+      "actualSubject": "Times City apartment towers, pedestrian courtyard, statues and fountains.",
+      "rawPath": "raw/vingroup-times-city.jpg",
+      "derivativePath": "derivatives/vingroup-times-city-fit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Nguyen QuocTrung",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vinhomes-central-park",
+      "status": "selected",
+      "actualSubject": "Vinhomes Central Park apartment towers at night, park and bright ground lights in foreground.",
+      "rawPath": "raw/vinhomes-central-park.jpg",
+      "derivativePath": "derivatives/vinhomes-central-park-fit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Xuanphuocle",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    },
+    {
+      "id": "vinhomes-hai-van",
+      "status": "selected",
+      "actualSubject": "Distant coastal earthworks and road below Hai Van mountains, viewed through foreground foliage.",
+      "rawPath": "raw/vinhomes-hai-van.jpg",
+      "derivativePath": "derivatives/vinhomes-hai-van-fit.jpg",
+      "license": "CC0",
+      "creator": "Bánhmỳchảo",
+      "identityReview": {
+        "status": "source-attributed-project; visual-project-identity-unverified",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true,
+        "limitation": "Photo shows coastal earthworks without identifiable project signage. Hai Van Bay attribution comes from Commons uploader metadata, not independently proven by pixels."
+      }
+    },
+    {
+      "id": "vinfast-vf6-hanoi",
+      "status": "selected",
+      "actualSubject": "Red VinFast VF 6 parked on a Hanoi street; intrinsic photographer/date/website marking at bottom left.",
+      "rawPath": "raw/vinfast-vf6-hanoi.jpg",
+      "derivativePath": "derivatives/vinfast-vf6-hanoi-fit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Newone",
+      "identityReview": {
+        "status": "source-identification-consistent-with-pixels",
+        "basis": "Official Commons per-file title/description and actual decoded labeled photo contact-sheet review; not independent geolocation.",
+        "selectedFileConfirmed": true,
+        "licenseMetadataConfirmed": true,
+        "rawAndDerivativeHashesConfirmed": true
+      }
+    }
+  ],
+  "count": 6,
+  "summary": "All six selected file pairs present, hashes match, Commons per-file licenses recorded and actual pixels inspected. Hai Van project identity remains uploader-attributed."
+}

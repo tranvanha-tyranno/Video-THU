@@ -1,0 +1,40 @@
+{
+  "pexelsID": "5240899",
+  "pageURL": "https://www.pexels.com/video/salesperson-handing-over-the-product-to-customer-5240899/",
+  "creator": "Kaboompics.com",
+  "intendedSubject": "customer-handover",
+  "dimensions": [
+    "1280_720",
+    "1920_1080",
+    "3840_2160"
+  ],
+  "fps": [
+    25,
+    30,
+    24,
+    50,
+    60,
+    29,
+    23
+  ],
+  "id": "pexels-5240899",
+  "file": "raw/pexels-5240899.mp4",
+  "sha256": "c2788e1623b77d8d09ec871c63700fd945d2ae1ba70a1428b1bcdb264da0698c",
+  "bytes": 3315922,
+  "durationSeconds": 19.98,
+  "downloadURL": "https://videos.pexels.com/video-files/5240899/5240899-hd_1280_720_50fps.mp4",
+  "license": "Pexels License - free to use/modify; no implied endorsement or standalone resale",
+  "licenseURL": "https://www.pexels.com/license/",
+  "acquisitionMethod": "Public CDN successful HTTP GET; source page discovered through primary Pexels search result. HTML requests may be Cloudflare 403.",
+  "downloadSeconds": 2.216,
+  "inspection": {
+    "status": "pending",
+    "observations": "Contact sheet generated; requires actual visual review.",
+    "allOriginalAudioAuditioned": false,
+    "contactSheet": "research/contact-sheets/pexels-5240899.jpg"
+  },
+  "sourceRole": "Illustrative stock; not Vingroup/VinFast/Vinhomes operations, premises, people or transactions.",
+  "usableIntervals": [],
+  "width": 1280,
+  "height": 720
+}

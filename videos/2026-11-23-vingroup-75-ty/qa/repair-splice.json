@@ -1,0 +1,20 @@
+{
+  "ids": [
+    "02",
+    "13",
+    "14",
+    "20",
+    "23",
+    "25",
+    "26",
+    "35"
+  ],
+  "basePreserved": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\renders\\picture-1080p-v1.mp4",
+  "previousExportPreserved": "renders/first-export-v1.mp4",
+  "audioSHA256Unchanged": "3d8f0290e72e6c29b2fa1b0a10a2e46f5c8de2b78d60acad0aee93bcebaeb7f2",
+  "frames": 15348,
+  "durationSeconds": 511.6,
+  "wallSeconds": 183.09827309998218,
+  "method": "Full-frame selected interval overlays at exact frame timestamps, followed by a single H.264 CRF18 encode. Unselected content/timing unchanged by composition, but re-encoded pixels are not claimed byte-identical.",
+  "reason": "Correct clipped city number and net-borrowing cash direction."
+}

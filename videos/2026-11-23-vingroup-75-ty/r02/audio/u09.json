@@ -1,0 +1,15 @@
+{
+  "id": "u09",
+  "captionText": "Lấy một ví dụ nhỏ thôi. Lãi tháng sáu đến tháng bảy mới trả, thì tháng sáu đã có chi phí, nhưng tiền chưa đi. Ví dụ này chỉ giải thích lệch thời điểm, không phải lời giải cho toàn bộ chênh lệch của Vingroup. Muốn nối hai số của doanh nghiệp, còn phải đối chiếu từng khoản.",
+  "text": "Lấy một ví dụ nhỏ thôi. Lãi tháng sáu đến tháng bảy mới trả, thì tháng sáu đã có chi phí, nhưng tiền chưa đi. Ví dụ này chỉ giải thích lệch thời điểm, không phải lời giải cho toàn bộ chênh lệch của Vin-grúp. Muốn nối hai số của doanh nghiệp, còn phải đối chiếu từng khoản.",
+  "requestSHA256": "4a31aeb87d81e8057d417f1e81b06df871ddf2cb460e5db35ae58075569da2ec",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.2,
+  "sha256": "20cedc3f3f1805d5f605e4be60bb46197ddaa1a2de5bb6a4d4abc3b0b122f838",
+  "wallSeconds": 28.15540090005379,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

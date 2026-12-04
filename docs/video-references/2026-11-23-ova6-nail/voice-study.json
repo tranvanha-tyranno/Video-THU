@@ -1,0 +1,1187 @@
+{
+  "status": "study retained; subsequently cloned on user request 2026-11-23",
+  "totalAsrTokens": 2022,
+  "wholeFilmTokensPerMinute": 220.4,
+  "tokenCaveat": "ASR word units are not standard linguistic words/syllables; rates include pauses and may include ASR errors.",
+  "rates": [
+    {
+      "from": 0,
+      "to": 30,
+      "asrTokens": 110,
+      "tokensPerMinute": 220.0
+    },
+    {
+      "from": 30,
+      "to": 60,
+      "asrTokens": 106,
+      "tokensPerMinute": 212.0
+    },
+    {
+      "from": 60,
+      "to": 90,
+      "asrTokens": 106,
+      "tokensPerMinute": 212.0
+    },
+    {
+      "from": 90,
+      "to": 120,
+      "asrTokens": 109,
+      "tokensPerMinute": 218.0
+    },
+    {
+      "from": 120,
+      "to": 150,
+      "asrTokens": 112,
+      "tokensPerMinute": 224.0
+    },
+    {
+      "from": 150,
+      "to": 180,
+      "asrTokens": 112,
+      "tokensPerMinute": 224.0
+    },
+    {
+      "from": 180,
+      "to": 210,
+      "asrTokens": 108,
+      "tokensPerMinute": 216.0
+    },
+    {
+      "from": 210,
+      "to": 240,
+      "asrTokens": 106,
+      "tokensPerMinute": 212.0
+    },
+    {
+      "from": 240,
+      "to": 270,
+      "asrTokens": 115,
+      "tokensPerMinute": 230.0
+    },
+    {
+      "from": 270,
+      "to": 300,
+      "asrTokens": 103,
+      "tokensPerMinute": 206.0
+    },
+    {
+      "from": 300,
+      "to": 330,
+      "asrTokens": 108,
+      "tokensPerMinute": 216.0
+    },
+    {
+      "from": 330,
+      "to": 360,
+      "asrTokens": 109,
+      "tokensPerMinute": 218.0
+    },
+    {
+      "from": 360,
+      "to": 390,
+      "asrTokens": 111,
+      "tokensPerMinute": 222.0
+    },
+    {
+      "from": 390,
+      "to": 420,
+      "asrTokens": 124,
+      "tokensPerMinute": 248.0
+    },
+    {
+      "from": 420,
+      "to": 450,
+      "asrTokens": 107,
+      "tokensPerMinute": 214.0
+    },
+    {
+      "from": 450,
+      "to": 480,
+      "asrTokens": 112,
+      "tokensPerMinute": 224.0
+    },
+    {
+      "from": 480,
+      "to": 510,
+      "asrTokens": 111,
+      "tokensPerMinute": 222.0
+    },
+    {
+      "from": 510,
+      "to": 540,
+      "asrTokens": 120,
+      "tokensPerMinute": 240.0
+    },
+    {
+      "from": 540,
+      "to": 550.4333333333333,
+      "asrTokens": 33,
+      "tokensPerMinute": 189.8
+    }
+  ],
+  "gapsAtLeast300ms": [
+    {
+      "after": 0.38,
+      "duration": 0.32
+    },
+    {
+      "after": 2.2,
+      "duration": 0.7
+    },
+    {
+      "after": 3.98,
+      "duration": 0.52
+    },
+    {
+      "after": 6.46,
+      "duration": 0.58
+    },
+    {
+      "after": 11.32,
+      "duration": 0.86
+    },
+    {
+      "after": 12.86,
+      "duration": 0.34
+    },
+    {
+      "after": 15.72,
+      "duration": 0.82
+    },
+    {
+      "after": 17.18,
+      "duration": 0.66
+    },
+    {
+      "after": 19.42,
+      "duration": 0.76
+    },
+    {
+      "after": 24.16,
+      "duration": 0.68
+    },
+    {
+      "after": 27.24,
+      "duration": 0.5
+    },
+    {
+      "after": 28.5,
+      "duration": 0.36
+    },
+    {
+      "after": 30.96,
+      "duration": 0.8
+    },
+    {
+      "after": 33.76,
+      "duration": 0.68
+    },
+    {
+      "after": 37.62,
+      "duration": 0.76
+    },
+    {
+      "after": 41.32,
+      "duration": 0.36
+    },
+    {
+      "after": 43.02,
+      "duration": 0.72
+    },
+    {
+      "after": 44.78,
+      "duration": 0.48
+    },
+    {
+      "after": 46.6,
+      "duration": 0.36
+    },
+    {
+      "after": 47.34,
+      "duration": 0.82
+    },
+    {
+      "after": 52.08,
+      "duration": 0.38
+    },
+    {
+      "after": 53.36,
+      "duration": 0.78
+    },
+    {
+      "after": 57.32,
+      "duration": 0.5
+    },
+    {
+      "after": 60.92,
+      "duration": 0.56
+    },
+    {
+      "after": 66.26,
+      "duration": 0.72
+    },
+    {
+      "after": 68.26,
+      "duration": 0.34
+    },
+    {
+      "after": 68.88,
+      "duration": 0.86
+    },
+    {
+      "after": 73.02,
+      "duration": 0.64
+    },
+    {
+      "after": 74.86,
+      "duration": 0.42
+    },
+    {
+      "after": 76.36,
+      "duration": 0.72
+    },
+    {
+      "after": 78.36,
+      "duration": 0.46
+    },
+    {
+      "after": 79.7,
+      "duration": 0.38
+    },
+    {
+      "after": 80.4,
+      "duration": 0.48
+    },
+    {
+      "after": 83.24,
+      "duration": 0.52
+    },
+    {
+      "after": 87.98,
+      "duration": 0.8
+    },
+    {
+      "after": 89.36,
+      "duration": 0.38
+    },
+    {
+      "after": 92.26,
+      "duration": 0.58
+    },
+    {
+      "after": 100.56,
+      "duration": 0.78
+    },
+    {
+      "after": 101.84,
+      "duration": 0.38
+    },
+    {
+      "after": 103.12,
+      "duration": 0.32
+    },
+    {
+      "after": 104.06,
+      "duration": 0.78
+    },
+    {
+      "after": 105.6,
+      "duration": 0.72
+    },
+    {
+      "after": 107.42,
+      "duration": 0.56
+    },
+    {
+      "after": 110.0,
+      "duration": 0.6
+    },
+    {
+      "after": 111.8,
+      "duration": 0.64
+    },
+    {
+      "after": 114.96,
+      "duration": 0.44
+    },
+    {
+      "after": 116.74,
+      "duration": 0.66
+    },
+    {
+      "after": 120.54,
+      "duration": 0.74
+    },
+    {
+      "after": 123.52,
+      "duration": 0.74
+    },
+    {
+      "after": 127.1,
+      "duration": 0.7
+    },
+    {
+      "after": 129.62,
+      "duration": 0.32
+    },
+    {
+      "after": 130.64,
+      "duration": 0.74
+    },
+    {
+      "after": 136.06,
+      "duration": 0.54
+    },
+    {
+      "after": 138.98,
+      "duration": 0.34
+    },
+    {
+      "after": 140.48,
+      "duration": 0.38
+    },
+    {
+      "after": 142.06,
+      "duration": 0.66
+    },
+    {
+      "after": 145.14,
+      "duration": 0.42
+    },
+    {
+      "after": 145.94,
+      "duration": 0.34
+    },
+    {
+      "after": 146.74,
+      "duration": 0.8
+    },
+    {
+      "after": 148.48,
+      "duration": 0.82
+    },
+    {
+      "after": 150.82,
+      "duration": 0.34
+    },
+    {
+      "after": 152.22,
+      "duration": 0.62
+    },
+    {
+      "after": 153.88,
+      "duration": 0.42
+    },
+    {
+      "after": 156.66,
+      "duration": 0.76
+    },
+    {
+      "after": 159.76,
+      "duration": 0.64
+    },
+    {
+      "after": 163.24,
+      "duration": 0.64
+    },
+    {
+      "after": 164.92,
+      "duration": 0.44
+    },
+    {
+      "after": 167.0,
+      "duration": 0.54
+    },
+    {
+      "after": 168.68,
+      "duration": 0.32
+    },
+    {
+      "after": 169.48,
+      "duration": 0.38
+    },
+    {
+      "after": 170.34,
+      "duration": 0.32
+    },
+    {
+      "after": 171.22,
+      "duration": 0.76
+    },
+    {
+      "after": 173.92,
+      "duration": 0.78
+    },
+    {
+      "after": 176.14,
+      "duration": 0.68
+    },
+    {
+      "after": 177.28,
+      "duration": 0.36
+    },
+    {
+      "after": 178.72,
+      "duration": 0.36
+    },
+    {
+      "after": 179.7,
+      "duration": 0.34
+    },
+    {
+      "after": 180.42,
+      "duration": 0.36
+    },
+    {
+      "after": 181.1,
+      "duration": 0.68
+    },
+    {
+      "after": 183.34,
+      "duration": 0.64
+    },
+    {
+      "after": 185.3,
+      "duration": 0.86
+    },
+    {
+      "after": 187.68,
+      "duration": 0.74
+    },
+    {
+      "after": 190.06,
+      "duration": 0.32
+    },
+    {
+      "after": 191.3,
+      "duration": 0.34
+    },
+    {
+      "after": 192.24,
+      "duration": 0.48
+    },
+    {
+      "after": 194.94,
+      "duration": 0.3
+    },
+    {
+      "after": 196.4,
+      "duration": 0.32
+    },
+    {
+      "after": 197.22,
+      "duration": 0.72
+    },
+    {
+      "after": 200.1,
+      "duration": 0.4
+    },
+    {
+      "after": 202.84,
+      "duration": 0.68
+    },
+    {
+      "after": 204.24,
+      "duration": 0.34
+    },
+    {
+      "after": 205.48,
+      "duration": 0.32
+    },
+    {
+      "after": 206.76,
+      "duration": 0.72
+    },
+    {
+      "after": 208.94,
+      "duration": 0.34
+    },
+    {
+      "after": 209.68,
+      "duration": 0.32
+    },
+    {
+      "after": 210.74,
+      "duration": 0.64
+    },
+    {
+      "after": 214.16,
+      "duration": 0.34
+    },
+    {
+      "after": 215.04,
+      "duration": 0.36
+    },
+    {
+      "after": 216.1,
+      "duration": 0.68
+    },
+    {
+      "after": 217.64,
+      "duration": 0.84
+    },
+    {
+      "after": 220.1,
+      "duration": 0.58
+    },
+    {
+      "after": 221.66,
+      "duration": 0.32
+    },
+    {
+      "after": 223.06,
+      "duration": 0.38
+    },
+    {
+      "after": 223.82,
+      "duration": 0.38
+    },
+    {
+      "after": 224.56,
+      "duration": 0.4
+    },
+    {
+      "after": 225.26,
+      "duration": 0.38
+    },
+    {
+      "after": 225.76,
+      "duration": 0.4
+    },
+    {
+      "after": 226.52,
+      "duration": 0.36
+    },
+    {
+      "after": 227.1,
+      "duration": 0.38
+    },
+    {
+      "after": 227.58,
+      "duration": 0.36
+    },
+    {
+      "after": 228.22,
+      "duration": 0.36
+    },
+    {
+      "after": 228.98,
+      "duration": 0.66
+    },
+    {
+      "after": 231.22,
+      "duration": 0.66
+    },
+    {
+      "after": 233.8,
+      "duration": 0.36
+    },
+    {
+      "after": 235.8,
+      "duration": 0.76
+    },
+    {
+      "after": 239.12,
+      "duration": 0.64
+    },
+    {
+      "after": 243.3,
+      "duration": 0.7
+    },
+    {
+      "after": 246.82,
+      "duration": 0.38
+    },
+    {
+      "after": 247.92,
+      "duration": 0.5
+    },
+    {
+      "after": 250.4,
+      "duration": 0.46
+    },
+    {
+      "after": 252.8,
+      "duration": 0.68
+    },
+    {
+      "after": 255.22,
+      "duration": 0.74
+    },
+    {
+      "after": 257.3,
+      "duration": 0.34
+    },
+    {
+      "after": 258.32,
+      "duration": 0.84
+    },
+    {
+      "after": 259.84,
+      "duration": 0.32
+    },
+    {
+      "after": 260.94,
+      "duration": 0.68
+    },
+    {
+      "after": 263.44,
+      "duration": 0.4
+    },
+    {
+      "after": 264.42,
+      "duration": 0.38
+    },
+    {
+      "after": 265.22,
+      "duration": 0.4
+    },
+    {
+      "after": 266.78,
+      "duration": 0.78
+    },
+    {
+      "after": 269.5,
+      "duration": 0.8
+    },
+    {
+      "after": 272.18,
+      "duration": 0.3
+    },
+    {
+      "after": 274.16,
+      "duration": 0.72
+    },
+    {
+      "after": 276.26,
+      "duration": 0.66
+    },
+    {
+      "after": 283.4,
+      "duration": 0.58
+    },
+    {
+      "after": 284.78,
+      "duration": 0.78
+    },
+    {
+      "after": 287.8,
+      "duration": 0.32
+    },
+    {
+      "after": 292.04,
+      "duration": 0.52
+    },
+    {
+      "after": 294.5,
+      "duration": 0.42
+    },
+    {
+      "after": 299.4,
+      "duration": 0.82
+    },
+    {
+      "after": 302.48,
+      "duration": 0.38
+    },
+    {
+      "after": 303.56,
+      "duration": 0.32
+    },
+    {
+      "after": 304.28,
+      "duration": 0.36
+    },
+    {
+      "after": 305.38,
+      "duration": 0.48
+    },
+    {
+      "after": 306.96,
+      "duration": 0.34
+    },
+    {
+      "after": 318.58,
+      "duration": 0.5
+    },
+    {
+      "after": 320.32,
+      "duration": 0.72
+    },
+    {
+      "after": 323.56,
+      "duration": 0.72
+    },
+    {
+      "after": 327.38,
+      "duration": 0.56
+    },
+    {
+      "after": 330.3,
+      "duration": 0.74
+    },
+    {
+      "after": 333.8,
+      "duration": 0.46
+    },
+    {
+      "after": 337.28,
+      "duration": 0.7
+    },
+    {
+      "after": 339.4,
+      "duration": 0.72
+    },
+    {
+      "after": 341.78,
+      "duration": 0.36
+    },
+    {
+      "after": 342.44,
+      "duration": 0.74
+    },
+    {
+      "after": 345.56,
+      "duration": 0.38
+    },
+    {
+      "after": 347.26,
+      "duration": 0.66
+    },
+    {
+      "after": 348.44,
+      "duration": 0.46
+    },
+    {
+      "after": 349.72,
+      "duration": 0.4
+    },
+    {
+      "after": 350.74,
+      "duration": 0.64
+    },
+    {
+      "after": 352.38,
+      "duration": 0.74
+    },
+    {
+      "after": 354.24,
+      "duration": 0.72
+    },
+    {
+      "after": 357.46,
+      "duration": 0.56
+    },
+    {
+      "after": 360.02,
+      "duration": 0.7
+    },
+    {
+      "after": 361.7,
+      "duration": 0.38
+    },
+    {
+      "after": 362.98,
+      "duration": 0.56
+    },
+    {
+      "after": 365.32,
+      "duration": 0.7
+    },
+    {
+      "after": 366.72,
+      "duration": 0.82
+    },
+    {
+      "after": 369.74,
+      "duration": 0.32
+    },
+    {
+      "after": 370.96,
+      "duration": 0.68
+    },
+    {
+      "after": 372.98,
+      "duration": 0.34
+    },
+    {
+      "after": 375.1,
+      "duration": 0.52
+    },
+    {
+      "after": 378.52,
+      "duration": 0.64
+    },
+    {
+      "after": 381.72,
+      "duration": 0.34
+    },
+    {
+      "after": 383.28,
+      "duration": 0.36
+    },
+    {
+      "after": 385.26,
+      "duration": 0.34
+    },
+    {
+      "after": 386.54,
+      "duration": 0.74
+    },
+    {
+      "after": 388.0,
+      "duration": 0.54
+    },
+    {
+      "after": 395.38,
+      "duration": 0.68
+    },
+    {
+      "after": 396.84,
+      "duration": 0.38
+    },
+    {
+      "after": 400.2,
+      "duration": 0.6
+    },
+    {
+      "after": 403.82,
+      "duration": 0.4
+    },
+    {
+      "after": 404.52,
+      "duration": 0.74
+    },
+    {
+      "after": 407.66,
+      "duration": 0.7
+    },
+    {
+      "after": 409.04,
+      "duration": 0.4
+    },
+    {
+      "after": 410.54,
+      "duration": 0.32
+    },
+    {
+      "after": 412.28,
+      "duration": 0.72
+    },
+    {
+      "after": 414.84,
+      "duration": 0.3
+    },
+    {
+      "after": 416.04,
+      "duration": 0.82
+    },
+    {
+      "after": 418.0,
+      "duration": 0.4
+    },
+    {
+      "after": 418.94,
+      "duration": 0.38
+    },
+    {
+      "after": 421.72,
+      "duration": 0.72
+    },
+    {
+      "after": 427.78,
+      "duration": 0.66
+    },
+    {
+      "after": 429.9,
+      "duration": 0.86
+    },
+    {
+      "after": 431.48,
+      "duration": 0.56
+    },
+    {
+      "after": 434.08,
+      "duration": 0.36
+    },
+    {
+      "after": 436.68,
+      "duration": 0.78
+    },
+    {
+      "after": 439.72,
+      "duration": 0.66
+    },
+    {
+      "after": 444.26,
+      "duration": 0.72
+    },
+    {
+      "after": 445.76,
+      "duration": 0.58
+    },
+    {
+      "after": 447.0,
+      "duration": 0.68
+    },
+    {
+      "after": 450.86,
+      "duration": 0.62
+    },
+    {
+      "after": 452.6,
+      "duration": 0.36
+    },
+    {
+      "after": 453.68,
+      "duration": 0.78
+    },
+    {
+      "after": 455.72,
+      "duration": 0.7
+    },
+    {
+      "after": 457.46,
+      "duration": 0.32
+    },
+    {
+      "after": 458.7,
+      "duration": 0.42
+    },
+    {
+      "after": 459.92,
+      "duration": 0.32
+    },
+    {
+      "after": 461.78,
+      "duration": 0.38
+    },
+    {
+      "after": 463.12,
+      "duration": 0.46
+    },
+    {
+      "after": 466.32,
+      "duration": 0.78
+    },
+    {
+      "after": 467.8,
+      "duration": 0.34
+    },
+    {
+      "after": 468.64,
+      "duration": 0.42
+    },
+    {
+      "after": 469.36,
+      "duration": 0.34
+    },
+    {
+      "after": 470.04,
+      "duration": 0.36
+    },
+    {
+      "after": 471.82,
+      "duration": 0.54
+    },
+    {
+      "after": 473.3,
+      "duration": 0.42
+    },
+    {
+      "after": 474.02,
+      "duration": 0.34
+    },
+    {
+      "after": 477.04,
+      "duration": 0.48
+    },
+    {
+      "after": 478.26,
+      "duration": 0.38
+    },
+    {
+      "after": 482.4,
+      "duration": 0.64
+    },
+    {
+      "after": 484.42,
+      "duration": 0.36
+    },
+    {
+      "after": 485.96,
+      "duration": 0.76
+    },
+    {
+      "after": 487.32,
+      "duration": 0.34
+    },
+    {
+      "after": 488.3,
+      "duration": 0.34
+    },
+    {
+      "after": 489.02,
+      "duration": 0.34
+    },
+    {
+      "after": 489.92,
+      "duration": 0.4
+    },
+    {
+      "after": 492.06,
+      "duration": 0.68
+    },
+    {
+      "after": 493.66,
+      "duration": 0.78
+    },
+    {
+      "after": 498.66,
+      "duration": 0.6
+    },
+    {
+      "after": 499.62,
+      "duration": 0.38
+    },
+    {
+      "after": 500.88,
+      "duration": 0.58
+    },
+    {
+      "after": 503.88,
+      "duration": 0.6
+    },
+    {
+      "after": 506.8,
+      "duration": 0.66
+    },
+    {
+      "after": 507.82,
+      "duration": 0.4
+    },
+    {
+      "after": 510.88,
+      "duration": 0.82
+    },
+    {
+      "after": 512.66,
+      "duration": 0.36
+    },
+    {
+      "after": 515.1,
+      "duration": 0.62
+    },
+    {
+      "after": 516.08,
+      "duration": 0.44
+    },
+    {
+      "after": 518.36,
+      "duration": 0.76
+    },
+    {
+      "after": 519.54,
+      "duration": 0.38
+    },
+    {
+      "after": 520.38,
+      "duration": 0.42
+    },
+    {
+      "after": 523.08,
+      "duration": 0.56
+    },
+    {
+      "after": 524.78,
+      "duration": 0.38
+    },
+    {
+      "after": 527.92,
+      "duration": 0.66
+    },
+    {
+      "after": 529.36,
+      "duration": 0.34
+    },
+    {
+      "after": 533.56,
+      "duration": 0.66
+    },
+    {
+      "after": 538.32,
+      "duration": 0.7
+    },
+    {
+      "after": 540.84,
+      "duration": 0.38
+    },
+    {
+      "after": 542.56,
+      "duration": 0.32
+    },
+    {
+      "after": 544.16,
+      "duration": 0.7
+    },
+    {
+      "after": 546.12,
+      "duration": 0.78
+    }
+  ],
+  "examples": [
+    {
+      "label": "story",
+      "start": 3,
+      "end": 11.5,
+      "file": "docs\\video-references\\2026-11-23-ova6-nail\\audio-examples\\story-mixed.wav",
+      "sha256": "39d245751e21e0cb5e584786d5c98a856f78b61035db008a29e677c39cde3107",
+      "asrText": " xuân  năm  1975,  ở  một  trại  tị  nạn  tại  California,  có  20  người  phụ  nữ  Việt  cứ  nhìn  mãi  vào  bộ  móng  tay  của  một  nữ  diễn  viên  Hollywood.",
+      "warning": "Mixed reference, not isolated narration. ASR text may be wrong."
+    },
+    {
+      "label": "number-payoff",
+      "start": 101.5,
+      "end": 107.6,
+      "file": "docs\\video-references\\2026-11-23-ova6-nail\\audio-examples\\number-payoff-mixed.wav",
+      "sha256": "9b5f63f6d12553ffd54193eedf52dce1684905d0e7056dc6f14ef3e4d86e9140",
+      "asrText": " người,  20  tấm  dây  phép,  20  chỗ  làm.  Nghe  thì  nhỏ.  Nhưng  đó  là  hạt  giống.",
+      "warning": "Mixed reference, not isolated narration. ASR text may be wrong."
+    },
+    {
+      "label": "question",
+      "start": 183.7,
+      "end": 187.8,
+      "file": "docs\\video-references\\2026-11-23-ova6-nail\\audio-examples\\question-mixed.wav",
+      "sha256": "7984700e10681a7cb60abf8ebea530eae8a137c90aabdc1bd61b3d8b1456cea4",
+      "asrText": " Giá  rẻ  thì  có  lỗ  không?  Mình  lấy  ví  dụ  quen  thuộc  ở  Việt  Nam.",
+      "warning": "Mixed reference, not isolated narration. ASR text may be wrong."
+    },
+    {
+      "label": "statistics",
+      "start": 277,
+      "end": 286.8,
+      "file": "docs\\video-references\\2026-11-23-ova6-nail\\audio-examples\\statistics-mixed.wav",
+      "sha256": "956d5b577406fe11f9b110ecfc2145d8aa8056c51c0d20217e28211428bab217",
+      "asrText": " chí  ngành  Neo  Magazine  nhiều  năm  khảo  sát  và  ước  tính  khoảng  45  đến  51 %  thợ  nêu  ở  Mỹ  là  người  gốc  Việt.  Ở  California,  khoảng  80%.",
+      "warning": "Mixed reference, not isolated narration. ASR text may be wrong."
+    },
+    {
+      "label": "three-questions",
+      "start": 499,
+      "end": 523.5,
+      "file": "docs\\video-references\\2026-11-23-ova6-nail\\audio-examples\\three-questions-mixed.wav",
+      "sha256": "18b06a025069176c7eee21a1d6ad0c0d3617c4029186de7fec4bb83e56e8d03b",
+      "asrText": " 1.  Nghe  này  có  dễ  vào  không?  Nếu  mình  mở  được  dễ  dàng  thì  người  khác  cũng  vậy.  1  năm  nữa  quán  mình  sẽ  có  mấy  quán  giống  hết.  2.  Nếu  quán  bên  cạnh  giảm  giá  20%,  mình  còn  lời  không?  Nếu  câu  trả  lời  là  không,  mình  đang  đứng  ở  vạch  xuất  phát  của  cuộc  đua  xuống  đáy.  3.  Khách  quay  lại  quán  mình  vì  cái  gì  ngoài  giá  rẻ.  Tây  nghề,  sự  sạch  sẽ,  sự  đúng  giờ  hay  1  cảm  giác  mà  quán  khác  không  có.",
+      "warning": "Mixed reference, not isolated narration. ASR text may be wrong."
+    }
+  ],
+  "loudnessMixed": {
+    "integratedLUFS": -14.62,
+    "truePeakDbtp": -1.25,
+    "LRA": 2.4
+  },
+  "auditoryReview": "Not directly listened; timbre, accent, similarity and separation quality unverified.",
+  "cloneArtifacts": "audio/voice-clones/ova6/README.md",
+  "cloneSubjectiveSimilarityVerified": false
+}

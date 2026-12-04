@@ -1,0 +1,5 @@
+file 'normalized-00.mp4'
+file 'normalized-01.mp4'
+file 'normalized-02.mp4'
+file 'normalized-03.mp4'
+file 'normalized-04.mp4'

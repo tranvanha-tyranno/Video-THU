@@ -1,0 +1,11 @@
+{
+  "scope": [
+    "n07",
+    "n08",
+    "n14"
+  ],
+  "previousSHA256": "e688a484fa49660b21e368993c27949ffe8704caf0b269faa4f84a7d127caeab",
+  "repairedSHA256": "c0dbcd8213491868f6e3e39029266100ba1ec07685cf7684d142052d7defcfa0",
+  "voiceMixSHA256": "d4356ac3688acd2272ea928ced7185fa60f65171560f9f94cb5f1e78d9e7fdad",
+  "note": "Actual media crop repair only. Timeline/voice/captions unchanged; all retained/repair segments normalized to BT709 limited,30fps,90k timebase before concat."
+}

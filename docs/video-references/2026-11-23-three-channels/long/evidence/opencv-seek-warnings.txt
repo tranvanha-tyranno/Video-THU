@@ -1,0 +1,252 @@
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 2
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 0
+[h264 @ 000001d8920a5a80] decode_slice_header error
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 0
+[h264 @ 000001d891e6ea80] decode_slice_header error
+[h264 @ 000001d8920a4000] Missing reference picture, default is 65546
+[h264 @ 000001d891fe0780] reference picture missing during reorder
+[h264 @ 000001d891fe0780] reference picture missing during reorder
+[h264 @ 000001d891fe0780] Missing reference picture, default is 65546
+[h264 @ 000001d891fe0780] Missing reference picture, default is 65546
+[h264 @ 000001d89209ed00] reference picture missing during reorder
+[h264 @ 000001d89209ed00] Missing reference picture, default is 65550
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 2
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 0
+[h264 @ 000001d8920a5a80] decode_slice_header error
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 65538
+[h264 @ 000001d8920a4000] reference picture missing during reorder
+[h264 @ 000001d8920a4000] reference picture missing during reorder
+[h264 @ 000001d8920a4000] Missing reference picture, default is 65538
+[h264 @ 000001d8920a4000] Missing reference picture, default is 65538
+[h264 @ 000001d8925e0380] reference picture missing during reorder
+[h264 @ 000001d8925e0380] Missing reference picture, default is 65542
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 2
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 0
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 0
+[h264 @ 000001d8920a4000] reference picture missing during reorder
+[h264 @ 000001d8920a4000] Missing reference picture, default is 65544
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 0
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] reference picture missing during reorder
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 0
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 0
+[h264 @ 000001d8925e0380] reference picture missing during reorder
+[h264 @ 000001d8925e0380] Missing reference picture, default is 65556
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] reference picture missing during reorder
+[h264 @ 000001d8920a5a80] Missing reference picture, default is 0
+[h264 @ 000001d8920a5a80] decode_slice_header error
+[h264 @ 000001d891e6ea80] Missing reference picture, default is 65542
+[h264 @ 000001d8920a4000] Missing reference picture, default is 65542
+[h264 @ 000001d891fe0780] reference picture missing during reorder
+[h264 @ 000001d891fe0780] reference picture missing during reorder
+[h264 @ 000001d891fe0780] Missing reference picture, default is 65542
+[h264 @ 000001d891fe0780] Missing reference picture, default is 65542
+[h264 @ 000001d892780a80] reference picture missing during reorder
+[h264 @ 000001d892780a80] Missing reference picture, default is 65548
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d8920a5a80] co located POCs unavailable
+[h264 @ 000001d891e6ea80] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] reference picture missing during reorder
+[h264 @ 000001d893705400] Missing reference picture, default is 2
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d8937057c0] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] reference picture missing during reorder
+[h264 @ 000001d893705400] reference picture missing during reorder
+[h264 @ 000001d893705400] reference picture missing during reorder
+[h264 @ 000001d893705400] reference picture missing during reorder
+[h264 @ 000001d893705400] Missing reference picture, default is 0
+[h264 @ 000001d893705400] decode_slice_header error
+[h264 @ 000001d8937057c0] Missing reference picture, default is 65538
+[h264 @ 000001d893705b80] reference picture missing during reorder
+[h264 @ 000001d893705b80] reference picture missing during reorder
+[h264 @ 000001d893705b80] Missing reference picture, default is 65538
+[h264 @ 000001d893705b80] Missing reference picture, default is 65538
+[h264 @ 000001d893706a40] reference picture missing during reorder
+[h264 @ 000001d893706a40] Missing reference picture, default is 65542
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d8937057c0] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d8937057c0] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d893705400] co located POCs unavailable
+[h264 @ 000001d8937057c0] co located POCs unavailable
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 2
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb600] decode_slice_header error
+[h264 @ 000001d8936fb9c0] Missing reference picture, default is 65544
+[h264 @ 000001d8936fb240] Missing reference picture, default is 65544
+[h264 @ 000001d8936fab00] reference picture missing during reorder
+[h264 @ 000001d8936fab00] reference picture missing during reorder
+[h264 @ 000001d8936fab00] Missing reference picture, default is 65544
+[h264 @ 000001d8936fab00] Missing reference picture, default is 65544
+[h264 @ 000001d8936fc100] reference picture missing during reorder
+[h264 @ 000001d8936fc100] Missing reference picture, default is 65548
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb600] decode_slice_header error
+[h264 @ 000001d8936fb9c0] reference picture missing during reorder
+[h264 @ 000001d8936fb9c0] reference picture missing during reorder
+[h264 @ 000001d8936fb9c0] Missing reference picture, default is 65552
+[h264 @ 000001d8936fb9c0] Missing reference picture, default is 65552
+[h264 @ 000001d8936fbd80] reference picture missing during reorder
+[h264 @ 000001d8936fbd80] Missing reference picture, default is 65558
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb600] decode_slice_header error
+[h264 @ 000001d8936fb9c0] reference picture missing during reorder
+[h264 @ 000001d8936fb9c0] reference picture missing during reorder
+[h264 @ 000001d8936fb9c0] reference picture missing during reorder
+[h264 @ 000001d8936fb9c0] reference picture missing during reorder
+[h264 @ 000001d8936fb9c0] Missing reference picture, default is 0
+[h264 @ 000001d8936fb9c0] decode_slice_header error
+[h264 @ 000001d8936fb240] Missing reference picture, default is 65544
+[h264 @ 000001d8936fab00] reference picture missing during reorder
+[h264 @ 000001d8936fab00] reference picture missing during reorder
+[h264 @ 000001d8936fab00] Missing reference picture, default is 65544
+[h264 @ 000001d8936fab00] Missing reference picture, default is 65544
+[h264 @ 000001d892017f40] reference picture missing during reorder
+[h264 @ 000001d892017f40] Missing reference picture, default is 65550
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb240] reference picture missing during reorder
+[h264 @ 000001d8936fb240] Missing reference picture, default is 65540
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb9c0] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb9c0] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb600] decode_slice_header error
+[h264 @ 000001d8936fb9c0] Missing reference picture, default is 65558
+[h264 @ 000001d8936fb240] Missing reference picture, default is 65558
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 2
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb9c0] co located POCs unavailable
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] reference picture missing during reorder
+[h264 @ 000001d8936fb600] Missing reference picture, default is 0
+[h264 @ 000001d8936fb600] decode_slice_header error
+[h264 @ 000001d8936fb9c0] Missing reference picture, default is 65560
+[h264 @ 000001d8936fb240] reference picture missing during reorder
+[h264 @ 000001d8936fb240] reference picture missing during reorder
+[h264 @ 000001d8936fb240] Missing reference picture, default is 65560
+[h264 @ 000001d8936fb240] Missing reference picture, default is 65560
+[h264 @ 000001d8936fc100] reference picture missing during reorder
+[h264 @ 000001d8936fc100] Missing reference picture, default is 65566
+[h264 @ 000001d8936fb600] co located POCs unavailable
+[h264 @ 000001d8936fb600] co located POCs unavailable

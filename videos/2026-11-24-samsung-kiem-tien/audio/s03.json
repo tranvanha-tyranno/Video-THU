@@ -1,0 +1,15 @@
+{
+  "id": "s03",
+  "text": "Trước hết, đây là Sam-sung Ê-léc-trô-ních trong báo cáo hợp nhất, không phải cộng tất cả công ty có chữ Sam-sung. Lãi hoạt động là phần còn lại sau chi phí kinh doanh được tính vào chỉ tiêu này, trước những khoản như chi phí tài chính và thuế thu nhập. Tiền thực thu lại là chuyện khác. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư.",
+  "captionText": "Trước hết, đây là Samsung Electronics trong báo cáo hợp nhất, không phải cộng tất cả công ty có chữ Samsung. Lãi hoạt động là phần còn lại sau chi phí kinh doanh được tính vào chỉ tiêu này, trước những khoản như chi phí tài chính và thuế thu nhập. Tiền thực thu lại là chuyện khác. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư.",
+  "requestSHA256": "a77b38f8f66d561b053c1374765cde39bc69ade1a3eeff5be0e08cb226f692a7",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.38,
+  "sha256": "c8e6394cb551ad2eb317138723388d2b13d8a814a2a4f0e009fdb82518201902",
+  "wallSeconds": 11.171791600063443,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

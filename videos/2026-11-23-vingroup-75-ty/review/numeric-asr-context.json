@@ -1,0 +1,147 @@
+[
+  {
+    "scene": "05",
+    "recognizedText": "Từ đầu tháng 1 đến hết tháng 6 năm đó, có 181 ngày. Chiều tổng chi phí này cho số ngày, kết quả sắp xị 75 ,8 tỷ đồng mỗi ngày. Vậy, TOD có một cơ sở số học, nhưng tên đúng của tử số, dài hơn hai chữ tiền lãi.",
+    "numberLikeStrings": [
+      "1",
+      "6",
+      "181",
+      "75 ,8"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "06b",
+    "recognizedText": "Thuyết minh 32 tác tiếp, riêng lãi vai khoảng 12 .650 tỷ, chi phí phát hành hơn 1 .066 tỷ. Cộng lại mới ra con số trên tiêu đề, riêng lãi vai bình quân khoảng 69 ,9 tỷ mỗi ngày. Đây là chi phí sử dụng vốn khác với lợi nhuận kiếm được.",
+    "numberLikeStrings": [
+      "32",
+      "12 .650",
+      "1 .066",
+      "69 ,9"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "08",
+    "recognizedText": "Bây giờ đổi trang, ở báo cáo lưu chuyển tiền tệ, dòng tiền lãi vai đã trả là khoảng 12 .085 tỷ đồng. Nó nhỏ hơn tổng chi phí lãi vai và phát hành. Một dòng ghi nhận chi phí, một dòng theo tiền đã ra.",
+    "numberLikeStrings": [
+      "12 .085"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "09",
+    "recognizedText": "Nếu cũng chia trong 181 ngày, tiền lãi thực trả bình quân khoảng 66 ,8 tỷ mỗi ngày. Hai dòng khác cả phạm vi lẫn thời điểm, dòng chi phí còn gồm chi phí phát hành. Ví dụ sau chỉ giải thích sự lịch thời điểm, chưa đối chiếu hết trình lịch của tập đoàn.",
+    "numberLikeStrings": [
+      "181",
+      "66 ,8"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "11",
+    "recognizedText": "Còn một ngà đường nữa, chi phí đi vầy có thể được vốn hóa khi đủ điều kiện, khi ấy nó đi vào giá trị giữ án hoặc tài sản đang hình thành, thay vì đi ngay toàn bộ và chi phí của kỳ. Thuyết minh 17 ghi khoảng 1 .153 tỷ được vốn hóa trong kỳ, vì thế nhìn một dòng chi phí chưa chắc đã thấy hết chi phí đi vầy.",
+    "numberLikeStrings": [
+      "17",
+      "1 .153"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "15",
+    "recognizedText": "Báo cáo Xoát xét ghi nhận lợi nhuận sau thời hợp nhất khoảng 4 .540 tỷ đồng. Nếu lấy lợi nhuận này trừ tiếp hơn 13 .000 tỷ chi phí lãi vay và phát hành, mình đã tính chi phí 2 lần. Chi phí ghi trên báo cáo kết quả kinh doanh đã tham gia tính lợi nhuận rồi.",
+    "numberLikeStrings": [
+      "4 .540",
+      "13 .000",
+      "2"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "17",
+    "recognizedText": "Ở bản đã xóa xét này, lưu chuyển tiền thuân từ hoạt động kinh doanh dương khoảng 70 .749 tỷ đồng. Đây là dòng tiền thuân sau khi đã trừ tiền lại vai trả trong kỳ và thuế thu nhập doanh nghiệp đã nộp.",
+    "numberLikeStrings": [
+      "70 .749"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "18",
+    "recognizedText": "Vì vậy, dương tiền không đồng nghĩa kiếm được từ ngấy lợi nhuận. Ngay trên bảng, biến động tăng các khoản phải trả đóng góp hơn 65 .000 tỷ đồng. Dòng tiền kinh doanh bao gồn cả biến động vốn lưu động, khoản điều chỉnh này giúp dòng tiền thần tăng, nhưng chưa cho biết từng nghĩa vụ sẽ đến hạn khi nào.",
+    "numberLikeStrings": [
+      "65 .000"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "20",
+    "recognizedText": "Ở ngăn đầu tư, tiền thuân lại âm khoảng 93 .034 tỷ đồng, dong này tổng hợp nhiều hoạt động đầu tư chứ không chỉ xây nhà máy. Nó giải thích vì sao, dong tiền kinh doanh rường vẫn có thể đi cùng nhu cầu huy động thêm vốn.",
+    "numberLikeStrings": [
+      "93 .034"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "21",
+    "recognizedText": "gép 3 ngàn lại, đầu kỳ khoảng 42 .582 tỷ tiền và tương đương tiền. Cộng dòng kinh doanh, chư phần đầu tư dòng, cộng dòng tài chính, rồi điều chỉnh tỳ giá. Cuối kỳ còn khoảng 74 .760 tỷ. Các dòng phải nối được với nhau như thế.",
+    "numberLikeStrings": [
+      "3",
+      "42 .582",
+      "74 .760"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "22",
+    "recognizedText": "Bây giờ xoay ngăn tài chính, 6 tháng đó, tiền thu từ đi vai khoảng 130 .467 tỷ, tiền trà nợ gốc vai khoảng 78 .158 tỷ. Như vậy, có cả vai mới lẫn trà nợ, chứ không phải chỉ 1 triều chất nợ lên.",
+    "numberLikeStrings": [
+      "6",
+      "130 .467",
+      "78 .158",
+      "1"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "23",
+    "recognizedText": "Tránh lịch riêng hai dòng này khoảng 52 .309 tỷ đồng. Đây là tiền tài trợ, không phải doanh thu bán hàng, cũng không phải lợi nhuận. Nhờ vai thêm, số dư tiền có thể tăng, nhưng đi kem nó là nghĩa vụ trong tương lai, vì thế số dư tiền cần được đọc cùng nguồn tạo ra nó.",
+    "numberLikeStrings": [
+      "52 .309"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "28",
+    "recognizedText": "Thử một mô hình hoàn toàn giả định, không phải số liệu Vingroup, tạ bỏ qua các chi phí khác. Giữ án vai và đầu tư 100 trả 10 tiền lại mỗi năm gốc trả cuối năm 2 khi thu về 120, tổng thu vừa đủ gốc và lại. Nhưng năm đầu chưa bán được gì thì lấy đâu ra 10 để trả.",
+    "numberLikeStrings": [
+      "100",
+      "10",
+      "2",
+      "120",
+      "10"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "33",
+    "recognizedText": "Vậy con số mở đầu nói gì? Trong 6 tháng đầu năm 2025, chi phí lãi vai và phát hành bình quân khoảng 75 ,8 tỷ mỗi ngày. Con tiên lãi thực trà bình quân khoảng 66 ,8 tỷ, cả 2 đều lớn, nhưng không thể dùng thay cho nhau.",
+    "numberLikeStrings": [
+      "6",
+      "2025",
+      "75 ,8",
+      "66 ,8",
+      "2"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  },
+  {
+    "scene": "34",
+    "recognizedText": "Để lúc mình kiểm tra nguồn, đã có báo cáo quý 3 năm 2026. Đây là báo cáo quý không có xoát xét độc lập đi kèm. Nguyễn kế chiến tháng, giọng trí phí y vầy ghi hơn 28 .830 tỷ. Khác kỳ và cách trình bày, nên không so ngang máy móc, càng không áp số kỳ cũ cho hôm nay.",
+    "numberLikeStrings": [
+      "3",
+      "2026",
+      "28 .830"
+    ],
+    "scope": "Automatic recognizer; numbers and context manually compared to exact script/source labels; not listening or phoneme verification."
+  }
+]

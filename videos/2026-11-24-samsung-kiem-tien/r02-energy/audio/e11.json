@@ -1,0 +1,15 @@
+{
+  "id": "e11",
+  "text": "Vậy cứ xây thêm xưởng là xong? Nút tăng sản lượng không dễ bấm như thế. Cần nhà xưởng, thiết bị và quy trình chạy ổn định. Làm ra rồi còn phải kiểm tra. Khay đạt đi tiếp, khay chưa đạt phải xử lý. Tiền đầu tư hôm nay chưa lập tức biến thành lô hàng tốt giao được ngày mai.",
+  "captionText": "Vậy cứ xây thêm xưởng là xong? Nút tăng sản lượng không dễ bấm như thế. Cần nhà xưởng, thiết bị và quy trình chạy ổn định. Làm ra rồi còn phải kiểm tra. Khay đạt đi tiếp, khay chưa đạt phải xử lý. Tiền đầu tư hôm nay chưa lập tức biến thành lô hàng tốt giao được ngày mai.",
+  "requestSHA256": "cc918ce712c4142fd95200bf29b73103fb2479aed8eab611cd9b117fbdb8db42",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.0,
+  "sha256": "1d6168ee7977f819ffdbe8c43e4170390a68a4a2750950d5dda8fad34b6a2756",
+  "wallSeconds": 17.598697599954903,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

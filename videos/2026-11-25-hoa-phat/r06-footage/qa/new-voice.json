@@ -1,0 +1,261 @@
+[
+  {
+    "scene": "P01",
+    "start": 1017100,
+    "end": 1159180,
+    "text": "Giả sử anh Lương đã mua cổ phiếu trước ngày Hòa Phát báo lãi.",
+    "file": "a85f39d311a72d01.wav"
+  },
+  {
+    "scene": "P01",
+    "start": 1172265,
+    "end": 1295145,
+    "text": "Tin tốt vừa công bố có làm anh trả thêm tiền không?",
+    "file": "1e0cbe986cb20335.wav"
+  },
+  {
+    "scene": "P01",
+    "start": 1308230,
+    "end": 1411910,
+    "text": "Còn tùy trước đó anh đã kỳ vọng bao nhiêu.",
+    "file": "2117f86f2b6a7eb8.wav"
+  },
+  {
+    "scene": "P01",
+    "start": 1424995,
+    "end": 1609315,
+    "text": "Nếu kết quả đúng như anh đoán, tin tốt ấy có thể đã nằm trong giá.",
+    "file": "12737a5e05f5c05c.wav"
+  },
+  {
+    "scene": "P02",
+    "start": 2577100,
+    "end": 2795980,
+    "text": "Ở Dung Quất, Hòa Phát có thể làm ra nhiều thép hơn khi dây chuyền chạy gần hết công suất.",
+    "file": "c8d5ff45aca363df.wav"
+  },
+  {
+    "scene": "P02",
+    "start": 2916020,
+    "end": 3096500,
+    "text": "Nhưng mở rộng được đầu ra mới là chuyện quyết định nhà máy bán được bao nhiêu.",
+    "file": "e391ae98bbc57060.wav"
+  },
+  {
+    "scene": "P03",
+    "start": 5212300,
+    "end": 5335180,
+    "text": "Thép cuộn cán nóng là một đầu mối đáng chú ý.",
+    "file": "c203c5cbab3db15c.wav"
+  },
+  {
+    "scene": "P03",
+    "start": 5407540,
+    "end": 5614900,
+    "text": "Theo Chứng khoán Á Châu, tiêu thụ thép cuộn tăng mạnh đã góp vào kết quả quý ba.",
+    "file": "5ed41999d9edd5c6.wav"
+  },
+  {
+    "scene": "P03-after",
+    "start": 5637600,
+    "end": 5768160,
+    "text": "Lãi của tập đoàn còn bao gồm nhiều hoạt động khác.",
+    "file": "a7b02c32a81ee187.wav"
+  },
+  {
+    "scene": "scope",
+    "start": 6170400,
+    "end": 6297120,
+    "text": "Đó không phải khoản lãi ghi riêng cho một cuộn thép.",
+    "file": "483cf3eeb8758d38.wav"
+  },
+  {
+    "scene": "P04",
+    "start": 7095500,
+    "end": 7287500,
+    "text": "Nhà máy càng lớn, chuyện chia tiền khấu hao cho mỗi tấn thép càng quan trọng.",
+    "file": "66fd06625f2f01b2.wav"
+  },
+  {
+    "scene": "P04",
+    "start": 7334580,
+    "end": 7461300,
+    "text": "Lò thép không nhỏ lại chỉ vì hôm nay bán ít hàng.",
+    "file": "07bb7b32b72d7420.wav"
+  },
+  {
+    "scene": "P04-after",
+    "start": 7484000,
+    "end": 7595360,
+    "text": "Cùng một dây chuyền, thử chạy thêm một ca.",
+    "file": "bc92c7c9ba6d19fe.wav"
+  },
+  {
+    "scene": "P05",
+    "start": 7647500,
+    "end": 7820300,
+    "text": "Nếu bán được nhiều thép hơn, tiền khấu hao có thể chia cho nhiều tấn hàng hơn.",
+    "file": "f2e9d72efc0681c1.wav"
+  },
+  {
+    "scene": "P05",
+    "start": 7921460,
+    "end": 8040500,
+    "text": "Chi phí trên mỗi tấn nhờ vậy có thể giảm.",
+    "file": "d7791d5551bfd81f.wav"
+  },
+  {
+    "scene": "P05-after",
+    "start": 8063200,
+    "end": 8201440,
+    "text": "Nhưng khách phải mua thì lợi thế ấy mới thành lãi.",
+    "file": "407b0646f48d2240.wav"
+  },
+  {
+    "scene": "P06",
+    "start": 9484300,
+    "end": 9595660,
+    "text": "Còn một độ trễ khá thú vị ở đầu vào.",
+    "file": "c3796dbc35b79971.wav"
+  },
+  {
+    "scene": "P06",
+    "start": 9633760,
+    "end": 9929440,
+    "text": "Theo phân tích của Chứng khoán Á Châu, nguyên liệu mua rẻ từ trước có thể giúp giữ biên lãi, ngay khi giá mua mới đã tăng.",
+    "file": "e4c849cb4f94371c.wav"
+  },
+  {
+    "scene": "P06",
+    "start": 9967540,
+    "end": 10059700,
+    "text": "Điều có lợi hôm nay chưa chắc lặp lại.",
+    "file": "6a33f126cbba3884.wav"
+  },
+  {
+    "scene": "P07",
+    "start": 10077900,
+    "end": 10235340,
+    "text": "Đến lượt dùng lô nguyên liệu đắt hơn, lợi thế đó có thể mỏng đi.",
+    "file": "09a857013f8efe4c.wav"
+  },
+  {
+    "scene": "P07",
+    "start": 10276960,
+    "end": 10530400,
+    "text": "Bởi vậy, người mua cổ phiếu không thể cứ lấy mức lãi của quý vừa rồi nhân lên cho cả năm sau.",
+    "file": "1f8789fd24d6e752.wav"
+  },
+  {
+    "scene": "P07",
+    "start": 10572020,
+    "end": 10656500,
+    "text": "Phải tính cả chi phí thay thế.",
+    "file": "06a0efb720b293e5.wav"
+  },
+  {
+    "scene": "P08",
+    "start": 12933900,
+    "end": 13160460,
+    "text": "Cùng một giá bán thép, xưởng giữ được bao nhiêu tiền còn tùy giá mua nguyên liệu cho lô kế tiếp.",
+    "file": "c0b4af136036b8e5.wav"
+  },
+  {
+    "scene": "P08",
+    "start": 13223540,
+    "end": 13296500,
+    "text": "Đó mới là chỗ dễ bỏ sót.",
+    "file": "950f41ac45daba2d.wav"
+  },
+  {
+    "scene": "P08-after",
+    "start": 13319200,
+    "end": 13438240,
+    "text": "Chỉ cần đầu vào đắt thêm, phép tính đã khác.",
+    "file": "57adec751094dd41.wav"
+  },
+  {
+    "scene": "P09",
+    "start": 15756300,
+    "end": 15906060,
+    "text": "Sản xuất đều không có nghĩa tháng nào khách cũng lấy hàng đều.",
+    "file": "ce49514bc3f4612c.wav"
+  },
+  {
+    "scene": "P09",
+    "start": 15973300,
+    "end": 16146100,
+    "text": "Nếu khách lùi ngày nhận, một phần kết quả có thể chuyển sang kỳ sau.",
+    "file": "7d917c8faca6d594.wav"
+  },
+  {
+    "scene": "P09-after",
+    "start": 16168800,
+    "end": 16299360,
+    "text": "Đến đây, hãy tách hàng đang đợi với hàng đã giao.",
+    "file": "4be06b147df4c87c.wav"
+  },
+  {
+    "scene": "three",
+    "start": 18775200,
+    "end": 18955680,
+    "text": "Mốc kết thúc thuộc báo cáo tháng mười một. Không thể lấy ngày hôm nay thay vào đó.",
+    "file": "46a7937c0972c3d2.wav"
+  },
+  {
+    "scene": "P10",
+    "start": 19037900,
+    "end": 19206860,
+    "text": "Một nhà đầu tư có thể nhìn thấy biên lãi tốt mà vẫn không mua thêm.",
+    "file": "312a34f7fdb4a89c.wav"
+  },
+  {
+    "scene": "P10",
+    "start": 19236660,
+    "end": 19413300,
+    "text": "Nếu giá đã tính trước tin tốt, điều họ chờ là một bất ngờ lớn hơn.",
+    "file": "1dc97aabcf51144d.wav"
+  },
+  {
+    "scene": "P10-after",
+    "start": 19436000,
+    "end": 19562720,
+    "text": "Đó là một khả năng, không phải kết luận ai đã bán.",
+    "file": "fb971091d1dcf61b.wav"
+  },
+  {
+    "scene": "P11",
+    "start": 21945100,
+    "end": 22187020,
+    "text": "Có người tin Hòa Phát sẽ bán được nhiều thép hơn, nhưng vẫn muốn chừa khoảng an toàn cho giá nguyên liệu.",
+    "file": "3fc08ed0c45c22b6.wav"
+  },
+  {
+    "scene": "P11",
+    "start": 22207200,
+    "end": 22364640,
+    "text": "Hai người cùng dự báo một mức lãi vẫn có thể trả hai mức giá.",
+    "file": "2895a84fa8f53257.wav"
+  },
+  {
+    "scene": "P11",
+    "start": 22384820,
+    "end": 22488500,
+    "text": "Khác nhau ở cái giá của việc chờ đợi.",
+    "file": "0a5610e3f31b0539.wav"
+  },
+  {
+    "scene": "P12",
+    "start": 25711200,
+    "end": 25945440,
+    "text": "Vì thế, dự báo lợi nhuận tốt hơn chưa chắc kéo định giá lên, nếu phần bù rủi ro cũng tăng.",
+    "file": "3f28d5446b28e3c3.wav"
+  },
+  {
+    "scene": "P12-after",
+    "start": 26031200,
+    "end": 26173280,
+    "text": "Đó là cách định giá, không phải lý do của mọi lệnh bán.",
+    "file": "78eb4c1d60b7cf94.wav"
+  }
+]

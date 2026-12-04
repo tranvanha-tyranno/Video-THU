@@ -1,0 +1,428 @@
+{
+  "audioSHA256": "185661e07db28c4882d185e042d234520b78b6a780f59a1d5d1fd6e639a0a952",
+  "text": "Chị tàn hỏi tiếp, vậy cứ vai mới trả cụ là nguy hiểm à? Cú đèn đáp chưa thể kết luận như thế? Tái cấp vốn có thể kéo dài thời gian cho một dự án. Nhưng nếu vốn mới đắt hơn, khó vai hơn, hoặc tiền bán hàng về chậm hơn dự tính, khoảng đẹp sẽ mỏng đi. Điều cần theo dõi là điều kiện có giữ được không?",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "text": " Chị",
+      "probability": 0.7147128880023956
+    },
+    {
+      "start": 0.18,
+      "end": 0.28,
+      "text": " tàn",
+      "probability": 0.48699115216732025
+    },
+    {
+      "start": 0.28,
+      "end": 0.44,
+      "text": " hỏi",
+      "probability": 0.9943515658378601
+    },
+    {
+      "start": 0.44,
+      "end": 0.64,
+      "text": " tiếp,",
+      "probability": 0.9399539828300476
+    },
+    {
+      "start": 0.92,
+      "end": 1.0,
+      "text": " vậy",
+      "probability": 0.8207445740699768
+    },
+    {
+      "start": 1.0,
+      "end": 1.2,
+      "text": " cứ",
+      "probability": 0.940696656703949
+    },
+    {
+      "start": 1.2,
+      "end": 1.38,
+      "text": " vai",
+      "probability": 0.5732195973396301
+    },
+    {
+      "start": 1.38,
+      "end": 1.62,
+      "text": " mới",
+      "probability": 0.9959618449211121
+    },
+    {
+      "start": 1.62,
+      "end": 1.9,
+      "text": " trả",
+      "probability": 0.7858597636222839
+    },
+    {
+      "start": 1.9,
+      "end": 2.08,
+      "text": " cụ",
+      "probability": 0.6338051110506058
+    },
+    {
+      "start": 2.08,
+      "end": 2.2,
+      "text": " là",
+      "probability": 0.9750027656555176
+    },
+    {
+      "start": 2.2,
+      "end": 2.32,
+      "text": " nguy",
+      "probability": 0.974215567111969
+    },
+    {
+      "start": 2.32,
+      "end": 2.56,
+      "text": " hiểm",
+      "probability": 0.9935194253921509
+    },
+    {
+      "start": 2.56,
+      "end": 2.68,
+      "text": " à?",
+      "probability": 0.7149771451950073
+    },
+    {
+      "start": 3.04,
+      "end": 3.14,
+      "text": " Cú",
+      "probability": 0.8241806626319885
+    },
+    {
+      "start": 3.14,
+      "end": 3.32,
+      "text": " đèn",
+      "probability": 0.9473786056041718
+    },
+    {
+      "start": 3.32,
+      "end": 3.56,
+      "text": " đáp",
+      "probability": 0.9442561566829681
+    },
+    {
+      "start": 3.56,
+      "end": 3.94,
+      "text": " chưa",
+      "probability": 0.6403902173042297
+    },
+    {
+      "start": 3.94,
+      "end": 4.12,
+      "text": " thể",
+      "probability": 0.9963562488555908
+    },
+    {
+      "start": 4.12,
+      "end": 4.28,
+      "text": " kết",
+      "probability": 0.9266357123851776
+    },
+    {
+      "start": 4.28,
+      "end": 4.44,
+      "text": " luận",
+      "probability": 0.921568363904953
+    },
+    {
+      "start": 4.44,
+      "end": 4.56,
+      "text": " như",
+      "probability": 0.9968194961547852
+    },
+    {
+      "start": 4.56,
+      "end": 4.76,
+      "text": " thế?",
+      "probability": 0.999380350112915
+    },
+    {
+      "start": 5.3,
+      "end": 5.44,
+      "text": " Tái",
+      "probability": 0.8797656893730164
+    },
+    {
+      "start": 5.44,
+      "end": 5.62,
+      "text": " cấp",
+      "probability": 0.936700701713562
+    },
+    {
+      "start": 5.62,
+      "end": 5.82,
+      "text": " vốn",
+      "probability": 0.9151606857776642
+    },
+    {
+      "start": 5.82,
+      "end": 5.96,
+      "text": " có",
+      "probability": 0.992146909236908
+    },
+    {
+      "start": 5.96,
+      "end": 6.1,
+      "text": " thể",
+      "probability": 0.9952853322029114
+    },
+    {
+      "start": 6.1,
+      "end": 6.3,
+      "text": " kéo",
+      "probability": 0.9610858857631683
+    },
+    {
+      "start": 6.3,
+      "end": 6.52,
+      "text": " dài",
+      "probability": 0.9673482179641724
+    },
+    {
+      "start": 6.52,
+      "end": 6.68,
+      "text": " thời",
+      "probability": 0.9892127513885498
+    },
+    {
+      "start": 6.68,
+      "end": 6.94,
+      "text": " gian",
+      "probability": 0.9945994317531586
+    },
+    {
+      "start": 6.94,
+      "end": 7.08,
+      "text": " cho",
+      "probability": 0.5555891394615173
+    },
+    {
+      "start": 7.08,
+      "end": 7.22,
+      "text": " một",
+      "probability": 0.904227614402771
+    },
+    {
+      "start": 7.22,
+      "end": 7.34,
+      "text": " dự",
+      "probability": 0.9596186876296997
+    },
+    {
+      "start": 7.34,
+      "end": 8.0,
+      "text": " án.",
+      "probability": 0.9992222487926483
+    },
+    {
+      "start": 8.0,
+      "end": 8.24,
+      "text": " Nhưng",
+      "probability": 0.9897666573524475
+    },
+    {
+      "start": 8.24,
+      "end": 8.36,
+      "text": " nếu",
+      "probability": 0.9949980974197388
+    },
+    {
+      "start": 8.36,
+      "end": 8.58,
+      "text": " vốn",
+      "probability": 0.9958564937114716
+    },
+    {
+      "start": 8.58,
+      "end": 8.7,
+      "text": " mới",
+      "probability": 0.9979026317596436
+    },
+    {
+      "start": 8.7,
+      "end": 8.88,
+      "text": " đắt",
+      "probability": 0.87044358253479
+    },
+    {
+      "start": 8.88,
+      "end": 9.02,
+      "text": " hơn,",
+      "probability": 0.9972338080406189
+    },
+    {
+      "start": 9.32,
+      "end": 9.44,
+      "text": " khó",
+      "probability": 0.9963937997817993
+    },
+    {
+      "start": 9.44,
+      "end": 9.62,
+      "text": " vai",
+      "probability": 0.8256785869598389
+    },
+    {
+      "start": 9.62,
+      "end": 9.84,
+      "text": " hơn,",
+      "probability": 0.9946829676628113
+    },
+    {
+      "start": 10.08,
+      "end": 10.24,
+      "text": " hoặc",
+      "probability": 0.9980830550193787
+    },
+    {
+      "start": 10.24,
+      "end": 10.46,
+      "text": " tiền",
+      "probability": 0.9663265943527222
+    },
+    {
+      "start": 10.46,
+      "end": 10.64,
+      "text": " bán",
+      "probability": 0.9602563977241516
+    },
+    {
+      "start": 10.64,
+      "end": 10.84,
+      "text": " hàng",
+      "probability": 0.9815124273300171
+    },
+    {
+      "start": 10.84,
+      "end": 10.98,
+      "text": " về",
+      "probability": 0.3603002429008484
+    },
+    {
+      "start": 10.98,
+      "end": 11.22,
+      "text": " chậm",
+      "probability": 0.8934473991394043
+    },
+    {
+      "start": 11.22,
+      "end": 11.36,
+      "text": " hơn",
+      "probability": 0.9939590692520142
+    },
+    {
+      "start": 11.36,
+      "end": 11.54,
+      "text": " dự",
+      "probability": 0.9002706706523895
+    },
+    {
+      "start": 11.54,
+      "end": 11.78,
+      "text": " tính,",
+      "probability": 0.9958194196224213
+    },
+    {
+      "start": 12.1,
+      "end": 12.24,
+      "text": " khoảng",
+      "probability": 0.9104922115802765
+    },
+    {
+      "start": 12.24,
+      "end": 12.48,
+      "text": " đẹp",
+      "probability": 0.8522168199221293
+    },
+    {
+      "start": 12.48,
+      "end": 12.66,
+      "text": " sẽ",
+      "probability": 0.9131553769111633
+    },
+    {
+      "start": 12.66,
+      "end": 12.88,
+      "text": " mỏng",
+      "probability": 0.984615166982015
+    },
+    {
+      "start": 12.88,
+      "end": 13.04,
+      "text": " đi.",
+      "probability": 0.9956099390983582
+    },
+    {
+      "start": 13.5,
+      "end": 13.64,
+      "text": " Điều",
+      "probability": 0.9217032988866171
+    },
+    {
+      "start": 13.64,
+      "end": 13.78,
+      "text": " cần",
+      "probability": 0.9976498484611511
+    },
+    {
+      "start": 13.78,
+      "end": 13.94,
+      "text": " theo",
+      "probability": 0.9924560785293579
+    },
+    {
+      "start": 13.94,
+      "end": 14.24,
+      "text": " dõi",
+      "probability": 0.9815187255541483
+    },
+    {
+      "start": 14.24,
+      "end": 14.32,
+      "text": " là",
+      "probability": 0.9904986023902893
+    },
+    {
+      "start": 14.32,
+      "end": 14.46,
+      "text": " điều",
+      "probability": 0.9944158792495728
+    },
+    {
+      "start": 14.46,
+      "end": 14.72,
+      "text": " kiện",
+      "probability": 0.9901060461997986
+    },
+    {
+      "start": 14.72,
+      "end": 14.86,
+      "text": " có",
+      "probability": 0.978765070438385
+    },
+    {
+      "start": 14.86,
+      "end": 15.06,
+      "text": " giữ",
+      "probability": 0.9632866382598877
+    },
+    {
+      "start": 15.06,
+      "end": 15.16,
+      "text": " được",
+      "probability": 0.997886598110199
+    },
+    {
+      "start": 15.16,
+      "end": 15.3,
+      "text": " không?",
+      "probability": 0.991366446018219
+    }
+  ],
+  "tokenSimilarity": 0.9285714285714286,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

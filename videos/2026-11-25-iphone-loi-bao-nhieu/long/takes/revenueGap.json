@@ -1,0 +1,27 @@
+{
+  "id": "revenueGap",
+  "kind": "book",
+  "label": "Doanh thu iPhone",
+  "value": "Có số",
+  "pose": "05-questioning",
+  "beats": [
+    {
+      "caption": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán iPhone trong cả năm.",
+      "spoken": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán ai phôn trong cả năm.",
+      "file": "de3b9b92d03271b4.wav",
+      "samples": 172800
+    },
+    {
+      "caption": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Apple ghi cho chiếc đó và giá vốn gắn với nó.",
+      "spoken": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Áp pồ ghi cho chiếc đó và giá vốn gắn với nó.",
+      "file": "7656b3c38401fdea.wav",
+      "samples": 307200
+    },
+    {
+      "caption": "Hãy thử lật sang ô giá vốn riêng của iPhone. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau.",
+      "spoken": "Hãy thử lật sang ô giá vốn riêng của ai phôn. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau.",
+      "file": "16d120360107ad1b.wav",
+      "samples": 295680
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "u14",
+  "captionText": "Khoản này giúp giải thích lợi nhuận được ghi nhận. Muốn biết kết quả có lặp lại được không, phải nhìn cả nguồn tạo ra nó. Còn đã nhận tiền lúc nào, cuối kỳ còn bao nhiêu và đã dùng vào đâu, riêng dòng thu nhập này chưa cho biết. Nguồn lợi nhuận và lịch tiền về vẫn là hai câu hỏi.",
+  "text": "Khoản này giúp giải thích lợi nhuận được ghi nhận. Muốn biết kết quả có lặp lại được không, phải nhìn cả nguồn tạo ra nó. Còn đã nhận tiền lúc nào, cuối kỳ còn bao nhiêu và đã dùng vào đâu, riêng dòng thu nhập này chưa cho biết. Nguồn lợi nhuận và lịch tiền về vẫn là hai câu hỏi.",
+  "requestSHA256": "3be0109ade5ad26fa24c8fd8dbcf6d2c82343262f61f01379e67030eb367b439",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.39,
+  "sha256": "ee871b149345e5696769da92df437365fb58d2ccba1585bdb1ede0c05f1b635f",
+  "wallSeconds": 15.429100999957882,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

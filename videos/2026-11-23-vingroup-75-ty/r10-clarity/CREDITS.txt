@@ -1,0 +1,19 @@
+Vingroup r10 — local master, no publication
+Exact local OVA6 narration/music/SFX mix retained from r09; no new synthesis, no stretch.
+Music sources and license receipts retained in r09/audio/music-manifest.json; online educational/social use, no standalone redistribution or Content ID.
+SFX: Kenney Interface Sounds and Impact Sounds, CC0. https://kenney.nl/assets/interface-sounds / https://kenney.nl/assets/impact-sounds
+Sound-pass workflow credit: Voxyz / sound-effects skill https://x.com/Voxyz_ai/status/2109358372873183564
+Report: Vingroup BCTC hợp nhất soát xét6T2025, https://vingroup.net/quan-he-co-dong/bao-cao-tai-chinh/2025
+Visuals below establish entity/context only. No generic worksite or handover stock remains. No transaction of a named company/person is asserted from photographs.
+Music: Pilates and Yoga — Arulo — https://mixkit.co/free-stock-music/ambient/ — Mixkit Stock Music Free License
+Music: Your Breath — Eugenio Mininni — https://mixkit.co/free-stock-music/tag/corporate/ — Mixkit Stock Music Free License
+Music: Other World — Lily J — https://mixkit.co/free-stock-music/chillout/?page=2 — Mixkit Stock Music Free License
+Photo: times-city.jpg — Nguyen QuocTrung — https://commons.wikimedia.org/wiki/File:VinGroup_Times_City.jpg — CC BY-SA 4.0 — further r10 crop [0, 0, 1920, 970] — SHA256 36bc5511669561075947604e37aabc9896f5b7b92d511834c6054e746c53b3ad
+Photo: central-river.jpg — Christine und Hagen Graf — https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg — CC BY 2.0 — further r10 crop [0, 0, 1920, 940] — SHA256 66259cc654a3844c5368f14c1441b59836f3896ee16e39ee0c28d90902297448
+Photo: vf8-side-safe.jpg — Alexander Migl — https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8474.jpg — CC BY-SA 4.0 — further r10 crop none — SHA256 3b3b953bdd5f2decff2e6048f8ab8b0ed4def4196105021855e4ceab19a18544
+Photo: royal-city.jpg — Ltn12345 — https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City.jpg — CC BY-SA 4.0 — further r10 crop none — SHA256 8e19f7a2427ddd93c5d8669865a5cba8afd542f12f96f089c5ade24e47c262c5
+Photo: royal-entrance.jpg — Ltn12345 — https://commons.wikimedia.org/wiki/File:Vinhomes_Royal_City_Hanoi.jpg — CC BY-SA 4.0 — further r10 crop none — SHA256 e1763e3f4bed6f69e4306800c7de13ffa7e886a44f0d1b93db04a454dd6ea4d4
+Photo: landmark-night.jpg — Toanvungtau — https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg — CC BY-SA 4.0 — further r10 crop none — SHA256 65f768dc426de20acf40b5b80cf15e5f6c3e6edbf919f3f02bc1d4fd76ed039b
+Original image bytes/crop lineage retained in prior source receipts; no creator watermark erased. CC BY-SA derivatives retain their recorded attribution/share-alike terms.
+User-supplied18-expression owl family; local Baloo2/BeVietnamPro fonts.
+Optional SRT separate; no burned full-sentence captions. Actual source pixels retain their original written data.

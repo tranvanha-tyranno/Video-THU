@@ -1,0 +1,27 @@
+{
+  "id": "rd",
+  "kind": "bench",
+  "label": "Phát triển qua nhiều đời máy",
+  "value": "",
+  "pose": "16-confident",
+  "beats": [
+    {
+      "caption": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại.",
+      "spoken": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại.",
+      "file": "36b4f83923f83141.wav",
+      "samples": 234240
+    },
+    {
+      "caption": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ.",
+      "spoken": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ.",
+      "file": "111f26dff6155a40.wav",
+      "samples": 357120
+    },
+    {
+      "caption": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi.",
+      "spoken": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi.",
+      "file": "e086817995636a42.wav",
+      "samples": 288000
+    }
+  ]
+}

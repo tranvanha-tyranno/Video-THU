@@ -1,0 +1,25 @@
+{
+  "runtimeSeconds": 530.0,
+  "frames": 15900,
+  "footageFrames": 3180,
+  "chapters": {
+    "Một chiếc iPhone 30 triệu": 0,
+    "Tách thuế khỏi hóa đơn": 1215,
+    "Từ linh kiện tới giá vốn": 2839,
+    "Apple công bố gì?": 4555,
+    "Một tỷ lệ cho nhiều sản phẩm": 6270,
+    "Phép tính 10,9 triệu": 7387,
+    "Một chiếc máy, hai hóa đơn": 9016,
+    "Từ lãi gộp tới lãi ròng": 11702,
+    "Thiết bị và dịch vụ": 13439,
+    "Ba câu hỏi để kiểm con số": 14569
+  },
+  "trackHashes": {
+    "video": "2c90eba22523b3d04f30421eac1ff9391ff10b50bbc18c27d753f2497699ad99",
+    "audio": "d079251b7851a6e4355a9cafaaa0765a0a47578980d377ea7fa0b256b7fac7bf"
+  },
+  "LUFS": -16.3,
+  "truePeak": -4.5,
+  "srtCues": 182,
+  "fullDecode": true
+}

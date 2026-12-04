@@ -1,0 +1,15 @@
+{
+  "id": "s08",
+  "captionText": "Đến đây, bạn có thể hỏi: lãi vay lớn thế thì công ty còn có lãi không? Quay lại trang mười, lợi nhuận sau thuế vẫn dương khoảng bốn nghìn năm trăm bốn mươi tỷ đồng. Tiền lãi vay đã được tính trong kết quả này rồi. Mình không trừ thêm một lần nữa.",
+  "text": "Đến đây, bạn có thể hỏi: lãi vay lớn thế thì công ty còn có lãi không? Quay lại trang mười, lợi nhuận sau thuế vẫn dương khoảng bốn nghìn năm trăm bốn mươi tỷ đồng. Tiền lãi vay đã được tính trong kết quả này rồi. Mình không trừ thêm một lần nữa.",
+  "requestSHA256": "9388498e57742d7a7e2a0b4b35c9b2a40e262582c9482a5245269a1d2b958745",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.39,
+  "sha256": "38b1ec62ee5edaa86a6897b192a2dfb88a647a14f4b63205d262e087ad503814",
+  "wallSeconds": 13.998058500001207,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

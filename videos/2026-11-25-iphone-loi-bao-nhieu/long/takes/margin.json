@@ -1,0 +1,27 @@
+{
+  "id": "margin",
+  "kind": "margin",
+  "label": "",
+  "value": "",
+  "pose": "13-point-left",
+  "beats": [
+    {
+      "caption": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Products và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm.",
+      "spoken": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Pró đấc và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm.",
+      "file": "55c9c29ff0e6c85a.wav",
+      "samples": 407040
+    },
+    {
+      "caption": "Nhóm sản phẩm ở đây có iPhone, máy Mac, iPad, thiết bị đeo, đồ gia dụng và phụ kiện.",
+      "spoken": "Nhóm sản phẩm ở đây có ai phôn, máy mác, ai pát, thiết bị đeo, đồ gia dụng và phụ kiện.",
+      "file": "ddb07904718561c2.wav",
+      "samples": 238080
+    },
+    {
+      "caption": "Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.",
+      "spoken": "Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.",
+      "file": "332647dfcd920edd.wav",
+      "samples": 291840
+    }
+  ]
+}

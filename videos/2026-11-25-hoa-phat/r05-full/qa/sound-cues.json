@@ -1,0 +1,281 @@
+[
+  {
+    "frame": 2875,
+    "scene": "base",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Tưởng tượng bạn đặt hai chiếc thước cạnh nhau.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 3029,
+    "scene": "base",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Chiếc còn lại phải vươn qua cả những năm xa hơn.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 3773,
+    "scene": "scope",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Con số trên báo cáo gom kết quả của các hoạt động trong phạm vi hợp nhất.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 3872,
+    "scene": "scope",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Nó không phải tiền lãi ghi riêng trên phiếu của cuộn thép trong ảnh.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 3995,
+    "scene": "scope",
+    "action": "steel",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Hai cuộn trông y như nhau cũng có thể để lại hai khoản lãi khác nhau.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 5204,
+    "scene": "flow",
+    "action": "press",
+    "gain": 0.032,
+    "duration": 0.73,
+    "trigger": "Phôi tấm còn phải qua công đoạn cán mới thành dải thép, rồi dải thép được cuộn lại.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 5277,
+    "scene": "flow",
+    "action": "steel",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Phôi tấm còn phải qua công đoạn cán mới thành dải thép, rồi dải thép được cuộn lại.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 5601,
+    "scene": "flow",
+    "action": "steel",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Đến cuối dây chuyền, xưởng có thêm thành phẩm.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 6769,
+    "scene": "inventory",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Người thợ ghi vào sổ kho: thêm một cuộn.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 7067,
+    "scene": "inventory",
+    "action": "press",
+    "gain": 0.032,
+    "duration": 0.73,
+    "trigger": "Khi khách tới nhận, người vận hành mới chuyển hàng từ bệ sang xe.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 7143,
+    "scene": "inventory",
+    "action": "steel",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Khi khách tới nhận, người vận hành mới chuyển hàng từ bệ sang xe.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 7180,
+    "scene": "inventory",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Trên sổ, chỗ hàng vừa giao không còn nằm trong phần hàng chờ bán.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 8788,
+    "scene": "cost",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Chỉ chuyển một thẻ từ chỗ lãi sang chỗ bù chi phí.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 9215,
+    "scene": "volume",
+    "action": "steel",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Nếu bán hai cuộn thì mỗi cuộn để lại hai đồng, cộng lại là bốn.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 9335,
+    "scene": "volume",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Bây giờ khách hoãn lấy một cuộn đến tháng sau.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 9402,
+    "scene": "volume",
+    "action": "steel",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Trên xe chỉ có một cuộn, trong kho vẫn còn một cuộn.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 10315,
+    "scene": "order",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Khách nói sẽ quay lại mua không giống với khách đã nhận hàng.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 10433,
+    "scene": "order",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Nếu người bán tự cộng cả cuộn đang chờ vào kết quả hôm nay, sang tháng sau anh ấy rất dễ đếm cùng một cuộn thêm lần nữa.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 10812,
+    "scene": "order",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Khách chịu nhận lúc nào, có chấp nhận giá cũ hay sẽ thương lượng lại, là chuyện của kỳ sau.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 12538,
+    "scene": "one",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Chị Tằn đặt hai chiếc kẹp lên hai đầu một dải lịch.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 12689,
+    "scene": "one",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Chỉ cần nhấc kẹp đầu từ ba tháng trước đến một tháng trước, ta đã đo một quãng khác.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 12997,
+    "scene": "path",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Người nhìn ba tháng đang so đầu quãng dài với cuối quãng dài.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 13105,
+    "scene": "path",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Người nhìn một tháng so đầu quãng ngắn với đúng điểm cuối ấy.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 14247,
+    "scene": "discount",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Đặt phong bì ấy ở đầu bên kia bàn, dưới tờ lịch năm sau.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 14364,
+    "scene": "discount",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Hôm nay chị Tằn phải trả ngay nếu muốn có quyền nhận nó.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 14781,
+    "scene": "rate",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Nếu đòi hai mươi phần trăm, bạn chỉ trả gần chín mươi hai đồng.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 15047,
+    "scene": "rate",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Còn nếu vẫn trả một trăm hôm nay mà đòi hai mươi phần trăm, bạn sẽ cần nhận tới một trăm hai mươi.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 15664,
+    "scene": "analyst",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Đọc kỹ chữ mục tiêu nhé.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 16583,
+    "scene": "end",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Có, nếu đặt hai con số chín tháng cạnh nhau và giữ đúng hàng lợi nhuận sau thuế hợp nhất.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 16873,
+    "scene": "end",
+    "action": "paper",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Vậy khi gặp một tin lãi lớn, bạn có thể làm một việc rất nhỏ: khoanh tròn kỳ của con số, nhìn sang kỳ của giá, rồi tự hỏi phần lãi vừa thấy sẽ giữ lại được bao nhiêu ở lô hàng tiếp theo.",
+    "source": "local original synthesis"
+  },
+  {
+    "frame": 17451,
+    "scene": "bye",
+    "action": "tap",
+    "gain": 0.045,
+    "duration": 0.27,
+    "trigger": "Đèn mình vẫn để sáng ở đây.",
+    "source": "local original synthesis"
+  }
+]

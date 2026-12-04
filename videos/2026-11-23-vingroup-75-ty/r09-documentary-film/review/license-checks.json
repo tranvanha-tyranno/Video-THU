@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-24",
+  "useCase": "Local master intended for online educational/social video; no publication action",
+  "providers": [
+    {
+      "name": "Mixkit",
+      "url": "https://mixkit.co/license/modal/musicFree/",
+      "result": "Current official page permits educational, YouTube and social online video; no TV/radio/games/CDs, music-only remix or rights-service registration."
+    },
+    {
+      "name": "Kenney Interface Sounds",
+      "url": "https://kenney.nl/assets/interface-sounds",
+      "result": "Official pack explicitly CC0; original OGG bytes retained from pack receipt."
+    },
+    {
+      "name": "Pexels",
+      "url": "https://www.pexels.com/license/",
+      "result": "Free use/modify, no false endorsement or standalone resale; workers shown as generic operation, not allegation about named company."
+    }
+  ],
+  "limits": "Source/license receipts are production evidence, not a platform clearance guarantee."
+}

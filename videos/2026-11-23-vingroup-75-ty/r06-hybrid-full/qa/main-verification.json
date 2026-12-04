@@ -1,0 +1,20 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r06-hybrid-full\\exports\\Vingroup-hybrid-16x9.mp4",
+  "sha256": "9890857220bf5650c51c9026661d33d2502ed7c9f7121d1d6ac69b1ca2267bef",
+  "decodedFrames": 13206,
+  "fps": 30.0,
+  "width": 1920.0,
+  "height": 1080.0,
+  "durationSeconds": 440.2,
+  "audioCorrelationToExactSourceMix": 0.9997256740537269,
+  "sourceMixSHA256": "bfab8519334721372fc3084fd0b11689b06e1216b6b96ffc8abc96b2bb1a3dc8",
+  "mascotOpaqueInnerRGBErrorMedian": 8.893374741200828,
+  "mascotOpaqueInnerRGBErrorP99": 12.57114575600099,
+  "mascotOpaqueInnerRGBErrorMax": 24.15391621129326,
+  "mascotScope": "Every decoded frame vs transformed canonical PNG at low resolution; compression/resampling residual, not automatic aesthetic/logo certification",
+  "minimumFrameMeanLuma": 40.04711805555556,
+  "minimumFrameLumaStd": 20.294085294597444,
+  "sceneSampleFrames": 118,
+  "seamSampleFrames": 84,
+  "scope": "Full decode/audio/mascot measurements; human viewing of saved sheets recorded separately; no continuous AV listening or automatic user approval claimed"
+}

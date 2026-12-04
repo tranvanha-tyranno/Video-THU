@@ -1,0 +1,15 @@
+{
+  "id": "s18",
+  "captionText": "Một khoản vay mới làm hai việc cùng lúc. Nó thêm tiền vào tài khoản hôm nay, đồng thời tạo nghĩa vụ trả về sau. Khoản vay có thể giúp nối một khoảng chờ tiền bán hàng. Nhưng không vì tiền vừa tăng mà cho rằng nghĩa vụ đã biến mất. Báo cáo tổng hợp cũng chưa chỉ ra từng khoản vay đã đi vào dự án nào.",
+  "text": "Một khoản vay mới làm hai việc cùng lúc. Nó thêm tiền vào tài khoản hôm nay, đồng thời tạo nghĩa vụ trả về sau. Khoản vay có thể giúp nối một khoảng chờ tiền bán hàng. Nhưng không vì tiền vừa tăng mà cho rằng nghĩa vụ đã biến mất. Báo cáo tổng hợp cũng chưa chỉ ra từng khoản vay đã đi vào dự án nào.",
+  "requestSHA256": "ee62b4ee78bb71b41a18966bc94a6889162c74b52d0b647b2fa368d0ff83c663",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.72,
+  "sha256": "bd3409212f1523ea84d69398cd9e360f74e324e1384066a89caa5d780a9461dd",
+  "wallSeconds": 15.227677799994126,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,482 @@
+{
+  "audioSHA256": "1d53535668d24cab7436d5814708654f3d498ada78cde9b9a6b8e57e72c721df",
+  "text": "Bên cạnh nơi làm việc còn có chỗ lưu dữ liệu lâu dài, trong cách vý vòn của mình, đó là bàn làm việc và khó hô sơ. Đi roam phục vụ bộ nhớ làm việc, Na được dùng cho lưu chữ như trong OS Sd, các trung tâm dữ liệu cần nhiều loại sản phẩm với vai trỏ khác nhau. Vì vậy, câu chuyện hưởng lợi tứ nu cầu máy chủ rộng hơn một tên chip duy nhất.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "text": " Bên",
+      "probability": 0.8494548201560974
+    },
+    {
+      "start": 0.24,
+      "end": 0.38,
+      "text": " cạnh",
+      "probability": 0.9815880060195923
+    },
+    {
+      "start": 0.38,
+      "end": 0.62,
+      "text": " nơi",
+      "probability": 0.9903101921081543
+    },
+    {
+      "start": 0.62,
+      "end": 0.76,
+      "text": " làm",
+      "probability": 0.9742404818534851
+    },
+    {
+      "start": 0.76,
+      "end": 0.92,
+      "text": " việc",
+      "probability": 0.9985256791114807
+    },
+    {
+      "start": 0.92,
+      "end": 1.22,
+      "text": " còn",
+      "probability": 0.9731612205505371
+    },
+    {
+      "start": 1.22,
+      "end": 1.42,
+      "text": " có",
+      "probability": 0.9941505789756775
+    },
+    {
+      "start": 1.42,
+      "end": 1.68,
+      "text": " chỗ",
+      "probability": 0.9745003581047058
+    },
+    {
+      "start": 1.68,
+      "end": 1.92,
+      "text": " lưu",
+      "probability": 0.9757576187451681
+    },
+    {
+      "start": 1.92,
+      "end": 2.06,
+      "text": " dữ",
+      "probability": 0.777858316898346
+    },
+    {
+      "start": 2.06,
+      "end": 2.24,
+      "text": " liệu",
+      "probability": 0.9892239272594452
+    },
+    {
+      "start": 2.24,
+      "end": 2.42,
+      "text": " lâu",
+      "probability": 0.9845907986164093
+    },
+    {
+      "start": 2.42,
+      "end": 2.66,
+      "text": " dài,",
+      "probability": 0.915723443031311
+    },
+    {
+      "start": 3.14,
+      "end": 3.26,
+      "text": " trong",
+      "probability": 0.970690906047821
+    },
+    {
+      "start": 3.26,
+      "end": 3.42,
+      "text": " cách",
+      "probability": 0.9929428100585938
+    },
+    {
+      "start": 3.42,
+      "end": 3.64,
+      "text": " vý",
+      "probability": 0.37624630331993103
+    },
+    {
+      "start": 3.64,
+      "end": 3.8,
+      "text": " vòn",
+      "probability": 0.40541861951351166
+    },
+    {
+      "start": 3.8,
+      "end": 3.96,
+      "text": " của",
+      "probability": 0.9985032081604004
+    },
+    {
+      "start": 3.96,
+      "end": 4.14,
+      "text": " mình,",
+      "probability": 0.9980106949806213
+    },
+    {
+      "start": 4.52,
+      "end": 4.6,
+      "text": " đó",
+      "probability": 0.9956817626953125
+    },
+    {
+      "start": 4.6,
+      "end": 4.74,
+      "text": " là",
+      "probability": 0.9988592863082886
+    },
+    {
+      "start": 4.74,
+      "end": 4.86,
+      "text": " bàn",
+      "probability": 0.6953767240047455
+    },
+    {
+      "start": 4.86,
+      "end": 5.0,
+      "text": " làm",
+      "probability": 0.9940330386161804
+    },
+    {
+      "start": 5.0,
+      "end": 5.2,
+      "text": " việc",
+      "probability": 0.9987723231315613
+    },
+    {
+      "start": 5.2,
+      "end": 5.42,
+      "text": " và",
+      "probability": 0.986125648021698
+    },
+    {
+      "start": 5.42,
+      "end": 5.62,
+      "text": " khó",
+      "probability": 0.9604318737983704
+    },
+    {
+      "start": 5.62,
+      "end": 5.76,
+      "text": " hô",
+      "probability": 0.6512593924999237
+    },
+    {
+      "start": 5.76,
+      "end": 6.0,
+      "text": " sơ.",
+      "probability": 0.9774303138256073
+    },
+    {
+      "start": 6.5,
+      "end": 6.68,
+      "text": " Đi",
+      "probability": 0.9671258926391602
+    },
+    {
+      "start": 6.68,
+      "end": 6.84,
+      "text": " roam",
+      "probability": 0.30046530067920685
+    },
+    {
+      "start": 6.84,
+      "end": 6.98,
+      "text": " phục",
+      "probability": 0.952056497335434
+    },
+    {
+      "start": 6.98,
+      "end": 7.16,
+      "text": " vụ",
+      "probability": 0.9941776394844055
+    },
+    {
+      "start": 7.16,
+      "end": 7.3,
+      "text": " bộ",
+      "probability": 0.7142393738031387
+    },
+    {
+      "start": 7.3,
+      "end": 7.48,
+      "text": " nhớ",
+      "probability": 0.9715588986873627
+    },
+    {
+      "start": 7.48,
+      "end": 7.62,
+      "text": " làm",
+      "probability": 0.9939274787902832
+    },
+    {
+      "start": 7.62,
+      "end": 7.82,
+      "text": " việc,",
+      "probability": 0.999108612537384
+    },
+    {
+      "start": 8.16,
+      "end": 8.3,
+      "text": " Na",
+      "probability": 0.3224100172519684
+    },
+    {
+      "start": 8.3,
+      "end": 8.48,
+      "text": " được",
+      "probability": 0.9426845908164978
+    },
+    {
+      "start": 8.48,
+      "end": 8.68,
+      "text": " dùng",
+      "probability": 0.9838834404945374
+    },
+    {
+      "start": 8.68,
+      "end": 8.84,
+      "text": " cho",
+      "probability": 0.9960559606552124
+    },
+    {
+      "start": 8.84,
+      "end": 9.04,
+      "text": " lưu",
+      "probability": 0.8700325886408488
+    },
+    {
+      "start": 9.04,
+      "end": 9.22,
+      "text": " chữ",
+      "probability": 0.8773605525493622
+    },
+    {
+      "start": 9.22,
+      "end": 9.68,
+      "text": " như",
+      "probability": 0.9259332418441772
+    },
+    {
+      "start": 9.68,
+      "end": 9.88,
+      "text": " trong",
+      "probability": 0.9702562093734741
+    },
+    {
+      "start": 9.88,
+      "end": 10.12,
+      "text": " OS",
+      "probability": 0.840907633304596
+    },
+    {
+      "start": 10.12,
+      "end": 10.6,
+      "text": " Sd,",
+      "probability": 0.28229184821248055
+    },
+    {
+      "start": 11.04,
+      "end": 11.1,
+      "text": " các",
+      "probability": 0.9779136776924133
+    },
+    {
+      "start": 11.1,
+      "end": 11.3,
+      "text": " trung",
+      "probability": 0.8795390725135803
+    },
+    {
+      "start": 11.3,
+      "end": 11.44,
+      "text": " tâm",
+      "probability": 0.8533695638179779
+    },
+    {
+      "start": 11.44,
+      "end": 11.62,
+      "text": " dữ",
+      "probability": 0.9934651255607605
+    },
+    {
+      "start": 11.62,
+      "end": 11.82,
+      "text": " liệu",
+      "probability": 0.9985492825508118
+    },
+    {
+      "start": 11.82,
+      "end": 12.04,
+      "text": " cần",
+      "probability": 0.9689241647720337
+    },
+    {
+      "start": 12.04,
+      "end": 12.26,
+      "text": " nhiều",
+      "probability": 0.9983254075050354
+    },
+    {
+      "start": 12.26,
+      "end": 12.46,
+      "text": " loại",
+      "probability": 0.9976863265037537
+    },
+    {
+      "start": 12.46,
+      "end": 12.62,
+      "text": " sản",
+      "probability": 0.9831021130084991
+    },
+    {
+      "start": 12.62,
+      "end": 12.9,
+      "text": " phẩm",
+      "probability": 0.9958523511886597
+    },
+    {
+      "start": 12.9,
+      "end": 13.16,
+      "text": " với",
+      "probability": 0.9756900072097778
+    },
+    {
+      "start": 13.16,
+      "end": 13.36,
+      "text": " vai",
+      "probability": 0.8294724822044373
+    },
+    {
+      "start": 13.36,
+      "end": 13.52,
+      "text": " trỏ",
+      "probability": 0.7582096457481384
+    },
+    {
+      "start": 13.52,
+      "end": 13.68,
+      "text": " khác",
+      "probability": 0.9983554482460022
+    },
+    {
+      "start": 13.68,
+      "end": 13.94,
+      "text": " nhau.",
+      "probability": 0.9894711375236511
+    },
+    {
+      "start": 14.38,
+      "end": 14.6,
+      "text": " Vì",
+      "probability": 0.9748902320861816
+    },
+    {
+      "start": 14.6,
+      "end": 14.8,
+      "text": " vậy,",
+      "probability": 0.9989979863166809
+    },
+    {
+      "start": 15.14,
+      "end": 15.28,
+      "text": " câu",
+      "probability": 0.9721397161483765
+    },
+    {
+      "start": 15.28,
+      "end": 15.44,
+      "text": " chuyện",
+      "probability": 0.987307608127594
+    },
+    {
+      "start": 15.44,
+      "end": 15.58,
+      "text": " hưởng",
+      "probability": 0.7084044367074966
+    },
+    {
+      "start": 15.58,
+      "end": 15.96,
+      "text": " lợi",
+      "probability": 0.993567943572998
+    },
+    {
+      "start": 15.96,
+      "end": 16.2,
+      "text": " tứ",
+      "probability": 0.37662452459335327
+    },
+    {
+      "start": 16.2,
+      "end": 16.32,
+      "text": " nu",
+      "probability": 0.555106520652771
+    },
+    {
+      "start": 16.32,
+      "end": 16.52,
+      "text": " cầu",
+      "probability": 0.9165792167186737
+    },
+    {
+      "start": 16.52,
+      "end": 16.74,
+      "text": " máy",
+      "probability": 0.9308858513832092
+    },
+    {
+      "start": 16.74,
+      "end": 16.9,
+      "text": " chủ",
+      "probability": 0.9202792048454285
+    },
+    {
+      "start": 16.9,
+      "end": 17.22,
+      "text": " rộng",
+      "probability": 0.7608238955338796
+    },
+    {
+      "start": 17.22,
+      "end": 17.38,
+      "text": " hơn",
+      "probability": 0.995274543762207
+    },
+    {
+      "start": 17.38,
+      "end": 17.58,
+      "text": " một",
+      "probability": 0.7466179728507996
+    },
+    {
+      "start": 17.58,
+      "end": 17.74,
+      "text": " tên",
+      "probability": 0.8861849009990692
+    },
+    {
+      "start": 17.74,
+      "end": 17.92,
+      "text": " chip",
+      "probability": 0.6149705648422241
+    },
+    {
+      "start": 17.92,
+      "end": 18.06,
+      "text": " duy",
+      "probability": 0.9773436784744263
+    },
+    {
+      "start": 18.06,
+      "end": 18.22,
+      "text": " nhất.",
+      "probability": 0.9957333207130432
+    }
+  ],
+  "tokenSimilarity": 0.8407643312101911,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

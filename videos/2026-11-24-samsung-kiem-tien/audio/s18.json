@@ -1,0 +1,15 @@
+{
+  "id": "s18",
+  "text": "Anh Lương lại hỏi: vậy giá bán tăng một chút thì phần lãi cũng chỉ tăng một chút thôi chứ? Mình lấy một ví dụ để bạn tự nhìn thấy. Đây là số giả định, không phải giá chip hoặc chi phí của Sam-sung. Giả sử một lô hàng bán được một trăm đơn vị tiền, tổng chi phí là tám mươi. Sau khi trừ chi phí, phần còn lại là hai mươi.",
+  "captionText": "Anh Lương lại hỏi: vậy giá bán tăng một chút thì phần lãi cũng chỉ tăng một chút thôi chứ? Mình lấy một ví dụ để bạn tự nhìn thấy. Đây là số giả định, không phải giá chip hoặc chi phí của Samsung. Giả sử một lô hàng bán được một trăm đơn vị tiền, tổng chi phí là tám mươi. Sau khi trừ chi phí, phần còn lại là hai mươi.",
+  "requestSHA256": "527654a00c6f8e2eae40a8291bddd00ccbbb320b72813f30208e2c922c40d2bb",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.01,
+  "sha256": "a149a65207ac50bfe2280157608c606a32a28a6fc18e8aacea58bb78115cfd78",
+  "wallSeconds": 13.23098029999528,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

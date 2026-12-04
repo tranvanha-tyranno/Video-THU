@@ -1,0 +1,65 @@
+{
+  "id": "pexels-3450024",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/view-of-a-city-in-vietnam-3450024/",
+  "mediaURL": "https://videos.pexels.com/video-files/3450024/3450024-hd_1280_720_30fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "Quang Thịnh",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "f7d275ae4e2d603385c66679074c91f9afbfe48dcf6538e656a02dd869e9fde8",
+    "derivative": "0f77cfb74a4e6aa4a1925cae0ff895eb9ef1622b1d02bf7db8d0ca5addf50deb"
+  },
+  "rawPath": "raw/pexels-3450024.mp4",
+  "derivativePath": "derivatives/vietnam-saigon-twilight-3450024-12s.mp4",
+  "actualSubject": "Real timelapse over river, moving clouds and boats at twilight, with distinctive stepped tower resembling Landmark 81 and surrounding apartment cluster. Pexels identifies Saigon; no current-project or funding inference.",
+  "intendedSubject": "vietnam-saigon-twilight",
+  "period": null,
+  "location": {
+    "value": "Saigon / Ho Chi Minh City, Vietnam",
+    "basis": "Official Pexels page description, consistent with inspected imagery; exact camera location not independently geolocated.",
+    "independentlyVerified": false
+  },
+  "limits": [
+    "Illustrative location footage; does not establish Vingroup operations, funding or current conditions. Any exact property identity requires separate attribution.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 10.710700000000001,
+    "derivativeDurationSeconds": 10.7
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 321,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/vietnam-saigon-twilight-3450024-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      10.667
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Real timelapse over river, moving clouds and boats at twilight, with distinctive stepped tower resembling Landmark 81 and surrounding apartment cluster. Pexels identifies Saigon; no current-project or funding inference. All timestamped samples spanning the selected interval were visually inspected; no visible added watermark. This is not continuous watching/listening."
+  },
+  "sourceReportedLocation": "Saigon / Ho Chi Minh City, Vietnam"
+}

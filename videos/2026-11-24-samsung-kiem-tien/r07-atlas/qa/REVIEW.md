@@ -1,0 +1,7 @@
+# Phạm vi kiểm Samsung r07
+
+- MP4 mới: 1920×1080, 30 fps, 7.103 khung, 236,767 giây. Kết quả đo EBU trên MP4: −16,1 LUFS, −5,0 dBTP; giải mã hết cả hai luồng. So vùng điểm ảnh sáng, không trong suốt của tư thế Cú Đèn dự kiến trên từng khung: 7.103/7.103 dưới ngưỡng sai lệch.
+- Kiểm thời gian trình chiếu từng khung; nguồn địa phương và 3 mẫu đầu/giữa/cuối của mỗi cửa sổ footage, giới hạn thời lượng file nguồn; 3 mẫu của từng trang báo cáo so với nguyên trang. Có 1.422 khung footage thực (47,4 giây). Chữ, kỳ và đơn vị chính nằm ngoài hình tài liệu; hộp số gốc nằm trên trang.
+- Main xem bốn sheet trích từ MP4 bàn giao, một ảnh mỗi 3 giây toàn phim (79 ảnh), và năm chuỗi dày hơn, một ảnh mỗi 15 khung: máy chờ nguyên liệu, ba khay bốn người, phân khay đạt/xử lý, nghiệm thu và bàn đèn. Có thêm bốn đoạn thử chuyển động kèm âm thanh trước render. Các lần xem sheet không phải phát và nghe toàn tập liên tục.
+- Critic bản thử ban đầu nêu hai lỗi đoạn nghiệm thu: chuyển linh kiện mà không có cơ cấu đỡ, thời gian xác nhận và nhận hàng trễ. Sau sửa, đầu gắp đặt linh kiện ở f5029, bắt đầu kiểm ở f5030–5031, dấu đạt ở f5053, xe tới ở f5090. Critic kiểm lại 40 khung của đoạn đã mã hóa; đóng hai lỗi cụ thể này, không phải duyệt toàn tập.
+- Hình bàn đèn, số dư cuối phép tính và trang tài liệu có khoảng giữ để đọc. Không áp chuyển động máy lặp để lấp chỗ nghỉ. File nguồn và các phiên bản trước vẫn giữ riêng. Không công bố hay coi bản này đã được người dùng duyệt.

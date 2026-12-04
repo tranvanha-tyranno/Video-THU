@@ -1,0 +1,13 @@
+{
+  "id": "31",
+  "text": "Thứ hai: tiền đến từ đâu? Từ khách hàng và vận hành, từ thu hồi hay chuyển nhượng khoản đầu tư, hay từ vay và góp vốn? Không nguồn nào mặc nhiên là xấu. Nhưng mức độ lặp lại, nghĩa vụ đi kèm và điều kiện để có dòng tiền tiếp theo rất khác nhau.",
+  "requestSHA256": "6abf0a62e83127add6a6b8930371c8a11ccd482012953091ee050e15ec02317b",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.41,
+  "sha256": "5ed806be0a582eceefa18128b90012e7ae914d973d1ceb67d213d999a22f99bc",
+  "wallSeconds": 15.92775310005527,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

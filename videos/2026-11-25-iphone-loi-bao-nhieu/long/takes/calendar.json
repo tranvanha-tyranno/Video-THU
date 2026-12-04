@@ -1,0 +1,27 @@
+{
+  "id": "calendar",
+  "kind": "calendar",
+  "label": "Dịch vụ có lịch riêng",
+  "value": "",
+  "pose": "14-point-up",
+  "beats": [
+    {
+      "caption": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Apple phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian.",
+      "spoken": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Áp pồ phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian.",
+      "file": "95412547b3d822d8.wav",
+      "samples": 430080
+    },
+    {
+      "caption": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm.",
+      "spoken": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm.",
+      "file": "572cab6b57a3c50b.wav",
+      "samples": 192000
+    },
+    {
+      "caption": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh.",
+      "spoken": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh.",
+      "file": "78db2c4fc3e9fb9b.wav",
+      "samples": 230400
+    }
+  ]
+}

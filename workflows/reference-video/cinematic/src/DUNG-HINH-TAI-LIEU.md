@@ -38,3 +38,11 @@ Xem các đoạn chuyển động đại diện ở đầu, giữa và cuối tr
 | Đường bộ, mốc địa danh, tuyến ray và chuyển động theo vị trí | [road-map.tsx](china-rail/road-map.tsx) |
 | Hình khối chiếu phối cảnh, mô phỏng cầu cạn, hầm và thao tác hạ dầm | [engineering.tsx](china-rail/engineering.tsx), [engineering-mesh.ts](china-rail/engineering-mesh.ts) |
 | Tổ chức cảnh theo mốc nói chính xác | [documentary-entry.tsx](china-rail/documentary-entry.tsx), [action-cues.json](../../../../videos/2026-11-22-tau-cao-toc-trung-quoc/r07-synced/action-cues.json) |
+
+
+24/11/2026 — LATEST ALL-VIDEO FULL-IMAGE RULE: User rejects the narrow cropped annual-report chart in Samsung r04 as confusing/ugly. For every video from now on, show a complete source image/page with original aspect ratio and readable context, then use smooth purposeful zoom-out/zoom-in/pan on the same complete asset. Do not pre-cut into narrow strips, chop figures, clip chart axes/labels/objects, or use crops solely to fill a layout. Preserve full source files and document any display-only brand treatment separately from data; no-logo still applies. Keep operative period/unit/indicator/number and source/page, owl/captions clear throughout motion. This supersedes earlier cropped evidence-panel recipes. It does not replace real action footage or causal simulations with a whole-film photo slideshow. Samsung correction isolated in r05-full-images; keep r04 and earlier exports.
+
+
+## 24/11/2026 — Dựng ổn định, bỏ phóng–thu lặp
+
+Người dùng bác độ mượt Samsung r05 và yêu cầu edit đồng bộ cả video. Không áp zoom vào–ra tự động cho mỗi ảnh/trang, không nhảy cỡ máy theo số thứ tự shot hoặc hết 3–4 giây. Giữ cùng điểm neo/cỡ khung trong một hành động và khi đọc số; chỉ đổi máy có mục đích, nối vận tốc nếu máy chuyển động. Giữ ảnh/trang đầy đủ; ảnh đầy đủ không bắt buộc phải zoom liên tục. Không dùng làm mờ/optical flow hay hòa hai số để che cú nhảy. Giữ trạng thái đã đạt qua các mệnh đề, tay trao nhận cần tiếp xúc và buông liên tục. Kiểm chuỗi khung sát nhau và đoạn chuyển động hoàn chỉnh; khung mẫu/đo scale không thay trải nghiệm xem. Samsung sửa riêng r06-stable-edit, source cinematic/src/samsung-stable; giữ r05 là lịch sử bị bác về motion.

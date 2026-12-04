@@ -1,0 +1,194 @@
+{
+  "title": "Samsung kiếm tiền thế nào? Vì sao 3 tháng lãi hơn cả một năm?",
+  "centralQuestion": "Vì sao lãi hoạt động quý I/2026 vượt cả năm 2025?",
+  "thesis": "Phía linh kiện mới kéo cú nhảy: nhu cầu AI, bộ nhớ khan cung, giá bán và sản phẩm giá trị cao.",
+  "units": [
+    {
+      "id": "e01",
+      "text": "Samsung Electronics lãi hoạt động năm mươi bảy phẩy hai nghìn tỷ won chỉ trong quý một năm hai nghìn không trăm hai mươi sáu. Cả năm trước: bốn mươi ba phẩy sáu nghìn tỷ. Hai báo cáo kết quả, cùng ở trang năm, cho thấy sự chênh lệch ấy. Điện thoại bán chạy đến thế sao? Cánh cửa dẫn đến khoản lãi lớn nhất lại nằm phía sau quầy điện thoại.",
+      "chapter": 1,
+      "visualMechanism": [
+        "Quý một bật vượt mốc năm",
+        "Đối chiếu hai trang báo cáo",
+        "Người mua đặt máy lên quầy",
+        "Cửa quầy bật mở dẫn vào linh kiện"
+      ]
+    },
+    {
+      "id": "e02",
+      "text": "Mình là Cú Đèn của Sự Thật Ẩn Giấu. Đây là thông tin được chúng tôi tổng hợp từ nhiều nguồn, chỗ nào chưa đúng bạn góp ý ở phần bình luận giúp mình nhé. Mình bắt đầu nhé.",
+      "chapter": 1,
+      "visualMechanism": [
+        "Cú chào giữa phố đêm",
+        "Điện thoại tách phần lưng",
+        "Theo linh kiện vào xưởng",
+        "Cận bộ nhớ thành cảnh tiếp"
+      ]
+    },
+    {
+      "id": "e03",
+      "text": "Anh Lương mua một chiếc máy, Samsung có tiền từ thiết bị hoàn chỉnh. Ti vi, đồ gia dụng cũng đi theo phía này. Nhưng một khách hàng khác chẳng cần chiếc điện thoại nào. Họ đặt mua linh kiện để làm thiết bị và hệ thống của chính họ. Cùng một hãng, hai phía khách hàng.",
+      "chapter": 1,
+      "visualMechanism": [
+        "Thẻ chạm, máy sang tay người mua",
+        "Ba thiết bị chuyển tới các nhà",
+        "Đơn doanh nghiệp đẩy vào xưởng",
+        "Khay chip giao cho khách doanh nghiệp"
+      ]
+    },
+    {
+      "id": "e04",
+      "text": "Và quý này, phía sau kéo rất mạnh. Trang sáu tài liệu kết quả quý một của Samsung ghi mảng bán dẫn lãi hoạt động năm mươi ba phẩy bảy nghìn tỷ won. So với năm mươi bảy phẩy hai của toàn công ty, nó chiếm gần hết bức tranh. Muốn tìm động cơ, mình phải nhìn vào linh kiện.",
+      "chapter": 1,
+      "visualMechanism": [
+        "Bán dẫn chiếm phần lớn lợi nhuận hoạt động",
+        "Trang nguồn trượt vào, đóng khung53,7",
+        "Phần bán dẫn lấp phần lớn thanh lợi nhuận",
+        "Camera theo khay bộ nhớ"
+      ]
+    },
+    {
+      "id": "e05",
+      "text": "Trong khi đó, điện thoại và mạng viễn thông gộp lại lãi hoạt động hai phẩy tám nghìn tỷ won, ở trang mười cùng tài liệu. Quầy điện thoại vẫn làm ra tiền. Nhưng nếu chỉ đếm máy bán được, mình sẽ tìm sai chỗ tạo cú nhảy. Samsung cho biết bộ nhớ đạt kết quả kỷ lục trong quý này.",
+      "chapter": 2,
+      "visualMechanism": [
+        "Trang10, đóng khung2,8",
+        "Người bán nhận thanh toán",
+        "Điện thoại nhường trung tâm cho khay chip",
+        "Khay bộ nhớ vào hệ thống"
+      ]
+    },
+    {
+      "id": "e06",
+      "text": "Samsung nêu nhu cầu AI là một động lực. Phòng máy cần bộ xử lý mạnh, nhưng bộ xử lý không làm việc một mình. Dữ liệu phải được đưa đến liên tục. Thử nhìn người thợ này: máy đã sẵn sàng mà nguyên liệu cứ đến nhỏ giọt. Đứng chờ là phí cả cỗ máy. Với hệ thống AI, bộ nhớ và đường truyền dữ liệu cũng quan trọng như vậy.",
+      "chapter": 2,
+      "visualMechanism": [
+        "Cắt hành động phòng máy thật",
+        "Kỹ thuật viên gắn khay vào máy chủ",
+        "Dữ liệu đi vào bộ xử lý",
+        "Bộ xử lý dừng do hàng chờ hẹp"
+      ]
+    },
+    {
+      "id": "e07",
+      "text": "Vì thế, khách hàng cần loại bộ nhớ đưa được nhiều dữ liệu thật nhanh. HBM xếp chồng các lớp bộ nhớ và nối chúng với nhau. Dữ liệu đến kịp, bộ xử lý bớt phải chờ. Samsung bán bộ nhớ cho nhu cầu ấy, cùng những loại dùng trong máy chủ và thiết bị khác. Không phải toàn bộ khoản lãi bán dẫn đều đến từ riêng HBM.",
+      "chapter": 2,
+      "visualMechanism": [
+        "Đổi góc cận đường cấp dữ liệu",
+        "Các lớp ghép và nối xuyên tầng",
+        "Mở bốn đường, tác vụ hoàn thành",
+        "Khay bộ nhớ đi tới nhiều khách"
+      ]
+    },
+    {
+      "id": "e08",
+      "text": "Nhưng nhu cầu tăng không có nghĩa ngày mai đã có đủ hàng. Ba khay phù hợp, bốn người muốn mua. Ba khay giao hết, người thứ tư vẫn chờ. Khi khách cần mà hàng chưa tăng kịp, người bán có vị thế tốt hơn về giá. Samsung cũng nêu giá bán thuận lợi trong kết quả quý này.",
+      "chapter": 2,
+      "visualMechanism": [
+        "Đơn dồn tới xưởng",
+        "Ba chip đối diện bốn đơn",
+        "Ba lần chuyển tới đúng bàn tay",
+        "Kho hết, khách cuối giữ đơn chờ"
+      ]
+    },
+    {
+      "id": "e09",
+      "text": "Giá nhích lên thì lãi nhích tương ứng thôi à? Chưa chắc, bạn xem phép tính giả định này. Cùng một lô hàng, bán được một trăm, chi phí tám mươi, còn hai mươi. Giờ vẫn lô ấy, bán được một trăm hai mươi, chi phí giữ tám mươi. Phần còn lại thành bốn mươi. Doanh thu tăng hai mươi phần trăm, phần lãi tăng gấp đôi.",
+      "chapter": 3,
+      "visualMechanism": [
+        "Người mua hỏi, khay hàng giữ nguyên",
+        "Một trăm tách thành80chi phí và20lãi",
+        "Thêm20tiền vào cùng lượng hàng",
+        "20biến thành40 bằng phần tăng thêm"
+      ]
+    },
+    {
+      "id": "e10",
+      "text": "Chị Tằn kéo hóa đơn lại: còn tiền điện, vật liệu và sản xuất thì sao? Đúng, nếu chi phí cũng tăng, phần lãi sẽ co lại. Samsung còn phải chọn bán loại sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao hơn có thể cải thiện kết quả, nhưng làm sản phẩm khó hơn cũng tốn kém hơn. ",
+      "chapter": 3,
+      "visualMechanism": [
+        "Hóa đơn trượt vào, nhân vật đỡ lấy",
+        "Chi phí lấy bớt tiền từ ngăn lãi",
+        "Chuyển một vị trí sang bộ nhớ xếp tầng",
+        "Khay giá trị cao giao tới khách"
+      ]
+    },
+    {
+      "id": "e11",
+      "text": "Vậy cứ xây thêm xưởng là xong? Nút tăng sản lượng không dễ bấm như thế. Cần nhà xưởng, thiết bị và quy trình chạy ổn định. Làm ra rồi còn phải kiểm tra. Khay đạt đi tiếp, khay chưa đạt phải xử lý. Tiền đầu tư hôm nay chưa lập tức biến thành lô hàng tốt giao được ngày mai.",
+      "chapter": 3,
+      "visualMechanism": [
+        "Người bấm nút nhưng khay chưa xuất hiện",
+        "Thiết bị được lắp vào dây chuyền",
+        "Cắt kiểm linh kiện thật",
+        "Đầu dò chạm, khay tách hai nhánh"
+      ]
+    },
+    {
+      "id": "e12",
+      "text": "Còn khách hàng cũng cần đúng loại phù hợp với hệ thống của họ. Kỹ thuật viên lắp linh kiện, chạy kiểm tra, khách xác nhận rồi mới nhận hàng. Có công nghệ chưa có nghĩa giao được hàng ngay; sản phẩm còn phải phù hợp với khách.",
+      "chapter": 3,
+      "visualMechanism": [
+        "Khách đưa yêu cầu vào bàn kiểm",
+        "Linh kiện vào khe, chạy thử",
+        "Dấu xác nhận và hàng sang tay",
+        "Theo hàng từ xưởng tới khách"
+      ]
+    },
+    {
+      "id": "e13",
+      "text": "Nếu nguồn cung tăng hoặc khách mua chậm lại, cán cân có thể đổi. Trong tình huống minh họa, cũng bốn người mua lúc nãy, giờ hàng đầy hơn mà ba đơn bị rút. Giá có thể chịu áp lực, phần lãi cũng vậy. Một quý thắng lớn không phải lời hứa cho mọi quý về sau.",
+      "chapter": 4,
+      "visualMechanism": [
+        "Kho được bổ sung hàng",
+        "Một dây chuyền khác hoàn thành lô",
+        "Ba đơn rút, hàng nằm lại",
+        "Giá và ngăn lãi hạ xuống"
+      ]
+    },
+    {
+      "id": "e14",
+      "text": "Và câu chuyện đã đi tiếp. Công bố quý ba năm hai nghìn không trăm hai mươi sáu ghi lãi hoạt động một trăm lẻ bảy phẩy bốn nghìn tỷ won, tại trang năm tài liệu kết quả. Đó là kết quả đã công bố. Còn chuyện sau đó phải nhìn lại đơn hàng, giá bán và khả năng giao hàng, chứ không kéo thẳng một đường đi lên.",
+      "chapter": 4,
+      "visualMechanism": [
+        "Lịch quý1lật sang quý3",
+        "Trang thật107,4 với khung số",
+        "Mốc kết quả dừng ở quý đã công bố",
+        "Đơn, giá và khay hàng quay lại"
+      ]
+    },
+    {
+      "id": "e15",
+      "text": "Vậy vì sao ba tháng vượt cả một năm? Điện thoại là thứ mình thấy mỗi ngày, nhưng trong quý đang xét, mảng bán dẫn mới kéo phần lãi lớn nhất. Nhu cầu AI, nguồn cung chưa theo kịp, giá và sản phẩm giá trị cao cùng tạo lực đẩy. Lần sau đọc tin một hãng lãi lớn, bạn thử mở cánh cửa phía sau: họ thực sự đang bán thứ gì?",
+      "chapter": 4,
+      "visualMechanism": [
+        "Quay lại quầy ban đầu, mở cửa sau",
+        "Máy bán lẻ sang tay, sau cửa là khay chip",
+        "Chip kéo phần lớn thanh lợi nhuận",
+        "Ba hành động nối thành lực đẩy"
+      ]
+    },
+    {
+      "id": "e16",
+      "text": "Bạn từng nghĩ điện thoại hay bộ nhớ mới là động cơ kiếm lãi của Samsung? Kể mình nghe ở bình luận nhé. Nếu thích cùng Cú Đèn mở những cánh cửa như vậy, bạn có thể đăng ký kênh. Nội dung mang tính chia sẻ góc nhìn, không phải lời khuyên đầu tư. Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+      "chapter": 4,
+      "visualMechanism": [
+        "Hai vật quay về bên Cú Đèn",
+        "Cú mời xem tập tiếp, cửa sổ phố sáng",
+        "Giữ bối cảnh, lời ngắn trước kết",
+        "Đèn sáng, câu kết trọn vẹn"
+      ]
+    }
+  ],
+  "review": {
+    "status": "accepted",
+    "method": "full_script_read",
+    "reviewer": {
+      "kind": "agent",
+      "name": "Turing critic + production agent"
+    },
+    "notes": "Full script reviewed; targeted measure, source attribution, conditional reversal and redundant narration repairs applied. See review/NEW-SCRIPT-REVIEW.md. Not user acceptance.",
+    "unresolvedIssues": [],
+    "contentSHA256": "77238b19ecad2ef843471e7e8809575b2b090177c306ed659a6b85a0bd37a1ee"
+  }
+}

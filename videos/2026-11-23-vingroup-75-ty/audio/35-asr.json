@@ -1,0 +1,188 @@
+{
+  "audioSHA256": "572d7cea42d10f2b226ec15de8a2c784e7a2f73327fd5ec1efe5eb2bd726b75e",
+  "text": "Điều mình muốn nhìn là cả cổ máy vốn đến từ đâu, biến thành tay sản gì, thu tiền lúc nào và nghĩa vụ quay lại vào thời điểm nào.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "text": " Điều",
+      "probability": 0.7759494284788767
+    },
+    {
+      "start": 0.22,
+      "end": 0.34,
+      "text": " mình",
+      "probability": 0.9977491497993469
+    },
+    {
+      "start": 0.34,
+      "end": 0.5,
+      "text": " muốn",
+      "probability": 0.9898161888122559
+    },
+    {
+      "start": 0.5,
+      "end": 0.76,
+      "text": " nhìn",
+      "probability": 0.9985229969024658
+    },
+    {
+      "start": 0.76,
+      "end": 0.88,
+      "text": " là",
+      "probability": 0.9815666675567627
+    },
+    {
+      "start": 0.88,
+      "end": 1.02,
+      "text": " cả",
+      "probability": 0.9868582487106323
+    },
+    {
+      "start": 1.02,
+      "end": 1.18,
+      "text": " cổ",
+      "probability": 0.575107678771019
+    },
+    {
+      "start": 1.18,
+      "end": 1.48,
+      "text": " máy",
+      "probability": 0.9935509860515594
+    },
+    {
+      "start": 1.48,
+      "end": 1.82,
+      "text": " vốn",
+      "probability": 0.8783247768878937
+    },
+    {
+      "start": 1.82,
+      "end": 1.94,
+      "text": " đến",
+      "probability": 0.9906444549560547
+    },
+    {
+      "start": 1.94,
+      "end": 2.08,
+      "text": " từ",
+      "probability": 0.9983540773391724
+    },
+    {
+      "start": 2.08,
+      "end": 2.26,
+      "text": " đâu,",
+      "probability": 0.7172787189483643
+    },
+    {
+      "start": 2.62,
+      "end": 2.8,
+      "text": " biến",
+      "probability": 0.9776590168476105
+    },
+    {
+      "start": 2.8,
+      "end": 2.94,
+      "text": " thành",
+      "probability": 0.8745176792144775
+    },
+    {
+      "start": 2.94,
+      "end": 3.1,
+      "text": " tay",
+      "probability": 0.25744208693504333
+    },
+    {
+      "start": 3.1,
+      "end": 3.34,
+      "text": " sản",
+      "probability": 0.9854296147823334
+    },
+    {
+      "start": 3.34,
+      "end": 3.52,
+      "text": " gì,",
+      "probability": 0.9624724984169006
+    },
+    {
+      "start": 3.88,
+      "end": 3.98,
+      "text": " thu",
+      "probability": 0.8963895440101624
+    },
+    {
+      "start": 3.98,
+      "end": 4.18,
+      "text": " tiền",
+      "probability": 0.9815364480018616
+    },
+    {
+      "start": 4.18,
+      "end": 4.32,
+      "text": " lúc",
+      "probability": 0.9861948490142822
+    },
+    {
+      "start": 4.32,
+      "end": 4.52,
+      "text": " nào",
+      "probability": 0.9996514320373535
+    },
+    {
+      "start": 4.52,
+      "end": 4.86,
+      "text": " và",
+      "probability": 0.9607290029525757
+    },
+    {
+      "start": 4.86,
+      "end": 5.08,
+      "text": " nghĩa",
+      "probability": 0.65785913169384
+    },
+    {
+      "start": 5.08,
+      "end": 5.26,
+      "text": " vụ",
+      "probability": 0.9942334890365601
+    },
+    {
+      "start": 5.26,
+      "end": 5.5,
+      "text": " quay",
+      "probability": 0.9873130321502686
+    },
+    {
+      "start": 5.5,
+      "end": 5.66,
+      "text": " lại",
+      "probability": 0.9964473843574524
+    },
+    {
+      "start": 5.66,
+      "end": 5.82,
+      "text": " vào",
+      "probability": 0.9845373630523682
+    },
+    {
+      "start": 5.82,
+      "end": 5.92,
+      "text": " thời",
+      "probability": 0.9981169700622559
+    },
+    {
+      "start": 5.92,
+      "end": 6.08,
+      "text": " điểm",
+      "probability": 0.9966040253639221
+    },
+    {
+      "start": 6.08,
+      "end": 6.26,
+      "text": " nào.",
+      "probability": 0.999565064907074
+    }
+  ],
+  "tokenSimilarity": 0.9333333333333333,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

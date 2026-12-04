@@ -1,0 +1,13 @@
+{
+  "id": "35",
+  "text": "Điều mình muốn nhìn là cả cỗ máy: vốn đến từ đâu, biến thành tài sản gì, thu tiền lúc nào, và nghĩa vụ quay lại vào thời điểm nào.",
+  "requestSHA256": "8c610ea34ce2d0d6aab12f982f6b094fd1518655dd1ff04b3c5cf53583ff13bd",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 6.64,
+  "sha256": "572d7cea42d10f2b226ec15de8a2c784e7a2f73327fd5ec1efe5eb2bd726b75e",
+  "wallSeconds": 7.388416400062852,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

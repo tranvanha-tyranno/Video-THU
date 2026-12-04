@@ -1,0 +1,49 @@
+{
+  "P01": [
+    "Ở Dung Quất, một cuộn thép đi từ dây chuyền cán sang kho thành phẩm. Chi phí làm ra nó đã phát sinh.",
+    "Nhưng cho tới khi bán được hàng, Hòa Phát vẫn chưa biết phần chênh lệch cuối cùng của lô thép ấy."
+  ],
+  "P02": [
+    "Trong xưởng cán của Hòa Phát ở Dung Quất, phôi nóng đi qua các trục cán.",
+    "Dây chuyền cán thêm được nhiều tấn thì chi phí máy móc được chia trên nhiều tấn thép hơn."
+  ],
+  "P03": [
+    "Thép cuộn cán nóng là đầu mối quan trọng của câu chuyện này.",
+    "Theo Chứng khoán Á Châu, bán được nhiều thép cuộn hơn là một phần lý do quý ba có lãi cao."
+  ],
+  "P03-after": [
+    "Nhưng bán thép cuộn chỉ là một phần trong kết quả hợp nhất."
+  ],
+  "P04": [
+    "Dây chuyền cán phải được đầu tư trước khi có đồng doanh thu đầu tiên.",
+    "Khoản khấu hao vẫn còn đó, dù xưởng chạy ít hay nhiều."
+  ],
+  "P05": [
+    "Cũng chừng ấy máy móc, nếu xưởng làm ra và bán được nhiều tấn hơn, mỗi tấn gánh ít tiền khấu hao hơn."
+  ],
+  "P05-after": [
+    "Còn thép đã vào kho mà chưa bán thì vẫn là hàng tồn."
+  ],
+  "P06": [
+    "Ở đầu kia của dây chuyền là nguyên liệu. Luyện gang cần than cốc.",
+    "Theo Chứng khoán Á Châu, khi Hòa Phát dùng nguyên liệu giá thấp đã mua từ trước, giá vốn có thể tăng chậm hơn giá mua mới."
+  ],
+  "P07": [
+    "Khi lô nguyên liệu cũ dùng hết, xưởng phải tính đến giá của lô thay thế.",
+    "Nếu đầu vào đắt hơn mà khách không chịu mua thép giá cao hơn, phần lãi trên mỗi tấn sẽ mỏng đi."
+  ],
+  "P08": [
+    "Ở Dung Quất, thợ đo tấm đồng của thiết bị đúc.",
+    "Theo dõi độ mòn giúp xưởng chủ động lúc thay, bớt phải dừng máy bất ngờ."
+  ],
+  "P08-after": [
+    "Đến lô kế tiếp, thử giữ nguyên giá bán xem sao."
+  ],
+  "P09": [
+    "Cuộn đã xếp vào kho thì xưởng vẫn phải giữ vốn ở đó.",
+    "Khách nhận chậm, tiền hàng cũng có thể về muộn hơn dự tính."
+  ],
+  "P09-after": [
+    "Hai cuộn ra xưởng cùng ngày chưa chắc được giao cùng ngày."
+  ]
+}

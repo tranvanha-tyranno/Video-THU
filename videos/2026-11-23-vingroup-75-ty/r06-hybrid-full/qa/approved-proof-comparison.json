@@ -1,0 +1,56 @@
+[
+  {
+    "frame": "compare-full-u09-219",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u09-30",
+    "maxPixelError": 137.0,
+    "meanPixelError": 0.17420588991769548,
+    "identical": false
+  },
+  {
+    "frame": "compare-full-u09-435",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u19-238",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u19-30",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u19-474",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u25-239",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u25-30",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  },
+  {
+    "frame": "compare-full-u25-476",
+    "maxPixelError": 0.0,
+    "meanPixelError": 0.0,
+    "identical": true
+  }
+]

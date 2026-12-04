@@ -1,0 +1,15 @@
+{
+  "id": "s16",
+  "text": "Bên cạnh nơi làm việc còn có chỗ lưu dữ liệu lâu dài. Trong cách ví von của mình, đó là bàn làm việc và kho hồ sơ. đi ram phục vụ bộ nhớ làm việc; nan được dùng cho lưu trữ, như trong ổ ét ét đi. Các trung tâm dữ liệu cần nhiều loại sản phẩm với vai trò khác nhau. Vì vậy, câu chuyện hưởng lợi từ nhu cầu máy chủ rộng hơn một tên chip duy nhất.",
+  "captionText": "Bên cạnh nơi làm việc còn có chỗ lưu dữ liệu lâu dài. Trong cách ví von của mình, đó là bàn làm việc và kho hồ sơ. DRAM phục vụ bộ nhớ làm việc; NAND được dùng cho lưu trữ, như trong ổ SSD. Các trung tâm dữ liệu cần nhiều loại sản phẩm với vai trò khác nhau. Vì vậy, câu chuyện hưởng lợi từ nhu cầu máy chủ rộng hơn một tên chip duy nhất.",
+  "requestSHA256": "6cf7c7fd9ffab2cbdb643d0dc22c6057c661844129de4b85af94fa42436e28de",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.55,
+  "sha256": "1d53535668d24cab7436d5814708654f3d498ada78cde9b9a6b8e57e72c721df",
+  "wallSeconds": 14.050363400019705,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

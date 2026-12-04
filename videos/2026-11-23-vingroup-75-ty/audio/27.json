@@ -1,0 +1,13 @@
+{
+  "id": "27",
+  "text": "Tái cấp vốn cũng không tự động là tốt hay xấu. Nó có thể kéo dài kỳ hạn và hỗ trợ đầu tư. Nhưng mức lãi, tài sản bảo đảm và khả năng tiếp cận vốn mới có thể thay đổi. Nhìn thấy doanh nghiệp vay nhiều là điểm bắt đầu để hỏi thêm, chưa phải bằng chứng đủ để dự báo một kết cục.",
+  "requestSHA256": "1e18d61a6bb91ffad8bf6eb0975f428b03634ef701208692dbf6e6e1008b8eec",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.2,
+  "sha256": "a7d8578ca7946b83e4b7e29e3132d7708beeba54318f7f536a2df87316189e6a",
+  "wallSeconds": 19.76974459993653,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

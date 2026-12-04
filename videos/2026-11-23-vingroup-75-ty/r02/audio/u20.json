@@ -1,0 +1,15 @@
+{
+  "id": "u20",
+  "captionText": "Ở phía đầu tư, dòng tiền thuần lại âm khoảng chín mươi ba nghìn tỷ. Trong đó có nhiều hoạt động đầu tư, không chỉ tiền xây một nhà máy. Vậy dòng kinh doanh đang dương vẫn có thể chưa đủ cho toàn bộ số tiền đem đi đầu tư. Chỗ này mới dẫn mình đến ngăn cuối: huy động vốn.",
+  "text": "Ở phía đầu tư, dòng tiền thuần lại âm khoảng chín mươi ba nghìn tỷ. Trong đó có nhiều hoạt động đầu tư, không chỉ tiền xây một nhà máy. Vậy dòng kinh doanh đang dương vẫn có thể chưa đủ cho toàn bộ số tiền đem đi đầu tư. Chỗ này mới dẫn mình đến ngăn cuối: huy động vốn.",
+  "requestSHA256": "887fe760d6e177187c02035e871397b7428baa6f1152a88a194715b81ab0a947",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.06,
+  "sha256": "b3e6d1ff018f5ff6555051e8d770cc53b6a21abc6b8c2a57c4b67b2abd3933c2",
+  "wallSeconds": 52.02932959992904,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

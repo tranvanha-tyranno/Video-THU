@@ -1,0 +1,15 @@
+{
+  "id": "e10",
+  "text": "Chị Tằn kéo hóa đơn lại: còn tiền điện, vật liệu và sản xuất thì sao? Đúng, nếu chi phí cũng tăng, phần lãi sẽ co lại. Sam-sung còn phải chọn bán loại sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao hơn có thể cải thiện kết quả, nhưng làm sản phẩm khó hơn cũng tốn kém hơn. ",
+  "captionText": "Chị Tằn kéo hóa đơn lại: còn tiền điện, vật liệu và sản xuất thì sao? Đúng, nếu chi phí cũng tăng, phần lãi sẽ co lại. Samsung còn phải chọn bán loại sản phẩm nào. Bán được nhiều bộ nhớ giá trị cao hơn có thể cải thiện kết quả, nhưng làm sản phẩm khó hơn cũng tốn kém hơn. ",
+  "requestSHA256": "58604374353948e356198221f7e77c678fdc9f3b4b8c521387af208ad1de93b5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 15.1,
+  "sha256": "bdb6403ee233fba32b83d829c071094bd1bfcbcb94847763eac0df475d2b976c",
+  "wallSeconds": 18.96251810004469,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

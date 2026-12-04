@@ -1,0 +1,15 @@
+{
+  "id": "e06",
+  "text": "Sam-sung nêu nhu cầu AI là một động lực. Phòng máy cần bộ xử lý mạnh, nhưng bộ xử lý không làm việc một mình. Dữ liệu phải được đưa đến liên tục. Thử nhìn người thợ này: máy đã sẵn sàng mà nguyên liệu cứ đến nhỏ giọt. Đứng chờ là phí cả cỗ máy. Với hệ thống AI, bộ nhớ và đường truyền dữ liệu cũng quan trọng như vậy.",
+  "captionText": "Samsung nêu nhu cầu AI là một động lực. Phòng máy cần bộ xử lý mạnh, nhưng bộ xử lý không làm việc một mình. Dữ liệu phải được đưa đến liên tục. Thử nhìn người thợ này: máy đã sẵn sàng mà nguyên liệu cứ đến nhỏ giọt. Đứng chờ là phí cả cỗ máy. Với hệ thống AI, bộ nhớ và đường truyền dữ liệu cũng quan trọng như vậy.",
+  "requestSHA256": "c4bccd8419cfaec7c8f16ac55d0859d4b092393975a8bed778924979aec6b190",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.01,
+  "sha256": "9ee7f0a72dde989dc571b2c7f3394d62db0c1ed2dd234d3293db2b4966530f59",
+  "wallSeconds": 27.465812799986452,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

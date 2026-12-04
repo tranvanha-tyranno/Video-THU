@@ -1,0 +1,13 @@
+{
+  "id": "09",
+  "text": "Nếu cũng chia cho một trăm tám mươi mốt ngày, tiền lãi thực trả bình quân khoảng sáu mươi sáu phẩy tám tỷ mỗi ngày. Hai dòng khác cả phạm vi lẫn thời điểm: dòng chi phí còn gồm chi phí phát hành. Ví dụ sau chỉ giải thích sự lệch thời điểm, chưa đối chiếu hết chênh lệch của tập đoàn.",
+  "requestSHA256": "6207ca4cf431d70a5e3db19b84f3a85fcb3e286066aaa45c04067deaa2ff9e13",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.67,
+  "sha256": "34600d46cb5d1f8f39e4ff8a69e8010426031074d1608273606f6bf7b9d50607",
+  "wallSeconds": 16.550479200086556,
+  "model": "VieNeu-TTS3.8.5 /v3turbo/ONNXCPUfp32",
+  "seed": 42,
+  "timeStretch": false
+}

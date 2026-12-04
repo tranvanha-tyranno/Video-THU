@@ -1,0 +1,82 @@
+[
+  {
+    "file": "vingroup_clarity.py",
+    "sha256": "8a882fa98857e0935b1d594217ec70c51c747eccdb43232af434226c5e819857"
+  },
+  {
+    "file": "vingroup_clarity_qa.py",
+    "sha256": "ea9481e795183c415e18dc2064a468572aa4062c15419a98f1c4c0afa4fc5354"
+  },
+  {
+    "file": "OVA_PROJECT_PROMPT.md",
+    "sha256": "ea0c70077bac0545b46ddef8813ea5625e38e0d0f06d8b28b930a7f548cf5bc7"
+  },
+  {
+    "file": "Cash.tsx",
+    "sha256": "3e1be0f54089fd304932db3a1d7bef530e7a3af39a3015e370b17a29b3e64da1"
+  },
+  {
+    "file": "common.tsx",
+    "sha256": "728ee52c94b6d2f84cc03e9277afc54de5bdf05ec86bd48cfdb52d200dd6c149"
+  },
+  {
+    "file": "Cost.tsx",
+    "sha256": "a28d900752b933b4b08a5f3cd2db56e6f48073b4b8706333f63d72f224cf3fb8"
+  },
+  {
+    "file": "Funding.tsx",
+    "sha256": "a7dcee2255f12dfa770dfafc2f759f6067d9de44f3c74973662d46bd2b9be964"
+  },
+  {
+    "file": "index.tsx",
+    "sha256": "a5bbc714194e278a8f7fb54eb480c551da332045b906ebfe9808822e3e5fb3fd"
+  },
+  {
+    "file": "Intro.tsx",
+    "sha256": "c7d79bcf4020d516ebdc7bd54d9989fb7072378f4188ecf4bf6f74f2965b34fc"
+  },
+  {
+    "file": "Profit.tsx",
+    "sha256": "57e360aa82ba55863c04f7cb113e4413702627ddd877d58484ae8770e565942f"
+  },
+  {
+    "file": "Risk.tsx",
+    "sha256": "13cefa2fb240a1eb134d5ed39b5fc58645260eea1fe5299b91a25c264f9e644a"
+  },
+  {
+    "file": "vingroup-clarity-entry.tsx",
+    "sha256": "5bd5598adca5c58edd5329ff496652835929115b6b94d38a721e3f4caddb2ea7"
+  },
+  {
+    "file": "render-vingroup-clarity.mjs",
+    "sha256": "a4ceb117938757ae4af1e118fbb49a9402b924b3cacd6af22422170b7d33c7d9"
+  },
+  {
+    "file": "timeline.json",
+    "sha256": "6c225393f7c5acae7dbb410a75c8272fea3ca8838506930a916984407822ad63"
+  },
+  {
+    "file": "TREATMENT.md",
+    "sha256": "dad78408dcde24b4b81ce2fddf0da838ef469b8511422e5dc9d7675a4260dee3"
+  },
+  {
+    "file": "README.md",
+    "sha256": "810c852f7ede74d92b5e71ed22192ef3605e5fca0c9e196716e6865709f6e1b2"
+  },
+  {
+    "file": "ASSET-CREDITS.md",
+    "sha256": "3742cc8ac21d52439136a3d2066f66c2e82cbd32484e2dc07a9c682f0509a2d7"
+  },
+  {
+    "file": "FINAL-QA.md",
+    "sha256": "55cea34ec59011f5c57d00a1393e53e3c21c120d46af3922fd2ae6533c183d6f"
+  },
+  {
+    "file": "preserved-take.json",
+    "sha256": "2c13ce41b3b323eb32ce43dec12012a82f158a08e259ba3ae795b936a9dc8331"
+  },
+  {
+    "file": "sound-cues-preserved.json",
+    "sha256": "6bcb04bf009ab01e4a2fc7b239415fb82600aec020afd5add9f65ebdeace7fbb"
+  }
+]

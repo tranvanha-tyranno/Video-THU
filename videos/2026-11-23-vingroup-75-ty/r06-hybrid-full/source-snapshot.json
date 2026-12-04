@@ -1,0 +1,46 @@
+[
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid\\index.tsx",
+    "sha256": "c02b0790f569fd05fdd74902b522bee608785533fc6d9d81a64137a052dbbd69"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-clarity\\common.tsx",
+    "sha256": "728ee52c94b6d2f84cc03e9277afc54de5bdf05ec86bd48cfdb52d200dd6c149"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid-film-entry.tsx",
+    "sha256": "4c8c8b6aa31d727df6cb40895f3a5723baf274295f4e99edd5ef83a79bb5df8e"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid-film\\cash.tsx",
+    "sha256": "4623be478238433e122b4f7cd2d84505564e5068170dbba4138c24345698ffab"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid-film\\close.tsx",
+    "sha256": "db6a4423854676104ba961bf8e5f50b3fb618f3132678921f94532d469a7bc00"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid-film\\cost.tsx",
+    "sha256": "7bb187b4d719c8079b4d0157c0876f2e25b128599759270f6ba47727ed4393a3"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid-film\\index.tsx",
+    "sha256": "2b89ccc8d77dcbeddc5fe67ab8e35e05c25ecd3e6ffeb18af3807e74b8c25ca5"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\src\\vingroup-hybrid-film\\shared.tsx",
+    "sha256": "733a5f392247f691edd64695f8c1dda99178a360bbbc853b7bd4b6a8e6bcc1f8"
+  },
+  {
+    "path": "workflows\\reference-video\\cinematic\\scripts\\render-vingroup-hybrid-full.mjs",
+    "sha256": "a7211a8937b05d32daba14afb9e6067bed6796fd6e15d5d23f5895936d098925"
+  },
+  {
+    "path": "workflows\\reference-video\\vingroup_hybrid_full.py",
+    "sha256": "45c89eb99a598211babd19e2510f596725808a5d841002f74e805d518013ba70"
+  },
+  {
+    "path": "workflows\\reference-video\\vingroup_hybrid_full_qa.py",
+    "sha256": "d4890ceedfab84c360442cd5c561c5bd3ec90ed3426d9575528696427780ab2f"
+  }
+]

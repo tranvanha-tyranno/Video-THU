@@ -1,0 +1,296 @@
+[
+  {
+    "originalFilename": "construction-cranes-14059249-12s.mp4",
+    "newFilename": "construction-cranes-14059249-12s-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-cranes-14059249-12s.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-cranes-14059249-12s-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\construction-cranes-14059249-12s-logo-free-crop.mp4",
+    "sourceSHA256": "7d84e033bf3aeb1a23aa2899ac026ad26137b4d17cfd85d5b8d82751123562ab",
+    "outputSHA256": "b7c6927fd5945e7b96cabb2ffbe6dcaa68a20781a18201951d76128b299468c0",
+    "cropCoordinatesXYWH": [
+      0,
+      0,
+      1280,
+      620
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 360,
+    "fps": 30.0,
+    "durationSeconds": 12.0,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-cranes-14059249-12s-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        11.966666666666667
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  },
+  {
+    "originalFilename": "pexels-14059249-s012-024.mp4",
+    "newFilename": "pexels-14059249-s012-024-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-14059249-s012-024.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-14059249-s012-024-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\pexels-14059249-s012-024-logo-free-crop.mp4",
+    "sourceSHA256": "706d969f5674e6eea568b4eea16a1d99a5dce0ce6930f8b79792a92afd2fbd75",
+    "outputSHA256": "7edd29cf1f6194cf4efc3304dd9ceea6750621583a0f151f452933200d8b98cb",
+    "cropCoordinatesXYWH": [
+      0,
+      0,
+      1280,
+      620
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 360,
+    "fps": 30.0,
+    "durationSeconds": 12.0,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-14059249-s012-024-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        11.966666666666667
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  },
+  {
+    "originalFilename": "construction-workers-9991145-12s.mp4",
+    "newFilename": "construction-workers-9991145-12s-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-workers-9991145-12s.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-workers-9991145-12s-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\construction-workers-9991145-12s-logo-free-crop.mp4",
+    "sourceSHA256": "75c76c11d1ae14da4839925f435737171f9bdcb6bb03acc0707a6f7136e728b9",
+    "outputSHA256": "37ffe2a0861fee9eeff3a821a4ff7022073de6be8fe0bc0961d9b25e6d70212d",
+    "cropCoordinatesXYWH": [
+      0,
+      0,
+      1280,
+      620
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 360,
+    "fps": 30.0,
+    "durationSeconds": 12.0,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-workers-9991145-12s-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        11.966666666666667
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  },
+  {
+    "originalFilename": "construction-process-disjoint-12s.mp4",
+    "newFilename": "construction-process-disjoint-12s-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-process-disjoint-12s.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-process-disjoint-12s-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\construction-process-disjoint-12s-logo-free-crop.mp4",
+    "sourceSHA256": "93d08e9e35dccb796501bd49a9c2af63626c177d9cfe114ab91bd38298c2dd05",
+    "outputSHA256": "1e5120f07b135ac7427d84735fc3b7a649e21ffba69a49a6f58ccacfd6e1fc34",
+    "cropCoordinatesXYWH": [
+      0,
+      0,
+      1280,
+      620
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=1280:620:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 360,
+    "fps": 30.0,
+    "durationSeconds": 12.0,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\construction-process-disjoint-12s-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        5.9666667,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        11.966666666666667
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  },
+  {
+    "originalFilename": "vietnam-saigon-twilight-3450024-12s.mp4",
+    "newFilename": "vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-saigon-twilight-3450024-12s.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\vietnam-saigon-twilight-3450024-12s-logo-free-crop.mp4",
+    "sourceSHA256": "0f77cfb74a4e6aa4a1925cae0ff895eb9ef1622b1d02bf7db8d0ca5addf50deb",
+    "outputSHA256": "1fa5e4b4ddd0b443504eb636f25fc5df15b34bb347f785b9fea6b827e4c6681b",
+    "cropCoordinatesXYWH": [
+      0,
+      0,
+      1280,
+      540
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=1280:540:0:0,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 321,
+    "fps": 30.0,
+    "durationSeconds": 10.7,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-saigon-twilight-3450024-12s-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        10.666666666666666
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  },
+  {
+    "originalFilename": "vietnam-coastal-city-4388349-12s.mp4",
+    "newFilename": "vietnam-coastal-city-4388349-12s-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-coastal-city-4388349-12s.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-coastal-city-4388349-12s-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\vietnam-coastal-city-4388349-12s-logo-free-crop.mp4",
+    "sourceSHA256": "008607cd40d2d2cd7419ae1ab4518f50321ce02ab88af79d13d7db90678ab770",
+    "outputSHA256": "f3a3a3da1a59250ae9d1b26daf5d1d96758900df95e6c0223f189cc5a56de788",
+    "cropCoordinatesXYWH": [
+      800,
+      250,
+      400,
+      350
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=400:350:800:250,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 360,
+    "fps": 30.0,
+    "durationSeconds": 12.0,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\vietnam-coastal-city-4388349-12s-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        11.966666666666667
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  },
+  {
+    "originalFilename": "pexels-4388349-s012-024.mp4",
+    "newFilename": "pexels-4388349-s012-024-logo-free-crop.mp4",
+    "sourceDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-4388349-s012-024.mp4",
+    "outputDerivativePath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-4388349-s012-024-logo-free-crop.mp4",
+    "publicPath": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\workflows\\reference-video\\cinematic\\public\\vingroup-upgrade\\media\\pexels-4388349-s012-024-logo-free-crop.mp4",
+    "sourceSHA256": "5d2dc78e6a24812a24ebe5f9473bb3fd5430b9fe9b9688c0c25b955f4c023c78",
+    "outputSHA256": "d5b00ce53a247b8b8db91f239dcce64d0aa4e237f82b8d1e401b301222333abb",
+    "cropCoordinatesXYWH": [
+      800,
+      250,
+      400,
+      350
+    ],
+    "cropCoordinateSpace": "Original 1280x720 derivative pixels",
+    "filter": "crop=400:350:800:250,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,setsar=1",
+    "transform": "Source crop then uniform aspect-preserving upscale and centered 1280x720 crop; no stretching, blur, inpainting or generated content.",
+    "frames": 360,
+    "fps": 30.0,
+    "durationSeconds": 12.0,
+    "inspection": {
+      "contactSheet": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r02\\assets\\derivatives\\pexels-4388349-s012-024-logo-free-crop.contact.jpg",
+      "sampleTimesSeconds": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        11.966666666666667
+      ],
+      "reviewed": false,
+      "continuousWatching": false
+    },
+    "fullDecode": "passed"
+  }
+]

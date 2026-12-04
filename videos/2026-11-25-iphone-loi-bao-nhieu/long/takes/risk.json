@@ -1,0 +1,27 @@
+{
+  "id": "risk",
+  "kind": "warehouse",
+  "label": "Chiếc máy còn trên kệ",
+  "value": "",
+  "pose": "11-point-right",
+  "beats": [
+    {
+      "caption": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn.",
+      "spoken": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn.",
+      "file": "dff6f88ac10cf342.wav",
+      "samples": 330240
+    },
+    {
+      "caption": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng.",
+      "spoken": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng.",
+      "file": "df676dc6e1d25277.wav",
+      "samples": 322560
+    },
+    {
+      "caption": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau.",
+      "spoken": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau.",
+      "file": "d2e311d9398d5034.wav",
+      "samples": 142080
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "s03",
+  "captionText": "Trước tiên, nhìn trang mười. Dòng được khoanh là chi phí lãi vay và chi phí phát hành. Quy ra tỷ đồng, khoảng mười ba nghìn bảy trăm mười bảy tỷ. Đó là tổng chi phí của cả nửa năm, không phải một hóa đơn phải trả trong một ngày.",
+  "text": "Trước tiên, nhìn trang mười. Dòng được khoanh là chi phí lãi vay và chi phí phát hành. Quy ra tỷ đồng, khoảng mười ba nghìn bảy trăm mười bảy tỷ. Đó là tổng chi phí của cả nửa năm, không phải một hóa đơn phải trả trong một ngày.",
+  "requestSHA256": "816e0bf4e0ddedf7d50ab6edef03dce0936d1033a546541793cf4e33b181ffb5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 11.61,
+  "sha256": "5a9c5d92a84b3e4d4ecbc3aca072d78f4a01f446ec26d4c0b933f05f477053b3",
+  "wallSeconds": 12.683696600026451,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

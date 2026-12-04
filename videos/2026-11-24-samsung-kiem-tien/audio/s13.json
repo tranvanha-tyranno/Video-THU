@@ -1,0 +1,15 @@
+{
+  "id": "s13",
+  "text": "Bạn hình dung bộ xử lý như người đang làm việc, còn bộ nhớ là nơi đặt thông tin cần dùng ngay. Nếu thông tin đến chậm, người làm có lúc phải chờ. Trên mô hình đơn giản này, mình cho một tác vụ đứng lại khi thiếu dữ liệu, rồi tiếp tục khi dữ liệu tới. Hình giúp hiểu quan hệ, không phải mô phỏng tốc độ thật của một con chip cụ thể.",
+  "captionText": "Bạn hình dung bộ xử lý như người đang làm việc, còn bộ nhớ là nơi đặt thông tin cần dùng ngay. Nếu thông tin đến chậm, người làm có lúc phải chờ. Trên mô hình đơn giản này, mình cho một tác vụ đứng lại khi thiếu dữ liệu, rồi tiếp tục khi dữ liệu tới. Hình giúp hiểu quan hệ, không phải mô phỏng tốc độ thật của một con chip cụ thể.",
+  "requestSHA256": "e3cbb8b759c36d7c44103159f57116fe6597f009c6dff59f4aa58ea801e0d2d6",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.05,
+  "sha256": "490288e2f7652fc8f4653630458e3369b5919b65c98a2e941e155a6c69b9b4de",
+  "wallSeconds": 15.943172700004652,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

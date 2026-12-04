@@ -1,0 +1,12 @@
+{
+  "schema": "reference-video-editorial-check/1",
+  "contentSHA256": "1fe1a7e42ab815858f8d08a2ec689ea1062ae39ed9e5bc6ff615bb74f2ac2a31",
+  "readyForNewNarration": true,
+  "errors": [],
+  "warnings": [
+    "Formal coverage and declared review do not establish engaging content, factual truth, audiovisual quality or user approval."
+  ],
+  "chapterCount": 7,
+  "spokenUnitCount": 36,
+  "userApproval": "not_established"
+}

@@ -1,0 +1,1498 @@
+{
+  "fps": 30,
+  "frames": 15900,
+  "realFrames": 3180,
+  "scenes": [
+    {
+      "id": "ident",
+      "kind": "night",
+      "label": "",
+      "value": "",
+      "pose": "11-point-right",
+      "beats": [
+        {
+          "caption": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+          "spoken": "Sự thật ẩn giấu. Mình là Cú Đèn.",
+          "file": "ab55371fc9562c09.wav",
+          "samples": 107520,
+          "at": 12,
+          "frames": 68
+        },
+        {
+          "caption": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+          "spoken": "Ở đây, mình cùng bạn lần theo những con số trong chuyện tiền bạc hằng ngày.",
+          "file": "049138d398658b08.wav",
+          "samples": 180480,
+          "at": 88,
+          "frames": 113
+        }
+      ],
+      "start": 0,
+      "frames": 217,
+      "inserts": [],
+      "endPose": "16-confident"
+    },
+    {
+      "id": "hook",
+      "kind": "shop",
+      "label": "Giá trên hóa đơn",
+      "value": "30 triệu",
+      "pose": "06-idea",
+      "beats": [
+        {
+          "caption": "Bạn cầm chiếc iPhone, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản.",
+          "spoken": "Bạn cầm chiếc ai phôn, nhìn hóa đơn rồi thấy ba mươi triệu đồng vừa rời tài khoản.",
+          "file": "23be8f54266221df.wav",
+          "samples": 199680,
+          "at": 9,
+          "frames": 125
+        },
+        {
+          "caption": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Apple giữ lại bao nhiêu sau khi trừ giá vốn?",
+          "spoken": "Mình hỏi một câu rất cụ thể. Trong ba mươi triệu đó, Áp pồ giữ lại bao nhiêu sau khi trừ giá vốn?",
+          "file": "7f1eea7420d19c17.wav",
+          "samples": 253440,
+          "at": 142,
+          "frames": 159
+        },
+        {
+          "caption": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.",
+          "spoken": "Mình sẽ theo chiếc máy từ quầy bán hàng vào tận trang báo cáo để tìm xem có thể tính được đến đâu.",
+          "file": "166da9f9dd3b698b.wav",
+          "samples": 257280,
+          "at": 309,
+          "frames": 161
+        }
+      ],
+      "start": 217,
+      "frames": 486,
+      "inserts": [
+        {
+          "scene": "hook",
+          "source": "media/pexels-2825517-hd_1920_1080_24fps.mp4",
+          "url": "https://www.pexels.com/video/person-unboxing-a-red-iphone-2825517/",
+          "author": "Athena Sandrini",
+          "license": "Pexels License",
+          "sourceAt": 0.1,
+          "available": 4.5,
+          "frames": 135,
+          "beat": 0,
+          "side": "left",
+          "top": true,
+          "kind": "shop",
+          "title": "Hóa đơn giả định",
+          "before": "30 triệu",
+          "resultLabel": "Chiếc máy",
+          "result": "Đã nhận",
+          "actionFrame": 93,
+          "action": "Hands grip and lift a red iPhone from its white tray. The tray clears around 3.4s.",
+          "role": "iPhone",
+          "at": 0,
+          "file": "01-hook.mp4"
+        }
+      ],
+      "endPose": "05-questioning"
+    },
+    {
+      "id": "promise",
+      "kind": "book",
+      "label": "Mua trực tiếp · giả định",
+      "value": "≈ 10,9 triệu",
+      "pose": "16-confident",
+      "beats": [
+        {
+          "caption": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+          "spoken": "Nếu mua trực tiếp, con số tính mẫu của mình là khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+          "file": "0703d357bd376456.wav",
+          "samples": 226560,
+          "at": 9,
+          "frames": 142
+        },
+        {
+          "caption": "Phép tính mượn biên lãi của cả nhóm sản phẩm Apple, nên nó cho bạn một mốc để hiểu cách tính.",
+          "spoken": "Phép tính mượn biên lãi của cả nhóm sản phẩm Áp pồ, nên nó cho bạn một mốc để hiểu cách tính.",
+          "file": "2ce57fac6d03549b.wav",
+          "samples": 238080,
+          "at": 159,
+          "frames": 149
+        },
+        {
+          "caption": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau.",
+          "spoken": "Mình cần đi qua ba bàn: bàn thu tiền, bàn tính giá vốn và bàn ghi chi phí. Mỗi bàn trả lời một câu khác nhau.",
+          "file": "9d952f128d0e03ac.wav",
+          "samples": 288000,
+          "at": 316,
+          "frames": 180
+        }
+      ],
+      "start": 703,
+      "frames": 512,
+      "inserts": [],
+      "endPose": "13-point-left"
+    },
+    {
+      "id": "receipt",
+      "kind": "receipt",
+      "label": "Tổng thanh toán",
+      "value": "30 triệu",
+      "pose": "05-questioning",
+      "beats": [
+        {
+          "caption": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng.",
+          "spoken": "Ở bàn thu tiền, mình đặt một hóa đơn mẫu ba mươi triệu đồng.",
+          "file": "7a391b5d1e0febd8.wav",
+          "samples": 153600,
+          "at": 9,
+          "frames": 96
+        },
+        {
+          "caption": "Khi Apple bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng.",
+          "spoken": "Khi Áp pồ bán trực tiếp trên cửa hàng trực tuyến ở Việt Nam, giá hiện cho khách đã bao gồm thuế giá trị gia tăng.",
+          "file": "41fb49a6e3de8c36.wav",
+          "samples": 272640,
+          "at": 113,
+          "frames": 171
+        },
+        {
+          "caption": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng.",
+          "spoken": "Với giao dịch mẫu của mình, thuế suất là tám phần trăm. Bóc tờ hóa đơn ra, bạn sẽ thấy giá trước thuế và tiền thuế ở hai dòng riêng.",
+          "file": "7c4d6f5d2113cde9.wav",
+          "samples": 341760,
+          "at": 292,
+          "frames": 214
+        }
+      ],
+      "start": 1215,
+      "frames": 522,
+      "inserts": [
+        {
+          "scene": "receipt",
+          "source": "media/pexels-7362621-hd_1920_1080_24fps.mp4",
+          "url": "https://www.pexels.com/video/close-up-video-of-a-payment-terminal-7362621/",
+          "author": "RDNE Stock project",
+          "license": "Pexels License",
+          "sourceAt": 1.0,
+          "available": 5.5,
+          "frames": 159,
+          "beat": 2,
+          "side": "right",
+          "top": true,
+          "kind": "shop",
+          "title": "Đã gồm thuế",
+          "before": "30 triệu",
+          "resultLabel": "Thuế GTGT",
+          "result": "8%",
+          "actionFrame": 63,
+          "action": "Card approaches from the upper left, touches the terminal and withdraws.",
+          "role": "Generic checkout",
+          "at": 283,
+          "file": "02-receipt.mp4"
+        }
+      ],
+      "endPose": "14-point-up"
+    },
+    {
+      "id": "vat",
+      "kind": "receipt",
+      "label": "Giá trước thuế",
+      "value": "27,78 triệu",
+      "pose": "13-point-left",
+      "beats": [
+        {
+          "caption": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám.",
+          "spoken": "Giả sử giá trước thuế là một trăm đồng. Cộng tám đồng thuế thì bạn trả một trăm lẻ tám.",
+          "file": "9102925556f08ee4.wav",
+          "samples": 234240,
+          "at": 9,
+          "frames": 147
+        },
+        {
+          "caption": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám.",
+          "spoken": "Hóa đơn ba mươi triệu đã là số ở cuối phép cộng đó. Muốn đi ngược, mình lấy ba mươi triệu chia cho một phẩy không tám.",
+          "file": "d4bbdee4dd14caae.wav",
+          "samples": 303360,
+          "at": 164,
+          "frames": 190
+        },
+        {
+          "caption": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.",
+          "spoken": "Kết quả xấp xỉ hai mươi bảy triệu bảy trăm tám mươi nghìn đồng. Phần còn lại khoảng hai triệu hai trăm hai mươi nghìn là thuế.",
+          "file": "381734174d68ae30.wav",
+          "samples": 280320,
+          "at": 362,
+          "frames": 176
+        }
+      ],
+      "start": 1737,
+      "frames": 554,
+      "inserts": [],
+      "endPose": "07-worried"
+    },
+    {
+      "id": "direct",
+      "kind": "shop",
+      "label": "Giá đã tách thuế",
+      "value": "27,78 triệu",
+      "pose": "14-point-up",
+      "beats": [
+        {
+          "caption": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Apple bán trực tiếp, đây là điểm bắt đầu để minh họa.",
+          "spoken": "Bây giờ cho tờ hóa đơn trước thuế chạy vào sổ của bên bán. Nhìn từ quầy Áp pồ bán trực tiếp, đây là điểm bắt đầu để minh họa.",
+          "file": "61eac4a59bfa55d9.wav",
+          "samples": 314880,
+          "at": 9,
+          "frames": 197
+        },
+        {
+          "caption": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan.",
+          "spoken": "Bên bán vẫn phải giao một chiếc máy, từ linh kiện đến lắp ráp và các chi phí liên quan.",
+          "file": "e37af7b4bd41bf64.wav",
+          "samples": 207360,
+          "at": 214,
+          "frames": 130
+        },
+        {
+          "caption": "Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao.",
+          "spoken": "Nếu tiền thuế nằm lẫn trong cùng một cột với tiền bán máy, phép nhân ở bước sau sẽ đưa ra một con số quá cao.",
+          "file": "51afae2d78b9b415.wav",
+          "samples": 288000,
+          "at": 352,
+          "frames": 180
+        }
+      ],
+      "start": 2291,
+      "frames": 548,
+      "inserts": [
+        {
+          "scene": "direct",
+          "source": "media/pexels-7855154-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/a-seller-packing-the-purchase-order-7855154/",
+          "author": "Kampus Production",
+          "license": "Pexels License",
+          "sourceAt": 0.7,
+          "available": 8.5,
+          "frames": 197,
+          "beat": 1,
+          "side": "right",
+          "top": true,
+          "kind": "transfer",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 35,
+          "action": "Hands fold a flap into a small carton, then press it closed beside barcode slips.",
+          "role": "Generic parcel packing",
+          "at": 205,
+          "file": "03-direct.mp4"
+        }
+      ],
+      "endPose": "11-point-right"
+    },
+    {
+      "id": "supply",
+      "kind": "bench",
+      "label": "Màn hình · pin · bo mạch",
+      "value": "",
+      "pose": "07-worried",
+      "beats": [
+        {
+          "caption": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh.",
+          "spoken": "Mình mở chiếc máy bằng hình mô phỏng. Có màn hình phía trên, pin ở giữa và bo mạch ở cạnh.",
+          "file": "4d778403c8453c06.wav",
+          "samples": 226560,
+          "at": 9,
+          "frames": 142
+        },
+        {
+          "caption": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính.",
+          "spoken": "Hãy tưởng tượng bạn được xem bảng báo giá của từng linh kiện. Cộng các dòng đó lại, bạn sẽ biết tổng tiền linh kiện mà bảng ấy ước tính.",
+          "file": "3d51eb5a286435bb.wav",
+          "samples": 334080,
+          "at": 159,
+          "frames": 209
+        },
+        {
+          "caption": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện.",
+          "spoken": "Máy xuất xưởng còn phải được lắp, kiểm tra và chuyển đi. Cái giá để đưa máy đến tay bạn vì thế rộng hơn danh sách linh kiện.",
+          "file": "1b5ef1bf1001bb88.wav",
+          "samples": 307200,
+          "at": 376,
+          "frames": 192
+        }
+      ],
+      "start": 2839,
+      "frames": 584,
+      "inserts": [
+        {
+          "scene": "supply",
+          "source": "media/pexels-6754815-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/a-person-repairing-a-phone-6754815/",
+          "author": "Tima Miroshnichenko",
+          "license": "Pexels License",
+          "sourceAt": 3.2,
+          "available": 7.3,
+          "frames": 216,
+          "beat": 1,
+          "side": "left",
+          "top": true,
+          "kind": "bench",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 48,
+          "action": "A technician works a precision screwdriver inside an already-opened red smartphone, withdraws it and handles the internal board. The source identifies the product as a smartphone.",
+          "role": "Generic phone repair",
+          "at": 150,
+          "file": "04-supply.mp4"
+        }
+      ],
+      "endPose": "06-idea"
+    },
+    {
+      "id": "assembly",
+      "kind": "bench",
+      "label": "Từ linh kiện đến máy",
+      "value": "",
+      "pose": "11-point-right",
+      "beats": [
+        {
+          "caption": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được.",
+          "spoken": "Ở bàn lắp ráp, một màn hình đặt nhầm sẽ phải tháo ra làm lại. Một hộp có pin và bo mạch vẫn cần người và thiết bị để thành chiếc máy bán được.",
+          "file": "a63d3e207e033ffe.wav",
+          "samples": 372480,
+          "at": 9,
+          "frames": 233
+        },
+        {
+          "caption": "Apple mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện.",
+          "spoken": "Áp pồ mô tả trong báo cáo rằng phần lớn hoạt động sản xuất do các đối tác gia công thực hiện.",
+          "file": "a01ed90a8ef941b7.wav",
+          "samples": 226560,
+          "at": 250,
+          "frames": 142
+        },
+        {
+          "caption": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp.",
+          "spoken": "Bản dựng cho bạn thấy nguyên lý đi từ linh kiện đến thành phẩm. Chi phí thật cần sổ sách của doanh nghiệp.",
+          "file": "066899244e60fec6.wav",
+          "samples": 249600,
+          "at": 400,
+          "frames": 156
+        }
+      ],
+      "start": 3423,
+      "frames": 572,
+      "inserts": [
+        {
+          "scene": "assembly",
+          "source": "media/pexels-6755155-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/close-up-shot-of-a-person-putting-on-the-screws-6755155/",
+          "author": "Tima Miroshnichenko",
+          "license": "Pexels License",
+          "sourceAt": 0.0,
+          "available": 8.0,
+          "frames": 230,
+          "beat": 0,
+          "side": "right",
+          "top": true,
+          "kind": "bench",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 61,
+          "action": "Đầu tua vít hạ và siết một vít trong vỏ điện thoại mở",
+          "role": "Generic phone work",
+          "at": 0,
+          "file": "05-assembly.mp4"
+        }
+      ],
+      "endPose": "16-confident"
+    },
+    {
+      "id": "logistics",
+      "kind": "warehouse",
+      "label": "Máy vào kho",
+      "value": "",
+      "pose": "06-idea",
+      "beats": [
+        {
+          "caption": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng.",
+          "spoken": "Thành phẩm được đặt vào hộp rồi đi qua kho, điểm phân phối và quầy giao hàng.",
+          "file": "bee26e210b5e2d88.wav",
+          "samples": 192000,
+          "at": 9,
+          "frames": 120
+        },
+        {
+          "caption": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo.",
+          "spoken": "Hãy nhìn ba ô trên kệ. Mỗi lần một kiện rời kệ, một chiếc máy chuyển sang chặng tiếp theo.",
+          "file": "9914a98ea9f716ad.wav",
+          "samples": 226560,
+          "at": 137,
+          "frames": 142
+        },
+        {
+          "caption": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Apple ghi nhận và khoản giá vốn Apple ghi sổ.",
+          "spoken": "Nếu thấy ảnh tháo máy kèm giá từng linh kiện trên mạng, bạn dùng được ảnh đó để hiểu cấu tạo. Muốn biết lãi, mình vẫn cần giá Áp pồ ghi nhận và khoản giá vốn Áp pồ ghi sổ.",
+          "file": "d476ee23f5bc41b2.wav",
+          "samples": 410880,
+          "at": 287,
+          "frames": 257
+        }
+      ],
+      "start": 3995,
+      "frames": 560,
+      "inserts": [
+        {
+          "scene": "logistics",
+          "source": "media/pexels-7463996-hd_1920_1080_30fps.mp4",
+          "url": "https://www.pexels.com/video/a-person-packing-a-box-using-a-red-packing-tape-7463996/",
+          "author": "RDNE Stock project",
+          "license": "Pexels License",
+          "sourceAt": 3.4,
+          "available": 4.6,
+          "frames": 125,
+          "beat": 0,
+          "side": "left",
+          "top": true,
+          "kind": "warehouse",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 51,
+          "action": "Person pulls red tape across a cardboard seam and presses it down.",
+          "role": "Generic parcel packing",
+          "at": 0,
+          "file": "06-logistics.mp4"
+        },
+        {
+          "scene": "logistics",
+          "source": "media/pexels-6170330-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/courier-boy-finding-correct-parcel-from-the-rack-6170330/",
+          "author": "Tima Miroshnichenko",
+          "license": "Pexels License",
+          "sourceAt": 11.1,
+          "available": 6.6,
+          "frames": 182,
+          "beat": 1,
+          "side": "left",
+          "top": true,
+          "kind": "warehouse",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 104,
+          "action": "Worker checks the FRAGILE carton, grips it and removes it from the shelf.",
+          "role": "Generic inventory",
+          "at": 125,
+          "file": "07-logistics.mp4"
+        }
+      ],
+      "endPose": "05-questioning"
+    },
+    {
+      "id": "revenue",
+      "kind": "revenue",
+      "label": "",
+      "value": "",
+      "pose": "16-confident",
+      "beats": [
+        {
+          "caption": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng iPhone, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu.",
+          "spoken": "Mở trang hai mươi sáu báo cáo năm tài chính hai nghìn không trăm hai mươi sáu. Tìm dòng ai phôn, rồi nhìn cột năm hai nghìn không trăm hai mươi sáu.",
+          "file": "69ff37220d5c7a71.wav",
+          "samples": 318720,
+          "at": 9,
+          "frames": 200
+        },
+        {
+          "caption": "Apple ghi doanh thu iPhone khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la.",
+          "spoken": "Áp pồ ghi doanh thu ai phôn khoảng hai trăm năm mươi tư tỷ đô la. Bảng gốc dùng đơn vị triệu đô la.",
+          "file": "41529ae4c0e0e7c0.wav",
+          "samples": 245760,
+          "at": 217,
+          "frames": 154
+        },
+        {
+          "caption": "Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.",
+          "spoken": "Doanh thu ấy gom nhiều đời máy, cấu hình và thị trường. Câu hỏi mình đang cầm trên tay chỉ hỏi về một chiếc.",
+          "file": "0a03a2a0f6765753.wav",
+          "samples": 264960,
+          "at": 379,
+          "frames": 166
+        }
+      ],
+      "start": 4555,
+      "frames": 561,
+      "inserts": [],
+      "endPose": "13-point-left"
+    },
+    {
+      "id": "revenueGap",
+      "kind": "book",
+      "label": "Doanh thu iPhone",
+      "value": "Có số",
+      "pose": "05-questioning",
+      "beats": [
+        {
+          "caption": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán iPhone trong cả năm.",
+          "spoken": "Ở trang doanh thu, mình thấy được bao nhiêu tiền bán ai phôn trong cả năm.",
+          "file": "de3b9b92d03271b4.wav",
+          "samples": 172800,
+          "at": 9,
+          "frames": 108
+        },
+        {
+          "caption": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Apple ghi cho chiếc đó và giá vốn gắn với nó.",
+          "spoken": "Muốn biết phần lời của chiếc máy tại quầy, mình cần thêm hai ô: doanh thu Áp pồ ghi cho chiếc đó và giá vốn gắn với nó.",
+          "file": "7656b3c38401fdea.wav",
+          "samples": 307200,
+          "at": 125,
+          "frames": 192
+        },
+        {
+          "caption": "Hãy thử lật sang ô giá vốn riêng của iPhone. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau.",
+          "spoken": "Hãy thử lật sang ô giá vốn riêng của ai phôn. Báo cáo này cho mình một bảng lớn hơn, nơi nhiều nhóm thiết bị được gộp với nhau.",
+          "file": "16d120360107ad1b.wav",
+          "samples": 295680,
+          "at": 325,
+          "frames": 185
+        }
+      ],
+      "start": 5116,
+      "frames": 526,
+      "inserts": [],
+      "endPose": "14-point-up"
+    },
+    {
+      "id": "margin",
+      "kind": "margin",
+      "label": "",
+      "value": "",
+      "pose": "13-point-left",
+      "beats": [
+        {
+          "caption": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Products và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm.",
+          "spoken": "Trang hai mươi bảy là chỗ cần nhìn. Ở mục tỷ lệ lãi gộp, dòng Pró đấc và cột năm hai nghìn không trăm hai mươi sáu giao nhau tại ba mươi chín phẩy ba phần trăm.",
+          "file": "55c9c29ff0e6c85a.wav",
+          "samples": 407040,
+          "at": 9,
+          "frames": 255
+        },
+        {
+          "caption": "Nhóm sản phẩm ở đây có iPhone, máy Mac, iPad, thiết bị đeo, đồ gia dụng và phụ kiện.",
+          "spoken": "Nhóm sản phẩm ở đây có ai phôn, máy mác, ai pát, thiết bị đeo, đồ gia dụng và phụ kiện.",
+          "file": "ddb07904718561c2.wav",
+          "samples": 238080,
+          "at": 272,
+          "frames": 149
+        },
+        {
+          "caption": "Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.",
+          "spoken": "Nói theo cách dễ hình dung, mỗi một trăm đồng doanh thu sản phẩm để lại bình quân ba mươi chín đồng ba tiền lãi gộp.",
+          "file": "332647dfcd920edd.wav",
+          "samples": 291840,
+          "at": 429,
+          "frames": 183
+        }
+      ],
+      "start": 5642,
+      "frames": 628,
+      "inserts": [],
+      "endPose": "07-worried"
+    },
+    {
+      "id": "weight",
+      "kind": "balance",
+      "label": "Ví dụ hai mặt hàng",
+      "value": "35%",
+      "pose": "14-point-up",
+      "beats": [
+        {
+          "caption": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng.",
+          "spoken": "Mình lấy một quầy giả định chỉ có hai món. Món thứ nhất bán ba mươi đồng, lời gộp mười hai đồng. Món thứ hai bán mười đồng, lời gộp hai đồng.",
+          "file": "cd0c1faf8f9563bb.wav",
+          "samples": 341760,
+          "at": 9,
+          "frames": 214
+        },
+        {
+          "caption": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm.",
+          "spoken": "Gộp sổ lại, quầy bán được bốn mươi đồng và lời gộp mười bốn đồng, tức ba mươi lăm phần trăm.",
+          "file": "81224d139af95ef6.wav",
+          "samples": 222720,
+          "at": 231,
+          "frames": 140
+        },
+        {
+          "caption": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa.",
+          "spoken": "Một món lời bốn mươi phần trăm, món kia lời hai mươi phần trăm. Bình quân của quầy nằm ở giữa.",
+          "file": "fabe00a364a15c2c.wav",
+          "samples": 238080,
+          "at": 379,
+          "frames": 149
+        }
+      ],
+      "start": 6270,
+      "frames": 544,
+      "inserts": [],
+      "endPose": "11-point-right"
+    },
+    {
+      "id": "mix",
+      "kind": "balance",
+      "label": "Giỏ hàng đổi",
+      "value": "",
+      "pose": "07-worried",
+      "beats": [
+        {
+          "caption": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi.",
+          "spoken": "Ngày sau, nếu quầy bán thêm món thứ hai, trong khi giá và tiền lời của từng món giữ nguyên, tỷ lệ chung vẫn đổi.",
+          "file": "238ed6bc175d77e1.wav",
+          "samples": 280320,
+          "at": 9,
+          "frames": 176
+        },
+        {
+          "caption": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ.",
+          "spoken": "Bạn thấy giỏ bên phải nặng lên, còn mỗi chiếc tem giá vẫn ở chỗ cũ.",
+          "file": "292fe91c74085230.wav",
+          "samples": 188160,
+          "at": 193,
+          "frames": 118
+        },
+        {
+          "caption": "Với Apple, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ.",
+          "spoken": "Với Áp pồ, tỷ lệ chung cũng chịu tác động của cơ cấu hàng bán. Báo cáo năm hai nghìn không trăm hai mươi sáu còn nêu tiền hoàn thuế quan và chi phí bộ nhớ.",
+          "file": "aaefd94778d0d4ea.wav",
+          "samples": 380160,
+          "at": 319,
+          "frames": 238
+        }
+      ],
+      "start": 6814,
+      "frames": 573,
+      "inserts": [],
+      "endPose": "06-idea"
+    },
+    {
+      "id": "multiply",
+      "kind": "book",
+      "label": "Lãi gộp giả định",
+      "value": "≈ 10,9 triệu",
+      "pose": "11-point-right",
+      "beats": [
+        {
+          "caption": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm.",
+          "spoken": "Giờ mình đặt hai mẩu giấy cạnh nhau. Mẩu thứ nhất là khoảng hai mươi bảy phẩy bảy tám triệu đồng trước thuế. Mẩu kia ghi ba mươi chín phẩy ba phần trăm.",
+          "file": "a9056435c3f70dc8.wav",
+          "samples": 364800,
+          "at": 9,
+          "frames": 228
+        },
+        {
+          "caption": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+          "spoken": "Lấy số tiền trước thuế nhân tỷ lệ này, mình ra khoảng mười triệu chín trăm nghìn đồng lãi gộp.",
+          "file": "6b6a1038634aa7c7.wav",
+          "samples": 218880,
+          "at": 245,
+          "frames": 137
+        },
+        {
+          "caption": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.",
+          "spoken": "Điều kiện của phép nhân là chiếc máy này có cùng biên lãi với nhóm sản phẩm trong báo cáo.",
+          "file": "f601968ffa3f5054.wav",
+          "samples": 241920,
+          "at": 390,
+          "frames": 152
+        }
+      ],
+      "start": 7387,
+      "frames": 558,
+      "inserts": [],
+      "endPose": "16-confident"
+    },
+    {
+      "id": "balance",
+      "kind": "balance",
+      "label": "Giá vốn giả định",
+      "value": "≈ 16,86 triệu",
+      "pose": "06-idea",
+      "beats": [
+        {
+          "caption": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu.",
+          "spoken": "Cùng phép tính ấy còn cho thấy phần giá vốn tương ứng. Từ hai mươi bảy phẩy bảy tám triệu, trừ đi khoảng mười phẩy chín hai triệu lãi gộp, còn xấp xỉ mười sáu phẩy tám sáu triệu.",
+          "file": "2ee2dba2af5e0106.wav",
+          "samples": 449280,
+          "at": 9,
+          "frames": 281
+        },
+        {
+          "caption": "Đây là số suy ra từ giả định của mình.",
+          "spoken": "Đây là số suy ra từ giả định của mình.",
+          "file": "dc9cd3fc5457a409.wav",
+          "samples": 107520,
+          "at": 298,
+          "frames": 68
+        },
+        {
+          "caption": "Muốn biết Apple thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm.",
+          "spoken": "Muốn biết Áp pồ thật sự hạch toán bao nhiêu cho chiếc đó, mình sẽ cần giá vốn từ sổ riêng của sản phẩm.",
+          "file": "b9a9982d89ae94dc.wav",
+          "samples": 264960,
+          "at": 374,
+          "frames": 166
+        }
+      ],
+      "start": 7945,
+      "frames": 556,
+      "inserts": [],
+      "endPose": "05-questioning"
+    },
+    {
+      "id": "variants",
+      "kind": "balance",
+      "label": "Hai phép thử",
+      "value": "30% · 45%",
+      "pose": "16-confident",
+      "beats": [
+        {
+          "caption": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu.",
+          "spoken": "Giữ nguyên giá trước thuế, mình thử hai mức tỷ lệ tự chọn để xem kết quả nhạy tới đâu.",
+          "file": "1c87b65b2484776f.wav",
+          "samples": 222720,
+          "at": 9,
+          "frames": 140
+        },
+        {
+          "caption": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu.",
+          "spoken": "Nếu dùng ba mươi phần trăm, lãi gộp khoảng tám phẩy ba ba triệu. Nếu dùng bốn mươi lăm phần trăm, phép tính lên mười hai phẩy năm triệu.",
+          "file": "415af8b77a90b5f0.wav",
+          "samples": 314880,
+          "at": 157,
+          "frames": 197
+        },
+        {
+          "caption": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác.",
+          "spoken": "Hai mốc đó chỉ giúp nhìn tác động của tỷ lệ. Chiếc máy thực tế có thể mang một tỷ lệ khác.",
+          "file": "9028e455e4fed448.wav",
+          "samples": 218880,
+          "at": 362,
+          "frames": 137
+        }
+      ],
+      "start": 8501,
+      "frames": 515,
+      "inserts": [],
+      "endPose": "13-point-left"
+    },
+    {
+      "id": "retail",
+      "kind": "shop",
+      "label": "Cùng giá người mua",
+      "value": "30 triệu",
+      "pose": "05-questioning",
+      "beats": [
+        {
+          "caption": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc iPhone.",
+          "spoken": "Bây giờ người mua bước sang quầy đại lý. Trên thẻ vẫn có thể là ba mươi triệu đồng, và bạn vẫn mang về một chiếc ai phôn.",
+          "file": "33246afec4ea102a.wav",
+          "samples": 299520,
+          "at": 9,
+          "frames": 188
+        },
+        {
+          "caption": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng.",
+          "spoken": "Thử nhìn phiếu giao hàng ở phía sau quầy. Đại lý đã nhận hàng từ một mắt xích khác với mức giá mua riêng.",
+          "file": "5b14096099e9425f.wav",
+          "samples": 241920,
+          "at": 205,
+          "frames": 152
+        },
+        {
+          "caption": "Vậy tại sao cùng một thẻ giá, phép tính cho Apple lại phải bắt đầu ở một số khác?",
+          "spoken": "Vậy tại sao cùng một thẻ giá, phép tính cho Áp pồ lại phải bắt đầu ở một số khác?",
+          "file": "05a7f5f7a4d7218d.wav",
+          "samples": 211200,
+          "at": 365,
+          "frames": 132
+        }
+      ],
+      "start": 9016,
+      "frames": 513,
+      "inserts": [
+        {
+          "scene": "retail",
+          "source": "media/pexels-853987-hd_1920_1080_25fps.mp4",
+          "url": "https://www.pexels.com/video/video-of-iphone-853987/",
+          "author": "Coverr",
+          "license": "CC0 1.0",
+          "sourceAt": 1.4,
+          "available": 7.5,
+          "frames": 206,
+          "beat": 0,
+          "side": "left",
+          "top": true,
+          "kind": "shop",
+          "title": "Giá tại quầy",
+          "before": "30 triệu",
+          "resultLabel": "Giá Apple nhận",
+          "result": "?",
+          "actionFrame": 31,
+          "action": "Finger approaches, taps and lifts from a silver iPhone on the table.",
+          "role": "iPhone",
+          "at": 0,
+          "file": "08-retail.mp4"
+        }
+      ],
+      "endPose": "14-point-up"
+    },
+    {
+      "id": "twoBills",
+      "kind": "transfer",
+      "label": "Hai hóa đơn",
+      "value": "",
+      "pose": "13-point-left",
+      "beats": [
+        {
+          "caption": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn.",
+          "spoken": "Ở đây mình có hai giao dịch. Lần thứ nhất, hàng đi từ bên cung cấp tới đại lý. Lần thứ hai, máy đi từ đại lý tới bạn.",
+          "file": "b342dd33429845f6.wav",
+          "samples": 307200,
+          "at": 9,
+          "frames": 192
+        },
+        {
+          "caption": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy.",
+          "spoken": "Hóa đơn bạn cầm giải thích lần mua thứ hai. Hóa đơn của lần thứ nhất còn nằm ở phía bên kia quầy.",
+          "file": "b4b52f6a22ab5bea.wav",
+          "samples": 238080,
+          "at": 209,
+          "frames": 149
+        },
+        {
+          "caption": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Apple ghi qua kênh phân phối của chiếc máy này.",
+          "spoken": "Từ giá bán lẻ, mình chưa đọc được mức doanh thu Áp pồ ghi qua kênh phân phối của chiếc máy này.",
+          "file": "51cbec5f3d3a76e8.wav",
+          "samples": 241920,
+          "at": 366,
+          "frames": 152
+        }
+      ],
+      "start": 9529,
+      "frames": 534,
+      "inserts": [
+        {
+          "scene": "twoBills",
+          "source": "media/pexels-7287767-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/man-using-bubble-wrap-in-packaging-7287767/",
+          "author": "Kampus Production",
+          "license": "Pexels License",
+          "sourceAt": 8,
+          "available": 6,
+          "frames": 171,
+          "beat": 0,
+          "side": "left",
+          "top": true,
+          "kind": "transfer",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 101,
+          "action": "Seller wraps a small object by hand, places it in a carton and closes the flaps.",
+          "role": "Generic parcel packing",
+          "at": 0,
+          "file": "09-twoBills.mp4"
+        },
+        {
+          "scene": "twoBills",
+          "source": "media/pexels-8830801-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/using-a-payment-terminal-for-transaction-8830801/",
+          "author": "Kampus Production",
+          "license": "Pexels License",
+          "sourceAt": 7.0,
+          "available": 5.3,
+          "frames": 153,
+          "beat": 1,
+          "side": "left",
+          "top": true,
+          "kind": "shop",
+          "title": "Giao dịch thứ hai",
+          "before": "",
+          "resultLabel": "Giá người mua",
+          "result": "30 triệu",
+          "actionFrame": 73,
+          "action": "Cashier extends terminal at the counter and the customer reaches to take it.",
+          "role": "Generic checkout",
+          "at": 200,
+          "file": "10-twoBills.mp4"
+        }
+      ],
+      "endPose": "07-worried"
+    },
+    {
+      "id": "channel",
+      "kind": "channel",
+      "label": "",
+      "value": "",
+      "pose": "14-point-up",
+      "beats": [
+        {
+          "caption": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai.",
+          "spoken": "Báo cáo năm tài chính hai nghìn không trăm hai mươi sáu nêu ngay phần kênh phân phối, ở trang hai.",
+          "file": "44cb6534e77b2650.wav",
+          "samples": 234240,
+          "at": 9,
+          "frames": 147
+        },
+        {
+          "caption": "Apple cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại.",
+          "spoken": "Áp pồ cho biết khoảng sáu mươi phần trăm tổng doanh thu thuần đi qua các kênh gián tiếp, như nhà mạng và nhà bán lại.",
+          "file": "b1f2a5d5ede1661f.wav",
+          "samples": 280320,
+          "at": 164,
+          "frames": 176
+        },
+        {
+          "caption": "Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của iPhone bán qua đại lý ở Việt Nam.",
+          "spoken": "Lưu ý mẫu số là toàn công ty trên toàn cầu. Báo cáo này không cho tỷ lệ riêng của ai phôn bán qua đại lý ở Việt Nam.",
+          "file": "320824e461ecdfc6.wav",
+          "samples": 299520,
+          "at": 348,
+          "frames": 188
+        }
+      ],
+      "start": 10063,
+      "frames": 552,
+      "inserts": [],
+      "endPose": "11-point-right"
+    },
+    {
+      "id": "markdown",
+      "kind": "shop",
+      "label": "Giá tại quầy thay đổi",
+      "value": "",
+      "pose": "07-worried",
+      "beats": [
+        {
+          "caption": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ.",
+          "spoken": "Giả sử đại lý dời thẻ từ ba mươi triệu xuống hai mươi chín triệu để bán chiếc máy còn trên kệ.",
+          "file": "f90e749b97f00bfa.wav",
+          "samples": 238080,
+          "at": 9,
+          "frames": 149
+        },
+        {
+          "caption": "Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác.",
+          "spoken": "Nếu khoản giảm đến từ ngân sách của đại lý, tiền thu ở quầy thay đổi. Khi hãng có thỏa thuận hỗ trợ, cách chia chi phí có thể khác.",
+          "file": "c2a016d705a1ddbc.wav",
+          "samples": 314880,
+          "at": 166,
+          "frames": 197
+        },
+        {
+          "caption": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Apple đã ghi nhận giá nào cho lô hàng.",
+          "spoken": "Chỉ nhìn thông báo giảm giá, mình không biết ai gánh phần giảm, hay Áp pồ đã ghi nhận giá nào cho lô hàng.",
+          "file": "9513fcf42d1877dc.wav",
+          "samples": 257280,
+          "at": 371,
+          "frames": 161
+        }
+      ],
+      "start": 10615,
+      "frames": 548,
+      "inserts": [
+        {
+          "scene": "markdown",
+          "source": "media/pexels-853794-hd_1920_1080_25fps.mp4",
+          "url": "https://www.pexels.com/video/scrolling-through-inbox-853794/",
+          "author": "Coverr",
+          "license": "CC0 1.0",
+          "sourceAt": 1.0,
+          "available": 9.0,
+          "frames": 213,
+          "beat": 0,
+          "side": "right",
+          "top": true,
+          "kind": "shop",
+          "title": "Giá đại lý",
+          "before": "30 triệu",
+          "resultLabel": "Giá sau giảm",
+          "result": "29 triệu",
+          "actionFrame": 42,
+          "action": "Finger makes repeated small swipes on an older iPhone lying face up on the desk.",
+          "role": "iPhone",
+          "at": 0,
+          "file": "11-markdown.mp4"
+        }
+      ],
+      "endPose": "06-idea"
+    },
+    {
+      "id": "risk",
+      "kind": "warehouse",
+      "label": "Chiếc máy còn trên kệ",
+      "value": "",
+      "pose": "11-point-right",
+      "beats": [
+        {
+          "caption": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn.",
+          "spoken": "Giả sử đại lý nhập một lô máy trước khi khách đến. Hàng nằm thêm một tuần thì quầy vẫn phải giữ chỗ trưng bày, trả nhân viên và xoay vốn.",
+          "file": "dff6f88ac10cf342.wav",
+          "samples": 330240,
+          "at": 9,
+          "frames": 207
+        },
+        {
+          "caption": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng.",
+          "spoken": "Vì thế, ngay cả khi mình nhìn thấy giá mua của đại lý, phần chênh với giá bán ở quầy vẫn là khoản trước các chi phí riêng của cửa hàng.",
+          "file": "df676dc6e1d25277.wav",
+          "samples": 322560,
+          "at": 224,
+          "frames": 202
+        },
+        {
+          "caption": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau.",
+          "spoken": "Mỗi mắt xích có một sổ và một bài toán lời khác nhau.",
+          "file": "d2e311d9398d5034.wav",
+          "samples": 142080,
+          "at": 434,
+          "frames": 89
+        }
+      ],
+      "start": 11163,
+      "frames": 539,
+      "inserts": [
+        {
+          "scene": "risk",
+          "source": "media/pexels-6170317-uhd_3840_2160_25fps.mp4",
+          "url": "https://www.pexels.com/video/young-delivery-guy-arranging-cardboard-box-in-the-rack-6170317/",
+          "author": "Tima Miroshnichenko",
+          "license": "Pexels License",
+          "sourceAt": 6.1,
+          "available": 7.5,
+          "frames": 211,
+          "beat": 0,
+          "side": "right",
+          "top": true,
+          "kind": "warehouse",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 145,
+          "action": "Worker lifts a carton into an empty shelf gap and releases it.",
+          "role": "Generic inventory",
+          "at": 0,
+          "file": "12-risk.mp4"
+        },
+        {
+          "scene": "risk",
+          "source": "media/pexels-5100054-uhd_3840_2160_30fps.mp4",
+          "url": "https://www.pexels.com/video/person-working-on-a-warehouse-5100054/",
+          "author": "Gustavo Fring",
+          "license": "Pexels License",
+          "sourceAt": 2.0,
+          "available": 8.5,
+          "frames": 193,
+          "beat": 1,
+          "side": "right",
+          "top": true,
+          "kind": "warehouse",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 76,
+          "action": "Worker walks the aisle with a handheld tablet, checks the stock and brings the tablet up.",
+          "role": "Generic inventory",
+          "at": 211,
+          "file": "13-risk.mp4"
+        }
+      ],
+      "endPose": "16-confident"
+    },
+    {
+      "id": "costs",
+      "kind": "costs",
+      "label": "",
+      "value": "",
+      "pose": "06-idea",
+      "beats": [
+        {
+          "caption": "Quay lại trang hai mươi bảy báo cáo Apple. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động.",
+          "spoken": "Quay lại trang hai mươi bảy báo cáo Áp pồ. Ngay dưới phần lãi gộp là các khoản chi phí hoạt động.",
+          "file": "b7b696499c0f62af.wav",
+          "samples": 238080,
+          "at": 9,
+          "frames": 149
+        },
+        {
+          "caption": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu.",
+          "spoken": "Công ty ghi riêng nghiên cứu và phát triển, cùng với bán hàng, quản lý và điều hành chung. Tổng hai dòng khoảng bảy mươi lăm phẩy năm tỷ đô la trong năm tài chính hai nghìn không trăm hai mươi sáu.",
+          "file": "5c465696c1b71092.wav",
+          "samples": 418560,
+          "at": 166,
+          "frames": 262
+        },
+        {
+          "caption": "Đó là chi phí của toàn Apple. Mình chưa có cách chia con số đó cho từng chiếc iPhone.",
+          "spoken": "Đó là chi phí của toàn Áp pồ. Mình chưa có cách chia con số đó cho từng chiếc ai phôn.",
+          "file": "1525a43dd2c20b38.wav",
+          "samples": 234240,
+          "at": 436,
+          "frames": 147
+        }
+      ],
+      "start": 11702,
+      "frames": 599,
+      "inserts": [],
+      "endPose": "05-questioning"
+    },
+    {
+      "id": "rd",
+      "kind": "bench",
+      "label": "Phát triển qua nhiều đời máy",
+      "value": "",
+      "pose": "16-confident",
+      "beats": [
+        {
+          "caption": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại.",
+          "spoken": "Hãy nhìn đội thiết kế trên bàn làm việc. Họ thử một mẫu máy, đọc kết quả, sửa rồi thử lại.",
+          "file": "36b4f83923f83141.wav",
+          "samples": 234240,
+          "at": 9,
+          "frames": 147
+        },
+        {
+          "caption": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ.",
+          "spoken": "Có việc phục vụ một đời sản phẩm, có việc còn dùng cho nhiều mẫu về sau. Một cửa hàng của hãng cũng có thể bán điện thoại, máy tính và đồng hồ.",
+          "file": "111f26dff6155a40.wav",
+          "samples": 357120,
+          "at": 164,
+          "frames": 224
+        },
+        {
+          "caption": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi.",
+          "spoken": "Muốn chia các chi phí chung, bạn cần một quy tắc phân bổ. Đổi quy tắc, phần chi gắn với từng máy có thể đổi.",
+          "file": "e086817995636a42.wav",
+          "samples": 288000,
+          "at": 396,
+          "frames": 180
+        }
+      ],
+      "start": 12301,
+      "frames": 592,
+      "inserts": [
+        {
+          "scene": "rd",
+          "source": "media/pexels-7030718-uhd_3840_2160_24fps.mp4",
+          "url": "https://www.pexels.com/video/a-person-repairing-electronics-7030718/",
+          "author": "Bulat843",
+          "license": "Pexels License",
+          "sourceAt": 12,
+          "available": 6.5,
+          "frames": 190,
+          "beat": 0,
+          "side": "right",
+          "top": true,
+          "kind": "bench",
+          "title": "",
+          "before": "",
+          "resultLabel": "",
+          "result": "",
+          "actionFrame": 52,
+          "action": "Đầu dụng cụ và nhíp chạm bo mạch ở bàn kỹ thuật minh họa",
+          "role": "Generic repair",
+          "at": 0,
+          "file": "14-rd.mp4"
+        }
+      ],
+      "endPose": "13-point-left"
+    },
+    {
+      "id": "net",
+      "kind": "ledger",
+      "label": "Qua sổ chi phí",
+      "value": "Lãi ròng?",
+      "pose": "05-questioning",
+      "beats": [
+        {
+          "caption": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động.",
+          "spoken": "Trong sổ công ty, từ lãi gộp còn đi qua chi phí hoạt động để ra lãi hoạt động.",
+          "file": "74d93c1f7a0ca76a.wav",
+          "samples": 218880,
+          "at": 9,
+          "frames": 137
+        },
+        {
+          "caption": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập.",
+          "spoken": "Khi tính đến lãi ròng, công ty còn có các khoản ngoài hoạt động và thuế thu nhập.",
+          "file": "15012ebe2b622807.wav",
+          "samples": 211200,
+          "at": 154,
+          "frames": 132
+        },
+        {
+          "caption": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Apple bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có.",
+          "spoken": "Mỗi bước mang theo một dòng khác trên sổ. Vì vậy câu nói Áp pồ bỏ túi mười triệu chín trăm nghìn sau khi bán một chiếc máy đã đi xa hơn dữ liệu mình có.",
+          "file": "560464953950294d.wav",
+          "samples": 376320,
+          "at": 294,
+          "frames": 236
+        }
+      ],
+      "start": 12893,
+      "frames": 546,
+      "inserts": [],
+      "endPose": "14-point-up"
+    },
+    {
+      "id": "services",
+      "kind": "services",
+      "label": "",
+      "value": "",
+      "pose": "13-point-left",
+      "beats": [
+        {
+          "caption": "Ở cùng trang đó, bạn còn thấy dòng Services, tức dịch vụ. Biên lãi gộp FY hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm.",
+          "spoken": "Ở cùng trang đó, bạn còn thấy dòng sơ vịch, tức dịch vụ. Biên lãi gộp năm tài chính hai nghìn không trăm hai mươi sáu của nhóm này là bảy mươi sáu phẩy hai phần trăm.",
+          "file": "7595573f94a35692.wav",
+          "samples": 384000,
+          "at": 9,
+          "frames": 240
+        },
+        {
+          "caption": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác.",
+          "spoken": "Mình để dòng ấy ở một ngăn riêng vì nó đo hoạt động khác.",
+          "file": "2231f1f24db6a706.wav",
+          "samples": 145920,
+          "at": 257,
+          "frames": 92
+        },
+        {
+          "caption": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.",
+          "spoken": "Nếu sau khi mua máy, bạn trả tiền dùng một gói lưu trữ, tiền thuê bao có lịch riêng và có giá vốn dịch vụ riêng.",
+          "file": "6273540c2101b125.wav",
+          "samples": 291840,
+          "at": 357,
+          "frames": 183
+        }
+      ],
+      "start": 13439,
+      "frames": 556,
+      "inserts": [
+        {
+          "scene": "services",
+          "source": "media/pexels-16489012-uhd_3840_2160_24fps.mp4",
+          "url": "https://www.pexels.com/video/woman-using-and-iphone-16489012/",
+          "author": "La Trucheria Lab",
+          "license": "Pexels License",
+          "sourceAt": 7.72,
+          "available": 6.0,
+          "frames": 177,
+          "beat": 2,
+          "side": "left",
+          "top": true,
+          "kind": "shop",
+          "title": "Dung lượng lưu trữ",
+          "before": "",
+          "resultLabel": "Gói dịch vụ",
+          "result": "Theo kỳ",
+          "actionFrame": 53,
+          "action": "One hand steadies a white-front iPhone while the other touches, lifts at about 15s and returns around 16.5s.",
+          "role": "iPhone",
+          "at": 348,
+          "file": "15-services.mp4"
+        }
+      ],
+      "endPose": "07-worried"
+    },
+    {
+      "id": "calendar",
+      "kind": "calendar",
+      "label": "Dịch vụ có lịch riêng",
+      "value": "",
+      "pose": "14-point-up",
+      "beats": [
+        {
+          "caption": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Apple phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian.",
+          "spoken": "Báo cáo còn mô tả một chi tiết về tiền bán máy. Với một số dịch vụ đi kèm thiết bị, Áp pồ phân bổ một phần giá giao dịch cho quyền dùng dịch vụ và ghi nhận theo thời gian.",
+          "file": "95412547b3d822d8.wav",
+          "samples": 430080,
+          "at": 9,
+          "frames": 269
+        },
+        {
+          "caption": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm.",
+          "spoken": "Phần chủ yếu thuộc phần cứng cùng phần mềm đi kèm được ghi khi giao sản phẩm.",
+          "file": "572cab6b57a3c50b.wav",
+          "samples": 192000,
+          "at": 286,
+          "frames": 120
+        },
+        {
+          "caption": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh.",
+          "spoken": "Vì vậy phép lấy cả giá trước thuế nhân biên lãi nhóm vẫn chỉ là cách minh họa nhanh.",
+          "file": "78db2c4fc3e9fb9b.wav",
+          "samples": 230400,
+          "at": 414,
+          "frames": 144
+        }
+      ],
+      "start": 13995,
+      "frames": 574,
+      "inserts": [
+        {
+          "scene": "calendar",
+          "source": "media/pexels-16489012-uhd_3840_2160_24fps.mp4",
+          "url": "https://www.pexels.com/video/woman-using-and-iphone-16489012/",
+          "author": "La Trucheria Lab",
+          "license": "Pexels License",
+          "sourceAt": 13.75,
+          "available": 6.8,
+          "frames": 198,
+          "beat": 0,
+          "side": "right",
+          "top": true,
+          "kind": "shop",
+          "title": "Khi giao máy",
+          "before": "",
+          "resultLabel": "Phần dịch vụ",
+          "result": "Theo thời gian",
+          "actionFrame": 72,
+          "action": "One hand steadies a white-front iPhone while the other touches, lifts at about 15s and returns around 16.5s.",
+          "role": "iPhone",
+          "at": 0,
+          "file": "16-calendar.mp4"
+        }
+      ],
+      "endPose": "11-point-right"
+    },
+    {
+      "id": "threeQuestions",
+      "kind": "transfer",
+      "label": "Ba dữ kiện cần kiểm",
+      "value": "",
+      "pose": "07-worried",
+      "beats": [
+        {
+          "caption": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ.",
+          "spoken": "Lần sau thấy ai đó đưa ra một số lãi lẻ đến từng đồng, bạn thử lần theo ba thứ.",
+          "file": "214bf8ecb652d53c.wav",
+          "samples": 218880,
+          "at": 9,
+          "frames": 137
+        },
+        {
+          "caption": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?",
+          "spoken": "Một, khoản tiền ấy là giá bạn trả hay giá hãng ghi nhận? Hai, nguồn nào cho biết giá vốn của đúng mẫu máy? Ba, họ đang tính lãi gộp hay lãi ròng?",
+          "file": "3fdd88e422ef69c5.wav",
+          "samples": 368640,
+          "at": 154,
+          "frames": 231
+        },
+        {
+          "caption": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định.",
+          "spoken": "Ba câu này giúp mình nhìn ra con số nào đến từ báo cáo, con số nào còn nằm ở phần giả định.",
+          "file": "10e9d394b6d36f75.wav",
+          "samples": 253440,
+          "at": 393,
+          "frames": 159
+        }
+      ],
+      "start": 14569,
+      "frames": 568,
+      "inserts": [],
+      "endPose": "06-idea"
+    },
+    {
+      "id": "recap",
+      "kind": "book",
+      "label": "Mua trực tiếp · giả định",
+      "value": "≈ 10,9 triệu",
+      "pose": "11-point-right",
+      "beats": [
+        {
+          "caption": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+          "spoken": "Quay về thẻ giá ba mươi triệu. Giả định mua trực tiếp, tách thuế tám phần trăm thì còn khoảng hai mươi bảy phẩy bảy tám triệu đồng.",
+          "file": "1c4569d481f746e5.wav",
+          "samples": 314880,
+          "at": 9,
+          "frames": 197
+        },
+        {
+          "caption": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng.",
+          "spoken": "Dùng mức ba mươi chín phẩy ba phần trăm của nhóm sản phẩm, phép tính cho lãi gộp minh họa khoảng mười triệu chín trăm nghìn đồng.",
+          "file": "5cd1fe57d7ce2fb0.wav",
+          "samples": 307200,
+          "at": 214,
+          "frames": 192
+        },
+        {
+          "caption": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.",
+          "spoken": "Với máy mua qua đại lý, cần biết thêm giá hãng bán. Với lãi ròng riêng theo máy, báo cáo công khai chưa đủ để tính.",
+          "file": "4a4694ecc9f36593.wav",
+          "samples": 291840,
+          "at": 414,
+          "frames": 183
+        }
+      ],
+      "start": 15137,
+      "frames": 613,
+      "inserts": [
+        {
+          "scene": "recap",
+          "source": "media/pexels-16489012-uhd_3840_2160_24fps.mp4",
+          "url": "https://www.pexels.com/video/woman-using-and-iphone-16489012/",
+          "author": "La Trucheria Lab",
+          "license": "Pexels License",
+          "sourceAt": 0.2,
+          "available": 7.5,
+          "frames": 224,
+          "beat": 0,
+          "side": "left",
+          "top": true,
+          "kind": "shop",
+          "title": "Giá trước thuế",
+          "before": "27,78 triệu",
+          "resultLabel": "Lãi gộp minh họa",
+          "result": "≈ 10,9 triệu",
+          "actionFrame": 113,
+          "action": "One hand steadies a white-front iPhone while the other touches, lifts at about 15s and returns around 16.5s.",
+          "role": "iPhone",
+          "at": 0,
+          "file": "17-recap.mp4"
+        }
+      ],
+      "endPose": "16-confident"
+    },
+    {
+      "id": "bye",
+      "kind": "night",
+      "label": "",
+      "value": "",
+      "pose": "06-idea",
+      "beats": [
+        {
+          "caption": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+          "spoken": "Đèn mình vẫn để sáng ở đây. Hẹn bạn ở sự thật tiếp theo.",
+          "file": "246607728331240a.wav",
+          "samples": 153600,
+          "at": 9,
+          "frames": 96
+        }
+      ],
+      "start": 15750,
+      "frames": 150,
+      "inserts": [],
+      "endPose": "05-questioning"
+    }
+  ]
+}

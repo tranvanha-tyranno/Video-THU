@@ -1,0 +1,8 @@
+{
+  "comparison": "Final assembled AAC vs exact r09/r10 mix WAV, mono12kHz, no offset correction",
+  "correlation": 0.9997227759294163,
+  "sampleCount": 4050400,
+  "encodedSeconds": 337.536,
+  "sourceSeconds": 337.53333333333336,
+  "directListening": false
+}

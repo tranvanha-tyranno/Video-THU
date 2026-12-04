@@ -1,0 +1,15 @@
+{
+  "id": "n18",
+  "captionText": "Vậy tiền đến từ đâu? Trong kỳ lịch sử vừa đọc, kinh doanh và tài chính thuần bổ sung tiền, còn đầu tư lấy tiền ra. Báo cáo tổng hợp không truy từng đồng đến một hóa đơn. Con số bảy mươi lăm phẩy tám tỷ mỗi ngày chỉ nói quy mô chi phí lãi vay cộng phí phát hành. Muốn hiểu sức ép trả nợ, hãy theo cả nguồn tiền lẫn ngày phải trả, như căn hộ ấy.",
+  "text": "Vậy tiền đến từ đâu? Trong kỳ lịch sử vừa đọc, kinh doanh và tài chính thuần bổ sung tiền, còn đầu tư lấy tiền ra. Báo cáo tổng hợp không truy từng đồng đến một hóa đơn. Con số bảy mươi lăm phẩy tám tỷ mỗi ngày chỉ nói quy mô chi phí lãi vay cộng phí phát hành. Muốn hiểu sức ép trả nợ, hãy theo cả nguồn tiền lẫn ngày phải trả, như căn hộ ấy.",
+  "requestSHA256": "7ec8199597909d833a46a8666665026a9aa5ed80ea28f4b248d2a4a92f30f1f7",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.89,
+  "sha256": "a3fd2ca236cafe7b291f4f284dca7f8a28cbe94343726db32ec5402962cb47b7",
+  "wallSeconds": 13.913859499967657,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

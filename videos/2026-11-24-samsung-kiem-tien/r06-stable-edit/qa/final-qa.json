@@ -1,0 +1,25 @@
+{
+  "file": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-24-samsung-kiem-tien\\r06-stable-edit\\exports\\Samsung-r06-16x9.mp4",
+  "sha256": "13bdf7908d960dd82705606da6fc16300b5fc8aec81615bde6e18881a9a36826",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "frames": 7103,
+  "duration": 236.76666666666668,
+  "fullDecode": true,
+  "integratedLUFS": -16.1,
+  "truePeakDBTP": -4.8,
+  "owlPerFrame": {
+    "framesChecked": 7103,
+    "brightOpaquePixelMeanErrorMax": 12.677948951721191,
+    "p99": 12.675555229187012,
+    "framesOver28": 0,
+    "method": "Compare bright opaque interior pixels from the expected pose; not full image/aesthetic review."
+  },
+  "savedReviewFrames": 111,
+  "reviewLimits": [
+    "ASR alignment and sampled frames are not continuous AV listening.",
+    "Source interval/logo visual review is sampled, not exhaustive per-pixel semantic clearance.",
+    "No user aesthetic or subjective voice similarity approval."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "id": "pexels-7735858",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-9991145",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-14059249",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-8731467",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-5240899",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-7646681",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-13761469",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-6450803",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-4468754",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "pexels-14335821",
+      "fullDerivativeDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "vinfast-vfe34",
+      "imageDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "vinfast-vf8",
+      "imageDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "vingroup-times-city",
+      "imageDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "vinhomes-central-park",
+      "imageDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "vinhomes-hai-van",
+      "imageDecode": "passed",
+      "hashes": "passed"
+    },
+    {
+      "id": "vinfast-vf6-hanoi",
+      "imageDecode": "passed",
+      "hashes": "passed"
+    }
+  ],
+  "scope": "Selected intervals reviewed through OpenCV timestamped contact sheets at 1Hz plus final frame; full derivative decode and hashes verified. No claim of continuous watching, listening, verified exact timing or aesthetic/user approval."
+}

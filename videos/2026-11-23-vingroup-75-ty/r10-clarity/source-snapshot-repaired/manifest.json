@@ -1,0 +1,18 @@
+{
+  "extends": "../source-snapshot/manifest.json",
+  "scope": [
+    "n13",
+    "n14",
+    "n19"
+  ],
+  "overrides": [
+    {
+      "file": "workflows/reference-video/cinematic/src/vingroup-clarity-film/editorial.tsx",
+      "sha256": "085aac45e3fb2c861a0f2096f38e484249bd43ec31c151dccc98d6d3ef9e6d80"
+    },
+    {
+      "file": "workflows/reference-video/vingroup_clarity_finish.py",
+      "sha256": "4632325732a9064ff0446b1f10ffcd4166dd6e1e5915efce85069f3c864b8840"
+    }
+  ]
+}

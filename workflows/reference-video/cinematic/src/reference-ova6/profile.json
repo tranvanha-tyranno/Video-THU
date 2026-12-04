@@ -1,0 +1,93 @@
+{
+  "id": "ova6-user-mandatory-2026-11-23",
+  "status": "r07-user-rejected-slide; r08-horizontal-action-rebuild-exported-technical-QA-passed-user-feedback-pending",
+  "sourceReceipt": "docs/video-references/2026-11-23-ova6-nail/source/receipt.json",
+  "styleBible": "workflows/reference-video/cinematic/src/reference-ova6/STYLE-BIBLE.md",
+  "evidence": "docs/video-references/2026-11-23-ova6-nail/BLOCK-BY-BLOCK.md",
+  "visualModel": [
+    "outlined-flat-2d",
+    "cutout-characters",
+    "cream-explanation-space",
+    "navy-grid-data-space",
+    "night-owl-host-space",
+    "purposeful-live-footage"
+  ],
+  "narrativeOrder": [
+    "specific-human-case",
+    "surprising-scale",
+    "central-questions",
+    "scope",
+    "causal-mechanism",
+    "familiar-comparison",
+    "evidence-and-limits",
+    "reversal",
+    "practical-questions",
+    "opening-callback",
+    "editorial-cta"
+  ],
+  "mascot": {
+    "asset": "workflows/reference-video/cinematic/src/assets/mascot-owl/mascot-owl-expression-sheet.png",
+    "currentVideoVisibleFromFirstToLastFrame": true,
+    "implementation": "Persistent outer composition layer; expression follows meaning; keep important information unobscured",
+    "assetState": "Original expression sheet retained; current video uses supplied gold-ring canonicalowl cutout, provenance in batch sources",
+    "currentCanonicalRenderAsset": "workflows/reference-video/cinematic/public/vingroup-real/owl.png"
+  },
+  "voice": {
+    "target": "User-supplied OVA-6 narration character",
+    "overridesAutomaticPreviousVoiceDefault": true,
+    "direction": "VOICE-DIRECTION.md",
+    "study": "docs/video-references/2026-11-23-ova6-nail/voice-study.json",
+    "cloneStatus": "generated; offline preset reload verified; subjective similarity pending",
+    "samplesAreMixedAudio": true,
+    "subjectiveSimilarityVerified": false,
+    "preset": "audio/voice-clones/ova6/voice-preset.json",
+    "runner": "audio/voice-clones/ova6/run.py",
+    "sample": "audio/voice-clones/ova6/sample-reloaded.wav",
+    "model": "VieNeu-TTS 3.8.5 / v3turbo / ONNX CPU fp32"
+  },
+  "reviewLimits": [
+    "sampled-visual-review-not-continuous-av",
+    "asr-not-exact-script",
+    "candidate-cuts-not-confirmed-shot-list",
+    "no-direct-listening",
+    "no-independent-fact-check",
+    "no-model-weight-training",
+    "reference-study-limits-separate-from-new-film-export-and-user-feedback"
+  ],
+  "avoid": [
+    "copying-OVA-watermark",
+    "defaulting-to-old-3d-gallery",
+    "unrelated-decorative-motion",
+    "unverified-statistics",
+    "claiming-voice-clone-from-mixed-examples",
+    "equating-technical-checks-with-user-approval"
+  ],
+  "latestStudy": "docs/video-references/2026-11-24-ova6-motion/TECHNICAL-PLAYBOOK.md",
+  "hybridRules": "workflows/reference-video/cinematic/src/reference-ova6/HYBRID-PRODUCTION.md",
+  "approvedProof": "videos/2026-11-23-vingroup-75-ty/r05-hybrid-study/renders/main-hybrid-study.mp4",
+  "fullFilm": "videos/2026-11-23-vingroup-75-ty/r06-hybrid-full/exports/Vingroup-hybrid-16x9.mp4",
+  "fullFilmUserApproved": false,
+  "sourceReviewScope": "docs/video-references/2026-11-24-ova6-motion/review-scope.json",
+  "visualMixPolicy": "Real context/actions/evidence + original2D mechanisms by narration clause; no fixedmediaquota, no photo-wallpaper or slide-only default",
+  "latestCorrection": {
+    "date": "2026-11-24",
+    "rules": "workflows/reference-video/VINGROUP_DIRECTED.md",
+    "voice": "same OVA6-local identity; new simpler takes authorized",
+    "owl": "supplied 18-expression sheet family, semantic states",
+    "evidence": "box actual original-period cells; spoken source/page; native units",
+    "acceptance": "pending actual user feedback"
+  },
+  "aspectPolicy": {
+    "only": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "userMandated": "2026-11-24",
+    "squareDefault": false
+  },
+  "latestRejection": "r07: static compositions after entrance; animation counts/technical pass do not establish film quality",
+  "latestActionWorkflow": "workflows/reference-video/VINGROUP_ACTION_FILM.md",
+  "visualRenderer": "workflows/reference-video/cinematic/src/vingroup-action-film/",
+  "currentBatch": "videos/2026-11-23-vingroup-75-ty/r08-action-film",
+  "rejectedBatch": "r07-directed",
+  "acceptance": "pending human user feedback; technical and critic findings are bounded evidence only"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "s15",
+  "text": "hát bê em dùng nhiều lớp bộ nhớ xếp chồng và kết nối với nhau, được tích hợp gần bộ xử lý trong những cấu hình phù hợp. Nó giúp đáp ứng nhu cầu di chuyển dữ liệu lớn. Nhưng sản phẩm thực tế còn phụ thuộc thiết kế, đóng gói và yêu cầu của khách hàng. Mình sẽ không biến hình xếp chồng này thành khẳng định rằng cứ xếp nhiều lớp là tự nhiên làm ra một sản phẩm tốt.",
+  "captionText": "HBM dùng nhiều lớp bộ nhớ xếp chồng và kết nối với nhau, được tích hợp gần bộ xử lý trong những cấu hình phù hợp. Nó giúp đáp ứng nhu cầu di chuyển dữ liệu lớn. Nhưng sản phẩm thực tế còn phụ thuộc thiết kế, đóng gói và yêu cầu của khách hàng. Mình sẽ không biến hình xếp chồng này thành khẳng định rằng cứ xếp nhiều lớp là tự nhiên làm ra một sản phẩm tốt.",
+  "requestSHA256": "9fd0114ba7e7f4eaca286395850aecebd9e3dc55c3d0c178203f35fd1726a195",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 18.68,
+  "sha256": "b2101458fb766cc99228941eb658642e6c5d4a38fe99dc4cea091c52f981883d",
+  "wallSeconds": 14.070900300052017,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

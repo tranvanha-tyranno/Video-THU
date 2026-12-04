@@ -1,0 +1,15 @@
+{
+  "id": "s09",
+  "text": "Ở trang mười của cùng tài liệu, nhóm điện thoại và mạng viễn thông ghi nhận hai phẩy tám nghìn tỷ won lãi hoạt động. Đây là số gộp của hai hoạt động, mình không gán tất cả cho điện thoại. Quầy máy vẫn quan trọng. Nhưng trong quý đang xét, chỉ nhìn vào điện thoại sẽ bỏ lỡ phần lớn câu trả lời. Mình cần đi sâu thêm vào xưởng linh kiện.",
+  "captionText": "Ở trang mười của cùng tài liệu, nhóm điện thoại và mạng viễn thông ghi nhận hai phẩy tám nghìn tỷ won lãi hoạt động. Đây là số gộp của hai hoạt động, mình không gán tất cả cho điện thoại. Quầy máy vẫn quan trọng. Nhưng trong quý đang xét, chỉ nhìn vào điện thoại sẽ bỏ lỡ phần lớn câu trả lời. Mình cần đi sâu thêm vào xưởng linh kiện.",
+  "requestSHA256": "224c47ddf832e9f85e975503961536448c110ca0247412fb5738699fa05e16aa",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.3,
+  "sha256": "1615381a46274d67b074989d02c42f17aa3f48ac04a5747ce87090302806b80a",
+  "wallSeconds": 16.328261599992402,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

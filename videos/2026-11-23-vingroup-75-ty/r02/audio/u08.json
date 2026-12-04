@@ -1,0 +1,15 @@
+{
+  "id": "u08",
+  "captionText": "Vậy đã chuyển ra khỏi tài khoản bao nhiêu? Sang báo cáo dòng tiền, tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ. Chia cùng số ngày, bình quân sáu mươi sáu phẩy tám tỷ. Một bên là chi phí lãi vay kèm phí phát hành; bên kia là tiền lãi đã thanh toán. Chúng khác cả phạm vi lẫn thời điểm.",
+  "text": "Vậy đã chuyển ra khỏi tài khoản bao nhiêu? Sang báo cáo dòng tiền, tiền lãi vay đã trả là khoảng mười hai nghìn không trăm tám mươi lăm tỷ. Chia cùng số ngày, bình quân sáu mươi sáu phẩy tám tỷ. Một bên là chi phí lãi vay kèm phí phát hành; bên kia là tiền lãi đã thanh toán. Chúng khác cả phạm vi lẫn thời điểm.",
+  "requestSHA256": "56fc9e1cf54dab644153807769e4ae5f8456f0d29891f6e9627d22ef449941d1",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.1,
+  "sha256": "11fcadb64b32ef619f0174b14e9b4a5b3144b1829d25a1de552f4c502ae4ea2b",
+  "wallSeconds": 18.11740240000654,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

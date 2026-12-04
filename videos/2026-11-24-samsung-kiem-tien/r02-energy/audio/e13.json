@@ -1,0 +1,15 @@
+{
+  "id": "e13",
+  "text": "Nếu nguồn cung tăng hoặc khách mua chậm lại, cán cân có thể đổi. Trong tình huống minh họa, cũng bốn người mua lúc nãy, giờ hàng đầy hơn mà ba đơn bị rút. Giá có thể chịu áp lực, phần lãi cũng vậy. Một quý thắng lớn không phải lời hứa cho mọi quý về sau.",
+  "captionText": "Nếu nguồn cung tăng hoặc khách mua chậm lại, cán cân có thể đổi. Trong tình huống minh họa, cũng bốn người mua lúc nãy, giờ hàng đầy hơn mà ba đơn bị rút. Giá có thể chịu áp lực, phần lãi cũng vậy. Một quý thắng lớn không phải lời hứa cho mọi quý về sau.",
+  "requestSHA256": "7f243c6f5418fe3faed0144647e797ddd2c05d51f171c011dfd53a09bf7025a5",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 13.37,
+  "sha256": "e3f6a5c64f476e95bb61722fb6fae8ced6893042e7453f32c0c022f2e9ba311f",
+  "wallSeconds": 20.046861400012858,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

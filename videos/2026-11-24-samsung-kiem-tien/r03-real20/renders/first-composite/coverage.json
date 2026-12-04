@@ -1,0 +1,18 @@
+{
+  "totalFrames": 7103,
+  "liveFrames": 1422,
+  "liveSeconds": 47.4,
+  "livePercent": 20.019709981697876,
+  "fullFrameLiveSeconds": 32.766666666666666,
+  "insetLiveSeconds": 14.633333333333333,
+  "counts": {
+    "full": 983,
+    "inset": 439,
+    "unchanged": 5681
+  },
+  "outsideWindowBaseSHA256": "cc5065d1e98641c1c14939837aea55f83716b1ebb86c803cae17c41774f0765d",
+  "outsideWindowOutputSHA256": "cc5065d1e98641c1c14939837aea55f83716b1ebb86c803cae17c41774f0765d",
+  "outsideWindowPreEncodeIdentical": true,
+  "baseSHA256": "db3b3f3ffadae336dd949cd7ab3f18628d0b66904fb2e4ae11810ec1990dca63",
+  "scope": "Decodedbase retained outside windows before encoding; compression may change final pixels. Temporal coverage, not area-weighted. No photo/report counted."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "s07",
+  "text": "Trong bức tranh ấy còn có màn hình và Ha-man, với sản phẩm âm thanh, giải pháp liên quan đến ô tô. Mình chỉ cần nhớ hai kiểu khách: người mua thiết bị để sử dụng, và doanh nghiệp mua bộ phận hoặc giải pháp để đưa vào sản phẩm của họ. Những con đường này cùng tồn tại. Nhưng mỗi quý, phần đóng góp lợi nhuận có thể khác nhau rất xa.",
+  "captionText": "Trong bức tranh ấy còn có màn hình và Harman, với sản phẩm âm thanh, giải pháp liên quan đến ô tô. Mình chỉ cần nhớ hai kiểu khách: người mua thiết bị để sử dụng, và doanh nghiệp mua bộ phận hoặc giải pháp để đưa vào sản phẩm của họ. Những con đường này cùng tồn tại. Nhưng mỗi quý, phần đóng góp lợi nhuận có thể khác nhau rất xa.",
+  "requestSHA256": "f798340f4bb7a252dabe928b2293ca6ad475d04b9d9afd0c8ea847e8dee1dcb0",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 17.43,
+  "sha256": "af012822f16f140612e22052a2ed08505c1a5dedded1a9d70ee47478c053058a",
+  "wallSeconds": 12.070540099986829,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

@@ -1,0 +1,380 @@
+{
+  "audioSHA256": "7986e882d7b91022c75bd1a2deae1f31282c9202233ef01cb3befa40a8ddfcea",
+  "text": "Còn một phần có thể đang nằm ngay trong công trình, chi phí vai cho dự án đủ điều kiện được cộng vào giá trị tài sản đang làm, gọi là vốn hóa, báo cáo ghi khoảng 1 .153 tỷ trong kỳ. Tiền vai không biến thành miễn phí, chỉ là chi phí chưa đi hết ngay vào kết quả kinh doanh.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.16,
+      "text": " Còn",
+      "probability": 0.7388109862804413
+    },
+    {
+      "start": 0.16,
+      "end": 0.32,
+      "text": " một",
+      "probability": 0.8881388306617737
+    },
+    {
+      "start": 0.32,
+      "end": 0.54,
+      "text": " phần",
+      "probability": 0.9821139872074127
+    },
+    {
+      "start": 0.54,
+      "end": 0.68,
+      "text": " có",
+      "probability": 0.992378830909729
+    },
+    {
+      "start": 0.68,
+      "end": 0.82,
+      "text": " thể",
+      "probability": 0.9989287257194519
+    },
+    {
+      "start": 0.82,
+      "end": 1.0,
+      "text": " đang",
+      "probability": 0.970945417881012
+    },
+    {
+      "start": 1.0,
+      "end": 1.26,
+      "text": " nằm",
+      "probability": 0.9895538687705994
+    },
+    {
+      "start": 1.26,
+      "end": 1.44,
+      "text": " ngay",
+      "probability": 0.9892136454582214
+    },
+    {
+      "start": 1.44,
+      "end": 1.62,
+      "text": " trong",
+      "probability": 0.9977980852127075
+    },
+    {
+      "start": 1.62,
+      "end": 1.78,
+      "text": " công",
+      "probability": 0.9510655403137207
+    },
+    {
+      "start": 1.78,
+      "end": 2.04,
+      "text": " trình,",
+      "probability": 0.9445242583751678
+    },
+    {
+      "start": 2.58,
+      "end": 2.64,
+      "text": " chi",
+      "probability": 0.7685368657112122
+    },
+    {
+      "start": 2.64,
+      "end": 2.86,
+      "text": " phí",
+      "probability": 0.9324408173561096
+    },
+    {
+      "start": 2.86,
+      "end": 3.02,
+      "text": " vai",
+      "probability": 0.7367401719093323
+    },
+    {
+      "start": 3.02,
+      "end": 3.36,
+      "text": " cho",
+      "probability": 0.7484402656555176
+    },
+    {
+      "start": 3.36,
+      "end": 3.56,
+      "text": " dự",
+      "probability": 0.8982544839382172
+    },
+    {
+      "start": 3.56,
+      "end": 3.82,
+      "text": " án",
+      "probability": 0.998134434223175
+    },
+    {
+      "start": 3.82,
+      "end": 3.98,
+      "text": " đủ",
+      "probability": 0.9801061749458313
+    },
+    {
+      "start": 3.98,
+      "end": 4.12,
+      "text": " điều",
+      "probability": 0.9951390027999878
+    },
+    {
+      "start": 4.12,
+      "end": 4.38,
+      "text": " kiện",
+      "probability": 0.9762202501296997
+    },
+    {
+      "start": 4.38,
+      "end": 4.56,
+      "text": " được",
+      "probability": 0.8704786896705627
+    },
+    {
+      "start": 4.56,
+      "end": 4.9,
+      "text": " cộng",
+      "probability": 0.9792229135831197
+    },
+    {
+      "start": 4.9,
+      "end": 5.02,
+      "text": " vào",
+      "probability": 0.9971038699150085
+    },
+    {
+      "start": 5.02,
+      "end": 5.2,
+      "text": " giá",
+      "probability": 0.9708319902420044
+    },
+    {
+      "start": 5.2,
+      "end": 5.38,
+      "text": " trị",
+      "probability": 0.973274439573288
+    },
+    {
+      "start": 5.38,
+      "end": 5.5,
+      "text": " tài",
+      "probability": 0.9225740134716034
+    },
+    {
+      "start": 5.5,
+      "end": 5.72,
+      "text": " sản",
+      "probability": 0.9909562468528748
+    },
+    {
+      "start": 5.72,
+      "end": 5.84,
+      "text": " đang",
+      "probability": 0.9939525723457336
+    },
+    {
+      "start": 5.84,
+      "end": 6.08,
+      "text": " làm,",
+      "probability": 0.996364951133728
+    },
+    {
+      "start": 6.5,
+      "end": 6.7,
+      "text": " gọi",
+      "probability": 0.9748868942260742
+    },
+    {
+      "start": 6.7,
+      "end": 6.84,
+      "text": " là",
+      "probability": 0.9975442290306091
+    },
+    {
+      "start": 6.84,
+      "end": 7.0,
+      "text": " vốn",
+      "probability": 0.6192715764045715
+    },
+    {
+      "start": 7.0,
+      "end": 7.32,
+      "text": " hóa,",
+      "probability": 0.9642234047253927
+    },
+    {
+      "start": 7.84,
+      "end": 7.96,
+      "text": " báo",
+      "probability": 0.977828323841095
+    },
+    {
+      "start": 7.96,
+      "end": 8.28,
+      "text": " cáo",
+      "probability": 0.9983045160770416
+    },
+    {
+      "start": 8.28,
+      "end": 8.44,
+      "text": " ghi",
+      "probability": 0.9705361127853394
+    },
+    {
+      "start": 8.44,
+      "end": 8.7,
+      "text": " khoảng",
+      "probability": 0.9937730729579926
+    },
+    {
+      "start": 8.7,
+      "end": 8.86,
+      "text": " 1",
+      "probability": 0.9347807168960571
+    },
+    {
+      "start": 8.86,
+      "end": 9.9,
+      "text": ".153",
+      "probability": 0.9353647033373514
+    },
+    {
+      "start": 9.9,
+      "end": 10.1,
+      "text": " tỷ",
+      "probability": 0.911727786064148
+    },
+    {
+      "start": 10.1,
+      "end": 10.22,
+      "text": " trong",
+      "probability": 0.9403731226921082
+    },
+    {
+      "start": 10.22,
+      "end": 10.44,
+      "text": " kỳ.",
+      "probability": 0.8420989513397217
+    },
+    {
+      "start": 11.1,
+      "end": 11.28,
+      "text": " Tiền",
+      "probability": 0.928329348564148
+    },
+    {
+      "start": 11.28,
+      "end": 11.42,
+      "text": " vai",
+      "probability": 0.9785526990890503
+    },
+    {
+      "start": 11.42,
+      "end": 11.6,
+      "text": " không",
+      "probability": 0.9951099753379822
+    },
+    {
+      "start": 11.6,
+      "end": 11.76,
+      "text": " biến",
+      "probability": 0.9645012021064758
+    },
+    {
+      "start": 11.76,
+      "end": 11.9,
+      "text": " thành",
+      "probability": 0.6737125515937805
+    },
+    {
+      "start": 11.9,
+      "end": 12.12,
+      "text": " miễn",
+      "probability": 0.8004046678543091
+    },
+    {
+      "start": 12.12,
+      "end": 12.34,
+      "text": " phí,",
+      "probability": 0.9797344505786896
+    },
+    {
+      "start": 12.66,
+      "end": 12.8,
+      "text": " chỉ",
+      "probability": 0.9963997602462769
+    },
+    {
+      "start": 12.8,
+      "end": 12.94,
+      "text": " là",
+      "probability": 0.9969282746315002
+    },
+    {
+      "start": 12.94,
+      "end": 13.12,
+      "text": " chi",
+      "probability": 0.979621410369873
+    },
+    {
+      "start": 13.12,
+      "end": 13.36,
+      "text": " phí",
+      "probability": 0.9903541207313538
+    },
+    {
+      "start": 13.36,
+      "end": 13.54,
+      "text": " chưa",
+      "probability": 0.9810999035835266
+    },
+    {
+      "start": 13.54,
+      "end": 13.72,
+      "text": " đi",
+      "probability": 0.9972823858261108
+    },
+    {
+      "start": 13.72,
+      "end": 13.88,
+      "text": " hết",
+      "probability": 0.9987264275550842
+    },
+    {
+      "start": 13.88,
+      "end": 14.2,
+      "text": " ngay",
+      "probability": 0.9709327518939972
+    },
+    {
+      "start": 14.2,
+      "end": 14.34,
+      "text": " vào",
+      "probability": 0.9947380423545837
+    },
+    {
+      "start": 14.34,
+      "end": 14.5,
+      "text": " kết",
+      "probability": 0.9842694103717804
+    },
+    {
+      "start": 14.5,
+      "end": 14.72,
+      "text": " quả",
+      "probability": 0.9951858520507812
+    },
+    {
+      "start": 14.72,
+      "end": 14.86,
+      "text": " kinh",
+      "probability": 0.9579855501651764
+    },
+    {
+      "start": 14.86,
+      "end": 15.08,
+      "text": " doanh.",
+      "probability": 0.9920031130313873
+    }
+  ],
+  "tokenSimilarity": 0.8992248062015504,
+  "note": "ASR diagnostic; cue positions are estimates, not verified phoneme timing or direct listening."
+}

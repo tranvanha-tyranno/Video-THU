@@ -1,0 +1,28 @@
+{
+  "path": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-11-23-vingroup-75-ty\\r10-clarity\\exports\\Vingroup-r10-16x9.mp4",
+  "sha256": "c72f5447f3e674115a0f6c2483afc895dc2d70482b9daa982fbec95c05884bfb",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "decodedFrames": 10126,
+  "duration": 337.53333333333336,
+  "decodeWallSeconds": 38.40936279995367,
+  "audio": [
+    {
+      "mono": false,
+      "integratedLUFS": -16.1,
+      "truePeakDBFS": -5.6
+    },
+    {
+      "mono": true,
+      "integratedLUFS": -16.1,
+      "truePeakDBFS": -5.6
+    }
+  ],
+  "sceneCount": 19,
+  "poseCount": 11,
+  "voice": "ova6-reference-local",
+  "fullContinuousAVReview": false,
+  "userApproval": "pending",
+  "note": "Decode, loudness, ASR and sampled-image checks do not establish aesthetic approval or continuous listening."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "u01",
+  "captionText": "Lấy chi phí lãi vay và phát hành của Vingroup trong nửa đầu năm hai nghìn không trăm hai mươi lăm chia đều, mỗi ngày là gần bảy mươi sáu tỷ đồng. Nhưng tiền không rời tài khoản theo phép chia ấy. Một bên là lịch tiền về, một bên là lịch phải trả. Hai lịch ấy gặp nhau bằng cách nào?",
+  "text": "Lấy chi phí lãi vay và phát hành của Vin-grúp trong nửa đầu năm hai nghìn không trăm hai mươi lăm chia đều, mỗi ngày là gần bảy mươi sáu tỷ đồng. Nhưng tiền không rời tài khoản theo phép chia ấy. Một bên là lịch tiền về, một bên là lịch phải trả. Hai lịch ấy gặp nhau bằng cách nào?",
+  "requestSHA256": "399acd3bae215d7c2504eaa52ac4729c335c3f1e986b849cc9ca0de83d1010cf",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 14.03,
+  "sha256": "78c58ef94af549aeb63014cb3eb0e6a6ebce548832ed9de9e0e119b98de07c9f",
+  "wallSeconds": 15.552958499989472,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

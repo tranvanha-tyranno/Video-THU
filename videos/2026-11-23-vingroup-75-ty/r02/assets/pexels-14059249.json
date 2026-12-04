@@ -1,0 +1,62 @@
+{
+  "id": "pexels-14059249",
+  "kind": "video",
+  "sourceURL": "https://www.pexels.com/video/drone-video-of-a-construction-site-14059249/",
+  "mediaURL": "https://videos.pexels.com/video-files/14059249/14059249-hd_1280_720_25fps.mp4",
+  "license": "Pexels License",
+  "licenseURL": "https://www.pexels.com/license/",
+  "creator": "utopia 36",
+  "hash": {
+    "algorithm": "sha256",
+    "raw": "e100f64a64ce530a7e2c6f5206ec65b8d2ec055712eb997c9aa9fa837a0b6846",
+    "derivative": "7d84e033bf3aeb1a23aa2899ac026ad26137b4d17cfd85d5b8d82751123562ab"
+  },
+  "rawPath": "raw/pexels-14059249.mp4",
+  "derivativePath": "derivatives/construction-cranes-14059249-12s.mp4",
+  "actualSubject": "Moving low aerial view of unfinished high-rise apartment structures and tower cranes; no identifiable Vingroup branding.",
+  "intendedSubject": "construction-cranes",
+  "period": null,
+  "location": null,
+  "limits": [
+    "Illustrative stock, not Vingroup/VinFast/Vinhomes premises, employees, customers or transactions.",
+    "No inference about Vietnamese currency, project funding, current activity or financial amounts.",
+    "Pexels restrictions include no implied endorsement and no standalone resale."
+  ],
+  "selectedInterval": {
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 12,
+    "derivativeDurationSeconds": 12.0
+  },
+  "derivative": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 360,
+    "audio": "removed; original bytes retained",
+    "transform": "fit and pad; no crop, no watermark added"
+  },
+  "inspection": {
+    "method": "OpenCV timestamped samples every 1 second plus final frame across entire selected interval",
+    "contactSheet": "derivatives/construction-cranes-14059249-12s.contact.jpg",
+    "sampleTimesSeconds": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      11.967
+    ],
+    "reviewed": true,
+    "continuousWatching": false,
+    "listened": false,
+    "observations": "Moving low aerial view of unfinished high-rise apartment structures and tower cranes; no identifiable Vingroup branding. No visible added stock watermark in sampled frames. Sampling does not verify every intervening frame."
+  },
+  "sourceReportedLocation": "Kyiv, Ukraine — Pexels description only; independent geolocation not performed."
+}

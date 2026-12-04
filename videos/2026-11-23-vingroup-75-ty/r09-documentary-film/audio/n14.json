@@ -1,0 +1,15 @@
+{
+  "id": "n14",
+  "captionText": "Dừng ở dòng tăng các khoản phải trả trên trang mười hai một chút. Điều chỉnh này đã nằm trong tổng tiền kinh doanh vừa đọc, không có thêm một khoản thu mới để cộng lần nữa. Nó cũng chưa chứng minh nhà thầu nào bị trả chậm. Ví dụ công trình chỉ làm rõ một cơ chế: giữ tiền lâu hơn hôm nay vẫn đi cùng nghĩa vụ thanh toán về sau.",
+  "text": "Dừng ở dòng tăng các khoản phải trả trên trang mười hai một chút. Điều chỉnh này đã nằm trong tổng tiền kinh doanh vừa đọc, không có thêm một khoản thu mới để cộng lần nữa. Nó cũng chưa chứng minh nhà thầu nào bị trả chậm. Ví dụ công trình chỉ làm rõ một cơ chế: giữ tiền lâu hơn hôm nay vẫn đi cùng nghĩa vụ thanh toán về sau.",
+  "requestSHA256": "39cddd3b6d0fcae0eee4647b3315981916a50f734581bfdeb14e1ea5df63f81d",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 16.99,
+  "sha256": "80b7190ee7b633188c83bb0259ef7a9bbce0a1b8e31af72aedeaf21bfee5f4fa",
+  "wallSeconds": 13.259067700011656,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}

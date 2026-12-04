@@ -1,0 +1,15 @@
+{
+  "id": "s22",
+  "captionText": "Và nhớ mốc thời gian: tất cả phép tính vừa xem thuộc nửa đầu năm hai nghìn không trăm hai mươi lăm. Đừng lấy bình quân của kỳ cũ để nói hôm nay ngày nào cũng trả đúng từng ấy. Khi có báo cáo mới, mình phải đọc lại kỳ báo cáo và tên chỉ tiêu.",
+  "text": "Và nhớ mốc thời gian: tất cả phép tính vừa xem thuộc nửa đầu năm hai nghìn không trăm hai mươi lăm. Đừng lấy bình quân của kỳ cũ để nói hôm nay ngày nào cũng trả đúng từng ấy. Khi có báo cáo mới, mình phải đọc lại kỳ báo cáo và tên chỉ tiêu.",
+  "requestSHA256": "c8ce2ec2070df6ba2e58a061632e91e5431875387d1ba0203d54d863e49dcd72",
+  "presetSHA256": "9596ecede00b495ad299cb3ea363f49fc4a60144a04946709511a7a8db89d7f1",
+  "sampleRate": 48000,
+  "durationSeconds": 12.96,
+  "sha256": "54ed561ac090f78abb6f915670807289c5368757ceb9a49b58e895be1aaf0a5e",
+  "wallSeconds": 13.998872999916784,
+  "voice": "ova6-reference-local",
+  "model": "VieNeu3.8.5/v3turbo/ONNXfp32",
+  "seed": 42,
+  "timeStretch": false
+}
