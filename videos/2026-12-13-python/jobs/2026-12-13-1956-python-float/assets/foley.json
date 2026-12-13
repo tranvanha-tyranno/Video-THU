@@ -1,0 +1,122 @@
+{
+  "1993": {
+    "title": "Clinking coins",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1993/1993-preview.mp3",
+    "page": "coins",
+    "sha256": "17c875a7bd16c05cba029fa4967c2eba4b1974c8ef85c75f0169ec427c053d04"
+  },
+  "1939": {
+    "title": "Coins handling",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1939/1939-preview.mp3",
+    "page": "coins",
+    "sha256": "4414c8cb215833772c5d954655a5346b1379d76575d4805be8b51561eb8bdfc4"
+  },
+  "3187": {
+    "title": "Bag of coins touch",
+    "url": "https://assets.mixkit.co/active_storage/sfx/3187/3187-preview.mp3",
+    "page": "coins",
+    "sha256": "5519918d225da2745689a9026c3842024fa7ef85f7f0dca39fbe3d42c313c267"
+  },
+  "3183": {
+    "title": "Fluttering coin",
+    "url": "https://assets.mixkit.co/active_storage/sfx/3183/3183-preview.mp3",
+    "page": "coins",
+    "sha256": "63714d5f86a46824425de52e83c2b561055d1dfb6d39b9ea0940e95be3ce3634"
+  },
+  "3217": {
+    "title": "Game coin touch",
+    "url": "https://assets.mixkit.co/active_storage/sfx/3217/3217-preview.mp3",
+    "page": "coins",
+    "sha256": "2aef706b3aac9dd4c255caacfba106d26acde11f2f7be0e970416c293956581c"
+  },
+  "2531": {
+    "title": "Typing on a laptop keyboard",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2531/2531-preview.mp3",
+    "page": "keys",
+    "sha256": "152f78c3bff50cf018654a66e5de0260bdbad45d87af6051725fa479c517bdf9"
+  },
+  "2533": {
+    "title": "Single key type",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2533/2533-preview.mp3",
+    "page": "keys",
+    "sha256": "79ed0b2aad28f035119fbee5b265059ff80f612aa81bbd00fd67763f3a3290bf"
+  },
+  "447": {
+    "title": "Office ambience",
+    "url": "https://assets.mixkit.co/active_storage/sfx/447/447-preview.mp3",
+    "page": "keys",
+    "sha256": "ecb832c400f1491d7d162f258ceb60596a5bbcb79a9eedf7462263bd069468ab"
+  },
+  "2541": {
+    "title": "Single key press in a laptop",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2541/2541-preview.mp3",
+    "page": "keys",
+    "sha256": "2109eb97299c85c5972c9ebc1c54ae9acd5b19adefee0544fb35b99f375b31bf"
+  },
+  "2542": {
+    "title": "Hard single key press in a laptop",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2542/2542-preview.mp3",
+    "page": "keys",
+    "sha256": "8ceacb62ee10b1359c8c722f18fdd5b99533b47eac196503f7a1b43f22e56fd0"
+  },
+  "2537": {
+    "title": "Laptop keyboard typing sequence",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2537/2537-preview.mp3",
+    "page": "keys",
+    "sha256": "b98bd2f8fa17b36ca120de7131df84c3417ee0b67b592fb0d237fb9041898e1f"
+  },
+  "3194": {
+    "title": "Writing pencil",
+    "url": "https://assets.mixkit.co/active_storage/sfx/3194/3194-preview.mp3",
+    "page": "paper",
+    "sha256": "e5182826c40a93c5bf86f9bd81b311e04207cc5d5f07b9bee8dabd87eee1a8ce"
+  },
+  "2376": {
+    "title": "Short pencil writing",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2376/2376-preview.mp3",
+    "page": "write",
+    "sha256": "815231851bb7f8adeaa513bda8a37331ca6e474c98b851232a475a04489b710f"
+  },
+  "2933": {
+    "title": "Dish placed in a wood table",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2933/2933-preview.mp3",
+    "page": "slice",
+    "sha256": "771ae8a06c1497ae3a613244e42e45faea33aed7f17959a2c0d86c15bb251ee0"
+  },
+  "2935": {
+    "title": "Plate over a plate",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2935/2935-preview.mp3",
+    "page": "slice",
+    "sha256": "a4961866ca8a004a2745173753f4f52b1bda6c4eb016d21de6af9ee9663e992a"
+  },
+  "134": {
+    "title": "Chopping food on the table",
+    "url": "https://assets.mixkit.co/active_storage/sfx/134/134-preview.mp3",
+    "page": "slice",
+    "sha256": "6f60cabfd58b50145836d36005c6b0e663a741c1ea2393df10f72eb653b91dce"
+  },
+  "1808": {
+    "title": "Electric switch",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1808/1808-preview.mp3",
+    "page": "slice",
+    "sha256": "f953a8a87ba86569803cca50a5967cfbfd7e54227358fa9340c012196c891d42"
+  },
+  "1530": {
+    "title": "Paper slide",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1530/1530-preview.mp3",
+    "page": "paper",
+    "sha256": "630ac68a95829c9b04cd981b8e8249efb2a03947a95f05ff4296b2e5169e1c82"
+  },
+  "1104": {
+    "title": "Page turn single",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1104/1104-preview.mp3",
+    "page": "paper",
+    "sha256": "3b2b05dd402127a6ee15f33c5c6690568f389848b1a8d11d6d70cab7d0268bd4"
+  },
+  "2384": {
+    "title": "Paper quick slice",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2384/2384-preview.mp3",
+    "page": "paper",
+    "sha256": "ed7434e6bca4db8f3129ab730e1fc509664388df7ce67450843a1e8c75303095"
+  }
+}

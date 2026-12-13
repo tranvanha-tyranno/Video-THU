@@ -1,0 +1,258 @@
+[
+  {
+    "id": "hook",
+    "say": "Không phẩy một, cộng không phẩy hai, bằng bao nhiêu?",
+    "text": "Không phẩy một, cộng không phẩy hai, bằng bao nhiêu?",
+    "file": "hook-b546cc13dc.wav",
+    "duration": 2.72,
+    "seed": 97
+  },
+  {
+    "id": "run",
+    "say": "Không phẩy ba chứ gì? Mình thử gõ vào Pai thờn.",
+    "text": "Không phẩy ba chứ gì? Mình thử gõ vào Python.",
+    "file": "run-e6dc2297c1.wav",
+    "duration": 2.48,
+    "seed": 97
+  },
+  {
+    "id": "four",
+    "say": "Khoan đã. Số bốn ở cuối dòng từ đâu ra thế?",
+    "text": "Khoan đã. Số bốn ở cuối dòng từ đâu ra thế?",
+    "file": "four-0c9ea18a10.wav",
+    "duration": 2.56,
+    "seed": 97
+  },
+  {
+    "id": "test",
+    "say": "Kiểm tra xem tổng này có bằng không phẩy ba không. Máy báo sai!",
+    "text": "Kiểm tra xem tổng này có bằng không phẩy ba không. Máy báo sai!",
+    "file": "test-164bc31dd7.wav",
+    "duration": 3.52,
+    "seed": 97
+  },
+  {
+    "id": "trap",
+    "say": "Chỉ một khác biệt nhỏ xíu cũng đủ khiến chương trình chạy nhầm nhánh.",
+    "text": "Chỉ một khác biệt nhỏ xíu cũng đủ khiến chương trình chạy nhầm nhánh.",
+    "file": "trap-c20f48415d.wav",
+    "duration": 3.36,
+    "seed": 97
+  },
+  {
+    "id": "pizza",
+    "say": "Thử tưởng tượng mình chia đều một cái bánh cho ba người.",
+    "text": "Thử tưởng tượng mình chia đều một cái bánh cho ba người.",
+    "file": "pizza-23e2c9f4a3.wav",
+    "duration": 2.72,
+    "seed": 97
+  },
+  {
+    "id": "third",
+    "say": "Mỗi người lấy đúng một phần ba. Nhưng viết phần đó dưới dạng số thập phân thì sao?",
+    "text": "Mỗi người lấy đúng một phần ba. Nhưng viết phần đó dưới dạng số thập phân thì sao?",
+    "file": "third-fd64c4a63f.wav",
+    "duration": 3.92,
+    "seed": 97
+  },
+  {
+    "id": "repeat",
+    "say": "Không phẩy ba, ba, ba. Viết đến mai vẫn còn số ba tiếp theo.",
+    "text": "Không phẩy ba, ba, ba. Viết đến mai vẫn còn số ba tiếp theo.",
+    "file": "repeat-5e6a45c5d6.wav",
+    "duration": 3.76,
+    "seed": 97
+  },
+  {
+    "id": "short",
+    "say": "Giả sử mình chỉ ghi hai chữ số sau dấu phẩy. Mỗi phần là không phẩy ba ba.",
+    "text": "Giả sử mình chỉ ghi hai chữ số sau dấu phẩy. Mỗi phần là không phẩy ba ba.",
+    "file": "short-41202b67e4.wav",
+    "duration": 4.32,
+    "seed": 97
+  },
+  {
+    "id": "back",
+    "say": "Ba phần cộng lại thành không phẩy chín chín. Thế một phần trăm cái bánh đi đâu?",
+    "text": "Ba phần cộng lại thành không phẩy chín chín. Thế một phần trăm cái bánh đi đâu?",
+    "file": "back-3d4f15e1e2.wav",
+    "duration": 3.76,
+    "seed": 97
+  },
+  {
+    "id": "base",
+    "say": "Phần thiếu nằm ở cách mình ghi số. Máy tính cũng gặp chuyện tương tự, với hệ nhị phân.",
+    "text": "Phần thiếu nằm ở cách mình ghi số. Máy tính cũng gặp chuyện tương tự, với hệ nhị phân.",
+    "file": "base-67ddfeadd2.wav",
+    "duration": 4.32,
+    "seed": 97
+  },
+  {
+    "id": "half",
+    "say": "Trong hệ này, sau dấu chấm, cứ sang phải một ô thì giá trị lại giảm một nửa.",
+    "text": "Trong hệ này, sau dấu chấm, cứ sang phải một ô thì giá trị lại giảm một nửa.",
+    "file": "half-4fa144625a.wav",
+    "duration": 4.4,
+    "seed": 97
+  },
+  {
+    "id": "pieces",
+    "say": "Một phần hai, một phần tư, một phần tám, rồi một phần mười sáu.",
+    "text": "Một phần hai, một phần tư, một phần tám, rồi một phần mười sáu.",
+    "file": "pieces-5e1b06558c.wav",
+    "duration": 3.68,
+    "seed": 97
+  },
+  {
+    "id": "bits",
+    "say": "Để ghi ba phần tư, bật hai ô đầu lên là vừa khít.",
+    "text": "Để ghi ba phần tư, bật hai ô đầu lên là vừa khít.",
+    "file": "bits-fb91c629c1.wav",
+    "duration": 2.96,
+    "seed": 97
+  },
+  {
+    "id": "tenth",
+    "say": "Thử ghi một phần mười. Phần đầu tiên đủ nhỏ để lấy là một phần mười sáu.",
+    "text": "Thử ghi một phần mười. Phần đầu tiên đủ nhỏ để lấy là một phần mười sáu.",
+    "file": "tenth-657239a547.wav",
+    "duration": 3.6,
+    "seed": 97
+  },
+  {
+    "id": "next",
+    "say": "Thêm một phần ba mươi hai. Gần rồi, nhưng vẫn còn thiếu một chút.",
+    "text": "Thêm một phần ba mươi hai. Gần rồi, nhưng vẫn còn thiếu một chút.",
+    "file": "next-3d41301614.wav",
+    "duration": 3.44,
+    "seed": 97
+  },
+  {
+    "id": "cycle",
+    "say": "Bạn để ý hai số không, rồi hai số một. Cụm này cứ lặp lại mãi.",
+    "text": "Bạn để ý hai số không, rồi hai số một. Cụm này cứ lặp lại mãi.",
+    "file": "cycle-0921a9759d.wav",
+    "duration": 3.6,
+    "seed": 97
+  },
+  {
+    "id": "round",
+    "say": "Kiểu số thực này chỉ có chừng ấy chỗ. Máy phải làm tròn đến số gần nhất lưu được.",
+    "text": "Kiểu số thực này chỉ có chừng ấy chỗ. Máy phải làm tròn đến số gần nhất lưu được.",
+    "file": "round-70d67aa152.wav",
+    "duration": 4.32,
+    "seed": 97
+  },
+  {
+    "id": "two",
+    "say": "Cả không phẩy một và không phẩy hai đều được làm tròn lên một chút.",
+    "text": "Cả không phẩy một và không phẩy hai đều được làm tròn lên một chút.",
+    "file": "two-f52fd2358f.wav",
+    "duration": 3.52,
+    "seed": 97
+  },
+  {
+    "id": "zoom",
+    "say": "Giờ phóng thật to đoạn quanh không phẩy ba trên trục số.",
+    "text": "Giờ phóng thật to đoạn quanh không phẩy ba trên trục số.",
+    "file": "zoom-c2d4c5f37a.wav",
+    "duration": 2.88,
+    "seed": 97
+  },
+  {
+    "id": "left",
+    "say": "Gõ thẳng không phẩy ba, máy làm tròn xuống vạch này.",
+    "text": "Gõ thẳng không phẩy ba, máy làm tròn xuống vạch này.",
+    "file": "left-e3645773e4.wav",
+    "duration": 2.96,
+    "seed": 97
+  },
+  {
+    "id": "right",
+    "say": "Còn tổng của hai số đã lưu, sau khi làm tròn, lại rơi vào vạch kế bên.",
+    "text": "Còn tổng của hai số đã lưu, sau khi làm tròn, lại rơi vào vạch kế bên.",
+    "file": "right-6b14983438.wav",
+    "duration": 4.08,
+    "seed": 97
+  },
+  {
+    "id": "why",
+    "say": "Chênh nhau đúng một bước. Khi in ra, Pai thờn cần thêm số bốn để phân biệt hai giá trị đó.",
+    "text": "Chênh nhau đúng một bước. Khi in ra, Python cần thêm số bốn để phân biệt hai giá trị đó.",
+    "file": "why-e0da908b1a.wav",
+    "duration": 4.96,
+    "seed": 97
+  },
+  {
+    "id": "fix",
+    "say": "Vậy sửa thế nào? Có ba tình huống.",
+    "text": "Vậy sửa thế nào? Có ba tình huống.",
+    "file": "fix-b2447f4130.wav",
+    "duration": 2.16,
+    "seed": 97
+  },
+  {
+    "id": "show",
+    "say": "Chỉ cần hiển thị cho đẹp? Hãy định dạng với một chữ số sau dấu phẩy.",
+    "text": "Chỉ cần hiển thị cho đẹp? Hãy định dạng với một chữ số sau dấu phẩy.",
+    "file": "show-f0630911a7.wav",
+    "duration": 3.84,
+    "seed": 97
+  },
+  {
+    "id": "value",
+    "say": "Trên màn hình là không phẩy ba. Giá trị gốc thì vẫn thế.",
+    "text": "Trên màn hình là không phẩy ba. Giá trị gốc thì vẫn thế.",
+    "file": "value-acd6eede68.wav",
+    "duration": 3.2,
+    "seed": 97
+  },
+  {
+    "id": "close",
+    "say": "Khi so sánh hai số đo, hãy xem chênh lệch có nằm trong giới hạn bạn cho phép không.",
+    "text": "Khi so sánh hai số đo, hãy xem chênh lệch có nằm trong giới hạn bạn cho phép không.",
+    "file": "close-59ba46206b.wav",
+    "duration": 4.32,
+    "seed": 97
+  },
+  {
+    "id": "tol",
+    "say": "Ví dụ, ở đây mình chấp nhận lệch tối đa một phần nghìn.",
+    "text": "Ví dụ, ở đây mình chấp nhận lệch tối đa một phần nghìn.",
+    "file": "tol-1dda3c8d47.wav",
+    "duration": 2.96,
+    "seed": 97
+  },
+  {
+    "id": "cash",
+    "say": "Còn khi tính tiền, giả sử mình cần cộng mười xu với hai mươi xu.",
+    "text": "Còn khi tính tiền, giả sử mình cần cộng mười xu với hai mươi xu.",
+    "file": "cash-bdf1211a9e.wav",
+    "duration": 3.68,
+    "seed": 97
+  },
+  {
+    "id": "coins",
+    "say": "Cứ đếm bằng số nguyên. Mười cộng hai mươi, vừa đúng ba mươi xu.",
+    "text": "Cứ đếm bằng số nguyên. Mười cộng hai mươi, vừa đúng ba mươi xu.",
+    "file": "coins-a77b2ddf2e.wav",
+    "duration": 3.28,
+    "seed": 97
+  },
+  {
+    "id": "quiz",
+    "say": "Giờ đố bạn. Không phẩy một cộng không phẩy một, có bằng không phẩy hai không?",
+    "text": "Giờ đố bạn. Không phẩy một cộng không phẩy một, có bằng không phẩy hai không?",
+    "file": "quiz-c4c575e337.wav",
+    "duration": 4.0,
+    "seed": 97
+  },
+  {
+    "id": "answer",
+    "say": "Đúng đấy! Vì gấp đôi số máy lưu cho không phẩy một, ta được chính xác số máy lưu cho không phẩy hai.",
+    "text": "Đúng đấy! Vì gấp đôi số máy lưu cho không phẩy một, ta được chính xác số máy lưu cho không phẩy hai.",
+    "file": "answer-ff2472ede5.wav",
+    "duration": 5.36,
+    "seed": 97
+  }
+]

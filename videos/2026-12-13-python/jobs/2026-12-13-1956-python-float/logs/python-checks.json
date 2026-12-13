@@ -1,0 +1,19 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "x": "0.30000000000000004",
+  "x == 0.3": false,
+  "x formatted to 1 place": "0.3",
+  "x - 0.3": 5.551115123125783e-17,
+  "0.1 + 0.1 == 0.2": true,
+  "float.hex": {
+    "0.1": "0x1.999999999999ap-4",
+    "0.2": "0x1.999999999999ap-3",
+    "0.3": "0x1.3333333333333p-2",
+    "0.30000000000000004": "0x1.3333333333334p-2"
+  },
+  "decimal as fraction of interval": "1/5",
+  "exact sum as fraction of interval": "1/2",
+  "midpoint rounds": "higher float has even low bit",
+  "abs_tol": 0.001,
+  "1/10 binary prefix": "00011001100110011001100110011001100110011001100110011"
+}

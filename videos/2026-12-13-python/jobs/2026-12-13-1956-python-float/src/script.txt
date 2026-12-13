@@ -1,0 +1,32 @@
+hook|Không phẩy một, cộng không phẩy hai, bằng bao nhiêu?
+run|Không phẩy ba chứ gì? Mình thử gõ vào Python.
+four|Khoan đã. Số bốn ở cuối dòng từ đâu ra thế?
+test|Kiểm tra xem tổng này có bằng không phẩy ba không. Máy báo sai!
+trap|Chỉ một khác biệt nhỏ xíu cũng đủ khiến chương trình chạy nhầm nhánh.
+pizza|Thử tưởng tượng mình chia đều một cái bánh cho ba người.
+third|Mỗi người lấy đúng một phần ba. Nhưng viết phần đó dưới dạng số thập phân thì sao?
+repeat|Không phẩy ba, ba, ba. Viết đến mai vẫn còn số ba tiếp theo.
+short|Giả sử mình chỉ ghi hai chữ số sau dấu phẩy. Mỗi phần là không phẩy ba ba.
+back|Ba phần cộng lại thành không phẩy chín chín. Thế một phần trăm cái bánh đi đâu?
+base|Phần thiếu nằm ở cách mình ghi số. Máy tính cũng gặp chuyện tương tự, với hệ nhị phân.
+half|Trong hệ này, sau dấu chấm, cứ sang phải một ô thì giá trị lại giảm một nửa.
+pieces|Một phần hai, một phần tư, một phần tám, rồi một phần mười sáu.
+bits|Để ghi ba phần tư, bật hai ô đầu lên là vừa khít.
+tenth|Thử ghi một phần mười. Phần đầu tiên đủ nhỏ để lấy là một phần mười sáu.
+next|Thêm một phần ba mươi hai. Gần rồi, nhưng vẫn còn thiếu một chút.
+cycle|Bạn để ý hai số không, rồi hai số một. Cụm này cứ lặp lại mãi.
+round|Kiểu số thực này chỉ có chừng ấy chỗ. Máy phải làm tròn đến số gần nhất lưu được.
+two|Cả không phẩy một và không phẩy hai đều được làm tròn lên một chút.
+zoom|Giờ phóng thật to đoạn quanh không phẩy ba trên trục số.
+left|Gõ thẳng không phẩy ba, máy làm tròn xuống vạch này.
+right|Còn tổng của hai số đã lưu, sau khi làm tròn, lại rơi vào vạch kế bên.
+why|Chênh nhau đúng một bước. Khi in ra, Python cần thêm số bốn để phân biệt hai giá trị đó.
+fix|Vậy sửa thế nào? Có ba tình huống.
+show|Chỉ cần hiển thị cho đẹp? Hãy định dạng với một chữ số sau dấu phẩy.
+value|Trên màn hình là không phẩy ba. Giá trị gốc thì vẫn thế.
+close|Khi so sánh hai số đo, hãy xem chênh lệch có nằm trong giới hạn bạn cho phép không.
+tol|Ví dụ, ở đây mình chấp nhận lệch tối đa một phần nghìn.
+cash|Còn khi tính tiền, giả sử mình cần cộng mười xu với hai mươi xu.
+coins|Cứ đếm bằng số nguyên. Mười cộng hai mươi, vừa đúng ba mươi xu.
+quiz|Giờ đố bạn. Không phẩy một cộng không phẩy một, có bằng không phẩy hai không?
+answer|Đúng đấy! Vì gấp đôi số máy lưu cho không phẩy một, ta được chính xác số máy lưu cho không phẩy hai.

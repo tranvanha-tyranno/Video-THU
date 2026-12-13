@@ -1,0 +1,16 @@
+{
+  "job_id": "2026-12-14-0610-europa",
+  "title": "V\u00ec sao bay t\u1edbi Sao M\u1ed9c l\u1ea1i v\u00f2ng v\u1ec1 Tr\u00e1i \u0110\u1ea5t?",
+  "slug": "europa",
+  "created_at": "2026-12-14T06:10:12.174459+07:00",
+  "prompt": "l\u00e0m gi\u00fap t\u00f4i 1 video c\u00f4ng ngh\u1ec7 2 ph\u00fat \u0111\u1ec3 t\u00f4i \u0111\u0103ng tiktok c\u1eadp nh\u1eadt ki\u1ebfn th\u1ee9c c\u00f4ng ngh\u1ec7 m\u1edbi nh\u1ea5t v\u00e0 hi\u1ec7u \u1ee9ng \u0111\u1eb9p v\u00e0o V\u00ec banjd dang l\u00e0 6.3 astra l\u00e0m hi\u1ec7u \u1ee9ng \u0111ang r\u1ea5t \u0111\u1eb9p | D\u1ecdc 9:16 to\u00e0n m\u00e0n h\u00ecnh TikTok",
+  "sources": [
+    "https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+    "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+  ],
+  "status": "initialized",
+  "final_video": null,
+  "backup_video": null,
+  "host_url": null,
+  "notes": []
+}

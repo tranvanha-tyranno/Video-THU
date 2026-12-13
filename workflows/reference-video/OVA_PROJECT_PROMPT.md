@@ -1,10 +1,16 @@
-# Prompt vận hành project — Sự Thật Ẩn Giấu / OVA
+# Hướng dẫn sản xuất video giải thích công nghệ
+
+## Hướng kênh mới nhất — 13/12/2026
+
+**Bỏ hẳn Cú Đèn trong video công nghệ mới.** Không dùng hình, bóng, tên, câu chào, lời kết hay vai dẫn của linh vật. Chỉ dùng logo V cho nhận diện. Yêu cầu này ưu tiên hơn mọi mẫu và ghi chú lịch sử bên dưới, kể cả khi mở lại dự án. Giữ giọng đọc OVA6. Tập TikTok về kính Roman ngày 13/12/2026 có yêu cầu riêng về khung dọc 9:18 (1080×2160, 30 fps), giữ SRT rời.
+
+Dùng [logo chữ V gốc](brand/technology/logo.png) xuyên suốt tập mới thay cho logo OVA. Tên kênh chưa được xác nhận. Giữ nguyên video đã dựng. Theo [quy tắc dự án](../../AGENTS.md), hướng dẫn này thay các chỉ dẫn cũ về nhận diện và nội dung tài chính.
 
 **Cảnh quay thật:** dựng mô phỏng giải thích trực tiếp lên từng đoạn quay đang chạy, khớp câu thoại và không che chủ thể. Trong storyboard ghi rõ trạng thái trước/sau; khi xem bản xuất, kiểm hai lớp trong cùng khung. Một đoạn mô phỏng riêng sau điểm cắt không thay thế yêu cầu này.
 
-**Cập nhật nhận diện và lời dẫn:** bắt đầu từ đúng hình bảng treo “SỰ THẬT / ẨN GIẤU”, Cú Đèn to hơn, có logo OVA xuyên tập (ngoại lệ duy nhất cho quy tắc không logo). Dẫn bằng tình huống, hỏi và đáp gọn, bỏ đuôi “nhé” lặp. Chuyển bối cảnh khi cơ chế đổi; không mô phỏng mọi việc bằng cùng một cảnh xưởng. [Mẫu gốc và hướng dẫn](STYLE-HOA-PHAT-R08.md).
+Mở bằng một câu hỏi về công nghệ mà người xem có thể gặp hằng ngày. Chẳng hạn, “Vì sao điện thoại vẫn bắt được Wi-Fi mà không vào được mạng?” Cho thấy điều gì xảy ra ở từng bước, rồi quay lại trả lời câu hỏi ban đầu. Dùng ví dụ và mô phỏng phù hợp với cơ chế đang giải thích.
 
-**Mặc định từ 25/11/2026:** mở tập mới theo [phong cách Hòa Phát r08 đã được duyệt](STYLE-HOA-PHAT-R08.md) và [quy tắc dự án](../../AGENTS.md). Dùng nhạc hiệu và lời chào Cú Đèn, viết câu hỏi mở riêng cho tập, dành đúng 20% thời lượng cho cảnh quay thật đúng chủ thể và lời dẫn, trừ khi có brief mới hơn. Các tỷ lệ và lựa chọn khác trong phần lịch sử bên dưới không thay thế mặc định này.
+Giữ [kỹ thuật dựng Hòa Phát r08](STYLE-HOA-PHAT-R08.md), giọng OVA6, nhạc hiệu và 20% cảnh quay thật đúng chủ thể. Dẫn chuyện tự nhiên, tránh lặp “nhé”.
 
 ## 24/11/2026 — Yêu cầu bắt buộc: nhân vật, diễn hoạt, chuyển cảnh và âm thanh
 

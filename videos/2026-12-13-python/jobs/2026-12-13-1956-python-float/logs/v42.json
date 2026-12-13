@@ -1,0 +1,2330 @@
+[
+ {
+  "id": "hook",
+  "say": "Không phẩy một, cộng không phẩy hai, bằng bao nhiêu?",
+  "text": "Không phẩy một, cộng không phẩy hai, bằng bao nhiêu?",
+  "file": "hook-0d5d8e8065.wav",
+  "duration": 2.56,
+  "seed": 42,
+  "start": 0.0,
+  "first": 1430,
+  "last": 110488,
+  "speech": 2.302,
+  "heard": "0 .1, cộng 0 .2, bằng bao nhiêu?",
+  "score": 0.533,
+  "words": [
+   [
+    "0",
+    0.0
+   ],
+   [
+    ".1,",
+    0.18
+   ],
+   [
+    "cộng",
+    0.7
+   ],
+   [
+    "0",
+    0.94
+   ],
+   [
+    ".2,",
+    1.12
+   ],
+   [
+    "bằng",
+    1.76
+   ],
+   [
+    "bao",
+    1.86
+   ],
+   [
+    "nhiêu?",
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "run",
+  "say": "Không phẩy ba chứ gì? Mình thử gõ vào Pai thờn.",
+  "text": "Không phẩy ba chứ gì? Mình thử gõ vào Python.",
+  "file": "run-b938a59e65.wav",
+  "duration": 2.56,
+  "seed": 42,
+  "start": 2.71625,
+  "first": 2246,
+  "last": 115703,
+  "speech": 2.41,
+  "heard": "0 .3 chứ gì? Mình thử gõ vào Python.",
+  "score": 0.787,
+  "words": [
+   [
+    "0",
+    0.02
+   ],
+   [
+    ".3",
+    0.14
+   ],
+   [
+    "chứ",
+    0.48
+   ],
+   [
+    "gì?",
+    0.64
+   ],
+   [
+    "Mình",
+    1.32
+   ],
+   [
+    "thử",
+    1.4
+   ],
+   [
+    "gõ",
+    1.6
+   ],
+   [
+    "vào",
+    1.78
+   ],
+   [
+    "Python.",
+    1.94
+   ]
+  ]
+ },
+ {
+  "id": "four",
+  "say": "Khoan đã. Số bốn ở cuối dòng từ đâu ra thế?",
+  "text": "Khoan đã. Số bốn ở cuối dòng từ đâu ra thế?",
+  "file": "four-4ee3f41e2f.wav",
+  "duration": 2.72,
+  "seed": 42,
+  "start": 5.4325,
+  "first": 2433,
+  "last": 115200,
+  "speech": 2.4,
+  "heard": "Quán đá, số 4 nợt cuối dòng từ đâu ra thế?",
+  "score": 0.754,
+  "words": [
+   [
+    "Quán",
+    -0.03
+   ],
+   [
+    "đá,",
+    0.19
+   ],
+   [
+    "số",
+    0.71
+   ],
+   [
+    "4",
+    0.87
+   ],
+   [
+    "nợt",
+    1.07
+   ],
+   [
+    "cuối",
+    1.31
+   ],
+   [
+    "dòng",
+    1.43
+   ],
+   [
+    "từ",
+    1.61
+   ],
+   [
+    "đâu",
+    1.81
+   ],
+   [
+    "ra",
+    1.97
+   ],
+   [
+    "thế?",
+    2.13
+   ]
+  ]
+ },
+ {
+  "id": "test",
+  "say": "Kiểm tra xem tổng này có bằng không phẩy ba không. Máy báo sai!",
+  "text": "Kiểm tra xem tổng này có bằng không phẩy ba không. Máy báo sai!",
+  "file": "test-bd3c12408d.wav",
+  "duration": 3.36,
+  "seed": 42,
+  "start": 8.30875,
+  "first": 3806,
+  "last": 146781,
+  "speech": 3.058,
+  "heard": "Kiểm tra xem tổng này có bằng 0 .30, máy báo sai.",
+  "score": 0.771,
+  "words": [
+   [
+    "Kiểm",
+    0.03
+   ],
+   [
+    "tra",
+    0.19
+   ],
+   [
+    "xem",
+    0.39
+   ],
+   [
+    "tổng",
+    0.59
+   ],
+   [
+    "này",
+    0.89
+   ],
+   [
+    "có",
+    1.05
+   ],
+   [
+    "bằng",
+    1.23
+   ],
+   [
+    "0",
+    1.37
+   ],
+   [
+    ".30,",
+    1.61
+   ],
+   [
+    "máy",
+    2.39
+   ],
+   [
+    "báo",
+    2.63
+   ],
+   [
+    "sai.",
+    2.77
+   ]
+  ]
+ },
+ {
+  "id": "trap",
+  "say": "Chỉ một khác biệt nhỏ xíu cũng đủ khiến chương trình chạy nhầm nhánh.",
+  "text": "Chỉ một khác biệt nhỏ xíu cũng đủ khiến chương trình chạy nhầm nhánh.",
+  "file": "trap-37ad278190.wav",
+  "duration": 3.52,
+  "seed": 42,
+  "start": 11.825,
+  "first": 2781,
+  "last": 154049,
+  "speech": 3.209,
+  "heard": "Chỉ một khác biệt nhỏ xíu, cũng đủ khiến chương trình chạy nhằm nhánh.",
+  "score": 0.982,
+  "words": [
+   [
+    "Chỉ",
+    0.02
+   ],
+   [
+    "một",
+    0.16
+   ],
+   [
+    "khác",
+    0.29
+   ],
+   [
+    "biệt",
+    0.44
+   ],
+   [
+    "nhỏ",
+    0.64
+   ],
+   [
+    "xíu,",
+    0.84
+   ],
+   [
+    "cũng",
+    1.5
+   ],
+   [
+    "đủ",
+    1.64
+   ],
+   [
+    "khiến",
+    1.88
+   ],
+   [
+    "chương",
+    2.14
+   ],
+   [
+    "trình",
+    2.32
+   ],
+   [
+    "chạy",
+    2.52
+   ],
+   [
+    "nhằm",
+    2.76
+   ],
+   [
+    "nhánh.",
+    2.94
+   ]
+  ]
+ },
+ {
+  "id": "pizza",
+  "say": "Thử tưởng tượng mình chia đều một cái bánh cho ba người.",
+  "text": "Thử tưởng tượng mình chia đều một cái bánh cho ba người.",
+  "file": "pizza-3746b09601.wav",
+  "duration": 2.96,
+  "seed": 42,
+  "start": 15.50125,
+  "first": 2980,
+  "last": 127978,
+  "speech": 2.666,
+  "heard": "Thử tưởng tượng mình chia đều một cái bánh cho 3 người.",
+  "score": 0.966,
+  "words": [
+   [
+    "Thử",
+    0.04
+   ],
+   [
+    "tưởng",
+    0.18
+   ],
+   [
+    "tượng",
+    0.36
+   ],
+   [
+    "mình",
+    0.58
+   ],
+   [
+    "chia",
+    0.78
+   ],
+   [
+    "đều",
+    1.04
+   ],
+   [
+    "một",
+    1.58
+   ],
+   [
+    "cái",
+    1.72
+   ],
+   [
+    "bánh",
+    1.86
+   ],
+   [
+    "cho",
+    2.0
+   ],
+   [
+    "3",
+    2.18
+   ],
+   [
+    "người.",
+    2.36
+   ]
+  ]
+ },
+ {
+  "id": "third",
+  "say": "Mỗi người lấy đúng một phần ba. Nhưng viết phần đó dưới dạng số thập phân thì sao?",
+  "text": "Mỗi người lấy đúng một phần ba. Nhưng viết phần đó dưới dạng số thập phân thì sao?",
+  "file": "third-c7486e23dc.wav",
+  "duration": 4.16,
+  "seed": 42,
+  "start": 18.6175,
+  "first": 2394,
+  "last": 181904,
+  "speech": 3.79,
+  "heard": "Mỗi người lấy đúng 1 phần 3, nhưng viết phần đó giới dạng số thập phân thì sao?",
+  "score": 0.911,
+  "words": [
+   [
+    "Mỗi",
+    0.02
+   ],
+   [
+    "người",
+    0.18
+   ],
+   [
+    "lấy",
+    0.38
+   ],
+   [
+    "đúng",
+    0.58
+   ],
+   [
+    "1",
+    0.74
+   ],
+   [
+    "phần",
+    0.9
+   ],
+   [
+    "3,",
+    1.04
+   ],
+   [
+    "nhưng",
+    1.6
+   ],
+   [
+    "viết",
+    1.76
+   ],
+   [
+    "phần",
+    1.98
+   ],
+   [
+    "đó",
+    2.18
+   ],
+   [
+    "giới",
+    2.38
+   ],
+   [
+    "dạng",
+    2.62
+   ],
+   [
+    "số",
+    2.86
+   ],
+   [
+    "thập",
+    2.98
+   ],
+   [
+    "phân",
+    3.14
+   ],
+   [
+    "thì",
+    3.38
+   ],
+   [
+    "sao?",
+    3.54
+   ]
+  ]
+ },
+ {
+  "id": "repeat",
+  "say": "Không phẩy ba, ba, ba. Viết đến mai vẫn còn số ba tiếp theo.",
+  "text": "Không phẩy ba, ba, ba. Viết đến mai vẫn còn số ba tiếp theo.",
+  "file": "repeat-00d438d8e3.wav",
+  "duration": 3.6,
+  "seed": 42,
+  "start": 22.93375,
+  "first": 2903,
+  "last": 158351,
+  "speech": 3.299,
+  "heard": "0 .3, 3, 3, 3 đến mai vẫn còn số 3 tiếp theo. giả",
+  "score": 0.595,
+  "words": [
+   [
+    "0",
+    0.03
+   ],
+   [
+    ".3,",
+    0.17
+   ],
+   [
+    "3,",
+    0.65
+   ],
+   [
+    "3,",
+    1.25
+   ],
+   [
+    "3",
+    1.63
+   ],
+   [
+    "đến",
+    1.81
+   ],
+   [
+    "mai",
+    1.97
+   ],
+   [
+    "vẫn",
+    2.21
+   ],
+   [
+    "còn",
+    2.41
+   ],
+   [
+    "số",
+    2.55
+   ],
+   [
+    "3",
+    2.71
+   ],
+   [
+    "tiếp",
+    2.87
+   ],
+   [
+    "theo.",
+    3.01
+   ],
+   [
+    "giả",
+    3.25
+   ]
+  ]
+ },
+ {
+  "id": "short",
+  "say": "Giả sử mình chỉ ghi hai chữ số sau dấu phẩy. Mỗi phần là không phẩy ba ba.",
+  "text": "Giả sử mình chỉ ghi hai chữ số sau dấu phẩy. Mỗi phần là không phẩy ba ba.",
+  "file": "short-1c83282c7a.wav",
+  "duration": 4.4,
+  "seed": 42,
+  "start": 26.69,
+  "first": 4323,
+  "last": 196780,
+  "speech": 4.1,
+  "heard": "sử mình chỉ ghi 2 chữ số sau dấu phải. Mỗi phần là 0 ,33.",
+  "score": 0.716,
+  "words": [
+   [
+    "sử",
+    0.27
+   ],
+   [
+    "mình",
+    0.47
+   ],
+   [
+    "chỉ",
+    0.65
+   ],
+   [
+    "ghi",
+    0.83
+   ],
+   [
+    "2",
+    0.99
+   ],
+   [
+    "chữ",
+    1.19
+   ],
+   [
+    "số",
+    1.35
+   ],
+   [
+    "sau",
+    1.61
+   ],
+   [
+    "dấu",
+    1.79
+   ],
+   [
+    "phải.",
+    1.95
+   ],
+   [
+    "Mỗi",
+    2.61
+   ],
+   [
+    "phần",
+    2.79
+   ],
+   [
+    "là",
+    3.03
+   ],
+   [
+    "0",
+    3.33
+   ],
+   [
+    ",33.",
+    3.57
+   ]
+  ]
+ },
+ {
+  "id": "back",
+  "say": "Ba phần cộng lại thành không phẩy chín chín. Thế một phần trăm cái bánh đi đâu?",
+  "text": "Ba phần cộng lại thành không phẩy chín chín. Thế một phần trăm cái bánh đi đâu?",
+  "file": "back-5094c21c71.wav",
+  "duration": 4.0,
+  "seed": 42,
+  "start": 31.24625,
+  "first": 3615,
+  "last": 175396,
+  "speech": 3.654,
+  "heard": "3 phần cộng lại thành 0 ,99. Thế 1 phần trăm cái bánh đi đâu.",
+  "score": 0.743,
+  "words": [
+   [
+    "3",
+    0.03
+   ],
+   [
+    "phần",
+    0.25
+   ],
+   [
+    "cộng",
+    0.47
+   ],
+   [
+    "lại",
+    0.67
+   ],
+   [
+    "thành",
+    0.81
+   ],
+   [
+    "0",
+    1.01
+   ],
+   [
+    ",99.",
+    1.27
+   ],
+   [
+    "Thế",
+    2.29
+   ],
+   [
+    "1",
+    2.41
+   ],
+   [
+    "phần",
+    2.55
+   ],
+   [
+    "trăm",
+    2.75
+   ],
+   [
+    "cái",
+    2.97
+   ],
+   [
+    "bánh",
+    3.13
+   ],
+   [
+    "đi",
+    3.27
+   ],
+   [
+    "đâu.",
+    3.41
+   ]
+  ]
+ },
+ {
+  "id": "base",
+  "say": "Phần thiếu nằm ở cách mình ghi số. Máy tính cũng gặp chuyện tương tự, với hệ nhị phân.",
+  "text": "Phần thiếu nằm ở cách mình ghi số. Máy tính cũng gặp chuyện tương tự, với hệ nhị phân.",
+  "file": "base-5f6ea70e2e.wav",
+  "duration": 4.4,
+  "seed": 42,
+  "start": 35.4025,
+  "first": 2751,
+  "last": 199187,
+  "speech": 4.15,
+  "heard": "Phần thiếu nằm ở cách nguyên ghi số, máy tính cũng gặp chuyện tương tự với hệ nhị phần.",
+  "score": 0.924,
+  "words": [
+   [
+    "Phần",
+    -0.0
+   ],
+   [
+    "thiếu",
+    0.2
+   ],
+   [
+    "nằm",
+    0.42
+   ],
+   [
+    "ở",
+    0.66
+   ],
+   [
+    "cách",
+    0.76
+   ],
+   [
+    "nguyên",
+    0.86
+   ],
+   [
+    "ghi",
+    1.02
+   ],
+   [
+    "số,",
+    1.2
+   ],
+   [
+    "máy",
+    1.76
+   ],
+   [
+    "tính",
+    2.02
+   ],
+   [
+    "cũng",
+    2.18
+   ],
+   [
+    "gặp",
+    2.4
+   ],
+   [
+    "chuyện",
+    2.6
+   ],
+   [
+    "tương",
+    2.82
+   ],
+   [
+    "tự",
+    3.0
+   ],
+   [
+    "với",
+    3.22
+   ],
+   [
+    "hệ",
+    3.56
+   ],
+   [
+    "nhị",
+    3.72
+   ],
+   [
+    "phần.",
+    3.9
+   ]
+  ]
+ },
+ {
+  "id": "half",
+  "say": "Trong hệ này, sau dấu chấm, cứ sang phải một ô thì giá trị lại giảm một nửa.",
+  "text": "Trong hệ này, sau dấu chấm, cứ sang phải một ô thì giá trị lại giảm một nửa.",
+  "file": "half-175bfe15f9.wav",
+  "duration": 4.16,
+  "seed": 42,
+  "start": 39.95875,
+  "first": 3615,
+  "last": 184382,
+  "speech": 3.841,
+  "heard": "Trong hệ này, sau dấu chấm, hứa sang phải 1 ô thì giá trị lại giả 1 nửa.",
+  "score": 0.889,
+  "words": [
+   [
+    "Trong",
+    0.04
+   ],
+   [
+    "hệ",
+    0.18
+   ],
+   [
+    "này,",
+    0.3
+   ],
+   [
+    "sau",
+    0.8
+   ],
+   [
+    "dấu",
+    0.98
+   ],
+   [
+    "chấm,",
+    1.18
+   ],
+   [
+    "hứa",
+    1.62
+   ],
+   [
+    "sang",
+    1.76
+   ],
+   [
+    "phải",
+    1.88
+   ],
+   [
+    "1",
+    2.02
+   ],
+   [
+    "ô",
+    2.2
+   ],
+   [
+    "thì",
+    2.36
+   ],
+   [
+    "giá",
+    2.68
+   ],
+   [
+    "trị",
+    2.88
+   ],
+   [
+    "lại",
+    3.08
+   ],
+   [
+    "giả",
+    3.22
+   ],
+   [
+    "1",
+    3.42
+   ],
+   [
+    "nửa.",
+    3.54
+   ]
+  ]
+ },
+ {
+  "id": "pieces",
+  "say": "Một phần hai, một phần tư, một phần tám, rồi một phần mười sáu.",
+  "text": "Một phần hai, một phần tư, một phần tám, rồi một phần mười sáu.",
+  "file": "pieces-cbc7bb7ea4.wav",
+  "duration": 3.76,
+  "seed": 42,
+  "start": 44.275,
+  "first": 2971,
+  "last": 174224,
+  "speech": 3.63,
+  "heard": "1 phần 2, 1 phần 4, 1 phần 8 rồi 1 phần 16.",
+  "score": 0.514,
+  "words": [
+   [
+    "1",
+    0.05
+   ],
+   [
+    "phần",
+    0.19
+   ],
+   [
+    "2,",
+    0.37
+   ],
+   [
+    "1",
+    0.91
+   ],
+   [
+    "phần",
+    0.97
+   ],
+   [
+    "4,",
+    1.16
+   ],
+   [
+    "1",
+    1.8
+   ],
+   [
+    "phần",
+    1.97
+   ],
+   [
+    "8",
+    2.12
+   ],
+   [
+    "rồi",
+    2.45
+   ],
+   [
+    "1",
+    2.83
+   ],
+   [
+    "phần",
+    3.02
+   ],
+   [
+    "16.",
+    3.2
+   ]
+  ]
+ },
+ {
+  "id": "bits",
+  "say": "Để ghi ba phần tư, bật hai ô đầu lên là vừa khít.",
+  "text": "Để ghi ba phần tư, bật hai ô đầu lên là vừa khít.",
+  "file": "bits-d18fdcbf00.wav",
+  "duration": 2.96,
+  "seed": 42,
+  "start": 48.19125,
+  "first": 2533,
+  "last": 125420,
+  "speech": 2.613,
+  "heard": "Để ghi 3 phần 4, bật 2 ô đầu lên là vừa khít. Thử",
+  "score": 0.812,
+  "words": [
+   [
+    "Để",
+    -0.01
+   ],
+   [
+    "ghi",
+    0.17
+   ],
+   [
+    "3",
+    0.33
+   ],
+   [
+    "phần",
+    0.51
+   ],
+   [
+    "4,",
+    0.69
+   ],
+   [
+    "bật",
+    1.29
+   ],
+   [
+    "2",
+    1.37
+   ],
+   [
+    "ô",
+    1.57
+   ],
+   [
+    "đầu",
+    1.75
+   ],
+   [
+    "lên",
+    1.85
+   ],
+   [
+    "là",
+    2.11
+   ],
+   [
+    "vừa",
+    2.27
+   ],
+   [
+    "khít.",
+    2.41
+   ],
+   [
+    "Thử",
+    2.61
+   ]
+  ]
+ },
+ {
+  "id": "tenth",
+  "say": "Thử ghi một phần mười. Phần đầu tiên đủ nhỏ để lấy là một phần mười sáu.",
+  "text": "Thử ghi một phần mười. Phần đầu tiên đủ nhỏ để lấy là một phần mười sáu.",
+  "file": "tenth-bf73c8b5f1.wav",
+  "duration": 3.76,
+  "seed": 42,
+  "start": 51.3075,
+  "first": 2550,
+  "last": 164963,
+  "speech": 3.437,
+  "heard": "ghi 1 phần 10, phân đầu tiên đủ nhỏ để lấy là 1 phần 16.",
+  "score": 0.702,
+  "words": [
+   [
+    "ghi",
+    0.17
+   ],
+   [
+    "1",
+    0.31
+   ],
+   [
+    "phần",
+    0.45
+   ],
+   [
+    "10,",
+    0.59
+   ],
+   [
+    "phân",
+    1.11
+   ],
+   [
+    "đầu",
+    1.25
+   ],
+   [
+    "tiên",
+    1.37
+   ],
+   [
+    "đủ",
+    1.57
+   ],
+   [
+    "nhỏ",
+    1.73
+   ],
+   [
+    "để",
+    2.03
+   ],
+   [
+    "lấy",
+    2.41
+   ],
+   [
+    "là",
+    2.59
+   ],
+   [
+    "1",
+    2.71
+   ],
+   [
+    "phần",
+    2.85
+   ],
+   [
+    "16.",
+    2.99
+   ]
+  ]
+ },
+ {
+  "id": "next",
+  "say": "Thêm một phần ba mươi hai. Gần rồi, nhưng vẫn còn thiếu một chút.",
+  "text": "Thêm một phần ba mươi hai. Gần rồi, nhưng vẫn còn thiếu một chút.",
+  "file": "next-42922099ca.wav",
+  "duration": 3.44,
+  "seed": 42,
+  "start": 55.22375,
+  "first": 2775,
+  "last": 148423,
+  "speech": 3.092,
+  "heard": "Thêm 1 phần 32, gần rồi nhưng vẫn còn kiểu 1 chút.",
+  "score": 0.721,
+  "words": [
+   [
+    "Thêm",
+    -0.02
+   ],
+   [
+    "1",
+    0.18
+   ],
+   [
+    "phần",
+    0.34
+   ],
+   [
+    "32,",
+    0.52
+   ],
+   [
+    "gần",
+    1.34
+   ],
+   [
+    "rồi",
+    1.5
+   ],
+   [
+    "nhưng",
+    1.74
+   ],
+   [
+    "vẫn",
+    2.14
+   ],
+   [
+    "còn",
+    2.36
+   ],
+   [
+    "kiểu",
+    2.56
+   ],
+   [
+    "1",
+    2.74
+   ],
+   [
+    "chút.",
+    2.88
+   ]
+  ]
+ },
+ {
+  "id": "cycle",
+  "say": "Bạn để ý hai số không, rồi hai số một. Cụm này cứ lặp lại mãi.",
+  "text": "Bạn để ý hai số không, rồi hai số một. Cụm này cứ lặp lại mãi.",
+  "file": "cycle-eca6ce932b.wav",
+  "duration": 3.52,
+  "seed": 42,
+  "start": 58.82,
+  "first": 1523,
+  "last": 160818,
+  "speech": 3.35,
+  "heard": "Bạn để ý 2 số không, rồi 2 số 1, cụng này cứ lập lại mãi.",
+  "score": 0.795,
+  "words": [
+   [
+    "Bạn",
+    0.0
+   ],
+   [
+    "để",
+    0.18
+   ],
+   [
+    "ý",
+    0.32
+   ],
+   [
+    "2",
+    0.46
+   ],
+   [
+    "số",
+    0.64
+   ],
+   [
+    "không,",
+    0.8
+   ],
+   [
+    "rồi",
+    1.3
+   ],
+   [
+    "2",
+    1.4
+   ],
+   [
+    "số",
+    1.64
+   ],
+   [
+    "1,",
+    1.8
+   ],
+   [
+    "cụng",
+    2.26
+   ],
+   [
+    "này",
+    2.46
+   ],
+   [
+    "cứ",
+    2.62
+   ],
+   [
+    "lập",
+    2.76
+   ],
+   [
+    "lại",
+    2.88
+   ],
+   [
+    "mãi.",
+    3.04
+   ]
+  ]
+ },
+ {
+  "id": "round",
+  "say": "Kiểu số thực này chỉ có chừng ấy chỗ. Máy phải làm tròn đến số gần nhất lưu được.",
+  "text": "Kiểu số thực này chỉ có chừng ấy chỗ. Máy phải làm tròn đến số gần nhất lưu được.",
+  "file": "round-4575b1a640.wav",
+  "duration": 4.56,
+  "seed": 42,
+  "start": 62.49625,
+  "first": 1991,
+  "last": 202016,
+  "speech": 4.209,
+  "heard": "Kiểu số thức này chỉ có chừng ấy chỗ, máy phải làm tròn đến số gần nhất liêu được.",
+  "score": 0.959,
+  "words": [
+   [
+    "Kiểu",
+    0.0
+   ],
+   [
+    "số",
+    0.18
+   ],
+   [
+    "thức",
+    0.3
+   ],
+   [
+    "này",
+    0.46
+   ],
+   [
+    "chỉ",
+    0.66
+   ],
+   [
+    "có",
+    0.86
+   ],
+   [
+    "chừng",
+    0.98
+   ],
+   [
+    "ấy",
+    1.16
+   ],
+   [
+    "chỗ,",
+    1.32
+   ],
+   [
+    "máy",
+    1.98
+   ],
+   [
+    "phải",
+    2.18
+   ],
+   [
+    "làm",
+    2.32
+   ],
+   [
+    "tròn",
+    2.5
+   ],
+   [
+    "đến",
+    2.78
+   ],
+   [
+    "số",
+    2.98
+   ],
+   [
+    "gần",
+    3.24
+   ],
+   [
+    "nhất",
+    3.44
+   ],
+   [
+    "liêu",
+    3.66
+   ],
+   [
+    "được.",
+    4.02
+   ]
+  ]
+ },
+ {
+  "id": "two",
+  "say": "Cả không phẩy một và không phẩy hai đều được làm tròn lên một chút.",
+  "text": "Cả không phẩy một và không phẩy hai đều được làm tròn lên một chút.",
+  "file": "two-7840359cef.wav",
+  "duration": 3.44,
+  "seed": 42,
+  "start": 67.2125,
+  "first": 3130,
+  "last": 151216,
+  "speech": 3.15,
+  "heard": "Cả 0 ,1 và 0 ,2 đều được làm tròn lên 1 chút.",
+  "score": 0.61,
+  "words": [
+   [
+    "Cả",
+    0.01
+   ],
+   [
+    "0",
+    0.17
+   ],
+   [
+    ",1",
+    0.39
+   ],
+   [
+    "và",
+    0.73
+   ],
+   [
+    "0",
+    1.13
+   ],
+   [
+    ",2",
+    1.43
+   ],
+   [
+    "đều",
+    1.83
+   ],
+   [
+    "được",
+    2.03
+   ],
+   [
+    "làm",
+    2.19
+   ],
+   [
+    "tròn",
+    2.37
+   ],
+   [
+    "lên",
+    2.63
+   ],
+   [
+    "1",
+    2.77
+   ],
+   [
+    "chút.",
+    2.93
+   ]
+  ]
+ },
+ {
+  "id": "zoom",
+  "say": "Giờ phóng thật to đoạn quanh không phẩy ba trên trục số.",
+  "text": "Giờ phóng thật to đoạn quanh không phẩy ba trên trục số.",
+  "file": "zoom-a4c7c7cbf5.wav",
+  "duration": 2.96,
+  "seed": 42,
+  "start": 70.80875,
+  "first": 2438,
+  "last": 124390,
+  "speech": 2.591,
+  "heard": "Giờ phóng thật to đoạn quanh 0 ,3 trên trục số.",
+  "score": 0.835,
+  "words": [
+   [
+    "Giờ",
+    0.01
+   ],
+   [
+    "phóng",
+    0.23
+   ],
+   [
+    "thật",
+    0.49
+   ],
+   [
+    "to",
+    0.63
+   ],
+   [
+    "đoạn",
+    0.81
+   ],
+   [
+    "quanh",
+    1.03
+   ],
+   [
+    "0",
+    1.35
+   ],
+   [
+    ",3",
+    1.55
+   ],
+   [
+    "trên",
+    1.95
+   ],
+   [
+    "trục",
+    2.11
+   ],
+   [
+    "số.",
+    2.27
+   ]
+  ]
+ },
+ {
+  "id": "left",
+  "say": "Gõ thẳng không phẩy ba, máy làm tròn xuống vạch này.",
+  "text": "Gõ thẳng không phẩy ba, máy làm tròn xuống vạch này.",
+  "file": "left-c67e790cf0.wav",
+  "duration": 2.88,
+  "seed": 42,
+  "start": 73.925,
+  "first": 3896,
+  "last": 122785,
+  "speech": 2.558,
+  "heard": "Võ thẳng 0 ,3 máy làm tròn xuống vạch này.",
+  "score": 0.789,
+  "words": [
+   [
+    "Võ",
+    0.02
+   ],
+   [
+    "thẳng",
+    0.23
+   ],
+   [
+    "0",
+    0.48
+   ],
+   [
+    ",3",
+    0.66
+   ],
+   [
+    "máy",
+    1.02
+   ],
+   [
+    "làm",
+    1.52
+   ],
+   [
+    "tròn",
+    1.7
+   ],
+   [
+    "xuống",
+    1.92
+   ],
+   [
+    "vạch",
+    2.14
+   ],
+   [
+    "này.",
+    2.28
+   ]
+  ]
+ },
+ {
+  "id": "right",
+  "say": "Còn tổng của hai số đã lưu, sau khi làm tròn, lại rơi vào vạch kế bên.",
+  "text": "Còn tổng của hai số đã lưu, sau khi làm tròn, lại rơi vào vạch kế bên.",
+  "file": "right-4377ec624c.wav",
+  "duration": 3.68,
+  "seed": 42,
+  "start": 76.96125,
+  "first": 2079,
+  "last": 167487,
+  "speech": 3.489,
+  "heard": "Con tổng của 2 số đã liêu sau khi làm tròn lại rơi vào vạch kế bên. trành",
+  "score": 0.868,
+  "words": [
+   [
+    "Con",
+    0.02
+   ],
+   [
+    "tổng",
+    0.14
+   ],
+   [
+    "của",
+    0.34
+   ],
+   [
+    "2",
+    0.44
+   ],
+   [
+    "số",
+    0.58
+   ],
+   [
+    "đã",
+    0.78
+   ],
+   [
+    "liêu",
+    0.94
+   ],
+   [
+    "sau",
+    1.18
+   ],
+   [
+    "khi",
+    1.52
+   ],
+   [
+    "làm",
+    1.68
+   ],
+   [
+    "tròn",
+    1.84
+   ],
+   [
+    "lại",
+    2.1
+   ],
+   [
+    "rơi",
+    2.54
+   ],
+   [
+    "vào",
+    2.78
+   ],
+   [
+    "vạch",
+    2.92
+   ],
+   [
+    "kế",
+    3.1
+   ],
+   [
+    "bên.",
+    3.22
+   ],
+   [
+    "trành",
+    3.42
+   ]
+  ]
+ },
+ {
+  "id": "why",
+  "say": "Chênh nhau đúng một bước. Khi in ra, Pai thờn cần thêm số bốn để phân biệt hai giá trị đó.",
+  "text": "Chênh nhau đúng một bước. Khi in ra, Python cần thêm số bốn để phân biệt hai giá trị đó.",
+  "file": "why-9819f86562.wav",
+  "duration": 4.88,
+  "seed": 42,
+  "start": 80.7975,
+  "first": 2717,
+  "last": 220617,
+  "speech": 4.596,
+  "heard": "nhau đúng một bước khi yên ra hoài thần cần thêm số 4 để phân biệt hai giá trị đó.",
+  "score": 0.853,
+  "words": [
+   [
+    "nhau",
+    0.2
+   ],
+   [
+    "đúng",
+    0.38
+   ],
+   [
+    "một",
+    0.52
+   ],
+   [
+    "bước",
+    0.68
+   ],
+   [
+    "khi",
+    0.84
+   ],
+   [
+    "yên",
+    1.36
+   ],
+   [
+    "ra",
+    1.54
+   ],
+   [
+    "hoài",
+    1.72
+   ],
+   [
+    "thần",
+    2.26
+   ],
+   [
+    "cần",
+    2.48
+   ],
+   [
+    "thêm",
+    2.68
+   ],
+   [
+    "số",
+    2.86
+   ],
+   [
+    "4",
+    3.02
+   ],
+   [
+    "để",
+    3.24
+   ],
+   [
+    "phân",
+    3.44
+   ],
+   [
+    "biệt",
+    3.6
+   ],
+   [
+    "hai",
+    3.78
+   ],
+   [
+    "giá",
+    4.02
+   ],
+   [
+    "trị",
+    4.2
+   ],
+   [
+    "đó.",
+    4.34
+   ]
+  ]
+ },
+ {
+  "id": "fix",
+  "say": "Vậy sửa thế nào? Có ba tình huống.",
+  "text": "Vậy sửa thế nào? Có ba tình huống.",
+  "file": "fix-2eb2a9aa0f.wav",
+  "duration": 2.32,
+  "seed": 42,
+  "start": 85.83375,
+  "first": 1688,
+  "last": 97054,
+  "speech": 2.022,
+  "heard": "Vậy sửa thế nào có 3 tình huống?",
+  "score": 0.939,
+  "words": [
+   [
+    "Vậy",
+    -0.05
+   ],
+   [
+    "sửa",
+    0.21
+   ],
+   [
+    "thế",
+    0.45
+   ],
+   [
+    "nào",
+    0.55
+   ],
+   [
+    "có",
+    0.75
+   ],
+   [
+    "3",
+    1.21
+   ],
+   [
+    "tình",
+    1.53
+   ],
+   [
+    "huống?",
+    1.71
+   ]
+  ]
+ },
+ {
+  "id": "show",
+  "say": "Chỉ cần hiển thị cho đẹp? Hãy định dạng với một chữ số sau dấu phẩy.",
+  "text": "Chỉ cần hiển thị cho đẹp? Hãy định dạng với một chữ số sau dấu phẩy.",
+  "file": "show-4dbafb4fd5.wav",
+  "duration": 3.68,
+  "seed": 42,
+  "start": 88.31,
+  "first": 3438,
+  "last": 166701,
+  "speech": 3.473,
+  "heard": "Chỉ cần hiển thị cho đẹp, hãy định dạng với một chữ số sau dấu vẩy.",
+  "score": 0.97,
+  "words": [
+   [
+    "Chỉ",
+    0.03
+   ],
+   [
+    "cần",
+    0.19
+   ],
+   [
+    "hiển",
+    0.33
+   ],
+   [
+    "thị",
+    0.51
+   ],
+   [
+    "cho",
+    0.67
+   ],
+   [
+    "đẹp,",
+    0.83
+   ],
+   [
+    "hãy",
+    1.41
+   ],
+   [
+    "định",
+    1.49
+   ],
+   [
+    "dạng",
+    1.69
+   ],
+   [
+    "với",
+    1.99
+   ],
+   [
+    "một",
+    2.15
+   ],
+   [
+    "chữ",
+    2.29
+   ],
+   [
+    "số",
+    2.49
+   ],
+   [
+    "sau",
+    2.77
+   ],
+   [
+    "dấu",
+    3.01
+   ],
+   [
+    "vẩy.",
+    3.19
+   ]
+  ]
+ },
+ {
+  "id": "value",
+  "say": "Trên màn hình là không phẩy ba. Giá trị gốc thì vẫn thế.",
+  "text": "Trên màn hình là không phẩy ba. Giá trị gốc thì vẫn thế.",
+  "file": "value-bc72203ec7.wav",
+  "duration": 3.2,
+  "seed": 42,
+  "start": 92.14625,
+  "first": 2719,
+  "last": 139825,
+  "speech": 2.913,
+  "heard": "Trên màn hình là 0 ,3, giá trị gốc thì vận thế.",
+  "score": 0.8,
+  "words": [
+   [
+    "Trên",
+    0.01
+   ],
+   [
+    "màn",
+    0.19
+   ],
+   [
+    "hình",
+    0.39
+   ],
+   [
+    "là",
+    0.49
+   ],
+   [
+    "0",
+    0.71
+   ],
+   [
+    ",3,",
+    0.89
+   ],
+   [
+    "giá",
+    1.71
+   ],
+   [
+    "trị",
+    1.89
+   ],
+   [
+    "gốc",
+    2.07
+   ],
+   [
+    "thì",
+    2.23
+   ],
+   [
+    "vận",
+    2.45
+   ],
+   [
+    "thế.",
+    2.61
+   ]
+  ]
+ },
+ {
+  "id": "close",
+  "say": "Khi so sánh hai số đo, hãy xem chênh lệch có nằm trong giới hạn bạn cho phép không.",
+  "text": "Khi so sánh hai số đo, hãy xem chênh lệch có nằm trong giới hạn bạn cho phép không.",
+  "file": "close-f5e6debdae.wav",
+  "duration": 4.4,
+  "seed": 42,
+  "start": 95.5025,
+  "first": 2180,
+  "last": 195529,
+  "speech": 4.074,
+  "heard": "Khi sò xánh 2 số đỏ, hãy xem trách lệch có 5 trong giới hạn bạn cho phép không.",
+  "score": 0.836,
+  "words": [
+   [
+    "Khi",
+    -0.08
+   ],
+   [
+    "sò",
+    0.14
+   ],
+   [
+    "xánh",
+    0.3
+   ],
+   [
+    "2",
+    0.48
+   ],
+   [
+    "số",
+    0.68
+   ],
+   [
+    "đỏ,",
+    0.84
+   ],
+   [
+    "hãy",
+    1.48
+   ],
+   [
+    "xem",
+    1.6
+   ],
+   [
+    "trách",
+    1.86
+   ],
+   [
+    "lệch",
+    2.12
+   ],
+   [
+    "có",
+    2.38
+   ],
+   [
+    "5",
+    2.54
+   ],
+   [
+    "trong",
+    2.7
+   ],
+   [
+    "giới",
+    2.9
+   ],
+   [
+    "hạn",
+    3.08
+   ],
+   [
+    "bạn",
+    3.24
+   ],
+   [
+    "cho",
+    3.46
+   ],
+   [
+    "phép",
+    3.66
+   ],
+   [
+    "không.",
+    3.82
+   ]
+  ]
+ },
+ {
+  "id": "tol",
+  "say": "Ví dụ, ở đây mình chấp nhận lệch tối đa một phần nghìn.",
+  "text": "Ví dụ, ở đây mình chấp nhận lệch tối đa một phần nghìn.",
+  "file": "tol-88c8c39e3b.wav",
+  "duration": 2.8,
+  "seed": 42,
+  "start": 100.05875,
+  "first": 2747,
+  "last": 117247,
+  "speech": 2.443,
+  "heard": "Ví dụ ở đây mình chấp nhận lệch tối đa 1 phần nghìn.",
+  "score": 0.95,
+  "words": [
+   [
+    "Ví",
+    -0.02
+   ],
+   [
+    "dụ",
+    0.22
+   ],
+   [
+    "ở",
+    0.4
+   ],
+   [
+    "đây",
+    0.62
+   ],
+   [
+    "mình",
+    0.76
+   ],
+   [
+    "chấp",
+    0.9
+   ],
+   [
+    "nhận",
+    1.06
+   ],
+   [
+    "lệch",
+    1.24
+   ],
+   [
+    "tối",
+    1.48
+   ],
+   [
+    "đa",
+    1.62
+   ],
+   [
+    "1",
+    1.8
+   ],
+   [
+    "phần",
+    1.98
+   ],
+   [
+    "nghìn.",
+    2.14
+   ]
+  ]
+ },
+ {
+  "id": "cash",
+  "say": "Còn khi tính tiền, giả sử mình cần cộng mười xu với hai mươi xu.",
+  "text": "Còn khi tính tiền, giả sử mình cần cộng mười xu với hai mươi xu.",
+  "file": "cash-418c983656.wav",
+  "duration": 3.68,
+  "seed": 42,
+  "start": 103.015,
+  "first": 3985,
+  "last": 162514,
+  "speech": 3.386,
+  "heard": "Còn khi tính tiền, giả sử mình cần cộng 10 su với 20 su,",
+  "score": 0.787,
+  "words": [
+   [
+    "Còn",
+    -0.02
+   ],
+   [
+    "khi",
+    0.19
+   ],
+   [
+    "tính",
+    0.36
+   ],
+   [
+    "tiền,",
+    0.55
+   ],
+   [
+    "giả",
+    1.19
+   ],
+   [
+    "sử",
+    1.28
+   ],
+   [
+    "mình",
+    1.44
+   ],
+   [
+    "cần",
+    1.64
+   ],
+   [
+    "cộng",
+    1.89
+   ],
+   [
+    "10",
+    2.11
+   ],
+   [
+    "su",
+    2.28
+   ],
+   [
+    "với",
+    2.47
+   ],
+   [
+    "20",
+    2.8
+   ],
+   [
+    "su,",
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "coins",
+  "say": "Cứ đếm bằng số nguyên. Mười cộng hai mươi, vừa đúng ba mươi xu.",
+  "text": "Cứ đếm bằng số nguyên. Mười cộng hai mươi, vừa đúng ba mươi xu.",
+  "file": "coins-dc61013f9a.wav",
+  "duration": 3.28,
+  "seed": 42,
+  "start": 106.85125,
+  "first": 2418,
+  "last": 144076,
+  "speech": 3.002,
+  "heard": "cứ đến bảng số nguyên 10 cộng 20 vừa đúng 30 su, Giờ",
+  "score": 0.628,
+  "words": [
+   [
+    "cứ",
+    0.01
+   ],
+   [
+    "đến",
+    0.11
+   ],
+   [
+    "bảng",
+    0.27
+   ],
+   [
+    "số",
+    0.41
+   ],
+   [
+    "nguyên",
+    0.57
+   ],
+   [
+    "10",
+    0.77
+   ],
+   [
+    "cộng",
+    1.27
+   ],
+   [
+    "20",
+    1.49
+   ],
+   [
+    "vừa",
+    1.81
+   ],
+   [
+    "đúng",
+    2.23
+   ],
+   [
+    "30",
+    2.39
+   ],
+   [
+    "su,",
+    2.63
+   ],
+   [
+    "Giờ",
+    2.93
+   ]
+  ]
+ },
+ {
+  "id": "quiz",
+  "say": "Giờ đố bạn. Không phẩy một cộng không phẩy một, có bằng không phẩy hai không?",
+  "text": "Giờ đố bạn. Không phẩy một cộng không phẩy một, có bằng không phẩy hai không?",
+  "file": "quiz-a5eba36198.wav",
+  "duration": 3.76,
+  "seed": 42,
+  "start": 110.2875,
+  "first": 2112,
+  "last": 172113,
+  "speech": 3.586,
+  "heard": "đối bạn, 0 ,1 cộng 0 ,1 có bằng 0 ,2 không?",
+  "score": 0.465,
+  "words": [
+   [
+    "đối",
+    0.15
+   ],
+   [
+    "bạn,",
+    0.27
+   ],
+   [
+    "0",
+    0.81
+   ],
+   [
+    ",1",
+    0.91
+   ],
+   [
+    "cộng",
+    1.29
+   ],
+   [
+    "0",
+    1.59
+   ],
+   [
+    ",1",
+    1.81
+   ],
+   [
+    "có",
+    2.19
+   ],
+   [
+    "bằng",
+    2.55
+   ],
+   [
+    "0",
+    2.75
+   ],
+   [
+    ",2",
+    2.97
+   ],
+   [
+    "không?",
+    3.31
+   ]
+  ]
+ },
+ {
+  "id": "answer",
+  "say": "Đúng đấy! Vì gấp đôi số máy lưu cho không phẩy một, ta được chính xác số máy lưu cho không phẩy hai.",
+  "text": "Đúng đấy! Vì gấp đôi số máy lưu cho không phẩy một, ta được chính xác số máy lưu cho không phẩy hai.",
+  "file": "answer-d7e3c9e037.wav",
+  "duration": 5.04,
+  "seed": 42,
+  "start": 114.20375,
+  "first": 2812,
+  "last": 226228,
+  "speech": 4.713,
+  "heard": "Đúng đấy, vì gấp đôi số máy lưu cho 0 ,1 ta được chính xác số máy lưu cho 0 ,2.",
+  "score": 0.785,
+  "words": [
+   [
+    "Đúng",
+    0.02
+   ],
+   [
+    "đấy,",
+    0.18
+   ],
+   [
+    "vì",
+    0.82
+   ],
+   [
+    "gấp",
+    0.92
+   ],
+   [
+    "đôi",
+    1.08
+   ],
+   [
+    "số",
+    1.28
+   ],
+   [
+    "máy",
+    1.42
+   ],
+   [
+    "lưu",
+    1.64
+   ],
+   [
+    "cho",
+    1.82
+   ],
+   [
+    "0",
+    1.92
+   ],
+   [
+    ",1",
+    2.12
+   ],
+   [
+    "ta",
+    2.62
+   ],
+   [
+    "được",
+    2.72
+   ],
+   [
+    "chính",
+    2.86
+   ],
+   [
+    "xác",
+    3.06
+   ],
+   [
+    "số",
+    3.36
+   ],
+   [
+    "máy",
+    3.6
+   ],
+   [
+    "lưu",
+    3.82
+   ],
+   [
+    "cho",
+    4.04
+   ],
+   [
+    "0",
+    4.16
+   ],
+   [
+    ",2.",
+    4.34
+   ]
+  ]
+ }
+]

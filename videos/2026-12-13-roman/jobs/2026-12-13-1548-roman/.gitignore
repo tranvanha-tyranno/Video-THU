@@ -1,0 +1,8 @@
+.vendor/
+assets/*.mp3
+assets/*.html
+assets/*.webm
+.renders/
+__pycache__/
+*.log
+

@@ -1,18 +1,23 @@
 # Video production preferences
 
-**Cảnh quay thật phải có mô phỏng ngay trên hình.** Trong từng đoạn quay thật, cho một vật hoặc nhân vật mô phỏng thay đổi trạng thái đúng lúc lời dẫn nói tới thao tác đó. Đặt ở khoảng trống trong khung để thấy cả hành động thật lẫn kết quả minh họa. Chỉ có logo, Cú Đèn đứng yên, phụ đề hoặc cắt sang mô phỏng ở cảnh sau là chưa đạt. Kiểm từng đoạn trên bản xuất ở cỡ điện thoại; khung có cả hai lớp vẫn chỉ tính một lần vào 20% cảnh quay thật.
+## Cập nhật nhận diện mới nhất — 13/12/2026
 
-**Bổ sung hiện hành cho mọi tập:** dùng đúng bảng treo hai dòng chữ sáng vàng theo [ảnh nhận diện](videos/2026-11-25-hoa-phat/r09-ova/opening-source.png) từ khung đầu, thêm logo OVA xuyên tập, tăng cỡ Cú Đèn, bỏ thói quen kết câu bằng “nhé” và thay bối cảnh theo hành động. Logo OVA là ngoại lệ duy nhất đối với quy định không logo bên dưới. Xem [mẫu và quy tắc chi tiết](workflows/reference-video/STYLE-HOA-PHAT-R08.md).
+**Bỏ hẳn Cú Đèn trong video công nghệ mới.** Không dùng hình, bóng, tên, câu chào, lời kết hay vai dẫn của linh vật. Chỉ dùng logo V cho nhận diện. Yêu cầu này ưu tiên hơn mọi mẫu và ghi chú lịch sử bên dưới, kể cả khi mở lại dự án. Giữ giọng đọc OVA6. Tập TikTok về kính Roman ngày 13/12/2026 có yêu cầu riêng về khung dọc 9:18 (1080×2160, 30 fps), giữ SRT rời.
 
-## Mặc định cho tập Sự thật ẩn giấu: Hòa Phát r08 (25/11/2026)
+Các tập mới trong dự án này giải thích công nghệ bằng tiếng Việt. Bắt đầu từ một câu hỏi thực tế, cho người xem thấy cơ chế hoạt động và kết quả. Chủ đề có thể là phần cứng, phần mềm, AI, mạng hay thiết bị hằng ngày.
 
-Người dùng đã duyệt phong cách toàn tập và yêu cầu dùng từ nay. Khi bắt đầu tập mới, kể cả ở chat mới trong dự án này, dùng [cấu hình Hòa Phát r08](workflows/reference-video/STYLE-HOA-PHAT-R08.md). Cú Đèn giới thiệu kênh bằng lời và hành động, rồi dẫn thẳng vào câu hỏi của tập. Mặc định đúng 20% thời lượng là cảnh quay thật đúng chủ thể và câu đang đọc. Brief trực tiếp mới hơn được ưu tiên.
+**Cảnh quay thật phải có mô phỏng ngay trên hình.** Trong từng đoạn quay thật, cho một vật hoặc nhân vật mô phỏng thay đổi trạng thái đúng lúc lời dẫn nói tới thao tác đó. Đặt ở khoảng trống trong khung để thấy cả hành động thật lẫn kết quả minh họa. Chỉ có logo, phụ đề hoặc cắt sang mô phỏng ở cảnh sau là chưa đạt. Kiểm từng đoạn trên bản xuất ở cỡ điện thoại; khung có cả hai lớp vẫn chỉ tính một lần vào 20% cảnh quay thật.
+
+Dùng [logo chữ V gốc](workflows/reference-video/brand/technology/logo.png) từ khung đầu và xuyên suốt tập mới, thay logo OVA. Giữ nguyên màu sắc và tỷ lệ logo. Chưa có tên kênh mới được xác nhận. Không tự suy tên từ chữ V hay dùng lại phần giới thiệu kênh tài chính. Giữ nguyên các bản cũ.
+
+## Kỹ thuật dựng kế thừa từ Hòa Phát r08
+
+Giữ [phong cách dựng Hòa Phát r08](workflows/reference-video/STYLE-HOA-PHAT-R08.md) với nhận diện công nghệ ở trên. Lời dẫn đi thẳng vào chủ đề, nói tự nhiên, tránh lặp “nhé”. Giữ đúng 20% thời lượng là cảnh quay thật đúng chủ thể và câu đang đọc. Hướng dẫn nhận diện và nội dung ngày 13/12/2026 được ưu tiên hơn ghi chú cũ bên dưới.
 
 ## Tham khảo kỹ thuật bổ sung: Samsung r07
 
 Giữ kỹ thuật từ [bản dựng Samsung r07](videos/2026-11-24-samsung-kiem-tien/r07-atlas/DIRECTION.md): khung ngang 1080p30 ổn định, ảnh và trang báo cáo nguyên tỷ lệ, không zoom vào–ra lặp. Để người xem thấy thao tác và kết quả trong cùng không gian. Mẫu phong cách chính là Hòa Phát r08 ở trên.
 
-- **Cú Đèn:** giữ đúng tạo hình đã chọn, dùng bản nguồn nét nhất của mỗi tư thế. Ưu tiên mắt và biểu cảm đọc rõ trên cả nền sáng lẫn tối; viền sạch, đúng tỷ lệ, đổi dáng cùng điểm neo. Trước khi xuất dài, xem cận cảnh bản render 1080p và một đoạn đổi dáng ở kích thước xem thực.
 - **Bỏ nhãn giới thiệu cảnh:** không hiện các dòng như “Cung và cầu”, “Tình huống minh họa”, “Tư liệu minh họa” hay “Xưởng minh họa” chỉ để báo đây là phần nào hoặc đang ở đâu. Tên cảnh để trong storyboard. Nếu dùng mẫu r07, bỏ cả dòng nhãn phía trên tiêu đề và nhãn góc footage, không thay bằng câu tương đương. Giữ chữ có ích như số, kỳ, đơn vị, nguồn/trang và phụ đề theo brief. Với số giả định, nói rõ trong lời dẫn; không biến ví dụ thành số liệu thật.
 
 ## 24/11/2026 — Dựng ổn định, bỏ phóng–thu lặp

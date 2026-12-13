@@ -1,0 +1,19 @@
+{
+  "sha256": "573d7ea2058157657bcd2b5e2ee9932dad1444fd1981027507103638fbc2e251",
+  "faststart": true,
+  "loudnorm": {
+    "input_i": "-16.39",
+    "input_tp": "-4.58",
+    "input_lra": "1.30",
+    "input_thresh": "-26.69",
+    "output_i": "-15.99",
+    "output_tp": "-4.80",
+    "output_lra": "1.20",
+    "output_thresh": "-26.26",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  },
+  "seconds": 60.0,
+  "pcm_correlation": 0.9996918886338689,
+  "lag_samples_16khz": 0
+}

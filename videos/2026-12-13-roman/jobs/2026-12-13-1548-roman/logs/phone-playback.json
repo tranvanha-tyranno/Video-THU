@@ -1,0 +1,12 @@
+{
+  "duration": 60,
+  "ended": true,
+  "width": 1080,
+  "height": 2160,
+  "frames": 1800,
+  "dropped": 0,
+  "callbacks": 1799,
+  "first": 0.033333,
+  "last": 59.966667,
+  "error": null
+}

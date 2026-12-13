@@ -1,0 +1,17 @@
+{
+  "job_id": "2026-12-13-1548-roman",
+  "title": "V\u00ec sao NASA mu\u1ed1n \u201ct\u1eaft\u201d m\u1ed9t ng\u00f4i sao?",
+  "slug": "roman",
+  "created_at": "2026-12-13T15:48:34.732950+07:00",
+  "prompt": "b\u1ecf c\u00fa \u0111\u00e8n \u0111i lu\u00f4n v\u00e0 ti\u1ebfn h\u00e0nh l\u00e0m 1 video v\u1ec1 c\u00f4ng ngh\u1ec7 \u0111\u1ec3 t\u00f4i \u0111i \u0111\u0103ng tiktok \u0111i t\u1ec9 l\u1ec7 9:18, video ph\u1ea3i chu\u1ea9n c\u1ea5u tr\u00fac k\u1ecbch b\u1ea3n nh\u1ea5t m\u1ea1nh nhi\u1ec1u th\u1ee9 v\u00e0o nh\u00e9 ngueyen c\u1ee9u k\u1ec9 k\u1ecbch b\u1ea3n githieu v\u1ec1 c\u00f4ng ngh\u1ec7 m\u1edbi nh\u1ea5t hi\u1ec7n t\u1ea1i \u0111i chonjh 1 c\u00e1i n\u00e0o \u0111\u00f3 cho hi\u1ec7u \u1ee9ng v\u00e0 mi\u00eau t\u1ea3 \u0111\u1eb9p m\u1eaft v\u00e0o nh\u00e9",
+  "sources": [
+    "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "https://svs.gsfc.nasa.gov/14757/"
+  ],
+  "status": "completed",
+  "final_video": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-12-13-roman\\jobs\\2026-12-13-1548-roman\\exports\\Roman-Tat-mot-ngoi-sao-9x18.mp4",
+  "backup_video": "C:\\Users\\tyranno\\Documents\\Project\\Video-THU\\videos\\2026-12-13-roman\\backups\\2026-12-13\\Roman-Tat-mot-ngoi-sao-9x18.mp4",
+  "host_url": null,
+  "notes": [],
+  "completed_at": "2026-12-13T19:30:32.584301+07:00"
+}

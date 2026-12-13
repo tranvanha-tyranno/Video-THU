@@ -1,0 +1,148 @@
+[
+  {
+    "name": "python",
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+    "code": 200,
+    "file": "logs\\evidence\\python.html",
+    "sha256": "fe9db15ec65668f0c5b4a464fbd9742512a147482d8eb1731f3776e67fff59cb",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "math",
+    "url": "https://docs.python.org/3/library/math.html",
+    "code": 200,
+    "file": "logs\\evidence\\math.html",
+    "sha256": "5e6950537563df4ea71ed4eb43b9eef002e54b06b5d7fefc2ef8c1f96b779a50",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "free",
+    "url": "https://mixkit.co/license/",
+    "code": 200,
+    "file": "logs\\evidence\\free.html",
+    "sha256": "04a1f3dd608f52477a652578b45bace3cdd552fcd560836ab0e4559193478141",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "music",
+    "url": "https://mixkit.co/free-stock-music/electronic/",
+    "code": 200,
+    "file": "logs\\evidence\\music.html",
+    "sha256": "8ad2cef3a76f4a21a499f20bc5ac08be69c1ac4c614177c6267f2563dde2818b",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "social",
+    "url": "https://mixkit.co/free-stock-music/",
+    "code": 200,
+    "file": "logs\\evidence\\social.html",
+    "sha256": "bc25c5622caf013346e3ad8c3d67b3452f13068a78c3d0009d916bd68512d7f9",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "sfx",
+    "url": "https://mixkit.co/free-sound-effects/",
+    "code": 200,
+    "file": "logs\\evidence\\sfx.html",
+    "sha256": "a6c08ba8fe80c53f698040ccd5f5cf20bca696e30cb727956b7f6647f6f7f6bd",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "ken-interface",
+    "url": "https://kenney.nl/assets/interface-sounds",
+    "error": "403 Client Error: Forbidden for url: https://kenney.nl/assets/interface-sounds"
+  },
+  {
+    "name": "ken-impact",
+    "url": "https://kenney.nl/assets/impact-sounds",
+    "error": "403 Client Error: Forbidden for url: https://kenney.nl/assets/impact-sounds"
+  },
+  {
+    "name": "keys",
+    "url": "https://mixkit.co/free-sound-effects/keyboard/",
+    "code": 200,
+    "file": "logs\\evidence\\keys.html",
+    "sha256": "1537c5835452868f3b66c791b93f670c8e941c8dbf629223d91978674051c228",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "coins",
+    "url": "https://mixkit.co/free-sound-effects/coin/",
+    "code": 200,
+    "file": "logs\\evidence\\coins.html",
+    "sha256": "33ff1db50b0e3b2d8b68d165c4a0257bb72e1b8e02d18c9d965a88e352d7dc88",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "paper",
+    "url": "https://mixkit.co/free-sound-effects/paper/",
+    "code": 200,
+    "file": "logs\\evidence\\paper.html",
+    "sha256": "21901967c050728bdd969d48230d4c5a60d15237ec8bab648da3b2d1c2fe0a5c",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "write",
+    "url": "https://mixkit.co/free-sound-effects/writing/",
+    "code": 200,
+    "file": "logs\\evidence\\write.html",
+    "sha256": "316cd48169068cf8485208ce68e8239e7aa529afabd7f1dddd7105b87c4a9730",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "slice",
+    "url": "https://mixkit.co/free-sound-effects/kitchen/",
+    "code": 200,
+    "file": "logs\\evidence\\slice.html",
+    "sha256": "843cb16718e5cc439e8800b5a5c8d30af00df283cb7126f7d7617109f124212a",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "1168",
+    "url": "https://assets.mixkit.co/music/1168/1168.mp3",
+    "code": 200,
+    "file": "assets\\1168.mp3",
+    "sha256": "af5eb4518d456b997e322a1f89bd65a9a88134f5149d503a30735ec79b3bcf96",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "41646",
+    "url": "https://mixkit.co/free-stock-video/hands-of-a-programmer-typing-on-a-keyboard-41646/",
+    "code": 200,
+    "file": "logs\\evidence\\41646.html",
+    "sha256": "ff26a1f92b717554e6540636346bee8d783377aa4bb403a9f459a8a394b5f9c3",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "1666",
+    "url": "https://mixkit.co/free-stock-video/cutting-a-pizza-with-a-pizza-cutter-1666/",
+    "code": 200,
+    "file": "logs\\evidence\\1666.html",
+    "sha256": "b51d469d6bd95b97938e5f47576095bd25ae36e5be6d037582eaca0e2bdd8703",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "41652",
+    "url": "https://mixkit.co/free-stock-video/hands-of-a-programmer-working-on-a-desk-41652/",
+    "code": 200,
+    "file": "logs\\evidence\\41652.html",
+    "sha256": "967bfcae190cd3ceca39c8730a80cf139485bfeb57d8357c6de3388ac494dadc",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "1781",
+    "url": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+    "code": 200,
+    "file": "logs\\evidence\\1781.html",
+    "sha256": "0d397a4b023a31fa537b252bc72ba4f8f1f55d5eab47cab2b17c3fdd448661ec",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "18263",
+    "url": "https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/",
+    "code": 200,
+    "file": "logs\\evidence\\18263.html",
+    "sha256": "e7a8a47e2baa591593c7fa17a1160434eee44056ce58e38e15ab70f041bce894",
+    "checked": "2026-12-14"
+  }
+]
